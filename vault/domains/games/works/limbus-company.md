@@ -1,0 +1,105 @@
+---
+type: game
+id: limbus-company
+title: "Limbus Company"
+lang: fr
+platforms: [pc, ios, android]
+genres: [rpg, strategy, gacha]
+game_modes: [single-player]
+monetization_model: free-to-play
+publication_status: released
+coverage_status: audited
+metadata_provenance: "Steam Store / SavoirNexus"
+first_release: 2023-02-26
+cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg"
+tags: [jeu, audited, released, rpg, gacha]
+observations:
+  - id: limbus-company:obs-coffre-aleatoire-01
+    criterion: coffre-aleatoire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-pr22-scout-discovery-audit.md
+    statement: "Système d'invocations aléatoires « Extraction » consommant de la Lunacy ou des tickets pour obtenir Identités et E.G.O."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973530
+        archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
+        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur limbus-company : bannières gacha Extraction pour tirer Identités et E.G.O."
+  - id: limbus-company:obs-monnaie-intermediaire-01
+    criterion: monnaie-intermediaire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-pr22-scout-discovery-audit.md
+    statement: "Utilisation de la Lunacy (avec distinction Paid Lunacy / Free Lunacy) achetée contre argent réel pour les tirages, le Limbus Pass et les recharges."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973530
+        archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
+        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur limbus-company : packs de Paid Lunacy commercialisés sur Steam et mobile."
+  - id: limbus-company:obs-passe-saisonnier-expirant-01
+    criterion: passe-saisonnier-expirant
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-pr22-scout-discovery-audit.md
+    statement: "Limbus Pass saisonnier composé d'une piste gratuite et d'une piste payante expirant à chaque changement de saison."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973530
+        archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
+        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur limbus-company : passe saisonnier payant débloquant caisses d'Egoshards et E.G.O."
+  - id: limbus-company:obs-fausse-urgence-01
+    criterion: fausse-urgence
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-pr22-scout-discovery-audit.md
+    statement: "Événements périodiques « Walpurgis Night » à bannières limitées retirées du pool après échéance et inaccessibles à l'échange direct pendant l'événement."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973530
+        archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
+        quote: "Relevé d'audit [fausse-urgence -> observed] sur limbus-company : bannières temporaires Walpurgis Night à fenêtre restreinte."
+  - id: limbus-company:obs-avantage-competitif-payant-01
+    criterion: avantage-competitif-payant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-pr22-scout-discovery-audit.md
+    statement: "Expérience strictement solo PvE dépourvue de mode PvP ou de classement compétitif pay-to-win entre joueurs."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973530
+        archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
+        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur limbus-company : RPG tactique exclusivement solo sans duel PvP."
+  - id: limbus-company:obs-systeme-energie-01
+    criterion: systeme-energie
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-pr22-scout-discovery-audit.md
+    statement: "Jauge d'énergie Enkephalin consommée pour lancer chapitres, Luxcavations et Mirror Dungeons, rechargeable avec de la Lunacy."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973530
+        archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
+        quote: "Relevé d'audit [systeme-energie -> observed] sur limbus-company : jauge Enkephalin à régénération temporelle et recharge en Lunacy."
+---
+
+# Limbus Company
+
+RPG tactique gacha free-to-play de Project Moon (PC, iOS, Android) combinant tirages **Extraction**, **Lunacy**, **Limbus Pass**, bannières limitées **Walpurgis Night** et jauge **Enkephalin**, sans mode PvP (audit Palier 1 : 5/6).
