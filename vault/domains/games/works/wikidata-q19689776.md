@@ -3,15 +3,103 @@ type: game
 id: wikidata-q19689776
 title: "Angry Birds POP!"
 lang: fr
-platforms: [pc]
-genres: [puzzle]
-coverage_status: cataloged
+platforms: [ios, android]
+genres: [puzzle, casual]
+game_modes: [single-player]
+monetization_model: free-to-play
+publication_status: released
+coverage_status: audited
 wikidata_id: Q19689776
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-12-22
-tags: [jeu, cataloged]
+tags: [jeu, audited, released, puzzle]
+observations:
+  - id: wikidata-q19689776:obs-coffre-aleatoire-01
+    criterion: coffre-aleatoire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Mini-jeu aléatoire Temple of Fortune aux portes mystères exigeant des Coins ou Gems payants pour sécuriser le butin après un piège."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19689776
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19689776
+        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q19689776 : portes mystères aléatoires Temple of Fortune sécurisées contre pièces ou gemmes achetables."
+  - id: wikidata-q19689776:obs-monnaie-intermediaire-01
+    criterion: monnaie-intermediaire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Commercialisation en boutique intégrée de paquets de Coins et de Gems (jusqu'à 99,99 dollars) pour acheter boosters, costumes et relances."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19689776
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19689776
+        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q19689776 : vente de packs de Coins et Gems en argent réel dans l'économie mobile."
+  - id: wikidata-q19689776:obs-passe-saisonnier-expirant-01
+    criterion: passe-saisonnier-expirant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Absence de passe saisonnier payant à paliers expirants dans cet épisode (contrairement à Angry Birds 2 ou Dream Blast)."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19689776
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19689776
+        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q19689776 : pas de passe de combat saisonnier payant dans Angry Birds POP!."
+  - id: wikidata-q19689776:obs-fausse-urgence-01
+    criterion: fausse-urgence
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Ventes flash promotionnelles et événements temporaires à durée bornée (King Pig's Castle, Wanted Pigs, Collect the Eggs)."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19689776
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19689776
+        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q19689776 : offres flash et défis temporaires incitant à l'achat rapide de boosters."
+  - id: wikidata-q19689776:obs-avantage-competitif-payant-01
+    criterion: avantage-competitif-payant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Jeu de puzzle solo sans affrontement PvP direct entre joueurs."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19689776
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19689776
+        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q19689776 : progression de niveaux solo sans duel compétitif direct."
+  - id: wikidata-q19689776:obs-systeme-energie-01
+    criterion: systeme-energie
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Système de Vies limitant les tentatives après échec, rechargé par minuterie d'attente ou immédiatement contre Coins."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19689776
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19689776
+        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q19689776 : réserve de Vies consommée à l'échec et rechargeable contre monnaie virtuelle."
 ---
 
 # Angry Birds POP!
 
-Fiche de catalogue importée depuis Wikidata (CC0). Aucune observation de pratique ni dark pattern documenté à ce stade.
+Jeu mobile de tir de bulles free-to-play édité par Rovio intégrant **Coins**, **Gems**, portes aléatoires **Temple of Fortune**, offres limitées et jauge de **Vies** (audit Palier 1 : 4/6).

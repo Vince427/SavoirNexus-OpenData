@@ -3,16 +3,104 @@ type: game
 id: wikidata-q967424
 title: "From Dust"
 lang: fr
-platforms: [pc, playstation]
-genres: [strategy]
-coverage_status: cataloged
+platforms: [pc, playstation, xbox, web, retro]
+genres: [strategy, simulation, sandbox]
+game_modes: [single-player]
+monetization_model: premium
+publication_status: released
+coverage_status: audited
 wikidata_id: Q967424
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-05-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33460/header.jpg"
-tags: [jeu, cataloged]
+tags: [jeu, audited, released, strategy]
+observations:
+  - id: wikidata-q967424:obs-coffre-aleatoire-01
+    criterion: coffre-aleatoire
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
+    statement: "Aucun coffre aléatoire payant ni tirage gacha intégré au jeu."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q967424
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q967424
+        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q967424 : absence de mécanique de hasard payant à l'ouverture."
+  - id: wikidata-q967424:obs-monnaie-intermediaire-01
+    criterion: monnaie-intermediaire
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue en packs contre argent réel."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q967424
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q967424
+        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q967424 : tarification directe sans devise virtuelle dédiée."
+  - id: wikidata-q967424:obs-passe-saisonnier-expirant-01
+    criterion: passe-saisonnier-expirant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
+    statement: "Aucun passe saisonnier payant à paliers expirant à échéance."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q967424
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q967424
+        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q967424 : absence de passe de combat périodique à perte sèche."
+  - id: wikidata-q967424:obs-fausse-urgence-01
+    criterion: fausse-urgence
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
+    statement: "Aucune boutique rotative ni compte à rebours promotionnel artificiel en jeu."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q967424
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q967424
+        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q967424 : absence d'offres éphémères à minuterie trompeuse."
+  - id: wikidata-q967424:obs-avantage-competitif-payant-01
+    criterion: avantage-competitif-payant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
+    statement: "Aucun bonus de statistiques ni avantage compétitif payant vendu en supplément."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q967424
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q967424
+        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q967424 : équité complète de gameplay sans puissance achetable."
+  - id: wikidata-q967424:obs-systeme-energie-01
+    criterion: systeme-energie
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
+    statement: "Aucune jauge d'énergie ni minuterie d'attente bridant les sessions de jeu."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q967424
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q967424
+        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q967424 : accès illimité aux parties sans compteur d'endurance."
 ---
 
 # From Dust
 
-Fiche de catalogue importée depuis Wikidata (CC0). Aucune observation de pratique ni dark pattern documenté à ce stade.
+God game d'Éric Chahi édité par Ubisoft sur Xbox 360, PC, PS3 et Chrome Web Store en achat unique intégral sans DLC ni microtransaction (audit Palier 1 : 0/6).

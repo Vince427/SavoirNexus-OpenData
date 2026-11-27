@@ -3,16 +3,19 @@ type: game
 id: wikidata-q3850787
 title: "Mashed"
 lang: fr
-platforms: [pc]
-genres: [shooter]
-coverage_status: cataloged
+platforms: [pc, retro]
+genres: [racing, action]
+game_modes: [single-player, multiplayer]
+monetization_model: premium
+publication_status: released
+coverage_status: heritage
 wikidata_id: Q3850787
 metadata_provenance: "Wikidata (CC0)"
-first_release: 2013-10-21
+first_release: 2004-06-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281280/header.jpg"
-tags: [jeu, cataloged]
+tags: [jeu, heritage, released, racing]
 ---
 
 # Mashed
 
-Fiche de catalogue importée depuis Wikidata (CC0). Aucune observation de pratique ni dark pattern documenté à ce stade.
+Jeu de course et combat automobile en vue de dessus sorti initialement en juin 2004 sur PlayStation 2, Xbox et PC (réédité sur Steam en 2013 sans DLC ni microtransaction). Œuvre patrimoniale antérieure à 2006 exempte par conception de dark patterns marchands en ligne.

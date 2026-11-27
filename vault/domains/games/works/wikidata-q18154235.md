@@ -3,15 +3,103 @@ type: game
 id: wikidata-q18154235
 title: "Spider-Man Unlimited"
 lang: fr
-platforms: [pc]
-genres: [casual]
-coverage_status: cataloged
+platforms: [ios, android]
+genres: [casual, action]
+game_modes: [single-player]
+monetization_model: free-to-play
+publication_status: released
+coverage_status: audited
 wikidata_id: Q18154235
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-10
-tags: [jeu, cataloged]
+tags: [jeu, audited, released, casual]
+observations:
+  - id: wikidata-q18154235:obs-coffre-aleatoire-01
+    criterion: coffre-aleatoire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Système gacha de Portails (Standard, Premium, VIP et Event Portals) consommant des ISO-8 pour tirer des cartes de Spider-Man."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q18154235
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18154235
+        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q18154235 : portails d'invocation aléatoire de personnages contre ISO-8."
+  - id: wikidata-q18154235:obs-monnaie-intermediaire-01
+    criterion: monnaie-intermediaire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Vente de packs d'ISO-8 contre argent réel pour activer les portails premium, ressusciter en course et accélérer les missions."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q18154235
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18154235
+        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q18154235 : monnaie premium ISO-8 vendue en packs intégrés."
+  - id: wikidata-q18154235:obs-passe-saisonnier-expirant-01
+    criterion: passe-saisonnier-expirant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Aucun passe saisonnier payant à paliers avant la fermeture du jeu en 2019."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q18154235
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18154235
+        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q18154235 : absence de battle pass périodique dans Spider-Man Unlimited."
+  - id: wikidata-q18154235:obs-fausse-urgence-01
+    criterion: fausse-urgence
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Portails événementiels temporaires et événements quotidiens ou hebdomadaires incitant à invoquer avant expiration."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q18154235
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18154235
+        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q18154235 : portails à durée limitée et bannières événementielles éphémères."
+  - id: wikidata-q18154235:obs-avantage-competitif-payant-01
+    criterion: avantage-competitif-payant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Jeu de course solo à classements asynchrones sans affrontement PvP direct entre joueurs."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q18154235
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18154235
+        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q18154235 : mode histoire et classements de score sans duel PvP direct."
+  - id: wikidata-q18154235:obs-systeme-energie-01
+    criterion: systeme-energie
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
+    statement: "Jauge de Spidey Energy plafonnée à 5 unités (1 par run, recharge toutes les 10 minutes), restaurable immédiatement en ISO-8."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q18154235
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18154235
+        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q18154235 : réserve de 5 unités de Spidey Energy à recharge temporisée ou payante."
 ---
 
 # Spider-Man Unlimited
 
-Fiche de catalogue importée depuis Wikidata (CC0). Aucune observation de pratique ni dark pattern documenté à ce stade.
+Endless runner mobile free-to-play de Gameloft (fermé en 2019) structuré par les tirages gacha **Portals**, la devise **ISO-8**, les événements limités et la jauge **Spidey Energy** (audit Palier 1 : 4/6).

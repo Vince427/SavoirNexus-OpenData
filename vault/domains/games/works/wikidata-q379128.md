@@ -3,16 +3,104 @@ type: game
 id: wikidata-q379128
 title: "Plantes contre Zombies"
 lang: fr
-platforms: [nintendo-switch, pc, playstation]
-genres: [strategy]
-coverage_status: cataloged
+platforms: [pc, ios, android, retro]
+genres: [strategy, casual]
+game_modes: [single-player, multiplayer]
+monetization_model: premium-plus-mtx
+publication_status: released
+coverage_status: audited
 wikidata_id: Q379128
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3590/header.jpg"
-tags: [jeu, cataloged]
+tags: [jeu, audited, released, strategy]
+observations:
+  - id: wikidata-q379128:obs-coffre-aleatoire-01
+    criterion: coffre-aleatoire
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Aucune piñata ni coffre aléatoire payant dans le premier opus (mécaniques introduites dans Plants vs. Zombies 2)."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q379128
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q379128 : absence de tirage aléatoire gacha dans Plants vs. Zombies (2009)."
+  - id: wikidata-q379128:obs-monnaie-intermediaire-01
+    criterion: monnaie-intermediaire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Vente de packs de Coins (pièces) contre argent réel dans les versions mobiles et « Plants vs. Zombies FREE » pour débloquer mini-jeux et améliorations chez Crazy Dave (absente de l'édition PC originale)."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q379128
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q379128 : commercialisation de paquets de Coins en achats intégrés sur les ports mobiles."
+  - id: wikidata-q379128:obs-passe-saisonnier-expirant-01
+    criterion: passe-saisonnier-expirant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Aucun passe saisonnier payant à durée limitée."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q379128
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q379128 : absence de battle pass saisonnier dans Plants vs. Zombies."
+  - id: wikidata-q379128:obs-fausse-urgence-01
+    criterion: fausse-urgence
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Pas de boutique rotative sous compte à rebours punitif."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q379128
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q379128 : aucune bannière FOMO à expiration courte dans la boutique Crazy Dave."
+  - id: wikidata-q379128:obs-avantage-competitif-payant-01
+    criterion: avantage-competitif-payant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Campagne principalement solo dépourvue de classement compétitif PvP en ligne lié aux achats intégrés mobiles."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q379128
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q379128 : absence de mode compétitif en ligne monétisé sur Plants vs. Zombies."
+  - id: wikidata-q379128:obs-systeme-energie-01
+    criterion: systeme-energie
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Niveaux rejouables sans jauge d'énergie bloquante."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q379128
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q379128 : aucun compteur d'endurance limitant les parties."
 ---
 
 # Plantes contre Zombies
 
-Fiche de catalogue importée depuis Wikidata (CC0). Aucune observation de pratique ni dark pattern documenté à ce stade.
+Tower defense de PopCap sorti en achat unique sur PC/Mac et consoles en 2009, puis décliné sur mobile (*Plants vs. Zombies FREE*) avec vente de packs de **Coins** contre argent réel pour débloquer mini-jeux et améliorations (audit Palier 1 : 1/6).

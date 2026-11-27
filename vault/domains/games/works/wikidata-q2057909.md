@@ -3,15 +3,18 @@ type: game
 id: wikidata-q2057909
 title: "Block Breaker Deluxe"
 lang: fr
-platforms: [nintendo-switch, pc]
-genres: [puzzle]
-coverage_status: cataloged
+platforms: [retro, pc]
+genres: [puzzle, action]
+game_modes: [single-player, multiplayer]
+monetization_model: premium
+publication_status: released
+coverage_status: heritage
 wikidata_id: Q2057909
 metadata_provenance: "Wikidata (CC0)"
-first_release: 2008-05-07
-tags: [jeu, cataloged]
+first_release: 2004-07-01
+tags: [jeu, heritage, released, puzzle]
 ---
 
 # Block Breaker Deluxe
 
-Fiche de catalogue importée depuis Wikidata (CC0). Aucune observation de pratique ni dark pattern documenté à ce stade.
+Casse-briques de Gameloft lancé initialement en juillet 2004 sur téléphones J2ME/BREW avant ses portages N-Gage, iPod, WiiWare et PC (2008). Œuvre patrimoniale antérieure à 2006 vendue à l'unité sans microtransaction moderne.

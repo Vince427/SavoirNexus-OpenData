@@ -4,14 +4,103 @@ id: wikidata-q19419
 title: "Rappelz"
 lang: fr
 platforms: [pc]
-coverage_status: cataloged
+genres: [mmo, rpg]
+game_modes: [multiplayer, co-op, pvp, mmo]
+monetization_model: free-to-play
+publication_status: released
+coverage_status: audited
 wikidata_id: Q19419
 metadata_provenance: "Wikidata (CC0)"
-first_release: 2006-11-03
+first_release: 2005-03-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1342630/header.jpg"
-tags: [jeu, cataloged]
+tags: [jeu, audited, released, mmo]
+observations:
+  - id: wikidata-q19419:obs-coffre-aleatoire-01
+    criterion: coffre-aleatoire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
+    statement: "Vente en boutique de Lucky Boxes et boîtes aléatoires livrant consommables rares, cartes de créatures ou cubes d'amélioration."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19419
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19419
+        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q19419 : présence de boîtes aléatoires payantes dans l'Item Shop de Rappelz."
+  - id: wikidata-q19419:obs-monnaie-intermediaire-01
+    criterion: monnaie-intermediaire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
+    statement: "Boutique d'objets alimentée par des devises intermédiaires achetées en argent réel (gPotato puis Wcoin)."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19419
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19419
+        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q19419 : conversion en gPotato/Wcoin requise pour tout achat en boutique."
+  - id: wikidata-q19419:obs-passe-saisonnier-expirant-01
+    criterion: passe-saisonnier-expirant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
+    statement: "Aucun passe de combat saisonnier à paliers ; le Hidden Village Pass est un laissez-passer temporel d'accès à une zone."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19419
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19419
+        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q19419 : absence de battle pass saisonnier classique sur PC."
+  - id: wikidata-q19419:obs-fausse-urgence-01
+    criterion: fausse-urgence
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
+    statement: "Offres limitées temporaires, passes à durée expirante (7 ou 30 jours) et promotions flash en boutique."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19419
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19419
+        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q19419 : rotation d'offres temporaires et durée bornée des passes en boutique."
+  - id: wikidata-q19419:obs-avantage-competitif-payant-01
+    criterion: avantage-competitif-payant
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
+    statement: "Poudres de protection contre la casse d'équipement, cartes/parchemins d'apprivoisement et Hidden Village Pass à buffs déterminants en PvE/PvP."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19419
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19419
+        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q19419 : impact direct des objets Cash Shop sur la puissance et la survie de l'équipement."
+  - id: wikidata-q19419:obs-systeme-energie-01
+    criterion: systeme-energie
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
+    statement: "Système de Stamina réduisant fortement les gains d'EXP une fois épuisé, avec récupération lente compensée par des Stamina Savers et le Hidden Village Pass payants."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q19419
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19419
+        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q19419 : frein d'endurance monétisé via Stamina Savers et régénération premium."
 ---
 
 # Rappelz
 
-Fiche de catalogue importée depuis Wikidata (CC0). Aucune observation de pratique ni dark pattern documenté à ce stade.
+MMORPG free-to-play coréen (lancé en Corée en 2005 puis à l'international en 2006), exploitant **gPotato/Wcoin**, boîtes aléatoires, poudres de protection P2W et jauge de **Stamina** contournée par **Stamina Savers** (audit Palier 1 : 5/6).

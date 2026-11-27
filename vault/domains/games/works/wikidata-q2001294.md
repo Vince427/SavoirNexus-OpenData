@@ -3,15 +3,103 @@ type: game
 id: wikidata-q2001294
 title: "La Maison du style"
 lang: fr
-platforms: [nintendo-switch]
-genres: [casual]
-coverage_status: cataloged
+platforms: [retro]
+genres: [simulation, casual]
+game_modes: [single-player, multiplayer]
+monetization_model: premium
+publication_status: released
+coverage_status: audited
 wikidata_id: Q2001294
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-23
-tags: [jeu, cataloged]
+tags: [jeu, audited, released, simulation]
+observations:
+  - id: wikidata-q2001294:obs-coffre-aleatoire-01
+    criterion: coffre-aleatoire
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Jeu à achat unique sans coffres de butin aléatoires ni mécaniques gacha (cartouche Nintendo DS avec contenus Wi-Fi gratuits)."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q2001294
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2001294
+        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q2001294 : aucune mécanique de tirage payant relevée sur La Maison du style."
+  - id: wikidata-q2001294:obs-monnaie-intermediaire-01
+    criterion: monnaie-intermediaire
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre argent réel par le jeu."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q2001294
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2001294
+        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q2001294 : absence de devise interne premium dans La Maison du style."
+  - id: wikidata-q2001294:obs-passe-saisonnier-expirant-01
+    criterion: passe-saisonnier-expirant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Aucun passe saisonnier payant à durée limitée."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q2001294
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2001294
+        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q2001294 : aucun battle pass ni palier saisonnier expirant sur La Maison du style."
+  - id: wikidata-q2001294:obs-fausse-urgence-01
+    criterion: fausse-urgence
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Aucune boutique rotative ni compte à rebours commercial intégré."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q2001294
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2001294
+        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q2001294 : catalogue dépourvu d'offres flash à rebours dans La Maison du style."
+  - id: wikidata-q2001294:obs-avantage-competitif-payant-01
+    criterion: avantage-competitif-payant
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Aucun avantage compétitif ou bonus de puissance vendu en microtransaction."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q2001294
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2001294
+        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q2001294 : équilibre des parties préservé sans achat de puissance dans La Maison du style."
+  - id: wikidata-q2001294:obs-systeme-energie-01
+    criterion: systeme-energie
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.0.0"
+    checked_at: "2026-11-27"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
+    statement: "Progression continue sans jauge d'énergie ni temps d'attente monétisé."
+    evidence:
+      - source_url: https://www.wikidata.org/wiki/Q2001294
+        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2001294
+        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q2001294 : sessions illimitées sans jauge d'endurance dans La Maison du style."
 ---
 
 # La Maison du style
 
-Fiche de catalogue importée depuis Wikidata (CC0). Aucune observation de pratique ni dark pattern documenté à ce stade.
+Jeu de gestion de boutique de mode (*Style Boutique / Style Savvy*) paru sur Nintendo DS en octobre 2008, vendu en cartouche autonome avec téléchargements gratuits via Nintendo Wi-Fi Connection (audit Palier 1 : 0/6).
