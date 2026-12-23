@@ -106,4 +106,4 @@ observations:
 
 # Slay the Spire
 
-Pionnier du deckbuilding rogue-like alliant ascension de la Fl�che et reliques mystiques.
+Pionnier du deckbuilding rogue-like alliant ascension de la Flèche et reliques mystiques.

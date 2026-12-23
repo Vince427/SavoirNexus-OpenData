@@ -4,7 +4,7 @@ id: full-throttle-remastered
 title: "Full Throttle Remastered"
 lang: fr
 platforms: [pc, playstation, xbox, ios]
-genres: [adventure, point-and-click]
+genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

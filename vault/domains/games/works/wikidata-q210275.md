@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q210275
 title: "Destiny"
@@ -7,7 +7,7 @@ platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [action, rpg, shooter]
 genres_source: ["first-person shooter", "action role-playing game", "science fiction video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q210275
 metadata_provenance: "Wikidata (CC0)"

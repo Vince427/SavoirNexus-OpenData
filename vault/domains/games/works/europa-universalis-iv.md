@@ -13,6 +13,8 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/23
 published_by: /domains/games/orgs/paradox-interactive
 wikidata_id: Q749257
 metadata_provenance: "Wikidata (CC0)"
+aliases:
+  - "Europa Universalis 4"
 tags: [jeu, premium, strategy]
 observations:
   - id: europa-universalis-iv:obs-coffre-aleatoire-01

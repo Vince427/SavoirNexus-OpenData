@@ -4,7 +4,7 @@ id: sins-of-a-solar-empire-2
 title: "Sins of a Solar Empire II"
 lang: fr
 platforms: [pc]
-genres: [strategy, 4x, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

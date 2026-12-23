@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q52935749
 title: "Pro Evolution Soccer 2019"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sports]
 genres_source: ["association football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q52935749
 metadata_provenance: "Wikidata (CC0)"

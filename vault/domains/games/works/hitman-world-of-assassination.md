@@ -3,7 +3,7 @@ type: game
 id: hitman-world-of-assassination
 title: HITMAN World of Assassination
 lang: fr
-platforms: [pc]
+platforms: [pc, xbox]
 genres: [action, adventure]
 game_modes: [single-player]
 monetization_model: premium
@@ -11,9 +11,11 @@ coverage_status: audited
 first_release: 2022-01-20
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/ee5525740b5411879af81e5d98616abb7e617d5e/header_alt_assets_13.jpg?t=1788336082
 published_by: /domains/games/orgs/io-interactive-a-s
-wikidata_id: Q96216447
+wikidata_id: Q96216496
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
+aliases:
+  - "Hitman 3"
 tags: [jeu, premium, action, adventure]
 observations:
   - id: hitman-world-of-assassination:obs-coffre-aleatoire-01
@@ -27,9 +29,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96216447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216447
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur hitman-world-of-assassination (Q96216447) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
+      - source_url: https://www.wikidata.org/wiki/Q96216496
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216496
+        quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur hitman-world-of-assassination (Q96216496) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
   - id: hitman-world-of-assassination:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -41,9 +43,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96216447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216447
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> not_observed] sur hitman-world-of-assassination (Q96216447) : Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
+      - source_url: https://www.wikidata.org/wiki/Q96216496
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216496
+        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> not_observed] sur hitman-world-of-assassination (Q96216496) : Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
   - id: hitman-world-of-assassination:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -55,9 +57,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun passe saisonnier payant a expiration temporelle n'est integre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96216447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216447
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> not_observed] sur hitman-world-of-assassination (Q96216447) : Aucun passe saisonnier payant a expiration temporelle n'est integre."
+      - source_url: https://www.wikidata.org/wiki/Q96216496
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216496
+        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> not_observed] sur hitman-world-of-assassination (Q96216496) : Aucun passe saisonnier payant a expiration temporelle n'est integre."
   - id: hitman-world-of-assassination:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -69,9 +71,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96216447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216447
-        quote: "Releve d'audit Observatoire [fausse-urgence -> not_observed] sur hitman-world-of-assassination (Q96216447) : Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
+      - source_url: https://www.wikidata.org/wiki/Q96216496
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216496
+        quote: "Releve d'audit Observatoire [fausse-urgence -> not_observed] sur hitman-world-of-assassination (Q96216496) : Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
   - id: hitman-world-of-assassination:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -83,9 +85,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96216447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216447
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur hitman-world-of-assassination (Q96216447) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
+      - source_url: https://www.wikidata.org/wiki/Q96216496
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216496
+        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur hitman-world-of-assassination (Q96216496) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: hitman-world-of-assassination:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified
@@ -97,9 +99,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96216447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216447
-        quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur hitman-world-of-assassination (Q96216447) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+      - source_url: https://www.wikidata.org/wiki/Q96216496
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216496
+        quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur hitman-world-of-assassination (Q96216496) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
 ---
 
 # HITMAN World of Assassination

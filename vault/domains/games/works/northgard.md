@@ -4,7 +4,7 @@ id: northgard
 title: "Northgard"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch, ios, android]
-genres: [strategy, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

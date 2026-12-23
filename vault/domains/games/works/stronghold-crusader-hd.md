@@ -1,6 +1,7 @@
 ---
 type: game
 id: stronghold-crusader-hd
+variant_of: /domains/games/works/wikidata-q750086
 title: "Stronghold Crusader HD"
 lang: fr
 platforms: [pc]

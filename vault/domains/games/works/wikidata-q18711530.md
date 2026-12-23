@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q18711530
 title: "Assassin's Creed Identity"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [action, adventure, rpg]
 genres_source: ["action-adventure game", "historical video game", "stealth game", "action role-playing game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q18711530
 metadata_provenance: "Wikidata (CC0)"

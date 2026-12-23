@@ -104,4 +104,4 @@ observations:
 
 # Subnautica
 
-Aventure sous-marine captivante sur une plan�te oc�anique extraterrestre par Unknown Worlds.
+Aventure sous-marine captivante sur une planète océanique extraterrestre par Unknown Worlds.

@@ -4,7 +4,7 @@ id: monkey-island-2-lechucks-revenge
 title: "Monkey Island 2: LeChuck's Revenge"
 lang: fr
 platforms: [pc, playstation, xbox, ios]
-genres: [adventure, point-and-click]
+genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage

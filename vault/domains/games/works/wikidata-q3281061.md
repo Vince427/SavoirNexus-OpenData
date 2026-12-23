@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3281061
 title: "Gears of War: Judgment"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [shooter]
 genres_source: ["third-person shooter", "post-apocalyptic video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3281061
 metadata_provenance: "Wikidata (CC0)"

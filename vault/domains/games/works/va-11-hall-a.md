@@ -1,6 +1,7 @@
-﻿---
+---
 type: game
 id: va-11-hall-a
+wikidata_id: Q24574609
 title: "VA-11 Hall-A: Cyberpunk Bartender Action"
 lang: fr
 platforms: [pc, playstation, nintendo-switch]
@@ -11,6 +12,8 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/44
 coverage_status: audited
 first_release: 2016-06-21
 published_by: /domains/games/orgs/ysbryd-games
+aliases:
+  - "VA-11 HALL-A"
 tags: [jeu, premium, simulation]
 observations:
   - id: va-11-hall-a:obs-coffre-aleatoire-01

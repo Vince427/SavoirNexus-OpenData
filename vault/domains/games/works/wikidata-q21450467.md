@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [adventure, simulation]
+game_modes: [single-player]
 genres_source: ["adventure video game", "business simulation game"]
 monetization_model: free-to-play
 coverage_status: audited

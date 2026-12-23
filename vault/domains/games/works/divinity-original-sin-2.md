@@ -14,6 +14,8 @@ published_by: /domains/games/orgs/larian-studios
 wikidata_id: Q21074744
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
+aliases:
+  - "Divinity: Original Sin II"
 tags: [jeu, premium, adventure, rpg, strategy]
 observations:
   - id: divinity-original-sin-2:obs-coffre-aleatoire-01

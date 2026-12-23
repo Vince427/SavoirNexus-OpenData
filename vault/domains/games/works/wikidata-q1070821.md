@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo DS", "PlayStation 3", "Wii", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter", "first-person shooter"]
 monetization_model: premium
 coverage_status: audited

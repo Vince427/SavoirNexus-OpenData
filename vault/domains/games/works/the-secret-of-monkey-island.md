@@ -4,7 +4,7 @@ id: the-secret-of-monkey-island
 title: "The Secret of Monkey Island"
 lang: fr
 platforms: [pc, playstation, xbox, ios]
-genres: [adventure, point-and-click]
+genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage

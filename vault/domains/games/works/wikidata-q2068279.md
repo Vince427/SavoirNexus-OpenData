@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["train simulator"]
 monetization_model: premium-plus-mtx
 coverage_status: audited

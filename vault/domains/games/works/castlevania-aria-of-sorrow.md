@@ -1,9 +1,9 @@
-﻿---
+---
 type: game
 id: castlevania-aria-of-sorrow
 title: "Castlevania: Aria of Sorrow"
 lang: fr
-platforms: [game-boy-advance, pc, playstation, xbox, nintendo-switch]
+platforms: [retro, pc, playstation, xbox, nintendo-switch]
 genres: [action, platformer]
 game_modes: [single-player]
 monetization_model: premium

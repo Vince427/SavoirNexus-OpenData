@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1415070
 title: "The Bard's Tale: Tales of the Unknown"
@@ -11,7 +11,6 @@ coverage_status: heritage
 wikidata_id: Q1415070
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41900/header.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,9 +1,9 @@
-﻿---
+---
 type: game
 id: dragon-quest-viii
 title: "Dragon Quest VIII: L'Odyssée du roi maudit"
 lang: fr
-platforms: [playstation, nintendo-3ds, mobile]
+platforms: [playstation, retro, ios, android]
 genres: [rpg]
 game_modes: [single-player]
 monetization_model: premium

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q56322867
 title: "Dead or Alive 6"
@@ -7,7 +7,7 @@ platforms: [arcade, pc]
 platforms_source: ["arcade video game", "Microsoft Windows"]
 genres: [fighting]
 genres_source: ["3D fighting game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q56322867
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q77879172
 title: "Temtem"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q77879172
 metadata_provenance: "Wikidata (CC0)"

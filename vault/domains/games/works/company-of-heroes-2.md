@@ -4,7 +4,7 @@ id: company-of-heroes-2
 title: "Company of Heroes 2"
 lang: fr
 platforms: [pc]
-genres: [strategy, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

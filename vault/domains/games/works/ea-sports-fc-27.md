@@ -1,0 +1,107 @@
+---
+type: game
+id: ea-sports-fc-27
+title: "EA SPORTS FC 27"
+lang: fr
+platforms: [pc, playstation, xbox, nintendo-switch]
+genres: [sports, simulation]
+game_modes: [single-player, multiplayer, co-op, pvp]
+monetization_model: premium-plus-mtx
+publication_status: released
+coverage_status: audited
+first_release: 2026-09-25
+published_by: /domains/games/orgs/electronic-arts
+wikidata_id: Q139548684
+metadata_provenance: "Wikidata (CC0) / EA"
+storefronts: [steam, epic, psn, xbox-store, nintendo-eshop]
+tags: [jeu, audited, released, premium-plus-mtx, sports, simulation]
+observations:
+  - id: ea-sports-fc-27:obs-coffre-aleatoire-01
+    criterion: /patterns/coffre-aleatoire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.1.0"
+    checked_at: "2026-12-23"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-pr23-scout-discovery-audit.md
+    statement: "Le mode Ultimate Team repose sur des packs de cartes aléatoires achetables en Points FC contre argent réel."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc/fc-27
+        archive_url: https://web.archive.org/web/20261001000000/https://www.ea.com/games/ea-sports-fc/fc-27
+        quote: "Audit Palier 1 [coffre-aleatoire -> observed] sur EA SPORTS FC 27 (Q139548684) : packs Ultimate Team à contenu aléatoire achetables via Points FC."
+  - id: ea-sports-fc-27:obs-monnaie-intermediaire-01
+    criterion: /patterns/monnaie-intermediaire
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.1.0"
+    checked_at: "2026-12-23"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-pr23-scout-discovery-audit.md
+    statement: "Les Points FC sont vendus par lots payants et distribués de façon échelonnée dans les éditions Ultimate et Ultimate Plus."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc/fc-27
+        archive_url: https://web.archive.org/web/20261001000000/https://www.ea.com/games/ea-sports-fc/fc-27
+        quote: "Audit Palier 1 [monnaie-intermediaire -> observed] sur EA SPORTS FC 27 : monnaie virtuelle Points FC vendue en paquets pour packs et objets."
+  - id: ea-sports-fc-27:obs-passe-saisonnier-expirant-01
+    criterion: /patterns/passe-saisonnier-expirant
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.1.0"
+    checked_at: "2026-12-23"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-pr23-scout-discovery-audit.md
+    statement: "Présence de Passes de saison Premium payants à durée limitée inclus dans les éditions supérieures ou vendus séparément."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc/fc-27
+        archive_url: https://web.archive.org/web/20261001000000/https://www.ea.com/games/ea-sports-fc/fc-27
+        quote: "Audit Palier 1 [passe-saisonnier-expirant -> observed] sur EA SPORTS FC 27 : Season Premium Passes à progression temporelle limitée."
+  - id: ea-sports-fc-27:obs-fausse-urgence-01
+    criterion: /patterns/fausse-urgence
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.1.0"
+    checked_at: "2026-12-23"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-pr23-scout-discovery-audit.md
+    statement: "Boutique Ultimate Team et campagnes promotionnelles limitées dans le temps (packs promo, éditions Ultimate Plus temporaires)."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc/fc-27
+        archive_url: https://web.archive.org/web/20261001000000/https://www.ea.com/games/ea-sports-fc/fc-27
+        quote: "Audit Palier 1 [fausse-urgence -> observed] sur EA SPORTS FC 27 : offres promotionnelles et drops mensuels à échéance fixe."
+  - id: ea-sports-fc-27:obs-avantage-competitif-payant-01
+    criterion: /patterns/avantage-competitif-payant
+    result: observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.1.0"
+    checked_at: "2026-12-23"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-pr23-scout-discovery-audit.md
+    statement: "L'achat de Points FC permet d'obtenir plus rapidement des joueurs mieux notés pour les affrontements compétitifs en ligne Ultimate Team."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc/fc-27
+        archive_url: https://web.archive.org/web/20261001000000/https://www.ea.com/games/ea-sports-fc/fc-27
+        quote: "Audit Palier 1 [avantage-competitif-payant -> observed] sur EA SPORTS FC 27 : puissance d'équipe Ultimate Team accélérée par les achats de packs."
+  - id: ea-sports-fc-27:obs-systeme-energie-01
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    status: verified
+    author: savoirnexus-audit
+    ontology_version: "1.1.0"
+    checked_at: "2026-12-23"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-pr23-scout-discovery-audit.md
+    statement: "Aucune jauge d'énergie ne restreint le nombre de matchs disputables."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc/fc-27
+        archive_url: https://web.archive.org/web/20261001000000/https://www.ea.com/games/ea-sports-fc/fc-27
+        quote: "Audit Palier 1 [systeme-energie -> not_observed] sur EA SPORTS FC 27 : matchs en ligne et hors ligne illimités."
+---
+
+# EA SPORTS FC 27
+
+Simulation de football développée par EA Vancouver et EA Romania et éditée par Electronic Arts (EA Sports), sortie mondialement le 25 septembre 2026 sur PC, PlayStation, Xbox, Nintendo Switch et Nintendo Switch 2 (classée PEGI 16 en Europe).

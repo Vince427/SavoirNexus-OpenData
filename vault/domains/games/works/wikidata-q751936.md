@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q751936
 title: "Devil May Cry 4"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [action, adventure]
 genres_source: ["action-adventure game", "dark fantasy video game", "character-action video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q751936
 metadata_provenance: "Wikidata (CC0)"

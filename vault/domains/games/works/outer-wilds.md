@@ -105,4 +105,4 @@ observations:
 
 # Outer Wilds
 
-Nomm� Game of the Year 2019 par Giant Bomb, Polygon, Eurogamer et The Guardian, acclam� par la critique et r�compens� par de nombreux prix, Outer Wilds est un jeu myst�rieux en monde ouvert, mettant en sc�ne un syst�me solaire pi�g� dans une boucle temporelle infinie.
+Nommé Game of the Year 2019 par Giant Bomb, Polygon, Eurogamer et The Guardian, acclamé par la critique et récompensé par de nombreux prix, Outer Wilds est un jeu mystérieux en monde ouvert, mettant en scène un système solaire piégé dans une boucle temporelle infinie.

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q13469378
 title: "Deus Ex: The Fall"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, rpg, shooter]
 genres_source: ["first-person shooter", "action role-playing game", "cyberpunk video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q13469378
 metadata_provenance: "Wikidata (CC0)"

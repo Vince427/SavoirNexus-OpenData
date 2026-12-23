@@ -4,7 +4,7 @@ id: deadlock
 title: "Deadlock"
 lang: fr
 platforms: [pc]
-genres: [moba, shooter, action, hero-shooter]
+genres: [strategy, shooter, action]
 game_modes: [multiplayer, pvp, co-op]
 monetization_model: free-to-play
 publication_status: early-access

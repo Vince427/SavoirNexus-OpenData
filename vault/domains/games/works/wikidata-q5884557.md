@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5884557
 title: "Gran Turismo 6"
@@ -7,7 +7,7 @@ platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q5884557
 metadata_provenance: "Wikidata (CC0)"

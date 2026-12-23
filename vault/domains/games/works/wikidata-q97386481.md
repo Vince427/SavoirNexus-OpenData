@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q97386481
 title: "eFootball PES 2021"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sports]
 genres_source: ["association football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q97386481
 metadata_provenance: "Wikidata (CC0)"

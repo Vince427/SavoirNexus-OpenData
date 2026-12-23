@@ -4,7 +4,7 @@ id: heroes-of-might-and-magic-3-hd
 title: "Heroes of Might & Magic III - HD Edition"
 lang: fr
 platforms: [pc, ios, android]
-genres: [strategy, turn-based]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

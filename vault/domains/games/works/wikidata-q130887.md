@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q130887
 title: "Killing Floor"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [horror, shooter, survival]
 genres_source: ["first-person shooter", "survival horror", "horde shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q130887
 metadata_provenance: "Wikidata (CC0)"

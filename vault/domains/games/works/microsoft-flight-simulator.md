@@ -3,7 +3,7 @@ type: game
 id: microsoft-flight-simulator
 title: Microsoft Flight Simulator (2020) 40th Anniversary Edition
 lang: fr
-platforms: [pc]
+platforms: [pc, xbox]
 genres: [simulation]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
@@ -14,6 +14,8 @@ published_by: /domains/games/orgs/xbox-game-studios
 wikidata_id: Q64521151
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
+aliases:
+  - "Microsoft Flight Simulator"
 tags: [jeu, premium, simulation]
 observations:
   - id: microsoft-flight-simulator:obs-coffre-aleatoire-01

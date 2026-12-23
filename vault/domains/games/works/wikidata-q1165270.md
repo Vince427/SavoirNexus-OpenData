@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1165270
 title: "Doodle Jump"
@@ -7,7 +7,7 @@ platforms: [arcade, nintendo-switch, pc]
 platforms_source: ["Series 30+", "Nintendo 3DS", "Java Platform, Micro Edition", "Windows Phone", "arcade video game", "BlackBerry 10", "Symbian", "Nintendo DS"]
 genres: [platformer]
 genres_source: ["platformer"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q1165270
 metadata_provenance: "Wikidata (CC0)"

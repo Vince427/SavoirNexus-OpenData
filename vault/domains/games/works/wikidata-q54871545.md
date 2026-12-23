@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54871545
 title: "NBA 2K19"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sports]
 genres_source: ["basketball video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q54871545
 metadata_provenance: "Wikidata (CC0)"

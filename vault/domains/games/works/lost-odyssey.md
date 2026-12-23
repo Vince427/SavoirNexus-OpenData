@@ -1,10 +1,10 @@
-﻿---
+---
 type: game
 id: lost-odyssey
 title: "Lost Odyssey"
 lang: fr
 platforms: [xbox]
-genres: [rpg, turn-based]
+genres: [rpg, strategy]
 game_modes: [single-player]
 monetization_model: premium
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/09/Lost_Odyssey_cover.jpg

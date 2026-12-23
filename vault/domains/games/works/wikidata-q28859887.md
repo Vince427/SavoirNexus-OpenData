@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q28859887
 title: "La Terre du Milieu : L'Ombre de la guerre"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, adventure, rpg]
 genres_source: ["action-adventure game", "action role-playing game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q28859887
 metadata_provenance: "Wikidata (CC0)"

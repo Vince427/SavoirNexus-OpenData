@@ -4,7 +4,7 @@ id: return-to-monkey-island
 title: "Return to Monkey Island"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch, ios, android]
-genres: [adventure, point-and-click]
+genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

@@ -105,4 +105,4 @@ observations:
 
 # Dead Cells
 
-Dead Cells est un jeu d'action/plateforme rogue-lite int�grant des �l�ments de Metroidvania. Explorez un ch�teau tentaculaire en perp�tuelle �volution� Pas de points de contr�le. Tuer, mourir, apprendre, recommencer.
+Dead Cells est un jeu d'action/plateforme rogue-lite intégrant des éléments de Metroidvania. Explorez un château tentaculaire en perpétuelle évolution… Pas de points de contrôle. Tuer, mourir, apprendre, recommencer.

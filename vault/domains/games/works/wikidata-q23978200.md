@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q23978200
 title: "Call of Duty: Infinite Warfare"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q23978200
 metadata_provenance: "Wikidata (CC0)"

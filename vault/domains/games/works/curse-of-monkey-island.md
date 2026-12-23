@@ -4,7 +4,7 @@ id: curse-of-monkey-island
 title: "The Curse of Monkey Island"
 lang: fr
 platforms: [pc]
-genres: [adventure, point-and-click]
+genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage

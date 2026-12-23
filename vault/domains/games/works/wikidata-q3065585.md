@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3065585
 title: "Asphalt 6: Adrenaline"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["macOS"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3065585
 metadata_provenance: "Wikidata (CC0)"

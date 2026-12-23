@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q128291
 title: "Anno 2070"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [strategy]
 genres_source: ["real-time strategy", "city-building game", "science fiction video game", "post-apocalyptic video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q128291
 metadata_provenance: "Wikidata (CC0)"

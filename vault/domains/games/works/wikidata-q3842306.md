@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3842306
 title: "Madden NFL 10"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, playstation]
 platforms_source: ["PlayStation 3", "Wii"]
 genres: [sports]
 genres_source: ["American football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3842306
 metadata_provenance: "Wikidata (CC0)"

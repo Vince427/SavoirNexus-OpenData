@@ -105,4 +105,4 @@ observations:
 
 # DREDGE
 
-DREDGE est une aventure solo de p�che en eau trouble. Vendez votre prix, am�liorez votre bateau et faites glisser les profondeurs pour y d�nicher des secrets enfouis depuis la nuit des temps.
+DREDGE est une aventure solo de pêche en eau trouble. Vendez votre prix, améliorez votre bateau et faites glisser les profondeurs pour y dénicher des secrets enfouis depuis la nuit des temps.

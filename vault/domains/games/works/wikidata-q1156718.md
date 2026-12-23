@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1156718
 title: "Uncharted: Golden Abyss"
@@ -7,7 +7,7 @@ platforms: [playstation]
 platforms_source: ["PlayStation Vita"]
 genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "platformer"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q1156718
 metadata_provenance: "Wikidata (CC0)"

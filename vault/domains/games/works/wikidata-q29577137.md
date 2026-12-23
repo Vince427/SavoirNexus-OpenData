@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q29577137
 title: "Call of Duty: WWII"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter]
 genres_source: ["first-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q29577137
 metadata_provenance: "Wikidata (CC0)"

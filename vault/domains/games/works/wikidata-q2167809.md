@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2167809
 title: "Guild Wars Factions"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, rpg]
 genres_source: ["action role-playing game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2167809
 metadata_provenance: "Wikidata (CC0)"

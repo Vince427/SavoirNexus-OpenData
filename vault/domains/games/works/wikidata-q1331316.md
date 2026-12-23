@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1331316
 title: "Modern Combat 3: Fallen Nation"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [shooter]
 genres_source: ["first-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q1331316
 metadata_provenance: "Wikidata (CC0)"

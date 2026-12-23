@@ -104,4 +104,4 @@ observations:
 
 # Ghost of Tsushima
 
-Aventure de samoura� majestueuse en monde ouvert d�velopp�e par Sucker Punch Productions.
+Aventure de samouraï majestueuse en monde ouvert développée par Sucker Punch Productions.

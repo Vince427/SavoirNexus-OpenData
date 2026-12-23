@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4980843
 title: "Elite: Dangerous"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "macOS", "Microsoft Windows"]
 genres: [mmo, simulation]
 genres_source: ["massively multiplayer online game", "space flight simulation game", "space trading and combat game", "science fiction video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q4980843
 metadata_provenance: "Wikidata (CC0)"

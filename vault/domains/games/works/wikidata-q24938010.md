@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q24938010
 title: "Skylanders Imaginators"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch]
 platforms_source: ["Wii U"]
 genres: [action, adventure]
 genres_source: ["action-adventure game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q24938010
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q20831013
 title: "Halo Wars 2"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [strategy]
 genres_source: ["real-time strategy"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20831013
 metadata_provenance: "Wikidata (CC0)"

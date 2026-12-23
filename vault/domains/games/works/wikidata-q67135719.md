@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q67135719
 title: "Plants vs. Zombies: Battle for Neighborville"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter]
 genres_source: ["third-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q67135719
 metadata_provenance: "Wikidata (CC0)"

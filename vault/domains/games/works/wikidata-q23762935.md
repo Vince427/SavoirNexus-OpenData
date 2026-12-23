@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q23762935
 title: "Madden NFL 17"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [sports]
 genres_source: ["American football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q23762935
 metadata_provenance: "Wikidata (CC0)"

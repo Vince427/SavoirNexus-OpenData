@@ -4,7 +4,7 @@ id: exapunks
 title: "EXAPUNKS"
 lang: fr
 platforms: [pc]
-genres: [puzzle, programming]
+genres: [puzzle]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

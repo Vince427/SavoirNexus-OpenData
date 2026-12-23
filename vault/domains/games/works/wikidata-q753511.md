@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q753511
 title: "Mass Effect 3"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Wii U", "PlayStation 3", "Microsoft Windows"]
 genres: [rpg, shooter]
 genres_source: ["third-person shooter", "role-playing video game", "science fiction video game", "LGBT-themed video game", "video game with LGBT character", "space opera video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q753511
 metadata_provenance: "Wikidata (CC0)"

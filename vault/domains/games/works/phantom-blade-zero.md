@@ -10,7 +10,6 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 first_release: "2026-10-28"
-cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/header.jpg
 published_by: /domains/games/orgs/s-game
 storefronts: [steam, psn, epic]
 tags: [jeu, audited, released, action, rpg, kungfupunk, wuxia]

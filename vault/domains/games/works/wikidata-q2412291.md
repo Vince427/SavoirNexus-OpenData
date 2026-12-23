@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2412291
 title: "NBA 2K12"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["PlayStation Portable", "PlayStation 3", "Wii", "Microsoft Windows"]
 genres: [sports]
 genres_source: ["basketball video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2412291
 metadata_provenance: "Wikidata (CC0)"

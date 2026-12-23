@@ -1,9 +1,9 @@
-﻿---
+---
 type: game
 id: super-smash-bros-melee
 title: "Super Smash Bros. Melee"
 lang: fr
-platforms: [gamecube]
+platforms: [retro]
 genres: [action]
 game_modes: [single-player, multiplayer, pvp]
 monetization_model: premium

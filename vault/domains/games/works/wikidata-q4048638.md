@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4048638
 title: "Ryse: Son of Rome"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [hack-and-slash]
 genres_source: ["hack and slash", "historical video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q4048638
 metadata_provenance: "Wikidata (CC0)"

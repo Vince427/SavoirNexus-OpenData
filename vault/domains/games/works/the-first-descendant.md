@@ -3,8 +3,8 @@ type: game
 id: the-first-descendant
 title: "The First Descendant"
 lang: fr
-platforms: [pc, playstation-5, playstation-4, xbox-series, xbox-one]
-genres: [shooter, looter-shooter, action, rpg]
+platforms: [pc, playstation, xbox]
+genres: [shooter, action, rpg]
 game_modes: [multiplayer, co-op]
 monetization_model: free-to-play
 publication_status: released

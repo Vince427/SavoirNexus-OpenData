@@ -104,4 +104,4 @@ observations:
 
 # Terraria
 
-Aventure bac � sable en 2D mondialement c�l�br�e alliant creusement, combat et construction.
+Aventure bac à sable en 2D mondialement célébrée alliant creusement, combat et construction.

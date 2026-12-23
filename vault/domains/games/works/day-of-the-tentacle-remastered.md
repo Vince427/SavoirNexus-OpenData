@@ -1,10 +1,11 @@
 ---
 type: game
 id: day-of-the-tentacle-remastered
+variant_of: /domains/games/works/wikidata-q845645
 title: "Day of the Tentacle Remastered"
 lang: fr
 platforms: [pc, playstation, xbox, ios]
-genres: [adventure, point-and-click]
+genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q338486
 title: "Street Fighter X Tekken"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["PlayStation Vita", "PlayStation 3", "Microsoft Windows"]
 genres: [fighting]
 genres_source: ["fighting game", "crossover fiction", "video game with LGBT character"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q338486
 metadata_provenance: "Wikidata (CC0)"

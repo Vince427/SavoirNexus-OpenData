@@ -104,4 +104,4 @@ observations:
 
 # RimWorld
 
-Simulateur de colonie spatiale g�n�r� par une IA conteuse d'histoires par Ludeon Studios.
+Simulateur de colonie spatiale généré par une IA conteuse d'histoires par Ludeon Studios.

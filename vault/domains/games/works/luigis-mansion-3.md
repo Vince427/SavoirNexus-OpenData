@@ -1,6 +1,7 @@
-﻿---
+---
 type: game
 id: luigis-mansion-3
+wikidata_id: Q56641109
 title: "Luigi's Mansion 3"
 lang: fr
 platforms: [nintendo-switch]

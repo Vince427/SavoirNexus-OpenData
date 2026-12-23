@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q16927602
 title: "Armello"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based strategy video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q16927602
 metadata_provenance: "Wikidata (CC0)"

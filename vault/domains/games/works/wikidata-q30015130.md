@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q30015130
 title: "Far Cry 5"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, adventure, shooter]
 genres_source: ["first-person shooter", "action-adventure game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30015130
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q99439853
 title: "Disgaea 6: Defiance of Destiny"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [rpg]
 genres_source: ["tactical role-playing game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q99439853
 metadata_provenance: "Wikidata (CC0)"

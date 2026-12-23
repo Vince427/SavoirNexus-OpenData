@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1188898
 title: "Angry Birds Space"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Windows Phone", "macOS", "Microsoft Windows"]
 genres: [puzzle]
 genres_source: ["puzzle video game", "science fiction video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q1188898
 metadata_provenance: "Wikidata (CC0)"

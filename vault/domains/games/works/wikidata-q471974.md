@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q471974
 title: "Need for Speed: Undercover"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Windows Phone", "PlayStation 3", "Nintendo DS", "PlayStation Portable", "Wii", "Microsoft Windows"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q471974
 metadata_provenance: "Wikidata (CC0)"

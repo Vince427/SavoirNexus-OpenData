@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q15281843
 title: "Call of Duty: Strike Team"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [shooter]
 genres_source: ["first-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q15281843
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4037583
 title: "Dragon Age : Inquisition"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [rpg]
 genres_source: ["role-playing video game", "dark fantasy video game", "LGBT-themed video game", "video game with LGBT character"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q4037583
 metadata_provenance: "Wikidata (CC0)"

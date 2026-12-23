@@ -4,7 +4,7 @@ id: homeworld-deserts-of-kharak
 title: "Homeworld: Deserts of Kharak"
 lang: fr
 platforms: [pc]
-genres: [strategy, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

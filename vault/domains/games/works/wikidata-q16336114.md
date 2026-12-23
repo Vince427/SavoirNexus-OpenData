@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q16336114
 title: "Just Survive"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [survival]
 genres_source: ["survival game", "post-apocalyptic video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q16336114
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q24806729
 title: "Hitman: Sniper"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [shooter]
 genres_source: ["shooter game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q24806729
 metadata_provenance: "Wikidata (CC0)"

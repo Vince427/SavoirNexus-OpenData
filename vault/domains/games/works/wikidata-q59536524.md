@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q59536524
 title: "Far Cry: New Dawn"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["personal computer", "Microsoft Windows"]
 genres: [shooter]
 genres_source: ["first-person shooter", "post-apocalyptic video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q59536524
 metadata_provenance: "Wikidata (CC0)"

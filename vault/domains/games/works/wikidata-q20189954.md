@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q20189954
 title: "Battleborn"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter]
 genres_source: ["first-person shooter", "multiplayer online battle arena"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20189954
 metadata_provenance: "Wikidata (CC0)"

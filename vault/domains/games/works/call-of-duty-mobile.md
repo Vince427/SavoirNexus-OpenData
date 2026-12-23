@@ -1,9 +1,10 @@
 ---
 type: game
 id: call-of-duty-mobile
+wikidata_id: Q64029241
 title: "Call of Duty: Mobile"
 lang: fr
-platforms: [ios, android]
+platforms: [ios, android, pc]
 genres: [shooter, action, battle-royale]
 game_modes: [multiplayer, pvp]
 monetization_model: free-to-play
@@ -13,6 +14,8 @@ first_release: 2019-10-01
 cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/a4/bc/bfa4bcde-0f2c-63b7-781e-ee1b305c7a52/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
 published_by: /domains/games/orgs/activision
 storefronts: [app-store]
+aliases:
+  - "Call of Duty : Mobile"
 tags: [jeu, free-to-play, shooter, mobile, passe-saisonnier, coffre-aleatoire]
 observations:
   - id: call-of-duty-mobile:obs-coffre-aleatoire-01

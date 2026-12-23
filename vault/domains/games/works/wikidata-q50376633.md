@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q50376633
 title: "Call of Duty: Black Ops 4"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [battle-royale, shooter]
 genres_source: ["first-person shooter", "battle royale game", "science fiction video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q50376633
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q13410003
 title: "NBA Live 14"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [sports]
 genres_source: ["basketball video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q13410003
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4807956
 title: "Asphalt 7: Heat"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Windows Phone", "BlackBerry 10"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q4807956
 metadata_provenance: "Wikidata (CC0)"

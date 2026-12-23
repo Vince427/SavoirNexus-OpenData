@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55577848
 title: "Fortnite : Sauver le monde"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows"]
 genres: [shooter, survival]
 genres_source: ["third-person shooter", "survival game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q55577848
 metadata_provenance: "Wikidata (CC0)"

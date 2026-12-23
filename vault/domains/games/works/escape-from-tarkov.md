@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [shooter, rpg, survival]
 game_modes: [multiplayer, pvp]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 cover_url: /covers/escape-from-tarkov.svg
 first_release: 2017-07-28

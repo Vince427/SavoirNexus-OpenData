@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1196167
 title: "Le Parrain 2"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "third-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q1196167
 metadata_provenance: "Wikidata (CC0)"

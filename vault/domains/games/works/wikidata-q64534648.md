@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q64534648
 title: "Watch Dogs: Legion"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [action, adventure]
 genres_source: ["cyberpunk video game", "action-adventure game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q64534648
 metadata_provenance: "Wikidata (CC0)"

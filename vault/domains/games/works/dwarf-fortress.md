@@ -4,7 +4,7 @@ id: dwarf-fortress
 title: "Dwarf Fortress"
 lang: fr
 platforms: [pc]
-genres: [simulation, management, rpg]
+genres: [simulation, rpg]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

@@ -5,7 +5,7 @@ title: "The Idolmaster Million Live!"
 lang: fr
 platforms: [ios, android, web]
 genres: [casual, gacha]
-game_modes: [single-player]
+game_modes: [single-player, multiplayer]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: audited

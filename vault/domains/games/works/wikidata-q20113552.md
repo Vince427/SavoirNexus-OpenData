@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q20113552
 title: "Mass Effect Andromeda"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, rpg, shooter]
 genres_source: ["third-person shooter", "science fiction video game", "action role-playing game", "video game with LGBT character"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20113552
 metadata_provenance: "Wikidata (CC0)"

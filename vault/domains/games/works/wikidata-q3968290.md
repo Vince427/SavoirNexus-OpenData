@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3968290
 title: "Star Control II"
@@ -11,7 +11,6 @@ coverage_status: heritage
 wikidata_id: Q3968290
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-11-01
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/358920/header.jpg"
 tags: [jeu, heritage, adventure, shooter]
 ---
 

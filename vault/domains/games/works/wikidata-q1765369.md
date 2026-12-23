@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1765369
 title: "Silent Hill: Book of Memories"
@@ -7,7 +7,7 @@ platforms: [playstation]
 platforms_source: ["PlayStation Vita"]
 genres: [action]
 genres_source: ["action game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q1765369
 metadata_provenance: "Wikidata (CC0)"

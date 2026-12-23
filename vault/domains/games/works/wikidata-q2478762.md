@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2478762
 title: "Guild Wars Nightfall"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, mmo, rpg]
 genres_source: ["role-playing video game", "massively multiplayer online game", "action role-playing game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2478762
 metadata_provenance: "Wikidata (CC0)"

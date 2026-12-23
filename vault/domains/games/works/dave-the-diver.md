@@ -105,4 +105,4 @@ observations:
 
 # DAVE THE DIVER
 
-DAVE THE DIVER est un jeu d'aventure RPG d�contract� en solo qui propose de l'exploration et de la p�che en haute mer le jour, ainsi que la gestion d'un restaurant de sushis le soir. Rejoignez Dave et ses amis excentriques alors qu'ils cherchent � d�couvrir les secrets du myst�rieux Trou Bleu.
+DAVE THE DIVER est un jeu d'aventure RPG décontracté en solo qui propose de l'exploration et de la pêche en haute mer le jour, ainsi que la gestion d'un restaurant de sushis le soir. Rejoignez Dave et ses amis excentriques alors qu'ils cherchent à découvrir les secrets du mystérieux Trou Bleu.

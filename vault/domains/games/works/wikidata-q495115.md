@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q495115
 title: "Zenonia"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo DSi", "Zeebo", "PlayStation Vita", "Windows Mobile", "PlayStation Portable", "PlayStation 3", "Microsoft Windows"]
 genres: [action, rpg]
 genres_source: ["action role-playing game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q495115
 metadata_provenance: "Wikidata (CC0)"

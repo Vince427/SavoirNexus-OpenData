@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q30203644
 title: "NBA 2K18"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sports]
 genres_source: ["basketball video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30203644
 metadata_provenance: "Wikidata (CC0)"

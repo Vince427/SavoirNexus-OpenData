@@ -1,10 +1,10 @@
-﻿---
+---
 type: game
 id: wipeout-omega-collection
 title: "WipEout Omega Collection"
 lang: fr
 platforms: [playstation]
-genres: [racing, arcade]
+genres: [racing]
 game_modes: [single-player, multiplayer, pvp]
 monetization_model: premium
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ae/WipeoutOmega_coverUS.jpg

@@ -4,7 +4,7 @@ id: american-truck-simulator
 title: "American Truck Simulator"
 lang: fr
 platforms: [pc]
-genres: [simulation, driving]
+genres: [simulation]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

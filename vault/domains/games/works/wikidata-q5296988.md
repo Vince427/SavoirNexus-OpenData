@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5296988
 title: "Doodle God"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["Windows Phone", "Symbian", "Bada", "PlayStation Vita", "macOS", "PlayStation 3", "Microsoft Windows", "Linux"]
 genres: [puzzle]
 genres_source: ["puzzle video game", "alchemy game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q5296988
 metadata_provenance: "Wikidata (CC0)"

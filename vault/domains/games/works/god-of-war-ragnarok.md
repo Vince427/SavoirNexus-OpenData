@@ -1,7 +1,7 @@
 ---
 type: game
 id: god-of-war-ragnarok
-title: "God of War Ragnar�k"
+title: "God of War Ragnarök"
 lang: fr
 platforms: [playstation, pc]
 genres: [action, adventure]
@@ -102,6 +102,6 @@ observations:
 
 ---
 
-# God of War Ragnar�k
+# God of War Ragnarök
 
-Conclusion grandiose de la saga nordique de Kratos et Atreus d�velopp�e par Santa Monica Studio.
+Conclusion grandiose de la saga nordique de Kratos et Atreus développée par Santa Monica Studio.

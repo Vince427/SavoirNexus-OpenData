@@ -4,7 +4,7 @@ id: grim-fandango-remastered
 title: "Grim Fandango Remastered"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch, ios, android]
-genres: [adventure, point-and-click]
+genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

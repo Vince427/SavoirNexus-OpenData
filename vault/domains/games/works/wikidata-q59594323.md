@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q59594323
 title: "Crash Team Racing: Nitro-Fueled"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q59594323
 metadata_provenance: "Wikidata (CC0)"

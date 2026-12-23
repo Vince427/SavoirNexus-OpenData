@@ -14,6 +14,9 @@ published_by: /domains/games/orgs/rockstar-games
 wikidata_id: Q17452
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
+aliases:
+  - "Grand Theft Auto V Enhanced"
+  - "Grand Theft Auto V Version améliorée"
 tags: [jeu, premium, action, adventure]
 observations:
   - id: grand-theft-auto-v:obs-coffre-aleatoire-01

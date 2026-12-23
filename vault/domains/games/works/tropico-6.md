@@ -4,7 +4,7 @@ id: tropico-6
 title: "Tropico 6"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch]
-genres: [simulation, management]
+genres: [simulation]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

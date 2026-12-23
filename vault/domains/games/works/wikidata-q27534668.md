@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q27534668
 title: "Metal Gear Survive"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, adventure, survival]
 genres_source: ["action-adventure game", "post-apocalyptic video game", "science fiction video game", "survival game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q27534668
 metadata_provenance: "Wikidata (CC0)"

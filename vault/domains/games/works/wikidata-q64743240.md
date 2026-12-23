@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q64743240
 title: "Tom Clancy's Rainbow Six: Extraction"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [shooter]
 genres_source: ["first-person shooter", "extraction shooter", "tactical shooter", "hero shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q64743240
 metadata_provenance: "Wikidata (CC0)"

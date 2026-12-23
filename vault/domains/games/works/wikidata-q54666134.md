@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54666134
 title: "Avengers"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [action, adventure]
 genres_source: ["action-adventure game", "post-apocalyptic video game", "superhero video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q54666134
 metadata_provenance: "Wikidata (CC0)"

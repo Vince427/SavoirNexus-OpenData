@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [action, adventure, mmo, rpg]
 game_modes: [multiplayer, mmo, pvp, co-op]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 first_release: 2018-02-08
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981

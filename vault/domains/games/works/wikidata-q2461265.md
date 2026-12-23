@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2461265
 title: "The Eye of Judgment"
@@ -7,7 +7,7 @@ platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [card-game]
 genres_source: ["collectible card video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2461265
 metadata_provenance: "Wikidata (CC0)"

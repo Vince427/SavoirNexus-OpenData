@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4104
 title: "Need for Speed: Shift"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["Symbian", "PlayStation Portable", "Windows Mobile", "PlayStation 3", "Microsoft Windows"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q4104
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q61643718
 title: "New World"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [action, adventure, mmo, rpg]
 genres_source: ["action-adventure game", "massively multiplayer online role-playing game", "role-playing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q61643718
 metadata_provenance: "Wikidata (CC0)"

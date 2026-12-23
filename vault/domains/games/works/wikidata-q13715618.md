@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q13715618
 title: "NBA 2K14"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [sports]
 genres_source: ["basketball video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q13715618
 metadata_provenance: "Wikidata (CC0)"

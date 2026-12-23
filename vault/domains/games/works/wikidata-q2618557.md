@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2618557
 title: "Battlefield 4"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["Microsoft Windows", "PlayStation 3"]
 genres: [shooter]
 genres_source: ["first-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2618557
 metadata_provenance: "Wikidata (CC0)"

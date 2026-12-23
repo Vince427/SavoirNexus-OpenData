@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc, playstation, xbox]
 genres: [action, adventure]
 game_modes: [single-player]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 first_release: 2018-10-26
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6052688
 title: "Assassin's Creed IV Black Flag"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Wii U", "PlayStation 3", "Microsoft Windows"]
 genres: [action, adventure]
 genres_source: ["stealth game", "action-adventure game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q6052688
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q28753362
 title: "Conan Exiles"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, adventure, survival]
 genres_source: ["action-adventure game", "survival game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q28753362
 metadata_provenance: "Wikidata (CC0)"

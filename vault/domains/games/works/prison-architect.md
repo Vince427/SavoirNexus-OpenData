@@ -4,7 +4,7 @@ id: prison-architect
 title: "Prison Architect"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch, ios, android]
-genres: [simulation, management]
+genres: [simulation]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

@@ -4,7 +4,7 @@ id: supreme-commander-forged-alliance
 title: "Supreme Commander: Forged Alliance"
 lang: fr
 platforms: [pc]
-genres: [strategy, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

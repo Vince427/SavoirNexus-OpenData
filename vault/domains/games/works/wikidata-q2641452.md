@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2641452
 title: "Infestation: Survivor Stories"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [horror, survival]
 genres_source: ["survival horror"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2641452
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q719740
 title: "FIFA 09"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Java virtual machine", "Nintendo DS", "PlayStation Portable", "PlayStation 3", "Wii", "Microsoft Windows"]
 genres: [sports]
 genres_source: ["association football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q719740
 metadata_provenance: "Wikidata (CC0)"

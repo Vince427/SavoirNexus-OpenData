@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q13427164
 title: "Halo: Spartan Assault"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Windows Phone", "Microsoft Windows"]
 genres: [shooter]
 genres_source: ["third-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q13427164
 metadata_provenance: "Wikidata (CC0)"

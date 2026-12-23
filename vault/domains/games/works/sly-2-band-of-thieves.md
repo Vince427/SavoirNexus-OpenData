@@ -1,10 +1,10 @@
-﻿---
+---
 type: game
 id: sly-2-band-of-thieves
 title: "Sly 2: Band of Thieves"
 lang: fr
 platforms: [playstation]
-genres: [stealth, platformer]
+genres: [action, platformer]
 game_modes: [single-player]
 monetization_model: premium
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b8/Sly_2_-_Band_of_Thieves_Coverart.png

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Berkeley Software Distribution", "macOS", "Linux", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer, pvp]
 genres_source: ["real-time strategy", "historical video game"]
 monetization_model: free-to-play
 coverage_status: audited

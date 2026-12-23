@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q97120062
 title: "Far Cry 6"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [action, adventure, shooter]
 genres_source: ["first-person shooter", "action-adventure game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q97120062
 metadata_provenance: "Wikidata (CC0)"

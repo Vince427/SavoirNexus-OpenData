@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "macOS", "Microsoft Windows", "Linux"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["interactive film", "graphic adventure game", "science fiction video game", "LGBT-themed video game", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited

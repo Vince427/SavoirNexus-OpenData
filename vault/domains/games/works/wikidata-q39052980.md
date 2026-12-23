@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q39052980
 title: "Football Manager 2018"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["macOS", "Linux", "Microsoft Windows"]
 genres: [sports]
 genres_source: ["association football video game", "association football management game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q39052980
 metadata_provenance: "Wikidata (CC0)"

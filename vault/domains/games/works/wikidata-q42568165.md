@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q42568165
 title: "EA Sports UFC 3"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [sports]
 genres_source: ["sports video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q42568165
 metadata_provenance: "Wikidata (CC0)"

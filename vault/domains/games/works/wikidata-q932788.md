@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q932788
 title: "Two Worlds II"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["macOS", "PlayStation 3", "Microsoft Windows"]
 genres: [action, rpg]
 genres_source: ["action role-playing game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q932788
 metadata_provenance: "Wikidata (CC0)"

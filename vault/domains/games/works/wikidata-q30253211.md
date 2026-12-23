@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q30253211
 title: "Skull and Bones"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [action, adventure, rpg, simulation, strategy]
 genres_source: ["adventure video game", "action game", "action-adventure game", "tactical role-playing game", "ship simulation game", "turn-based tactics"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30253211
 metadata_provenance: "Wikidata (CC0)"

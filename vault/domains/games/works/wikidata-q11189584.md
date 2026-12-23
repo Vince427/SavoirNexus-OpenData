@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q11189584
 title: "Armored Core: Verdict Day"
@@ -7,7 +7,7 @@ platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [shooter, simulation]
 genres_source: ["vehicle simulation game", "third-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q11189584
 metadata_provenance: "Wikidata (CC0)"

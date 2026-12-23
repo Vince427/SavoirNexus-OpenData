@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q17154489
 title: "Rise of the Tomb Raider"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [action, adventure]
 genres_source: ["action-adventure game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q17154489
 metadata_provenance: "Wikidata (CC0)"

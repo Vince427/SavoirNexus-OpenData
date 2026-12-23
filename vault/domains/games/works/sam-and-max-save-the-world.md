@@ -4,7 +4,7 @@ id: sam-and-max-save-the-world
 title: "Sam & Max Save the World"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch]
-genres: [adventure, point-and-click]
+genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

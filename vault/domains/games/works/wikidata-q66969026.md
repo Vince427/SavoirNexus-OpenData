@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q66969026
 title: "Resident Evil : Resistance"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [horror, shooter, survival]
 genres_source: ["survival horror", "third-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q66969026
 metadata_provenance: "Wikidata (CC0)"

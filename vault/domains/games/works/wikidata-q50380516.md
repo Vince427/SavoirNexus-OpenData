@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q50380516
 title: "Artifact"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [card-game]
 genres_source: ["collectible card video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q50380516
 metadata_provenance: "Wikidata (CC0)"

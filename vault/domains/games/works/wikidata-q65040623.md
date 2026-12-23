@@ -6,8 +6,9 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sports]
+game_modes: [single-player, multiplayer, pvp]
 genres_source: ["basketball video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q65040623
 metadata_provenance: "Wikidata (CC0)"

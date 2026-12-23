@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q31560
 title: "Forza Motorsport 4"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [racing]
 genres_source: ["sim racing"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q31560
 metadata_provenance: "Wikidata (CC0)"

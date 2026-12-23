@@ -1,9 +1,10 @@
-﻿---
+---
 type: game
 id: final-fantasy-vii-rebirth
+wikidata_id: Q112617712
 title: "Final Fantasy VII Rebirth"
 lang: fr
-platforms: [playstation]
+platforms: [playstation, pc]
 genres: [rpg, action]
 game_modes: [single-player]
 monetization_model: premium
@@ -11,6 +12,8 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/29
 coverage_status: audited
 first_release: 2024-02-29
 published_by: /domains/games/orgs/square-enix
+aliases:
+  - "FF7 Rebirth"
 tags: [jeu, premium, rpg, action]
 observations:
   - id: final-fantasy-vii-rebirth:obs-coffre-aleatoire-01

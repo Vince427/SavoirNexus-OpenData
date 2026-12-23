@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2017-03-17
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg?t=1785182957
 published_by: /domains/games/orgs/square-enix
-wikidata_id: Q20112967
+wikidata_id: Q21078985
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, rpg]
@@ -27,9 +27,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20112967
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20112967
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur nier-automata (Q20112967) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
+      - source_url: https://www.wikidata.org/wiki/Q21078985
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q21078985
+        quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur nier-automata (Q21078985) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
   - id: nier-automata:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -41,9 +41,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20112967
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20112967
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> not_observed] sur nier-automata (Q20112967) : Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
+      - source_url: https://www.wikidata.org/wiki/Q21078985
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q21078985
+        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> not_observed] sur nier-automata (Q21078985) : Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
   - id: nier-automata:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -55,9 +55,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun passe saisonnier payant a expiration temporelle n'est integre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20112967
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20112967
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> not_observed] sur nier-automata (Q20112967) : Aucun passe saisonnier payant a expiration temporelle n'est integre."
+      - source_url: https://www.wikidata.org/wiki/Q21078985
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q21078985
+        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> not_observed] sur nier-automata (Q21078985) : Aucun passe saisonnier payant a expiration temporelle n'est integre."
   - id: nier-automata:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -69,9 +69,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20112967
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20112967
-        quote: "Releve d'audit Observatoire [fausse-urgence -> not_observed] sur nier-automata (Q20112967) : Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
+      - source_url: https://www.wikidata.org/wiki/Q21078985
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q21078985
+        quote: "Releve d'audit Observatoire [fausse-urgence -> not_observed] sur nier-automata (Q21078985) : Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
   - id: nier-automata:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -83,9 +83,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20112967
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20112967
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur nier-automata (Q20112967) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
+      - source_url: https://www.wikidata.org/wiki/Q21078985
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q21078985
+        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur nier-automata (Q21078985) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: nier-automata:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified
@@ -97,9 +97,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20112967
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20112967
-        quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur nier-automata (Q20112967) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+      - source_url: https://www.wikidata.org/wiki/Q21078985
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q21078985
+        quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur nier-automata (Q21078985) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
 ---
 
 # NieR:Automata

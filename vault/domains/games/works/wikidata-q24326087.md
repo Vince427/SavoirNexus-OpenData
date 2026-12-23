@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q24326087
 title: "Pro Evolution Soccer 2017"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [sports]
 genres_source: ["association football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q24326087
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q489132
 title: "Hellgate: London"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, rpg]
 genres_source: ["action role-playing game", "dark fantasy video game", "post-apocalyptic video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q489132
 metadata_provenance: "Wikidata (CC0)"

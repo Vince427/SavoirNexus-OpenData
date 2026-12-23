@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54935541
 title: "Trials Rising"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q54935541
 metadata_provenance: "Wikidata (CC0)"

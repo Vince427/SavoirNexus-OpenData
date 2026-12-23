@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q137977
 title: "FIFA 13"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["PlayStation Vita", "Nintendo 3DS", "PlayStation Portable", "Wii U", "PlayStation 3", "Wii", "Microsoft Windows"]
 genres: [sports]
 genres_source: ["association football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q137977
 metadata_provenance: "Wikidata (CC0)"

@@ -104,4 +104,4 @@ observations:
 
 # Factorio
 
-Jeu d'automatisation industrielle et de logistique d'usines complexes � perte de vue.
+Jeu d'automatisation industrielle et de logistique d'usines complexes à perte de vue.

@@ -4,7 +4,7 @@ id: age-of-empires-iii-definitive-edition
 title: "Age of Empires III: Definitive Edition"
 lang: fr
 platforms: [pc]
-genres: [strategy, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

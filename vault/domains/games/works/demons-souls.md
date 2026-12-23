@@ -1,6 +1,8 @@
-﻿---
+---
 type: game
 id: demons-souls
+wikidata_id: Q1153708
+wikidata_status: verified
 title: "Demon's Souls"
 lang: fr
 platforms: [playstation]

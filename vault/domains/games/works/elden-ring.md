@@ -104,4 +104,4 @@ observations:
 
 # Elden Ring
 
-Chef-d'�uvre action-RPG en monde ouvert imagin� par Hidetaka Miyazaki et George R. R. Martin.
+Chef-d'œuvre action-RPG en monde ouvert imaginé par Hidetaka Miyazaki et George R. R. Martin.

@@ -1,9 +1,9 @@
-﻿---
+---
 type: game
 id: final-fantasy-iv
 title: "Final Fantasy IV"
 lang: fr
-platforms: [snes, playstation, game-boy-advance, nintendo-ds, pc, mobile]
+platforms: [retro, playstation, pc, ios, android]
 genres: [rpg]
 game_modes: [single-player]
 monetization_model: premium

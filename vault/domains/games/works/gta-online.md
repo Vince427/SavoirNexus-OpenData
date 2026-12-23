@@ -1,6 +1,7 @@
 ---
 type: game
 id: gta-online
+variant_of: /domains/games/works/grand-theft-auto-v
 title: "Grand Theft Auto Online"
 lang: fr
 platforms: [pc, playstation, xbox]

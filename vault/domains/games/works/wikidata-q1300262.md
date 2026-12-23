@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1300262
 title: "SoulCalibur IV"
@@ -7,7 +7,7 @@ platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [fighting]
 genres_source: ["3D fighting game", "crossover fiction"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q1300262
 metadata_provenance: "Wikidata (CC0)"

@@ -5,6 +5,7 @@ title: "1-2-Switch"
 lang: fr
 platforms: [pc]
 genres: [party]
+game_modes: [multiplayer, pvp]
 genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited

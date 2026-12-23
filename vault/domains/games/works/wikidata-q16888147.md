@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q16888147
 title: "Halo 5: Guardians"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q16888147
 metadata_provenance: "Wikidata (CC0)"

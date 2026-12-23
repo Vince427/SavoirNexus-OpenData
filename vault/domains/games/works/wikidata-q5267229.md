@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5267229
 title: "Devil's Third"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc]
 platforms_source: ["Wii U", "Microsoft Windows"]
 genres: [hack-and-slash, shooter]
 genres_source: ["third-person shooter", "hack and slash"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q5267229
 metadata_provenance: "Wikidata (CC0)"

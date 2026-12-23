@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q24717189
 title: "Injustice 2"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [fighting]
 genres_source: ["fighting game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q24717189
 metadata_provenance: "Wikidata (CC0)"

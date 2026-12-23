@@ -4,7 +4,7 @@ id: homeworld-remastered-collection
 title: "Homeworld Remastered Collection"
 lang: fr
 platforms: [pc]
-genres: [strategy, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

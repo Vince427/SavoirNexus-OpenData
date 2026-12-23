@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q20125373
 title: "Gears of War 4"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter]
 genres_source: ["third-person shooter", "post-apocalyptic video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20125373
 metadata_provenance: "Wikidata (CC0)"

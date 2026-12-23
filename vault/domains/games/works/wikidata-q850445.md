@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q850445
 title: "Medal of Honor"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [shooter]
 genres_source: ["first-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q850445
 metadata_provenance: "Wikidata (CC0)"

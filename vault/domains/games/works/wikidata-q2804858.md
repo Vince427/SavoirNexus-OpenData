@@ -5,6 +5,7 @@ title: "'Splosion Man"
 lang: fr
 platforms: [pc]
 genres: [action, platformer]
+game_modes: [single-player, co-op]
 genres_source: ["action game", "platformer"]
 monetization_model: premium
 coverage_status: audited

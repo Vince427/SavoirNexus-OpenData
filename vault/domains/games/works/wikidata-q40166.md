@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q40166
 title: "Assassin's Creed III"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Java Platform, Micro Edition", "Wii U", "PlayStation 3", "Microsoft Windows"]
 genres: [action, adventure]
 genres_source: ["action-adventure game", "stealth game", "historical video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q40166
 metadata_provenance: "Wikidata (CC0)"

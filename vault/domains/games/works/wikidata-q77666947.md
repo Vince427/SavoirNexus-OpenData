@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q77666947
 title: "The Outlast Trials"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [horror, survival]
 genres_source: ["survival horror"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q77666947
 metadata_provenance: "Wikidata (CC0)"

@@ -1,9 +1,9 @@
-﻿---
+---
 type: game
 id: finding-paradise
 title: "Finding Paradise"
 lang: fr
-platforms: [pc, nintendo-switch, mobile]
+platforms: [pc, nintendo-switch, ios, android]
 genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium

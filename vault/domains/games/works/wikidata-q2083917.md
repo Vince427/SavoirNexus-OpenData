@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2083917
 title: "Bravely Default"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch]
 platforms_source: ["Nintendo 3DS"]
 genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2083917
 metadata_provenance: "Wikidata (CC0)"

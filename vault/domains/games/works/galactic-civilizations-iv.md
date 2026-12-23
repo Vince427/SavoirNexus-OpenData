@@ -4,7 +4,7 @@ id: galactic-civilizations-iv
 title: "Galactic Civilizations IV"
 lang: fr
 platforms: [pc]
-genres: [strategy, 4x]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

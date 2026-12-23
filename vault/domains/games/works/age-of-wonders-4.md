@@ -4,7 +4,7 @@ id: age-of-wonders-4
 title: "Age of Wonders 4"
 lang: fr
 platforms: [pc, playstation, xbox]
-genres: [strategy, turn-based]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q426939
 title: "FIFA 11"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Java virtual machine", "PlayStation Portable", "Nintendo DS", "Microsoft Windows", "PlayStation 3", "Wii"]
 genres: [sports]
 genres_source: ["association football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q426939
 metadata_provenance: "Wikidata (CC0)"

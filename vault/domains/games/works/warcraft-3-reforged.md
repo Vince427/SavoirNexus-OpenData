@@ -1,10 +1,10 @@
-﻿---
+---
 type: game
 id: warcraft-3-reforged
 title: "Warcraft III: Reforged"
 lang: fr
 platforms: [pc]
-genres: [strategy, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/4/4f/Warcraft_III_Reforged_Logo.png/330px-Warcraft_III_Reforged_Logo.png

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q30715994
 title: "The Crew 2"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30715994
 metadata_provenance: "Wikidata (CC0)"

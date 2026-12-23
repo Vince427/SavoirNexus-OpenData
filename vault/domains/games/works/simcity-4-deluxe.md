@@ -4,7 +4,7 @@ id: simcity-4-deluxe
 title: "SimCity 4 Deluxe Edition"
 lang: fr
 platforms: [pc]
-genres: [simulation, management]
+genres: [simulation]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage

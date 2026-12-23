@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2680871
 title: "NBA 2K13"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["PlayStation 3", "Wii", "Microsoft Windows", "PlayStation Vita", "PlayStation Portable", "Wii U"]
 genres: [sports]
 genres_source: ["basketball video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2680871
 metadata_provenance: "Wikidata (CC0)"

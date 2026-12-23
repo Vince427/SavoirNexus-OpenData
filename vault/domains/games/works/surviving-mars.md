@@ -4,7 +4,7 @@ id: surviving-mars
 title: "Surviving Mars"
 lang: fr
 platforms: [pc, playstation, xbox]
-genres: [simulation, management]
+genres: [simulation]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

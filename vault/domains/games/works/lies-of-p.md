@@ -104,4 +104,4 @@ observations:
 
 # Lies of P
 
-Action-RPG sous tension inspir� de l'histoire de Pinocchio dans une cit� Belle �poque en ruines.
+Action-RPG sous tension inspiré de l'histoire de Pinocchio dans une cité Belle Époque en ruines.

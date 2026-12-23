@@ -1,9 +1,10 @@
 ---
 type: game
 id: wuthering-waves
+wikidata_id: Q117750031
 title: "Wuthering Waves"
 lang: fr
-platforms: [pc, ios, android, playstation]
+platforms: [pc, ios, android, playstation, xbox]
 genres: [rpg, action, gacha, adventure]
 game_modes: [single-player, co-op]
 monetization_model: free-to-play

@@ -104,4 +104,4 @@ observations:
 
 # Death Stranding
 
-Exp�rience cin�matographique unique d'Hideo Kojima sur la reconnexion d'une Am�rique bris�e.
+Expérience cinématographique unique d'Hideo Kojima sur la reconnexion d'une Amérique brisée.

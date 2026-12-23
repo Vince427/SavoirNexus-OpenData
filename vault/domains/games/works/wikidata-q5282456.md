@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5282456
 title: "Disney Infinity"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Wii U", "PlayStation 3", "Wii", "Microsoft Windows"]
 genres: [action, adventure]
 genres_source: ["action-adventure game", "crossover fiction"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q5282456
 metadata_provenance: "Wikidata (CC0)"

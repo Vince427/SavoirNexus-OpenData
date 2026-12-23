@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q16989070
 title: "Killing Floor 2"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Mac operating system", "Microsoft Windows", "Linux"]
 genres: [horror, shooter, survival]
 genres_source: ["first-person shooter", "survival horror", "horde shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q16989070
 metadata_provenance: "Wikidata (CC0)"

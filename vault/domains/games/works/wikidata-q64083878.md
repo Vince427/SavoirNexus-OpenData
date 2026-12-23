@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q64083878
 title: "Call of Duty : Modern Warfare"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter]
 genres_source: ["first-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q64083878
 metadata_provenance: "Wikidata (CC0)"

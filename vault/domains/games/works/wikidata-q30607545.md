@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q30607545
 title: "Everybody's Golf"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [sports]
 genres_source: ["golf video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30607545
 metadata_provenance: "Wikidata (CC0)"

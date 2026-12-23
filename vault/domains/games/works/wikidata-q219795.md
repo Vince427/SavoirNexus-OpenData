@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q219795
 title: "Need for Speed: Carbon"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo GameCube", "Nintendo DS", "PlayStation Portable", "macOS", "Wii", "PlayStation 3", "Microsoft Windows"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q219795
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3179362
 title: "JoJo's Bizarre Adventure : All Star Battle"
@@ -7,7 +7,7 @@ platforms: [playstation, xbox]
 platforms_source: ["Xbox Series X and Series S", "personal computer", "PlayStation 3"]
 genres: [action, adventure, fighting, horror]
 genres_source: ["adventure video game", "action game", "fighting game", "horror video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3179362
 metadata_provenance: "Wikidata (CC0)"

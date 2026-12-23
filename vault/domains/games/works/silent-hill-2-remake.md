@@ -1,6 +1,7 @@
 ---
 type: game
 id: silent-hill-2-remake
+variant_of: /domains/games/works/silent-hill-2
 title: "Silent Hill 2"
 lang: fr
 platforms: [pc, playstation]

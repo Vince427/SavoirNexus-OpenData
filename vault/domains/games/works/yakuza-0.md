@@ -13,6 +13,8 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/63
 published_by: /domains/games/orgs/sega
 wikidata_id: Q18128362
 metadata_provenance: "Wikidata (CC0)"
+aliases:
+  - "Yakuza Zero"
 tags: [jeu, premium, action, rpg, adventure]
 observations:
   - id: yakuza-0:obs-coffre-aleatoire-01

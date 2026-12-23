@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q11256854
 title: "FIFA 14"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo 3DS", "PlayStation Vita", "PlayStation Portable", "PlayStation 3", "Wii", "Microsoft Windows"]
 genres: [simulation, sports]
 genres_source: ["association football video game", "simulation video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q11256854
 metadata_provenance: "Wikidata (CC0)"

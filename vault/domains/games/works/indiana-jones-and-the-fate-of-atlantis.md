@@ -3,8 +3,8 @@ type: game
 id: indiana-jones-and-the-fate-of-atlantis
 title: "Indiana Jones and the Fate of Atlantis"
 lang: fr
-platforms: [pc]
-genres: [adventure, point-and-click]
+platforms: [pc, retro]
+genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage
@@ -15,6 +15,7 @@ wikidata_id: Q74402
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Fate of Atlantis"
+  - "Indiana Jones et le Mystère de l'Atlantide"
 tags: [jeu, premium, adventure, point-and-click]
 ---
 

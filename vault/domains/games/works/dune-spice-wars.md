@@ -4,7 +4,7 @@ id: dune-spice-wars
 title: "Dune: Spice Wars"
 lang: fr
 platforms: [pc, xbox]
-genres: [strategy, 4x]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

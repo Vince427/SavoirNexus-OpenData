@@ -1,10 +1,10 @@
-﻿---
+---
 type: game
 id: sly-cooper-and-the-thievius-raccoonicus
 title: "Sly Cooper and the Thievius Raccoonus"
 lang: fr
 platforms: [playstation]
-genres: [platformer, stealth]
+genres: [platformer, action]
 game_modes: [single-player]
 monetization_model: premium
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8e/SlyCooper2002cover.jpg

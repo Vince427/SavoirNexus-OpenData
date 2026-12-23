@@ -4,7 +4,7 @@ id: railway-empire-2
 title: "Railway Empire 2"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch]
-genres: [simulation, management]
+genres: [simulation]
 game_modes: [single-player, multiplayer, co-op]
 monetization_model: premium
 coverage_status: audited

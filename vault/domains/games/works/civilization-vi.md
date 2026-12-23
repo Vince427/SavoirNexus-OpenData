@@ -14,6 +14,8 @@ published_by: /domains/games/orgs/2k
 wikidata_id: Q23985160
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
+aliases:
+  - "Civilization VI"
 tags: [jeu, premium, strategy]
 observations:
   - id: civilization-vi:obs-coffre-aleatoire-01

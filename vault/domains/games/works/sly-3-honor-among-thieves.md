@@ -1,10 +1,10 @@
-﻿---
+---
 type: game
 id: sly-3-honor-among-thieves
 title: "Sly 3: Honor Among Thieves"
 lang: fr
 platforms: [playstation]
-genres: [stealth, action]
+genres: [action]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c4/Sly_3.jpg

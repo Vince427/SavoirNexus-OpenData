@@ -1,9 +1,11 @@
-﻿---
+---
 type: game
 id: diablo-immortal
 title: Diablo Immortal
 lang: fr
 platforms: [pc, ios, android]
+genres: [rpg, action, mmo]
+game_modes: [single-player, multiplayer, co-op, pvp, mmo]
 monetization_model: free-to-play
 cover_url: /covers/diablo-immortal.svg
 coverage_status: audited

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q339814
 title: "Asphalt 5"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Windows Phone"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q339814
 metadata_provenance: "Wikidata (CC0)"

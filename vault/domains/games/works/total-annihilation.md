@@ -4,7 +4,7 @@ id: total-annihilation
 title: "Total Annihilation"
 lang: fr
 platforms: [pc]
-genres: [strategy, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: heritage

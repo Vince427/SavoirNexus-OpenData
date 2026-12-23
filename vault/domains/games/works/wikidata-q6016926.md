@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6016926
 title: "Minecraft: Bedrock Edition"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Windows Phone", "Microsoft Windows"]
 genres: [action, adventure, sandbox, simulation, survival]
 genres_source: ["sandbox game", "action game", "survival game", "adventure video game", "construction and management simulation"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q6016926
 metadata_provenance: "Wikidata (CC0)"

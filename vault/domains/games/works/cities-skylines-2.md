@@ -4,7 +4,7 @@ id: cities-skylines-2
 title: "Cities: Skylines II"
 lang: fr
 platforms: [pc, playstation, xbox]
-genres: [simulation, management]
+genres: [simulation]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q20155365
 title: "Tom Clancy's Ghost Recon Wildlands"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter]
 genres_source: ["tactical shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20155365
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q24705346
 title: "Steep"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sports]
 genres_source: ["sports video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q24705346
 metadata_provenance: "Wikidata (CC0)"

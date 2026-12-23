@@ -4,7 +4,7 @@ id: company-of-heroes-3
 title: "Company of Heroes 3"
 lang: fr
 platforms: [pc, playstation, xbox]
-genres: [strategy, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

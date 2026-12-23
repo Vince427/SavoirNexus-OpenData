@@ -1,9 +1,11 @@
-﻿---
+---
 type: game
 id: overwatch
 title: Overwatch
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch]
+genres: [shooter, action]
+game_modes: [multiplayer, co-op, pvp]
 monetization_model: premium-plus-mtx
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/header.jpg
 coverage_status: audited

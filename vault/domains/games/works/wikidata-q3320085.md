@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3320085
 title: "Monaco : What's Yours Is Mine"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["macOS", "Linux", "Microsoft Windows"]
 genres: [action]
 genres_source: ["action game", "stealth game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3320085
 metadata_provenance: "Wikidata (CC0)"

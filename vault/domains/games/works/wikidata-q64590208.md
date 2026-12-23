@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q64590208
 title: "Chivalry II"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [action, hack-and-slash]
 genres_source: ["action game", "hack and slash"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q64590208
 metadata_provenance: "Wikidata (CC0)"

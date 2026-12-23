@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3850855
 title: "Mass Effect Infiltrator"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [rpg]
 genres_source: ["role-playing video game", "science fiction video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3850855
 metadata_provenance: "Wikidata (CC0)"

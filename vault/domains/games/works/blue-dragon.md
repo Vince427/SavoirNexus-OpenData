@@ -1,10 +1,10 @@
-﻿---
+---
 type: game
 id: blue-dragon
 title: "Blue Dragon"
 lang: fr
 platforms: [xbox]
-genres: [rpg, turn-based]
+genres: [rpg, strategy]
 game_modes: [single-player]
 monetization_model: premium
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f7/Blue_Dragon_Box_Art.jpeg

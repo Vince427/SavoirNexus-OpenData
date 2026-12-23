@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q19789342
 title: "Call of Duty : Black Ops III"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["macOS", "personal computer", "PlayStation 3", "Microsoft Windows"]
 genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game", "cyberpunk video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q19789342
 metadata_provenance: "Wikidata (CC0)"

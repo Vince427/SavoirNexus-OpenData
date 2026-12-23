@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q98142979
 title: "Suicide Squad : Kill the Justice League"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [action, adventure, shooter]
 genres_source: ["action game", "first-person shooter", "action-adventure game", "science fiction video game", "looter shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q98142979
 metadata_provenance: "Wikidata (CC0)"

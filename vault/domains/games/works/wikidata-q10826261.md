@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q10826261
 title: "Batman: Arkham Origins"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Wii U", "PlayStation 3", "Microsoft Windows"]
 genres: [action, adventure, fighting]
 genres_source: ["beat 'em up", "stealth game", "action-adventure game", "Christmas video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q10826261
 metadata_provenance: "Wikidata (CC0)"

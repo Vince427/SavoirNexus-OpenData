@@ -4,7 +4,7 @@ id: command-and-conquer-red-alert-2
 title: "Command & Conquer: Red Alert 2"
 lang: fr
 platforms: [pc]
-genres: [strategy, rts]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: heritage

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54497595
 title: "Fallout 76"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [action, rpg]
 genres_source: ["action role-playing game", "post-apocalyptic video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q54497595
 metadata_provenance: "Wikidata (CC0)"

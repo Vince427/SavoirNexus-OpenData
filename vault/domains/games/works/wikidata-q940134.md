@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q940134
 title: "Shift 2: Unleashed"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["PlayStation Portable", "PlayStation 3", "Microsoft Windows"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q940134
 metadata_provenance: "Wikidata (CC0)"

@@ -4,7 +4,7 @@ id: rollercoaster-tycoon-classic
 title: "RollerCoaster Tycoon Classic"
 lang: fr
 platforms: [pc, ios, android]
-genres: [simulation, management]
+genres: [simulation]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

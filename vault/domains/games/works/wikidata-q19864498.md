@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q19864498
 title: "Madden NFL 16"
@@ -7,7 +7,7 @@ platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [sports]
 genres_source: ["American football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q19864498
 metadata_provenance: "Wikidata (CC0)"

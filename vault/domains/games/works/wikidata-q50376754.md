@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q50376754
 title: "Tom Clancy's The Division 2"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action]
 genres_source: ["action game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q50376754
 metadata_provenance: "Wikidata (CC0)"

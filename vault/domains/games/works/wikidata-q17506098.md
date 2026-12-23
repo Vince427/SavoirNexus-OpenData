@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q17506098
 title: "NBA 2K15"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sports]
 genres_source: ["basketball video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q17506098
 metadata_provenance: "Wikidata (CC0)"

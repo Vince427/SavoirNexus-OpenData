@@ -1,9 +1,9 @@
-﻿---
+---
 type: game
 id: xenoblade-chronicles-x
 title: "Xenoblade Chronicles X"
 lang: fr
-platforms: [wii-u]
+platforms: [retro]
 genres: [rpg, action]
 game_modes: [single-player, multiplayer]
 monetization_model: premium

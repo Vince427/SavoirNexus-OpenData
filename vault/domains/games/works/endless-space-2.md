@@ -4,7 +4,7 @@ id: endless-space-2
 title: "Endless Space 2"
 lang: fr
 platforms: [pc]
-genres: [strategy, 4x]
+genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited

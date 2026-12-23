@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc, playstation, xbox]
 genres: [shooter, action]
 game_modes: [multiplayer]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 first_release: 2021-11-19
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517290/header.jpg

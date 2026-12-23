@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q26933720
 title: "Football Manager 2017"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [sports]
 genres_source: ["association football video game", "association football management game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q26933720
 metadata_provenance: "Wikidata (CC0)"

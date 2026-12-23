@@ -6,10 +6,9 @@ lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch, ios, android]
 genres: [sandbox, survival, adventure]
 game_modes: [single-player, multiplayer, co-op]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 first_release: 2011-11-18
-cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672970/header.jpg
 published_by: /domains/games/orgs/xbox-game-studios
 wikidata_id: Q49740
 metadata_provenance: "Wikidata (CC0)"

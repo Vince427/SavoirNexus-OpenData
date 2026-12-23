@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q663665
 title: "Need for Speed: ProStreet"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["PlayStation Portable", "Nintendo DS", "PlayStation 3", "Wii", "Microsoft Windows"]
 genres: [racing]
 genres_source: ["racing video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q663665
 metadata_provenance: "Wikidata (CC0)"

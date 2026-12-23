@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q185482
 title: "Les Sims 3"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Windows Phone", "N-Gage", "Nintendo 3DS", "BlackBerry OS", "Nintendo DS", "macOS", "Wii", "PlayStation 3", "Microsoft Windows"]
 genres: [simulation]
 genres_source: ["life simulation game", "social simulation game", "video game with LGBT character"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q185482
 metadata_provenance: "Wikidata (CC0)"

@@ -15,6 +15,7 @@ wikidata_id: Q54906424
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Sekiro"
+  - "Sekiro: Shadows Die Twice - GOTY Edition"
 tags: [jeu, premium, action, adventure]
 observations:
   - id: sekiro:obs-coffre-aleatoire-01
@@ -106,4 +107,4 @@ observations:
 
 # Sekiro: Shadows Die Twice
 
-Jeu d'action intense et exigeant r�compens� jeu de l'ann�e centr� sur la parade et le Japon Sengoku.
+Jeu d'action intense et exigeant récompensé jeu de l'année centré sur la parade et le Japon Sengoku.

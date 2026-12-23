@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q30138107
 title: "FIFA 18"
@@ -7,7 +7,7 @@ platforms: [pc, playstation]
 platforms_source: ["Microsoft Windows", "PlayStation 3"]
 genres: [sports]
 genres_source: ["association football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30138107
 metadata_provenance: "Wikidata (CC0)"

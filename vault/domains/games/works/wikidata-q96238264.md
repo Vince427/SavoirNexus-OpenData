@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q96238264
 title: "NBA 2K21"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [sports]
 genres_source: ["basketball video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q96238264
 metadata_provenance: "Wikidata (CC0)"

@@ -4,7 +4,7 @@ id: timberborn
 title: "Timberborn"
 lang: fr
 platforms: [pc]
-genres: [simulation, management]
+genres: [simulation]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

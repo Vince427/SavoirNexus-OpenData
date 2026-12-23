@@ -1,6 +1,7 @@
 ---
 type: game
 id: ghost-trick-phantom-detective
+variant_of: /domains/games/works/wikidata-q2629796
 title: "Ghost Trick: Phantom Detective"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch, ios, android]

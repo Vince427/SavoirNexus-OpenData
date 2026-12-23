@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q63666303
 title: "Predator: Hunting Grounds"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [shooter]
 genres_source: ["third-person shooter", "first-person shooter", "science fiction video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q63666303
 metadata_provenance: "Wikidata (CC0)"

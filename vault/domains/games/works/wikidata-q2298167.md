@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2298167
 title: "God of War: Ascension"
@@ -7,7 +7,7 @@ platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [hack-and-slash]
 genres_source: ["hack and slash"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2298167
 metadata_provenance: "Wikidata (CC0)"

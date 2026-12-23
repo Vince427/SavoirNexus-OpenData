@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q20379871
 title: "NHL 16"
@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 genres: [sports]
 genres_source: ["ice hockey video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20379871
 metadata_provenance: "Wikidata (CC0)"

@@ -1,6 +1,7 @@
-﻿---
+---
 type: game
 id: final-fantasy-xvi
+wikidata_id: Q99397792
 title: "Final Fantasy XVI"
 lang: fr
 platforms: [playstation, pc]
@@ -11,6 +12,9 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/25
 coverage_status: audited
 first_release: 2023-06-22
 published_by: /domains/games/orgs/square-enix
+aliases:
+  - "FF16"
+  - "FFXVI"
 tags: [jeu, premium, rpg, action]
 observations:
   - id: final-fantasy-xvi:obs-coffre-aleatoire-01

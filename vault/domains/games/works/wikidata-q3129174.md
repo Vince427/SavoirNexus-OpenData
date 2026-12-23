@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3129174
 title: "NHL 11"
@@ -7,7 +7,7 @@ platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [sports]
 genres_source: ["ice hockey video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3129174
 metadata_provenance: "Wikidata (CC0)"

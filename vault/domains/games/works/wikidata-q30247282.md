@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q30247282
 title: "Anthem"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, rpg, shooter]
 genres_source: ["third-person shooter", "action role-playing game", "science fiction video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30247282
 metadata_provenance: "Wikidata (CC0)"

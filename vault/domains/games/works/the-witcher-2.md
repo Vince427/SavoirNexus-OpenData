@@ -14,6 +14,8 @@ published_by: /domains/games/orgs/cd-projekt-red
 wikidata_id: Q755221
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
+aliases:
+  - "The Witcher 2: Assassins of Kings"
 tags: [jeu, premium, rpg]
 observations:
   - id: the-witcher-2:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q17118361
 title: "Mortal Kombat X"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [fighting]
 genres_source: ["fighting game", "video game with LGBT character"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q17118361
 metadata_provenance: "Wikidata (CC0)"

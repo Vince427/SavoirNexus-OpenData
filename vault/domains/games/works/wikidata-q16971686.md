@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q16971686
 title: "Disney Infinity 2.0: Marvel Super Heroes"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Wii U", "PlayStation Vita", "PlayStation 3", "Microsoft Windows"]
 genres: [action, adventure]
 genres_source: ["action game", "action-adventure game", "crossover fiction", "science fiction video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q16971686
 metadata_provenance: "Wikidata (CC0)"

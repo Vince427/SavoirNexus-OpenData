@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q18602166
 title: "Assassin's Creed Syndicate"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, adventure]
 genres_source: ["action-adventure game", "historical video game", "stealth game", "LGBT-themed video game", "video game with LGBT character"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q18602166
 metadata_provenance: "Wikidata (CC0)"

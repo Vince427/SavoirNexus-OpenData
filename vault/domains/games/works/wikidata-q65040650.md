@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, web]
 platforms_source: ["web browser", "Microsoft Windows"]
 genres: [mmo, rpg, strategy]
+game_modes: [single-player, multiplayer, pvp]
 genres_source: ["tactical role-playing game", "turn-based strategy video game", "massively multiplayer online game", "fantasy video game"]
 monetization_model: free-to-play
 coverage_status: audited

@@ -1,9 +1,11 @@
-﻿---
+---
 type: game
 id: fortnite
 title: Fortnite
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch, ios, android]
+genres: [shooter, battle-royale, action]
+game_modes: [multiplayer, co-op, pvp]
 monetization_model: free-to-play
 cover_url: /covers/fortnite.svg
 coverage_status: audited

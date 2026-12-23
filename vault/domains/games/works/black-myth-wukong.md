@@ -104,4 +104,4 @@ observations:
 
 # Black Myth: Wukong
 
-Action-RPG �poustouflant inspir� de la mythologie chinoise et du voyage vers l'Occident.
+Action-RPG époustouflant inspiré de la mythologie chinoise et du Voyage vers l'Occident.

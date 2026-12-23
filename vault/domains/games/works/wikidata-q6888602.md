@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6888602
 title: "Modern Combat 4: Zero Hour"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Windows Phone", "BlackBerry 10"]
 genres: [shooter]
 genres_source: ["first-person shooter", "cyberpunk video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q6888602
 metadata_provenance: "Wikidata (CC0)"

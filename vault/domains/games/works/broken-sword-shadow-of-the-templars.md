@@ -4,7 +4,7 @@ id: broken-sword-shadow-of-the-templars
 title: "Broken Sword:  Shadow of the Templars"
 lang: fr
 platforms: [pc, playstation, ios, android]
-genres: [adventure, point-and-click]
+genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage

@@ -4,7 +4,7 @@ id: cities-skylines
 title: "Cities: Skylines"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch]
-genres: [simulation, management]
+genres: [simulation]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited

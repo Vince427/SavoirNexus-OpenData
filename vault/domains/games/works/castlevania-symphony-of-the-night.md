@@ -1,9 +1,9 @@
-﻿---
+---
 type: game
 id: castlevania-symphony-of-the-night
 title: "Castlevania: Symphony of the Night"
 lang: fr
-platforms: [playstation, xbox, mobile]
+platforms: [playstation, xbox, ios, android]
 genres: [action, platformer]
 game_modes: [single-player]
 monetization_model: premium

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q99316640
 title: "Riders Republic"
@@ -7,7 +7,7 @@ platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [sports]
 genres_source: ["extreme sports video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q99316640
 metadata_provenance: "Wikidata (CC0)"

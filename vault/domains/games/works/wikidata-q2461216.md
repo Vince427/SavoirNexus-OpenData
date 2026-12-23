@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2461216
 title: "Madden NFL 11"
@@ -7,7 +7,7 @@ platforms: [nintendo-switch, playstation]
 platforms_source: ["PlayStation 3", "Wii"]
 genres: [sports]
 genres_source: ["American football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2461216
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5889427
 title: "Homefront: The Revolution"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [shooter]
 genres_source: ["first-person shooter"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q5889427
 metadata_provenance: "Wikidata (CC0)"

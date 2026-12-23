@@ -1,9 +1,9 @@
-﻿---
+---
 type: game
 id: crypt-of-the-necrodancer
 title: "Crypt of the NecroDancer"
 lang: fr
-platforms: [pc, playstation, xbox, nintendo-switch, mobile]
+platforms: [pc, playstation, xbox, nintendo-switch, ios, android]
 genres: [rpg]
 game_modes: [single-player, co-op]
 monetization_model: premium

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q64579449
 title: "EFootball Pro Evolution Soccer 2020"
@@ -7,7 +7,7 @@ platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sports]
 genres_source: ["association football video game"]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q64579449
 metadata_provenance: "Wikidata (CC0)"
