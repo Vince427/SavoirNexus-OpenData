@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1931622
 title: "Microsoft Space Simulator"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1931622
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Microsoft_space_simulator_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

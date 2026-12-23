@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1194285
 title: "Mario & Yoshi"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1194285
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Yoshi_game_cover.png"
 tags: [jeu, heritage, puzzle]
 ---
 

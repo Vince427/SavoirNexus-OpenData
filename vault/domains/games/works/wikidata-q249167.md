@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q249167
 title: "V-Rally 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q249167
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f2/V-Rally_3_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

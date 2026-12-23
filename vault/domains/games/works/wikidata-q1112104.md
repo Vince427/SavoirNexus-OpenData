@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1112104
 title: "Ace Combat: Squadron Leader"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1112104
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ace_Combat_5_The_Unsung_War_Game_Cover.png"
 tags: [jeu, heritage, simulation]
 ---
 

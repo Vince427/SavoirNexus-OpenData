@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1531218
 title: "Glest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1531218
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-25
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Glest.jpg/500px-Glest.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

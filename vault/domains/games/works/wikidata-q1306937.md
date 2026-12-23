@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1306937
 title: "Ultima IX: Ascension"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1306937
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Ultima_IX_-_Ascension_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

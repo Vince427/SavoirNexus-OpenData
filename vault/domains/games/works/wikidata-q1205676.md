@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1205676
 title: "Mario Party 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1205676
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Marioparty2.jpg"
 tags: [jeu, heritage, party]
 ---
 

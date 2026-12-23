@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2722457
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-25
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/43/My_Pok%C3%A9mon_Ranch_cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2722457:obs-coffre-aleatoire-01

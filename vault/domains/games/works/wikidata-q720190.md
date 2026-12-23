@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q720190
 title: "Contra: Legacy of War"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q720190
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/Contra_-_Legacy_of_War_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

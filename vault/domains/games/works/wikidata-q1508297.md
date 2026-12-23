@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1508297
 title: "Teenage Mutant Hero Turtles"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1508297
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-10-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/Teenage_Mutant_Ninja_Turtles_%281989_arcade_game%29.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

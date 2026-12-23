@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3090989
 title: "Fur Fighters"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3090989
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8b/Fur_Fighters_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

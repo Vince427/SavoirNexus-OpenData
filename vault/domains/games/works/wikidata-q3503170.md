@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3503170
 title: "Suikoden IV"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3503170
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/SuikodenIV_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

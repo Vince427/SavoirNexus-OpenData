@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q953963
 title: "Might and Magic II: Gates to Another World"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q953963
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/Might_and_Magic_II_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

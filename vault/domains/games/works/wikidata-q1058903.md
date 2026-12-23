@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1058903
 title: "Super Mario All-Stars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1058903
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-07-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Super_Mario_All_Stars_%28game_box_art%29.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

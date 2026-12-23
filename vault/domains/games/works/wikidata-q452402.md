@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q452402
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-19
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/6d/Amagami.jpg
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q452402:obs-coffre-aleatoire-01

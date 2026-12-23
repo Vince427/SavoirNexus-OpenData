@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1079957
 title: "Martial Champion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1079957
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/Martial_Champion_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q16267814
 title: "Evolve"
@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer, co-op, pvp]
 genres_source: ["first-person shooter", "action game", "science fiction video game"]
 monetization_model: free-to-play
 coverage_status: audited
@@ -103,18 +104,18 @@ observations:
 
 # Evolve
 
-**Evolve** est une oeuvre sortie initialement en 2015, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q16267814` (Wikidata : [Q16267814](https://www.wikidata.org/wiki/Q16267814)).
+**Evolve** est une œuvre sortie initialement en 2015, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q16267814` (Wikidata : [Q16267814](https://www.wikidata.org/wiki/Q16267814)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **free-to-play**) met en evidence **1 pratique(s) observee(s)** sur 6 :
-- **[NON OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **free-to-play**) met en évidence **1 pratique(s) observée(s)** sur 6 :
+- **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 Lancé en premium avec de nombreux DLC en 2015 puis converti en free-to-play sous le nom *Evolve Stage 2* en 2016 avec monnaie virtuelle (Silver Keys).

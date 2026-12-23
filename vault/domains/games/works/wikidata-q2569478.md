@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2569478
 title: "Advance Wars 2: Black Hole Rising"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2569478
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Aw2box.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

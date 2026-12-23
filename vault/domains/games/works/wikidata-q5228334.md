@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5228334
 title: "Mr Moskeeto"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q5228334
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/Mister_Mosquito_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

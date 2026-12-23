@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q541988
 title: "Ultima IV"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q541988
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-09-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Ultima_IV_box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

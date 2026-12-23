@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1050284
 title: "Resident Evil: Code Veronica"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1050284
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/RECV_boxart.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

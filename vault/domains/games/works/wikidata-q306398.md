@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q306398
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-23
+cover_url: https://upload.wikimedia.org/wikipedia/commons/9/9c/OpenBVE_logo.png
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q306398:obs-coffre-aleatoire-01

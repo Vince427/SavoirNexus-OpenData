@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2098302
 title: "Target: Renegade"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2098302
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/Target_renegade_inlay.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

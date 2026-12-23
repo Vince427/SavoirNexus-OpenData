@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3288573
 title: "Bob l'éponge : Bataille pour Bikini Bottom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3288573
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/BattleForBikiniBottom.jpg"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

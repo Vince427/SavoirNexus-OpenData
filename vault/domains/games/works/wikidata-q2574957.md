@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2574957
 title: "Threads of Fate"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2574957
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Threads_of_Fate_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

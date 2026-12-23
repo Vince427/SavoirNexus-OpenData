@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q379904
 title: "Colossal Cave Adventure"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q379904
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1976-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ADVENT_--_Crowther_Woods.png/500px-ADVENT_--_Crowther_Woods.png"
 tags: [jeu, heritage, adventure]
 ---
 

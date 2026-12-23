@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2675054
 title: "EyeToy: Play"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2675054
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/EyeToy_Play.jpg"
 tags: [jeu, heritage, party]
 ---
 

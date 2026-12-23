@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1431340
 title: "Metropolis Street Racer"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1431340
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/MetropolisStreetRacerBox.jpg"
 tags: [jeu, heritage, racing]
 ---
 

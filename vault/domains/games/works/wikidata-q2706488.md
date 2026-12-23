@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2706488
 title: "Jump Super Stars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2706488
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Jump_Super_Stars_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

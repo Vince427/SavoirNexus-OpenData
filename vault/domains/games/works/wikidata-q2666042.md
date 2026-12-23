@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2666042
 title: "Star Fox: Assault"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2666042
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Assaultbox.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

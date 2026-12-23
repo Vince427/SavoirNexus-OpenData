@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2734554
 title: "Skullmonkeys"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2734554
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Skullmonkeys_Box.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q756513
 title: "The Hitchhiker's Guide to the Galaxy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q756513
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-09-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Hitchhikers_Guide_box_art.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

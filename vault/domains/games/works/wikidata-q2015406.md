@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2015406
 title: "WWF WrestleMania Challenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2015406
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Wmchallenge.JPG"
 tags: [jeu, heritage, fighting]
 ---
 

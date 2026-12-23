@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1784535
 title: "Super Columbine Massacre RPG!"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1784535
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Super-columbine-massacre.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

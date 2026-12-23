@@ -9,7 +9,7 @@ game_modes: [multiplayer, pvp]
 monetization_model: free-to-play
 coverage_status: audited
 first_release: 2009-10-27
-cover_url: https://brand.riotgames.com/static/images/league-of-legends/logo-thumbnail.png
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/960px-League_of_Legends_2019_vector.svg.png
 published_by: /domains/games/orgs/riot-games
 wikidata_id: Q223341
 metadata_provenance: "Wikidata (CC0)"

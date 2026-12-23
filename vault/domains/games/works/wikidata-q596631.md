@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q596631
 title: "Dune II : La Bataille d'Arrakis"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q596631
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Dune2_BOD.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

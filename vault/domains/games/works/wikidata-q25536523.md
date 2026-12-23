@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q25536523
 title: "Pokémon Rouge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q25536523
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-02-27
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/a/af/Pok%C3%A9mon_Red_and_Blue_cover_art.webp/500px-Pok%C3%A9mon_Red_and_Blue_cover_art.webp"
 tags: [jeu, heritage, rpg]
 ---
 

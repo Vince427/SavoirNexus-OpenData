@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2588758
 title: "Sword of Mana"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2588758
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/Sword_of_Mana.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

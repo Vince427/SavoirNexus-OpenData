@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1852226
 title: "SSX"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1852226
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/SSX_box_art.jpg"
 tags: [jeu, heritage, racing]
 ---
 

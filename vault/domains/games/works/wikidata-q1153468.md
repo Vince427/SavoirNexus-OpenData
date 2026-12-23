@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1153468
 title: "Dune 2000"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1153468
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/Dune_2000_Boxart.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

@@ -9,7 +9,7 @@ game_modes: [single-player, multiplayer, co-op]
 monetization_model: premium
 coverage_status: audited
 first_release: 2021-02-12
-cover_url: https://upload.wikimedia.org/wikipedia/en/e/e4/Super_Mario_3D_World_%2B_Bowser%27s_Fury.png
+cover_url: https://upload.wikimedia.org/wikipedia/en/5/5e/Super_Mario_3D_World_box_art.jpg
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q98889843
 metadata_provenance: "Wikidata (CC0)"

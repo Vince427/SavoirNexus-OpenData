@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q457957
 title: "Impossible Mission"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q457957
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Impossible_Mission_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

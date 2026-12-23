@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2709518
 title: "Animaniacs"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2709518
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bf/Animaniacs_SNES_cover_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

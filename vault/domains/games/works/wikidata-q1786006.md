@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1786006
 title: "Scorched Earth"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1786006
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Scorched_Earth_logo.png"
 tags: [jeu, heritage, strategy]
 ---
 

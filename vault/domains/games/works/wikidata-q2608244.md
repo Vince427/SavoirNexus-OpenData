@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2608244
 title: "X-Men vs. Street Fighter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2608244
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Xmenvsstreetfighter_title.png"
 tags: [jeu, heritage, fighting]
 ---
 

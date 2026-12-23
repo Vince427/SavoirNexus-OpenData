@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1785645
 title: "Ni·Bi·Ru : Sur la piste des dieux Mayas"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1785645
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Nibiru.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

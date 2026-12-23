@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q860323
 title: "Jankenman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q860323
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/ru/5/56/Jankenman.jpg"
 tags: [jeu, heritage, action]
 ---
 

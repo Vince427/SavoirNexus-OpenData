@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1192914
 title: "R4: Ridge Racer Type 4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1192914
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/50/Ridge_Racer_Type_4.jpg"
 tags: [jeu, heritage, racing]
 ---
 

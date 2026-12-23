@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2670021
 title: "Les Désastreuses Aventures des orphelins Baudelaire"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2670021
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/A_Series_of_Unfortunate_Events_Video_Game_PS2.jpg"
 tags: [jeu, heritage, platformer, shooter]
 ---
 

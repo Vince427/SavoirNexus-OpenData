@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2732183
 title: "Circus Charlie"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2732183
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Circus_Charlie_Arcade_Flyer.png"
 tags: [jeu, heritage, action, platformer]
 ---
 

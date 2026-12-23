@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2036806
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-09
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/0f/The_Beatles_Rock_Band_box_art.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2036806:obs-coffre-aleatoire-01

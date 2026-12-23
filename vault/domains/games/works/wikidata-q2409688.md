@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2409688
 title: "The House of the Dead III"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2409688
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/The_House_of_the_Dead_III_Poster.png"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2006613
 title: "Time Crisis"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2006613
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-06-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Time_Crisis_Arcade_Flyer.jpeg"
 tags: [jeu, heritage, shooter]
 ---
 

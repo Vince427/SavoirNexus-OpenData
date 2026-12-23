@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q732438
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-12
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/c2/Just_Dance_2_Coverart.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q732438:obs-coffre-aleatoire-01

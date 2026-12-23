@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2068675
 title: "Mario Kart: Super Circuit"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2068675
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-07-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Super_Circuit.jpg"
 tags: [jeu, heritage, racing]
 ---
 

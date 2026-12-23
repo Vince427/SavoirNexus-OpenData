@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2141943
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/91/SambaDeAmigo.jpg"
 tags: [jeu, heritage]
 ---
 

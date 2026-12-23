@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q671519
 title: "Popmundo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q671519
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/fi/thumb/4/4b/Popmundo_screenshot.JPG/500px-Popmundo_screenshot.JPG"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

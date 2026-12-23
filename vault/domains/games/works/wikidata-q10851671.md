@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q10851671
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-26
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/bd/Solitaire_%26_Casual_Games.png
 tags: [jeu, audited, released, card-game]
 observations:
   - id: wikidata-q10851671:obs-coffre-aleatoire-01

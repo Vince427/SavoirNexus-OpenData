@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2982278
 title: "Devil's Crush"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2982278
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-07-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Devil%27s_Crush_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

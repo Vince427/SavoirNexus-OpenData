@@ -1,16 +1,18 @@
-﻿---
+---
 type: game
 id: wikidata-q568408
 title: "Top Eleven Football Manager"
 lang: fr
 platforms: [pc]
 genres: [rpg, sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game", "association football video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q568408
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-20
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Top_Eleven_Football_Manager_logo.svg/960px-Top_Eleven_Football_Manager_logo.svg.png
 tags: [jeu, audited, rpg, sports]
 observations:
   - id: wikidata-q568408:obs-coffre-aleatoire-01
@@ -101,18 +103,18 @@ observations:
 
 # Top Eleven Football Manager
 
-**Top Eleven Football Manager** est une oeuvre sortie initialement en 2011, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q568408` (Wikidata : [Q568408](https://www.wikidata.org/wiki/Q568408)).
+**Top Eleven Football Manager** est une œuvre sortie initialement en 2011, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q568408` (Wikidata : [Q568408](https://www.wikidata.org/wiki/Q568408)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **free-to-play**) met en evidence **6 pratique(s) observee(s)** sur 6 :
-- **[OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mecanique identifiee et documentee sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **free-to-play**) met en évidence **6 pratique(s) observée(s)** sur 6 :
+- **[OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mécanique identifiée et documentée sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win.

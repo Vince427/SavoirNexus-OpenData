@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1027136
 title: "Civilization: Call to Power"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1027136
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Civilization_Call_to_Power_cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

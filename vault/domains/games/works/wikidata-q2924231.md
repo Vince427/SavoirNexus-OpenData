@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2924231
 title: "Breaker's"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2924231
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e6/Breakers_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q851365
 title: "Metal Slug: 1st Mission"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q851365
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2a/Metal_Slug_1st_Mission_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

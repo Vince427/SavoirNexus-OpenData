@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2025263
 title: "Narbacular Drop"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2025263
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Narbacular-Drop-screenshot.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

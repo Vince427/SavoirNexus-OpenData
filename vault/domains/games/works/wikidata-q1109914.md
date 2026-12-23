@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1109914
 title: "Pokémon Puzzle League"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1109914
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/Pok%C3%A9mon_Puzzle_League_Coverart.png"
 tags: [jeu, heritage, puzzle]
 ---
 

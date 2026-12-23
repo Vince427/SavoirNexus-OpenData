@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q20651107
 title: "Space Station 13"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q20651107
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Spacestation13_logo.png/500px-Spacestation13_logo.png"
 tags: [jeu, heritage, survival]
 ---
 

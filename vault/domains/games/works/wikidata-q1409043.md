@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1409043
 title: "Final Fantasy Legend III"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1409043
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Final_Fantasy_Legend_III_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

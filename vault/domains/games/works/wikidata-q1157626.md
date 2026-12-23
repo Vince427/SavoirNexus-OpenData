@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1157626
 title: "Daimonin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1157626
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Daimonin_Stoneglow_beta4.png/500px-Daimonin_Stoneglow_beta4.png"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q622115
 title: "In the Hunt"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q622115
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/In_the_Hunt_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

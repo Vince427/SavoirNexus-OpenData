@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2567511
 title: "Turbo Out Run"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2567511
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-02-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/54/Turbo_Outrun_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

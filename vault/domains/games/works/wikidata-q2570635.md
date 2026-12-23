@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2570635
 title: "Dragon Ball Z: Sagas"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2570635
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e8/Dbzsaga.jpg"
 tags: [jeu, heritage, action, adventure, fighting]
 ---
 

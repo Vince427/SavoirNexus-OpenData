@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q6314905
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Cover_Art_for_Jurrasice_Park_Rampage_Edition.jpg"
 tags: [jeu, heritage]
 ---
 

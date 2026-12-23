@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1132810
 title: "Onimusha 2 : Samurai's Destiny"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1132810
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f3/Oni2box.jpg"
 tags: [jeu, heritage, action, adventure, hack-and-slash]
 ---
 

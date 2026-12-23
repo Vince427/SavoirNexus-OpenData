@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7659810
 title: "Sydney 2000"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7659810
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-07-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/Sydney_2000_cover.png"
 tags: [jeu, heritage, sports]
 ---
 

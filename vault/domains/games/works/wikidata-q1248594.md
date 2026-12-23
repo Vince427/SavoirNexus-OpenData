@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1248594
 title: "Resident Evil"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1248594
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-03-22
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249100/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/Resident_Evil_1_cover.png"
 tags: [jeu, heritage, horror, survival]
 ---
 

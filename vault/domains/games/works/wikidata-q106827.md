@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q106827
 title: "Second Life"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q106827
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-23
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Second_Life_Logo.svg/500px-Second_Life_Logo.svg.png"
 tags: [jeu, heritage, mmo]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2414730
 title: "Joe and Mac: Caveman Ninja"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2414730
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Joe_%26_Mac_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

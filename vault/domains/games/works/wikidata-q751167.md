@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q751167
 title: "No One Lives Forever 2 : Le CRIME est éternel"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q751167
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/No_One_Lives_Forever_2_cover.png"
 tags: [jeu, heritage, shooter]
 ---
 

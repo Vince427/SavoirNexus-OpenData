@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q300339
 title: "A Boy and His Blob: Trouble on Blobolonia"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q300339
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/A_Boy_and_His_Blob_%28cover_artwork%29.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

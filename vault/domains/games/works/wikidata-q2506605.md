@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2506605
 title: "187 Ride or Die"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2506605
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/187_Ride_or_Die.jpg"
 tags: [jeu, heritage, racing]
 ---
 

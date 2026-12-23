@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2825608
 title: "Aero Fighters 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2825608
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Aero_Fighters_3_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

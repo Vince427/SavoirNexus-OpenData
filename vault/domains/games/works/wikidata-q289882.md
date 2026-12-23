@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q289882
 title: "Super Monkey Ball"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q289882
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/96/Super_Monkey_Ball_Coverart.png"
 tags: [jeu, heritage, action, party, platformer]
 ---
 

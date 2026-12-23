@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2555199
 title: "Conflict: Vietnam"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2555199
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fd/Conflict_-_Vietnam_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1064204
 title: "Yume Miru Kusuri: A Drug That Makes You Dream"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1064204
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/62/Yume_Miru_Kusuri.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

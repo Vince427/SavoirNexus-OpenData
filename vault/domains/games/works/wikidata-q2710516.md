@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2710516
 title: "Bart Simpson's Escape from Camp Deadly"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2710516
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/Bart_Simpson%27s_Escape_from_Camp_Deadly_official_cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

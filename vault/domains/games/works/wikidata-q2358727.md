@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2358727
 title: "Dragon: The Bruce Lee Story"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2358727
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/Sega_Genesis_Dragon_-_The_Bruce_Lee_Story_cover_art.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

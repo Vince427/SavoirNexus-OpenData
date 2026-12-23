@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q245754
 title: "Zynaps"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q245754
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Zynaps.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

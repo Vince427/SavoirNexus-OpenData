@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2744116
 title: "Mega Man X3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2744116
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Mmx3_box.jpg"
 tags: [jeu, heritage, action]
 ---
 

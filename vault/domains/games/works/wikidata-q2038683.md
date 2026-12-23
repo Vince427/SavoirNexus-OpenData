@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2038683
 title: "Crazy Taxi: Catch a Ride"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2038683
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Crazy_Taxi_-_Catch_a_Ride_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

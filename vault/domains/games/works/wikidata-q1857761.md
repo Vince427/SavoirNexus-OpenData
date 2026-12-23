@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1857761
 title: "Trauma Center: Under the Knife"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1857761
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/Traumacenterbox.jpg"
 tags: [jeu, heritage, adventure, simulation]
 ---
 

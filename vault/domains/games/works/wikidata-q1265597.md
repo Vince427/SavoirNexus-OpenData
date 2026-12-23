@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1265597
 title: "Dune"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1265597
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f4/Dune_cover.png"
 tags: [jeu, heritage, adventure]
 ---
 

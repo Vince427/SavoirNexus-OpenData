@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q767496
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-07-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Robocode-logo.png/500px-Robocode-logo.png"
 tags: [jeu, heritage]
 ---
 

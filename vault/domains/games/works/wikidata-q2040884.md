@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2040884
 title: "Front Mission: Gun Hazard"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2040884
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-02-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Gun_Hazard_Cover.png"
 tags: [jeu, heritage, shooter]
 ---
 

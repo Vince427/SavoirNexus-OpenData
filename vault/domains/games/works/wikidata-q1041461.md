@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1041461
 title: "Crisis Zone"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1041461
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Crisis_Zone_Flyer.jpeg"
 tags: [jeu, heritage, shooter]
 ---
 

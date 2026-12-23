@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1412856
 title: "Liero"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1412856
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/6/64/LieroGameplay.png"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q538015
 title: "NBA Street"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q538015
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/NBA_Street.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q625063
 title: "Legend of Illusion"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q625063
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bb/GG_Legend_of_Illusion_Cover_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

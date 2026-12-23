@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1368099
 title: "Super Probotector: Alien Rebels"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1368099
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-02-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Contra_III_game_cover.png"
 tags: [jeu, heritage, action]
 ---
 

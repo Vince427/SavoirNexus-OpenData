@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q639840
 title: "Beast Wars: Transformers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q639840
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Transformers_-_Beast_Wars_Coverart.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

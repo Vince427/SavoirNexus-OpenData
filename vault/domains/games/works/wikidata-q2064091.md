@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2064091
 title: "Alex Kidd: The Lost Stars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2064091
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/AlexKidd_TheLostStars_Flyer.jpeg"
 tags: [jeu, heritage, platformer]
 ---
 

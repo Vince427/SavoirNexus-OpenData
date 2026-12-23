@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2099451
 title: "X-Men: Next Dimension"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2099451
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/X-Men_-_Next_Dimension_Coverart.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

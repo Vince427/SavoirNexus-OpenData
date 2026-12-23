@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2438302
 title: "King and Balloon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2438302
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/King_and_Balloon_1980_Arcade_Flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

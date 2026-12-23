@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2350825
 title: "Ghost House"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2350825
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-04-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Ghosthousecard.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

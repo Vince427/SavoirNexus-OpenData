@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1083317
 title: "Guy Roux Manager"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1083317
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Championship_Manager_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

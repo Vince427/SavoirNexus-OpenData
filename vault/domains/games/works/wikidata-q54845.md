@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54845
 title: "Star Wars: The New Droid Army"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q54845
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/NewDroidArmyBoxart.jpg"
 tags: [jeu, heritage, action]
 ---
 

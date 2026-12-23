@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3073362
 title: "Flappy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3073362
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Flappy_Cover.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

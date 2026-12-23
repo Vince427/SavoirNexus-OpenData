@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55620
 title: "Bionic Commando"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q55620
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Bionic_Commando_arcade_flyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

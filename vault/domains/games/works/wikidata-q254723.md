@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q254723
 title: "Cannon Fodder"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q254723
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Cannon_fodder_box_art.jpg"
 tags: [jeu, heritage, shooter, strategy]
 ---
 

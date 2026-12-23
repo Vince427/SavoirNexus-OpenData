@@ -104,4 +104,4 @@ observations:
 
 # Manor Lords
 
-Jeu de stratgie mdivale combinant construction organique de village et batailles tactiques.
+Jeu de stratégie médiévale combinant construction organique de village et batailles tactiques.

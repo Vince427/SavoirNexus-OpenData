@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q18340979
 title: "Dead or Alive 5 Last Round"
@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, playstation]
 platforms_source: ["arcade video game", "PlayStation 3", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["science fiction video game", "3D fighting game"]
 monetization_model: free-to-play
 coverage_status: audited
@@ -103,18 +104,18 @@ observations:
 
 # Dead or Alive 5 Last Round
 
-**Dead or Alive 5 Last Round** est une oeuvre sortie initialement en 2015, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q18340979` (Wikidata : [Q18340979](https://www.wikidata.org/wiki/Q18340979)).
+**Dead or Alive 5 Last Round** est une œuvre sortie initialement en 2015, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q18340979` (Wikidata : [Q18340979](https://www.wikidata.org/wiki/Q18340979)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **free-to-play**) confirme l'absence des 6 mecaniques de monetisation problematiques :
-- **[NON OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **free-to-play**) confirme l'absence des 6 mécaniques de monétisation problématiques :
+- **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 Distribué en version free-to-play (*Core Fighters*) avec achat à la carte des combattants et de centaines de costumes en DLC directs (à côté de l'édition complète payante).

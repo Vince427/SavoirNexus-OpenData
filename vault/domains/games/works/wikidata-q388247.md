@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q388247
 title: "Might and Magic III : Les Îles de Terra"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q388247
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/MM3_Box_Art.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

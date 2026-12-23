@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1669142
 title: "Tapper"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1669142
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Tapper_Arcade_Flyer.jpg"
 tags: [jeu, heritage, action]
 ---
 

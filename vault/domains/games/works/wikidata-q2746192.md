@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2746192
 title: "Mario Golf: Toadstool Tour"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2746192
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1c/Toadstool_Tour.jpg"
 tags: [jeu, heritage, sports]
 ---
 

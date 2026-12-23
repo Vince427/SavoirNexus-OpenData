@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2055124
 title: "Galerians"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2055124
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Galerians_Coverart.png"
 tags: [jeu, heritage, horror, survival]
 ---
 

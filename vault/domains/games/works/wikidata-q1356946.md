@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1356946
 title: "Way of the Samurai"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1356946
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/11/Way_of_the_Samurai_Coverart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

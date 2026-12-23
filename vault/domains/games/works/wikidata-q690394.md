@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q690394
 title: "Bomberman Hero"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q690394
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1c/Bomberman_Hero_box.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2850034
 title: "Animaniacs: The Great Edgar Hunt"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2850034
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/Animaniacsgc.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

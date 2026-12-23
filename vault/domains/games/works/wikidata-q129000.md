@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q129000
 title: "Banjo-Kazooie"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q129000
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Banjo_Kazooie_Cover.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1890670
 title: "Last Ninja 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1890670
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Lastninja2-c64_cover01.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q768764
 title: "Codename: Gordon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q768764
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-17
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Orange_lambda.svg/500px-Orange_lambda.svg.png"
 tags: [jeu, heritage, action]
 ---
 

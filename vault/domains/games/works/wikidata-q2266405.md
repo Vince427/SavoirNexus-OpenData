@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2266405
 title: "Parasite Eve II"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2266405
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Parasite_Eve_II_Coverart.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

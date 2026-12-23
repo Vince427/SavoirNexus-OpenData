@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2445378
 title: "Sonic Blast"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2445378
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Sonic_Blast_cover_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

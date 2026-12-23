@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2705639
 title: "Bomberman 64: The Second Attack"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2705639
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Bomberman64sa_box.jpg"
 tags: [jeu, heritage, action, strategy]
 ---
 

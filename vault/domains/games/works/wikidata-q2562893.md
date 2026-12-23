@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2562893
 title: "Mystical Ninja starring Goemon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2562893
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/MysticalNinjaStarringGoemon.jpg"
 tags: [jeu, heritage, action, adventure, rpg]
 ---
 

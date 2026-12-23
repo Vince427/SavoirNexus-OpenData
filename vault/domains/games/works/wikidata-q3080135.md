@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3080135
 title: "Martian Gothic: Unification"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3080135
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Martian_Gothic_-_Unification_Coverart.png"
 tags: [jeu, heritage, horror, survival]
 ---
 

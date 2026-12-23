@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2495930
 title: "Disney's TaleSpin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2495930
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b9/TaleSpin_1991_video_game_cover.webp"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3088202
 title: "NHL 06"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3088202
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/NHL_06_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

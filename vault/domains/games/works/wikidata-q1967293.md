@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1967293
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3d/Twisted_Metal_cover.jpg"
 tags: [jeu, heritage]
 ---
 

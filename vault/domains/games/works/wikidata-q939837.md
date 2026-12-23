@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q939837
 title: "Syphon Filter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q939837
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-02-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Syphon_Filter_US_Cover.jpg"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

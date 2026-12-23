@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1042155
 title: "Imperishable Night"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1042155
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/59/Th08cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

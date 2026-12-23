@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2424241
 title: "NHL 2002"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2424241
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/50/NHL_2002_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

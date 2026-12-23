@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q441629
 title: "The Faery Tale Adventure"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q441629
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/The_Faery_Tale_Adventure_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

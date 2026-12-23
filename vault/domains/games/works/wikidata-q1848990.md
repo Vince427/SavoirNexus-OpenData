@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1848990
 title: "Shadowrun"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1848990
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-05-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/Shadowrun_SNES_cover.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

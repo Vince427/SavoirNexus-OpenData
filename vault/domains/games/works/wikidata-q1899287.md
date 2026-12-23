@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1899287
 title: "Shellshock: Nam '67"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1899287
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Shellshock_-_Nam_%2767.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

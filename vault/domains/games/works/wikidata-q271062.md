@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q271062
 title: "Age of Mythology"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q271062
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Age_of_Mythology_Liner.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

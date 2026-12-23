@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1061953
 title: "Warhammer 40,000: Fire Warrior"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1061953
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-01
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4280930/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0f/Warhammer40kfwbox.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

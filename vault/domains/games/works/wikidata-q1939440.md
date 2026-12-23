@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1939440
 title: "Formula One Grand Prix"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1939440
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3603710/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d2/Formula_One_Grand_Prix_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

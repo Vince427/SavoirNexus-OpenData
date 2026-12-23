@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3130597
 title: "Marvel Super Heroes in War of the Gems"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3130597
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ae/MshSNES_boxart.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

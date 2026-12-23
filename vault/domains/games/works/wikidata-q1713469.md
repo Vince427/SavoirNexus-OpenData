@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1713469
 title: "Jungle Hunt"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1713469
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Jungle_Hunt_Flyer_2.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

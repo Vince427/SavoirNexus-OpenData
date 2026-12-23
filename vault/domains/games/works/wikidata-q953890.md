@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q953890
 title: "Alien Trilogy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q953890
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/Alien_Trilogy.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

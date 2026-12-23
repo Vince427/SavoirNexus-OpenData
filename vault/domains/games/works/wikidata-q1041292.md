@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1041292
 title: "Baseball"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1041292
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-12-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/Baseball_NES_box_art.jpg"
 tags: [jeu, heritage, sports]
 ---
 

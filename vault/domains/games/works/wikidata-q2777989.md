@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2777989
 title: "Inazuma Eleven Strikers 2012 Xtreme"
@@ -6,12 +6,14 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Wii"]
 genres: [rpg, sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game", "association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2777989
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-12-22
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/a4/Inazuma_Eleven_3games_logo.png
 tags: [jeu, audited, rpg, sports]
 observations:
   - id: wikidata-q2777989:obs-coffre-aleatoire-01
@@ -102,14 +104,14 @@ observations:
 
 # Inazuma Eleven Strikers 2012 Xtreme
 
-**Inazuma Eleven Strikers 2012 Xtreme** est une oeuvre sortie initialement en 2011, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q2777989` (Wikidata : [Q2777989](https://www.wikidata.org/wiki/Q2777989)).
+**Inazuma Eleven Strikers 2012 Xtreme** est une œuvre sortie initialement en 2011, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q2777989` (Wikidata : [Q2777989](https://www.wikidata.org/wiki/Q2777989)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit des six criteres structurels du Palier 1 (store-and-gameplay-review) confirme que le titre repond aux exigences d'integrite commerciale :
-- Absence de tirages aleatoires et coffres payants ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)).
-- Economie fermee sans devise virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)).
-- Absence de passe saisonnier ephemere ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)).
+L'audit des six critères structurels du Palier 1 (store-and-gameplay-review) confirme que le titre répond aux exigences d'intégrité commerciale :
+- Absence de tirages aléatoires et coffres payants ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)).
+- Économie fermée sans devise virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)).
+- Absence de passe saisonnier éphémère ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)).
 - Pas de boutique rotative exploitant la fausse urgence ([/patterns/fausse-urgence](/patterns/fausse-urgence)).
-- Progression fondee sur le gameplay sans avantage competitif payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)).
-- Temps de jeu non contraint par une jauge d'energie ([/patterns/systeme-energie](/patterns/systeme-energie)).
+- Progression fondée sur le gameplay sans avantage compétitif payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)).
+- Temps de jeu non contraint par une jauge d'énergie ([/patterns/systeme-energie](/patterns/systeme-energie)).

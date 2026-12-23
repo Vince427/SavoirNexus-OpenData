@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2712379
 title: "Cool Spot"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2712379
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Cool_spot_box_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1047938
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-28
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/93/Guitar-hero-iii-cover-image.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1047938:obs-coffre-aleatoire-01

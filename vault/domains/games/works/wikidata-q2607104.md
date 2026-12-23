@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2607104
 title: "SimGolf"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2607104
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6c/SimGolf_Coverart.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4048088
 title: "Recca"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4048088
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/Summer_Carnival_92_Recca_Japanese_Famicom_box_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q88240
 title: "720°"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q88240
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/720-arcadegame.jpg"
 tags: [jeu, heritage, action]
 ---
 

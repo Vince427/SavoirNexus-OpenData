@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2264782
 title: "Tony Hawk's Skateboarding"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2264782
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/TonyHawksProSkaterPlayStation1.jpg"
 tags: [jeu, heritage, sports]
 ---
 

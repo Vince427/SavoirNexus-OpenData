@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3041336
 title: "Dungeons and Dragons: Warriors of the Eternal Sun"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3041336
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Warriors_of_the_Eternal_Sun.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

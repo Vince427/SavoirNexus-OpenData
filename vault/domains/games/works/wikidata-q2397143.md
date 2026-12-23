@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2397143
 title: "Loaded"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2397143
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Loaded_Coverart.png"
 tags: [jeu, heritage, action, shooter]
 ---
 

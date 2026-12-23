@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2713558
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/32/Dynasty_Warriors_Gundam_decalless_cover_art.jpg
 tags: [jeu, audited, released, hack-and-slash]
 observations:
   - id: wikidata-q2713558:obs-coffre-aleatoire-01

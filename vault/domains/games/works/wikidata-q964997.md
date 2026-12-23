@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q964997
 title: "The Legend of Zelda: Four Swords Adventures"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q964997
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/The_Legend_of_Zelda_Four_Swords_Adventures_Game_Cover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

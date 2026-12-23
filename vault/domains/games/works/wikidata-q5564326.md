@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5564326
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Girl%27s_Garden_Cover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

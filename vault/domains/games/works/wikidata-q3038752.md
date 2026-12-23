@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3038752
 title: "Dragon Quest Monsters: Caravan Heart"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3038752
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Caravanheart.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

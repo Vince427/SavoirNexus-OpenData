@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q848362
 title: "Tremulous"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q848362
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-11
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Tremulous_logo.png/500px-Tremulous_logo.png"
 tags: [jeu, heritage, shooter]
 ---
 

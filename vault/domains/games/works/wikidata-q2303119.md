@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2303119
 title: "Popeye"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2303119
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Popeye_arcadeflyer.PNG"
 tags: [jeu, heritage, platformer]
 ---
 

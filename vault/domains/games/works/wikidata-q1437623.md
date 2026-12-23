@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1437623
 title: "Formula One 05"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1437623
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/F1_05_official.jpg"
 tags: [jeu, heritage, racing]
 ---
 

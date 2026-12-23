@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2363298
 title: "The Settlers IV"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2363298
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/Settlers_4_cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

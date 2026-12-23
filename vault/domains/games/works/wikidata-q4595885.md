@@ -8,6 +8,7 @@ coverage_status: heritage
 wikidata_id: Q4595885
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/1K_ZX_Chess_-_Sinclair_-_ZX81.jpg"
 tags: [jeu, heritage]
 ---
 

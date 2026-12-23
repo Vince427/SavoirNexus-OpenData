@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3236891
 title: "Lethal Enforcers II: Gunfighters"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3236891
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-05-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/42/Lethal_Enforcers_II_-_Gunfighters_Poster.png"
 tags: [jeu, heritage, shooter]
 ---
 

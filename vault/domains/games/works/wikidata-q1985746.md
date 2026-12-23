@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1985746
 title: "The King of Dragons"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1985746
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/King_of_Dragons_sales_flyer.png"
 tags: [jeu, heritage, hack-and-slash]
 ---
 

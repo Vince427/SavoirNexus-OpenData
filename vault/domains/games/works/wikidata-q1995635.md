@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1995635
 title: "Gun.Smoke"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1995635
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/81/Gunsmoke_game_flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

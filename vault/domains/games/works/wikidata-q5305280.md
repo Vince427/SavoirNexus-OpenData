@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5305280
 title: "Dragon Slayer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5305280
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f1/Dragon_Slayer.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

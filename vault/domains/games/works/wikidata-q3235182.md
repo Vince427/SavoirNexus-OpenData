@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3235182
 title: "AdventureQuest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3235182
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/4/44/AdventureQuest_logo.png"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q731266
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Braindead13.jpg"
 tags: [jeu, heritage]
 ---
 

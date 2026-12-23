@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q858294
 title: "Tennis for Two"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q858294
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1958-10-18
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tennis_For_Two_on_a_DuMont_Lab_Oscilloscope_Type_304-A.jpg/500px-Tennis_For_Two_on_a_DuMont_Lab_Oscilloscope_Type_304-A.jpg"
 tags: [jeu, heritage, sports]
 ---
 

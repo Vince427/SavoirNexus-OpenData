@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q738696
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-02-27
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/9f/FunOrb.jpg
 tags: [jeu, audited, released]
 observations:
   - id: wikidata-q738696:obs-coffre-aleatoire-01

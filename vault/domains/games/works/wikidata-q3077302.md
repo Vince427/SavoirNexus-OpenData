@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3077302
 title: "Forgotten Worlds"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3077302
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Forgotten_Worlds_%28flier%29.png"
 tags: [jeu, heritage, shooter]
 ---
 

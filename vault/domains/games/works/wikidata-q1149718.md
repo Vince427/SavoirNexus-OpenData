@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1149718
 title: "Combat Mission: Beyond Overlord"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1149718
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Combat_Mission_-_Beyond_Overlord_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

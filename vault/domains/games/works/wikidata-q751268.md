@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q751268
 title: "Astro Boy: Omega Factor"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q751268
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/10/Astro_Boy_-_Omega_Factor_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

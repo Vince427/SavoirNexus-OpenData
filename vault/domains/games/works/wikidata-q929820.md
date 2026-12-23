@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q929820
 title: "Illbleed"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q929820
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Illbleed_cover_art.png"
 tags: [jeu, heritage, action, adventure, horror, survival]
 ---
 

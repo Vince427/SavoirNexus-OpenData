@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1469533
 title: "OpenArena"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1469533
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-19
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Openarena-logo.svg/500px-Openarena-logo.svg.png"
 tags: [jeu, heritage, shooter]
 ---
 

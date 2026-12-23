@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3042081
 title: "Dynasty Warriors 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3042081
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Dynasty_Warriors_3_Coverart.png"
 tags: [jeu, heritage, hack-and-slash]
 ---
 

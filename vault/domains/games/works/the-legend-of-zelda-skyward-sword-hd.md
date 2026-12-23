@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
 first_release: 2021-07-16
-cover_url: https://upload.wikimedia.org/wikipedia/en/7/77/The_Legend_of_Zelda_Skyward_Sword_HD_box_art.png
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Legend_of_Zelda_Skyward_Sword_boxart.png
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q105560569
 metadata_provenance: "Wikidata (CC0)"

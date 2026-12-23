@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2067226
 title: "Warhammer: Dark Omen"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2067226
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-31
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4280860/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Warhammer_Dark_Omen_cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

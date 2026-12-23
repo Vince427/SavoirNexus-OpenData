@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q18215877
 title: "Dream League Soccer"
@@ -11,6 +11,7 @@ coverage_status: audited
 wikidata_id: Q18215877
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-05-04
+cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/cf/46/efcf4627-228a-4214-56a4-f5dcbd3274b8/AppIcon-Default-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
 tags: [jeu, audited, sports]
 observations:
   - id: wikidata-q18215877:obs-coffre-aleatoire-01
@@ -101,18 +102,18 @@ observations:
 
 # Dream League Soccer
 
-**Dream League Soccer** est une oeuvre sortie initialement en 2011, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q18215877` (Wikidata : [Q18215877](https://www.wikidata.org/wiki/Q18215877)).
+**Dream League Soccer** est une œuvre sortie initialement en 2011, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q18215877` (Wikidata : [Q18215877](https://www.wikidata.org/wiki/Q18215877)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **free-to-play**) met en evidence **5 pratique(s) observee(s)** sur 6 :
-- **[OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **free-to-play**) met en évidence **5 pratique(s) observée(s)** sur 6 :
+- **[OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne.

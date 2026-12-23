@@ -10,9 +10,11 @@ monetization_model: premium
 publication_status: early-access
 coverage_status: audited
 first_release: 2026-09-10
-cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1867240/header.jpg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1794488577
 published_by: /domains/games/orgs/team17
 storefronts: [steam]
+wikidata_id: Q138023828
+metadata_provenance: "Steam Storefront API (App 1867240) & Wikidata (CC0)"
 tags: [jeu, premium, shooter, action, tactical]
 observations:
   - id: wardogs:obs-coffre-aleatoire-01

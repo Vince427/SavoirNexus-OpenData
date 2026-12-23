@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1056097
 title: "Super Robot Wars Destiny"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1056097
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-08
+cover_url: "https://upload.wikimedia.org/wikipedia/it/3/32/Super_Robot_Wars_D.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

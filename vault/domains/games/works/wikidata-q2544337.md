@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2544337
 title: "Dragon Ball: Final Bout"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2544337
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Db_gt_box.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q55708725
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-03-16
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/06/BanG_Dream_Girls_Band_Party_logo.png
 tags: [jeu, audited, released, adventure, gacha]
 observations:
   - id: wikidata-q55708725:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3072796
 title: "Fire Emblem: Genealogy of the Holy War"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3072796
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/Seisen_no_Keifu.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

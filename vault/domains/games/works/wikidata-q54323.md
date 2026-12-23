@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54323
 title: "Star Wars Arcade"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q54323
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/14/Star_Wars_Arcade_for_Sega_32X.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

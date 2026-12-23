@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2933783
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Clashatdemonhead.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q8036096
 title: "World Rally Championship"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q8036096
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/50/WRC-World_Rally_Championship.jpg"
 tags: [jeu, heritage, racing]
 ---
 

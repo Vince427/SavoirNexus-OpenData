@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3965804
 title: "Space Quest II: Vohaul's Revenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3965804
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-11-14
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SierraOnLine-Box-SpaceQuest2.jpg/500px-SierraOnLine-Box-SpaceQuest2.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

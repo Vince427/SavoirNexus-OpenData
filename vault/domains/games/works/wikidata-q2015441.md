@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2015441
 title: "WWF Super WrestleMania"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2015441
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-02-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/WWFSuperWrestleMania.png"
 tags: [jeu, heritage, sports]
 ---
 

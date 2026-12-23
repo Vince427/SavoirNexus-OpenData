@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2429644
 title: "Pathologic"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2429644
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Pathologic.jpg"
 tags: [jeu, heritage, action, adventure, horror, survival]
 ---
 

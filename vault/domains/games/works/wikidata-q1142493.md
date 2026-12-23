@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1142493
 title: "Kid Icarus"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1142493
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Kid_Icarus_NES_box_art.png"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q936008
 title: "Republic: The Revolution"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q936008
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Republic_-_The_Revolution.jpg"
 tags: [jeu, heritage, simulation, strategy]
 ---
 

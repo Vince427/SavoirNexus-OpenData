@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q612088
 title: "Barbarian"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q612088
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Barbarian_%28Psygnosis%29_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

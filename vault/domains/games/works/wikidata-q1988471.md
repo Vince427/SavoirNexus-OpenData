@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1988471
 title: "FIFA Football 2005"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1988471
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/FIFA_Football_2005_UK_cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

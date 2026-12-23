@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2396172
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f2/Klonoa_Beach_Volleyball_%28game_box_art%29.jpg"
 tags: [jeu, heritage]
 ---
 

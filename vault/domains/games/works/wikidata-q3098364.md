@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3098364
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/Gargoyle%27s_Quest_II_Cover.png"
 tags: [jeu, heritage]
 ---
 

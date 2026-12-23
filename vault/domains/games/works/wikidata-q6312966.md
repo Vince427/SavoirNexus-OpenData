@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6312966
 title: "Jungler"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6312966
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Jungler_arcade_flyer.png"
 tags: [jeu, heritage, action]
 ---
 

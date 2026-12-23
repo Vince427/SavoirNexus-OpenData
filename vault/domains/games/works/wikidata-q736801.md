@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q736801
 title: "Atlantica Online"
@@ -6,12 +6,14 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [mmo, rpg]
+game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game", "tactical role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q736801
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-15
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/9b/AtlanticaOnline.jpg
 tags: [jeu, audited, mmo, rpg]
 observations:
   - id: wikidata-q736801:obs-coffre-aleatoire-01
@@ -102,18 +104,18 @@ observations:
 
 # Atlantica Online
 
-**Atlantica Online** est une oeuvre sortie initialement en 2008, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q736801` (Wikidata : [Q736801](https://www.wikidata.org/wiki/Q736801)).
+**Atlantica Online** est une œuvre sortie initialement en 2008, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q736801` (Wikidata : [Q736801](https://www.wikidata.org/wiki/Q736801)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **free-to-play**) met en evidence **5 pratique(s) observee(s)** sur 6 :
-- **[OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mecanique identifiee et documentee sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **free-to-play**) met en évidence **5 pratique(s) observée(s)** sur 6 :
+- **[OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
+- **[OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mécanique identifiée et documentée sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**).

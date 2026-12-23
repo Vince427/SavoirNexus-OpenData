@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q527009
 title: "FreeOrion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q527009
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-06
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/FreeOrion-production.png/500px-FreeOrion-production.png"
 tags: [jeu, heritage, strategy]
 ---
 

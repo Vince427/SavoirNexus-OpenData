@@ -5,12 +5,14 @@ title: "Call of Duty: Strike Team"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q15281843
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-09-05
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/3a/Call_of_Duty_Strike_Team_icon.png
 tags: [jeu, audited, shooter]
 observations:
   - id: wikidata-q15281843:obs-coffre-aleatoire-01
@@ -101,18 +103,18 @@ observations:
 
 # Call of Duty: Strike Team
 
-**Call of Duty: Strike Team** est une oeuvre sortie initialement en 2013, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q15281843` (Wikidata : [Q15281843](https://www.wikidata.org/wiki/Q15281843)).
+**Call of Duty: Strike Team** est une œuvre sortie initialement en 2013, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q15281843` (Wikidata : [Q15281843](https://www.wikidata.org/wiki/Q15281843)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **premium**) met en evidence **2 pratique(s) observee(s)** sur 6 :
-- **[NON OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **2 pratique(s) observée(s)** sur 6 :
+- **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
+- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 Jeu mobile payant intégrant l'achat de Jetons (Tokens) en argent réel pour débloquer et améliorer armes, armures et atouts immédiatement.

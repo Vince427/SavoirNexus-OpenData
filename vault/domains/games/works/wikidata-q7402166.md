@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7402166
 title: "Saint Seiya : Les Chevaliers du Zodiaque - Le Sanctuaire"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q7402166
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Saint_Seiya_Sanctuary.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q207786
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Tamagotchi_0124_ubt.jpeg/500px-Tamagotchi_0124_ubt.jpeg"
 tags: [jeu, heritage]
 ---
 

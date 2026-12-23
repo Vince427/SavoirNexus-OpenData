@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2494353
 title: "Bilbo le Hobbit"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2494353
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/TheHobbit.jpg"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

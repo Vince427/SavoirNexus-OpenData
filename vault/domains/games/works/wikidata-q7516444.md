@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7516444
 title: "Silver Surfer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7516444
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/Silver_Surfer_NES_box.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

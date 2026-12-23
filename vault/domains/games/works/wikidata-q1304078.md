@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1304078
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-26
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/12/HSMPS2.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1304078:obs-coffre-aleatoire-01

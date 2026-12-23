@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2016278
 title: "MTV's Beavis and Butt-Head"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2016278
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/Beavis_and_Butt-Head_The_Game_print_ad.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

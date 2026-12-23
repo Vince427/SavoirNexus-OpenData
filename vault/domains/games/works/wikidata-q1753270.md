@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1753270
 title: "PlaneShift"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1753270
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/POTD_for_PlaneShift_Unreal_Release_0-7-45.jpg/500px-POTD_for_PlaneShift_Unreal_Release_0-7-45.jpg"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2742161
 title: "Jurassic Park"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2742161
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/Jurassic_Park_%28Sega_game%29.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

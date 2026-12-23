@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2909714
 title: "Bomberman 64"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2909714
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/Bomberman_64.jpg"
 tags: [jeu, heritage, platformer, strategy]
 ---
 

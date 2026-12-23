@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1751789
 title: "Panzer General"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1751789
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Panzer_General_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2632057
 title: "Yoshi Touch and Go"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2632057
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/Ytagbox.jpg"
 tags: [jeu, heritage, platformer, puzzle]
 ---
 

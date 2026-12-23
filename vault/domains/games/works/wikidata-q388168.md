@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q388168
 title: "Bokosuka Wars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q388168
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-12-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/Bokosuka_Wars_cover.jpg"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

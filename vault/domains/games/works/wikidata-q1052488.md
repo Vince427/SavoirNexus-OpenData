@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1052488
 title: "Tekken 5"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1052488
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ad/Tekken5Cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1323695
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-05-25
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/cf/KimiKiss_game_cover.jpg
 tags: [jeu, audited, released, adventure]
 observations:
   - id: wikidata-q1323695:obs-coffre-aleatoire-01

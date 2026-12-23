@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2458858
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Twisted_Metal_-_Small_Brawl_Coverart.png"
 tags: [jeu, heritage]
 ---
 

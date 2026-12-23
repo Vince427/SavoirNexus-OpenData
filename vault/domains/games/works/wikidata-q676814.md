@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q676814
 title: "Record of Lodoss War: Advent of Cardice"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q676814
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Dreamcast_Record_of_Lodoss_War_-_Advent_of_Cardice_cover_art.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

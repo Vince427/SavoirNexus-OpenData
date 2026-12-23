@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2360194
 title: "Mega Man 5"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2360194
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Megaman5_box.jpg"
 tags: [jeu, heritage, action]
 ---
 

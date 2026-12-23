@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q580220
 title: "FIFA Online"
@@ -6,12 +6,14 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["association football video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q580220
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-05-26
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Easports_fifa_logo.svg/960px-Easports_fifa_logo.svg.png
 tags: [jeu, audited, sports]
 observations:
   - id: wikidata-q580220:obs-coffre-aleatoire-01
@@ -102,18 +104,18 @@ observations:
 
 # FIFA Online
 
-**FIFA Online** est une oeuvre sortie initialement en 2010, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q580220` (Wikidata : [Q580220](https://www.wikidata.org/wiki/Q580220)).
+**FIFA Online** est une œuvre sortie initialement en 2010, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q580220` (Wikidata : [Q580220](https://www.wikidata.org/wiki/Q580220)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **free-to-play**) met en evidence **4 pratique(s) observee(s)** sur 6 :
-- **[OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mecanique identifiee et documentee sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **free-to-play**) met en évidence **4 pratique(s) observée(s)** sur 6 :
+- **[OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
+- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mécanique identifiée et documentée sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 Version F2P de FIFA (2010) avec boutique d'objets, packs aléatoires, contrats/récupération de blessures et fatigue.

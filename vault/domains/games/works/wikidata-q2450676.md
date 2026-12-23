@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2450676
 title: "Armored Core: Project Phantasma"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2450676
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8b/Armored_Core_Project_Phantasma.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

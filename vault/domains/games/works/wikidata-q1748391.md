@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1748391
 title: "International Superstar Soccer Pro"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1748391
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-05-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/International_Superstar_Soccer_Pro_%28game_box_art%29.jpg"
 tags: [jeu, heritage, sports]
 ---
 

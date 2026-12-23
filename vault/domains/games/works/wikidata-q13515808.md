@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q13515808
 title: "Tenchu: Stealth Assassins"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q13515808
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-02-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/Tenchu_Stealth_Assassins.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

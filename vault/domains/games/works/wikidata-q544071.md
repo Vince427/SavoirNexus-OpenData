@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q544071
 title: "Tibia"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q544071
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tibia-logo-2006-1000x450_schwarz.jpg/500px-Tibia-logo-2006-1000x450_schwarz.jpg"
 tags: [jeu, heritage, adventure, mmo, rpg]
 ---
 

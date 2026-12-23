@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3870054
 title: "Namco Museum Battle Collection"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3870054
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Namco_museum_battle_collection_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

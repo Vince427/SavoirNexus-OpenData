@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1158763
 title: "Rastan"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1158763
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-03-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6c/RastanSaga_arcadeflyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1038622
 title: "The Legend of Heroes III: Song of the Ocean"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1038622
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Legend_of_Heroes_Song_of_the_Ocean_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

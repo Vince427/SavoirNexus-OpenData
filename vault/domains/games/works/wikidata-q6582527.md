@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6582527
 title: "Metal Gear Solid"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6582527
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Metal_Gear_Solid_cover_art.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

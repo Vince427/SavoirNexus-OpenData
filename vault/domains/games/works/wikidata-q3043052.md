@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3043052
 title: "Star Ocean"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3043052
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-07-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Star_Ocean_SFC.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

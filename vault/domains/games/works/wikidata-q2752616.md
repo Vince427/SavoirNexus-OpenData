@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2752616
 title: "Pac-Land"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2752616
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-08-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/Pac-Land_arcadeflyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

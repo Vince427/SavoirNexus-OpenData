@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2081774
 title: "Super Baseball 2020"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2081774
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Super_Baseball_2020_arcade_flyer.jpg"
 tags: [jeu, heritage, sports]
 ---
 

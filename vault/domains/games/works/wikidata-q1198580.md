@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1198580
 title: "Dr. Mario"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1198580
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-07-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Dr._Mario_box_art.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

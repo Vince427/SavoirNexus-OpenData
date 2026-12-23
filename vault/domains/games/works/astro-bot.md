@@ -9,6 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
 first_release: 2024-09-06
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/a9/Astro_Bot_cover_art.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q126199700
 metadata_provenance: "Wikidata (CC0)"

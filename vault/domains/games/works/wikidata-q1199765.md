@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1199765
 title: "Pooyan"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1199765
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/Pooyan_Flyer.png"
 tags: [jeu, heritage, action]
 ---
 

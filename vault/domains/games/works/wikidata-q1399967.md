@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1399967
 title: "Theme Park World"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1399967
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/SimThemeParkWorld.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

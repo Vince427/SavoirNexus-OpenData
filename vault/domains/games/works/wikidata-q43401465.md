@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q43401465
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-04
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Payback_2.jpg/960px-Payback_2.jpg
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q43401465:obs-coffre-aleatoire-01

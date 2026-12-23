@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1070953
 title: "Kurushi"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1070953
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/98/Intelligent_Qube.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

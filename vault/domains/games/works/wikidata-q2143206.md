@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2143206
 title: "The Patrician"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2143206
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Patrician_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

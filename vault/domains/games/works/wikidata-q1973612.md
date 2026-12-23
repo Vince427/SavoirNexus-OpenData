@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1973612
 title: "Nebulus"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1973612
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Nebulusinlay.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

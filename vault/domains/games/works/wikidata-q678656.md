@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q678656
 title: "Star Trek: Armada II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q678656
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/StarTrekArmadaIICaseArt.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

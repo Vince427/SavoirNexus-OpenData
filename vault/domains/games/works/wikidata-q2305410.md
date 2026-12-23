@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2305410
 title: "Les Indestructibles : La Terrible Attaque du Démolisseur"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2305410
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/The_Incredibles_Rise_of_the_Underminer.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

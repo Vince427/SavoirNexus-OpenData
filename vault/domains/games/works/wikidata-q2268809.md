@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2268809
 title: "Quest for Glory: So You Want to Be a Hero"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2268809
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/SierraOnLine-Box-QuestforGlory.jpg/500px-SierraOnLine-Box-QuestforGlory.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

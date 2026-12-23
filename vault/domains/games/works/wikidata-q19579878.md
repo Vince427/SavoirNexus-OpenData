@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q19579878
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1950-08-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Bertie_the_Brain_-_Life.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1799178
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-29
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/1f/Guitar_Hero_Metallica.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1799178:obs-coffre-aleatoire-01

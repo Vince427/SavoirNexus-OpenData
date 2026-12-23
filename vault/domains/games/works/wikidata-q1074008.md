@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1074008
 title: "Fatal Fury: King of Fighters"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1074008
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Fatal_Fury_-_King_of_Fighters_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1507926
 title: "Yars' Revenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1507926
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-05-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/Yars_Revenge_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

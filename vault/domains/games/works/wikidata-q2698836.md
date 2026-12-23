@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2698836
 title: "The House of the Dead 4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2698836
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/House_of_the_Dead_4_logo.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

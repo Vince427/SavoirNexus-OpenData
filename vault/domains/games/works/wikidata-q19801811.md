@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q19801811
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-20
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/18/GHLiveboxart.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q19801811:obs-coffre-aleatoire-01

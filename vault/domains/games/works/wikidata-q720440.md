@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q720440
 title: "Darius Twin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q720440
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-03-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Darius_Twin_Cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

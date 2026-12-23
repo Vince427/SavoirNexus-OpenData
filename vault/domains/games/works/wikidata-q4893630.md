@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4893630
 title: "Famicom Jump II: Saikyō no Shichinin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4893630
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-02-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/Famicomjump2capa.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

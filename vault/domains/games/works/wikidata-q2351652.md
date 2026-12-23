@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2351652
 title: "Super Puzzle Fighter II Turbo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2351652
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Puzzle_Fighter_flyer.png"
 tags: [jeu, heritage, puzzle]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q831478
 title: "Star Trek: Bridge Commander"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q831478
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/79/Star_Trek_-_Bridge_Commander_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

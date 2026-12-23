@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1142839
 title: "Ys I"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1142839
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-06-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Ys_I_Ancient_Ys_Vanished.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

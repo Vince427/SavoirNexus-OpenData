@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1197521
 title: "Puzzle Bobble"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1197521
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Puzzle_Bobble_arcade_flyer.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

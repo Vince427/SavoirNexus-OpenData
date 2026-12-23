@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2534891
 title: "Aero Fighters"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2534891
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Aero_Fighters_Poster.png"
 tags: [jeu, heritage, shooter]
 ---
 

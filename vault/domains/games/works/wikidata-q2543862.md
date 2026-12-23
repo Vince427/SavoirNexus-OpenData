@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2543862
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-26
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/3b/Rock_Band_3_Game_Cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2543862:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q977919
 title: "E.T. the Extra-Terrestrial"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q977919
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Etvideogamecover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

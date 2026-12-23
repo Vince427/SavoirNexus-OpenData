@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q216293
 title: "Pong"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q216293
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1972-11-29
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Signed_Pong_Cabinet.jpg/500px-Signed_Pong_Cabinet.jpg"
 tags: [jeu, heritage, sports]
 ---
 

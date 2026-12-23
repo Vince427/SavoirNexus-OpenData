@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2669694
 title: "Contra: Shattered Soldier"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2669694
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/Contra_Shattered_Soldier.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

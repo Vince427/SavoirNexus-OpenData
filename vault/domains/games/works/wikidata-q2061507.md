@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2061507
 title: "Sonic Eraser"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2061507
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sonic_The_Hedgehog.svg/500px-Sonic_The_Hedgehog.svg.png"
 tags: [jeu, heritage, puzzle]
 ---
 

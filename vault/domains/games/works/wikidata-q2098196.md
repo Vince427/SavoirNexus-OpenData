@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2098196
 title: "Planetfall"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2098196
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-07-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Planetfall_box_art.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

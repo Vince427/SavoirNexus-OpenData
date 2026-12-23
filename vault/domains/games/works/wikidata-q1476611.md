@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1476611
 title: "True Crime: New York City"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1476611
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/True_Crime_-_New_York_City_Coverart.jpg"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

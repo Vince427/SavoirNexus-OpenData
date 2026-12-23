@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q136569
 title: "ZZT"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q136569
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/ZZT_Title_screen.gif/500px-ZZT_Title_screen.gif"
 tags: [jeu, heritage, puzzle]
 ---
 

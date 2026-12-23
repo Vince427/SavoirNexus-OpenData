@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2262487
 title: "Aliens: The Computer Game"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2262487
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/77/Aliens_-_The_Computer_Game_%28Software_Studios%29.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

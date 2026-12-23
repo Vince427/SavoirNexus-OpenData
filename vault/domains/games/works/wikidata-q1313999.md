@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1313999
 title: "FIFA Football 2004"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1313999
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/FIFA_Football_2004_cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

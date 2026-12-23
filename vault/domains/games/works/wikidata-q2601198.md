@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2601198
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-04-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/Alleyway_boxart.png"
 tags: [jeu, heritage]
 ---
 

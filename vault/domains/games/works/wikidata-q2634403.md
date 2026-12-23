@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2634403
 title: "ClayFighter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2634403
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4a/ClayFighter_SNES_Cover.png"
 tags: [jeu, heritage, fighting]
 ---
 

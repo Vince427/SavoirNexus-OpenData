@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2498436
 title: "Leisure Suit Larry III: Patti la passion à la poursuite des pectoraux puissants"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2498436
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-11-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Leisure-Suit-Larry-3.jpg/500px-Leisure-Suit-Larry-3.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

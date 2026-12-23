@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2152260
 title: "Stack-Up"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2152260
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-07-26
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/NES-ROB.jpg/500px-NES-ROB.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2467868
 title: "Mega Man X5"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2467868
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Mmx5box.jpg"
 tags: [jeu, heritage, action]
 ---
 

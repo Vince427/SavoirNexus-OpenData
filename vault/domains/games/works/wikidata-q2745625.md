@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2745625
 title: "Battalion Wars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2745625
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Battalionwarsbox.jpg"
 tags: [jeu, heritage, action, strategy]
 ---
 

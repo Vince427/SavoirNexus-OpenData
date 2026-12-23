@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54304
 title: "Star Wars: Rogue Squadron III - Rebel Strike"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q54304
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/Star_Wars_Rogue_Squadron_III_-_Rebel_Strike_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

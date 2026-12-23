@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q515649
 title: "Adventures of Lolo 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q515649
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/Adventures_of_Lolo_2_Cover.png"
 tags: [jeu, heritage, puzzle]
 ---
 

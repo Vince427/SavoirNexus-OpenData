@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1998508
 title: "TOCA 2 Touring Cars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1998508
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/Toca2.jpg"
 tags: [jeu, heritage, racing]
 ---
 

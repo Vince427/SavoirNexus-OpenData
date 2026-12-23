@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q761357
 title: "InuYasha: A Feudal Fairy Tale"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q761357
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/InuYasha_FFT_PSX_Cover.PNG"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2463280
 title: "Worms Forts : État de siège"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2463280
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ae/Wfus-win-cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

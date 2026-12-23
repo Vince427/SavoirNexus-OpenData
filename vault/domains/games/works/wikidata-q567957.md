@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q567957
 title: "Another Code : Mémoires doubles"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q567957
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Another_Code_Two_Memories_cover_art.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

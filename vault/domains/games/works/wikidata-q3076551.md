@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3076551
 title: "Waku Waku Sonic Patrol Car"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3076551
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/fr/1/19/Waku_Waku_Sonic_Patrol_Car_Logo.png"
 tags: [jeu, heritage, racing]
 ---
 

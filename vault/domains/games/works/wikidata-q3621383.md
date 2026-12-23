@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3621383
 title: "arc the Lad"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3621383
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-06-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Arc_the_Lad_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

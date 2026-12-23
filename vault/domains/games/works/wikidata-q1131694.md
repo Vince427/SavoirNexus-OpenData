@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1131694
 title: "Naruto: Uzumaki Chronicles"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1131694
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/fi/thumb/5/5e/Naruto_uzumaki_chronicles.jpg/500px-Naruto_uzumaki_chronicles.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

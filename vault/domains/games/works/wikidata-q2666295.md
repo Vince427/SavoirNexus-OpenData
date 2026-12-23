@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2666295
 title: "Clock Tower 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2666295
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/Clocktower_3.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

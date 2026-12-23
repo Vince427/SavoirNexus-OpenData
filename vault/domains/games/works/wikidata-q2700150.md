@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2700150
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-19
+cover_url: https://upload.wikimedia.org/wikipedia/en/7/7c/Rhythm_Thief_and_the_Emperor%27s_Treasure.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2700150:obs-coffre-aleatoire-01

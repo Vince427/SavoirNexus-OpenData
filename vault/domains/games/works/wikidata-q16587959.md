@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q16587959
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-10
+cover_url: https://upload.wikimedia.org/wikipedia/en/7/78/Family_Guy_The_Quest_for_Stuff_cover_art.png
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q16587959:obs-coffre-aleatoire-01

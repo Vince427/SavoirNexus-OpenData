@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q682892
 title: "Kanon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q682892
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/Kanon_original_game_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

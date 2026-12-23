@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1359413
 title: "J. R. R. Tolkien's War in Middle Earth"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1359413
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/J.R.R._Tolkien%27s_War_in_Middle_Earth_1988_DOS_Cover_Art.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

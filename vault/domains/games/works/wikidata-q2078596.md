@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2078596
 title: "The Legend of Zelda: Oracle of Ages"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2078596
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/The_Legend_of_Zelda_Oracle_of_Seasons_and_Oracle_of_Ages_Game_Cover.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

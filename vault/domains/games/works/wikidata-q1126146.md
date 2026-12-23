@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1126146
 title: "Neuromancer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1126146
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Neuromancer1988.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

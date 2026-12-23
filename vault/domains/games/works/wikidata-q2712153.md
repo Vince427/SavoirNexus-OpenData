@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2712153
 title: "Dragon Ball Z : L'Appel du destin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2712153
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8f/Dragon_Ball_Z_Buyu_Retsuden.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

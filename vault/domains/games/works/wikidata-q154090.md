@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q154090
 title: "Le Temple du mal élémentaire"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q154090
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-16
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3843520/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/The_Temple_of_Elemental_Evil_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

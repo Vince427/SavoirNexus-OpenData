@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2605569
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/WWESmackDownShutYourMouth.jpg"
 tags: [jeu, heritage]
 ---
 

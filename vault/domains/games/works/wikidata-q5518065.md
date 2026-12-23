@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5518065
 title: "Galaxian3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5518065
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/50/Galaxian_3_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

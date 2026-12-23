@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1192060
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-22
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/e5/SimCity_DS_Coverart.png
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q1192060:obs-coffre-aleatoire-01

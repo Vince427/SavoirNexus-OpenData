@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q973610
 title: "Dark Savior"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q973610
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Dark_Savior_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

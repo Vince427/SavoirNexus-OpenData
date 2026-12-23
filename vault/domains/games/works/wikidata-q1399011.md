@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1399011
 title: "Bonk's Adventure"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1399011
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Bonkadventure.jpg"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

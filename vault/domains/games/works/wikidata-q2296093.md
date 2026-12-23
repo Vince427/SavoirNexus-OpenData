@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2296093
 title: "Les Indestructibles"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2296093
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/The_Incredibles_%282004_video_game%29.png"
 tags: [jeu, heritage, action, adventure, fighting]
 ---
 

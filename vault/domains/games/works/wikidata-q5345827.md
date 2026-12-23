@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5345827
 title: "Animal Crossing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5345827
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/Animal_Crossing_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

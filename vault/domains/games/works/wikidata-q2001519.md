@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2001519
 title: "TwinBee"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2001519
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-03-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/Twinbee_flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

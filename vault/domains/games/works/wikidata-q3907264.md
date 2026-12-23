@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3907264
 title: "Police Quest: In Pursuit of the Death Angel"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3907264
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/SierraOnLine-Box-PoliceQuest1.jpg/500px-SierraOnLine-Box-PoliceQuest1.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

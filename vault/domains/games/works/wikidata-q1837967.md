@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1837967
 title: "The Simpsons: Bart vs. the Space Mutants"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1837967
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Bart_vs._The_Space_Mutants_cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

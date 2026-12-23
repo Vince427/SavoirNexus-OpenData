@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3811483
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-02
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/f2/Just_Dance_4%2C_PS3_Cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q3811483:obs-coffre-aleatoire-01

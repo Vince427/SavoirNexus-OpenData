@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1122324
 title: "Computer Space"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1122324
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1971-11-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nutting_ComputerSpace-Blue.JPG/500px-Nutting_ComputerSpace-Blue.JPG"
 tags: [jeu, heritage, shooter, simulation]
 ---
 

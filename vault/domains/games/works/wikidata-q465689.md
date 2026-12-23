@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q465689
 title: "American McGee's Alice"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q465689
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/American_McGee_Alice_cover.png"
 tags: [jeu, heritage, horror, shooter]
 ---
 

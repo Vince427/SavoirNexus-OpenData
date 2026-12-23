@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1276884
 title: "Daffy Duck: The Marvin Missions"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1276884
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-04-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/DDMM_front.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

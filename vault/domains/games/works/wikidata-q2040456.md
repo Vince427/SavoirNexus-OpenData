@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2040456
 title: "Space Manbow"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2040456
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f3/Space_Manbow_Cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

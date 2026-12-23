@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1424936
 title: "Little Computer People"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1424936
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/Little_computer_people_cover_art.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

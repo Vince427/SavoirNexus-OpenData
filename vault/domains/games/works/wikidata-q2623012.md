@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2623012
 title: "Bump 'n' Jump"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2623012
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c5/Bumpnjump_arcadeflyer.PNG"
 tags: [jeu, heritage, racing]
 ---
 

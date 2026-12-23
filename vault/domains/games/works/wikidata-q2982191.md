@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2982191
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/34/Fight_Night_Champion.jpg
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q2982191:obs-coffre-aleatoire-01

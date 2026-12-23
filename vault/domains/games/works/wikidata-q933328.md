@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q933328
 title: "La Bande à Picsou"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q933328
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-09-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/DuckTales_NES_Cover.png"
 tags: [jeu, heritage, platformer]
 ---
 

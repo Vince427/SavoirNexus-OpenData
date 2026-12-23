@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2441260
 title: "Disney's Toontown Online"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2441260
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-02
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/3/33/Toontown-Logo.svg/500px-Toontown-Logo.svg.png"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

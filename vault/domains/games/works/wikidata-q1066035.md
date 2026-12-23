@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1066035
 title: "Gradius II: Gofer no Yabō"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1066035
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-03-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d4/Vulcan_Venture_Flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

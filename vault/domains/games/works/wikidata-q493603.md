@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q493603
 title: "The Eidolon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q493603
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/The_Eidolon_Coverart.png"
 tags: [jeu, heritage, adventure, shooter]
 ---
 

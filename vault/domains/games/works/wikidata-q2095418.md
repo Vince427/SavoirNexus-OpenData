@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2095418
 title: "Pinball Construction Set"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2095418
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/Pinball_Construction_Set_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

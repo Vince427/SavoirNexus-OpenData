@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2568674
 title: "Phantom -PHANTOM OF INFERNO-"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2568674
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/Phantom_of_Inferno_DVD_Cover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

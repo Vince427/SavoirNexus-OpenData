@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3046252
 title: "Pac-Man World 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3046252
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Pac-Man_World_3.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

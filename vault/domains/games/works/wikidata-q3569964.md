@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3569964
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Stadium_Events_cover.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2630920
 title: "DuckTales 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2630920
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Ducktales_2_cover.png"
 tags: [jeu, heritage, platformer]
 ---
 

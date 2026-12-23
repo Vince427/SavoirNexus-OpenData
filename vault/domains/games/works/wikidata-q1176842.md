@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1176842
 title: "Might and Magic VI : Le Mandat céleste"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1176842
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-30
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/243380/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/MightAndMagic6Box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

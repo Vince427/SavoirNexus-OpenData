@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2316943
 title: "Tetris Attack"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2316943
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Tetris_Attack_box_art.png"
 tags: [jeu, heritage, puzzle]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1193720
 title: "Tsukihime"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1193720
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Tsukihime.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

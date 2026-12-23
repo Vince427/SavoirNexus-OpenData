@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q973768
 title: "Shining Wisdom"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q973768
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Shiningwisdom.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

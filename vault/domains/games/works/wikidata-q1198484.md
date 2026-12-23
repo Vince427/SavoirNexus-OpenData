@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1198484
 title: "Pikmin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1198484
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Pikmin_cover_art.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

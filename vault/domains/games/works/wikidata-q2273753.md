@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2273753
 title: "Kirby's Dream Land 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2273753
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/Kirbys-dream-land-2-gameboy-boxart.png"
 tags: [jeu, heritage, platformer]
 ---
 

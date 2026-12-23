@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2049867
 title: "Teenage Mutant Ninja Turtles 3: Mutant Nightmare"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2049867
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/Teenage_Mutant_Ninja_Turtles_3_-_Mutant_Nightmare_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2565615
 title: "Fire Emblem: Mystery of the Emblem"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2565615
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/Fire_Emblem_Mystery_of_the_Emblem_cover.png"
 tags: [jeu, heritage, rpg]
 ---
 

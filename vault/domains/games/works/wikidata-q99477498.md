@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q99477498
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-11-04
+cover_url: https://upload.wikimedia.org/wikipedia/en/8/82/Just_Dance_2022.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q99477498:obs-coffre-aleatoire-01

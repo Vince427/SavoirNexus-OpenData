@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1777612
 title: "Vigilante"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1777612
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Vigilante_arcadeflyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

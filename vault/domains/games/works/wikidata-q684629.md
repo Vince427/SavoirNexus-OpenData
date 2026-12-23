@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q684629
 title: "F-15 Strike Eagle"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q684629
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/F-15_Strike_Eagle_Coverart.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

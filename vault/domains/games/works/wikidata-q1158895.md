@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1158895
 title: "Madden NFL 2004"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1158895
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/98/Madden2004box.jpg"
 tags: [jeu, heritage, sports]
 ---
 

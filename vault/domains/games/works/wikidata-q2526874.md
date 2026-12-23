@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2526874
 title: "Aerobiz"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2526874
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-02-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/Aerobiz_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

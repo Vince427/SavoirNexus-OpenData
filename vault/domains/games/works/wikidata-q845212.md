@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q845212
 title: "To Heart 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q845212
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/To_Heart_2_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

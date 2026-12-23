@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2742946
 title: "Darius II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2742946
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/Darius_II_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

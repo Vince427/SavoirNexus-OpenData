@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6410938
 title: "King's Field III"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q6410938
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-06-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Kingsfield3_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2449283
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/Transformers_Mystery_of_Comvoy_Famicom_box.png"
 tags: [jeu, heritage]
 ---
 

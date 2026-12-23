@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3275505
 title: "Madden NFL 2005"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3275505
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Madden_NFL_2005_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

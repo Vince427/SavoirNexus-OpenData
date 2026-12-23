@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1131067
 title: "Pipe Mania"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1131067
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d5/Pipe_mania_cover_art.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

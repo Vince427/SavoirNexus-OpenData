@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1915791
 title: "Alex Kidd in Shinobi World"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1915791
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/AlexKiddInShinobiWorld.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

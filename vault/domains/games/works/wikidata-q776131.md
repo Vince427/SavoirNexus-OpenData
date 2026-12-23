@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q776131
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-07
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/e2/Just_Dance_3.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q776131:obs-coffre-aleatoire-01

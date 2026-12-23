@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1751498
 title: "Mystery House"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1751498
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-05-05
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/On-Line_Systems-01-Mystery_House.jpg/500px-On-Line_Systems-01-Mystery_House.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3503281
 title: "Pssst"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3503281
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/80/Pssst-zx-spectrum-front-cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

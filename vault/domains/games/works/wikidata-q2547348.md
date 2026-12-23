@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2547348
 title: "Medal of Honor : Espionnage"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2547348
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/Medal_of_Honor_-_Infiltrator_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

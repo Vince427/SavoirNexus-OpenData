@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1128672
 title: "Lego Racers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1128672
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/91/Lego_Racers_cover.png"
 tags: [jeu, heritage, racing]
 ---
 

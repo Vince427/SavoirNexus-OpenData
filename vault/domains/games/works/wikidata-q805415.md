@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q805415
 title: "Ballyhoo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q805415
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0e/Ballyhoo_box_art.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

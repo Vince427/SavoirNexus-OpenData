@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2310441
 title: "Star Ocean: Till the End of Time"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2310441
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Sotteotbox.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

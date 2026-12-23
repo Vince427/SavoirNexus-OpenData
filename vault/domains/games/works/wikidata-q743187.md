@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q743187
 title: "Mario Party 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q743187
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/03/Mario_Party_3_Box_Art.png"
 tags: [jeu, heritage, party]
 ---
 

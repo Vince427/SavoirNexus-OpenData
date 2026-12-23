@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1151363
 title: "Da Capo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1151363
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Da_Capo_visual_novel_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

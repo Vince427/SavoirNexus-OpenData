@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5265588
 title: "Detana!! TwinBee"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5265588
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-02-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Detana%21%21_TwinBee_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

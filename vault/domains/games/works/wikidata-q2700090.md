@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2700090
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-16
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/fe/Dance_Central_3_cover.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2700090:obs-coffre-aleatoire-01

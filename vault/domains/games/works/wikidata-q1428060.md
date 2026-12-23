@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1428060
 title: "Sid Meier's SimGolf"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1428060
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/Sid_Meier%27s_SimGolf_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1132500
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Core_War_PMars_Screenshot.png"
 tags: [jeu, heritage]
 ---
 

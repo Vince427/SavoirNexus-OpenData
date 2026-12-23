@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1567550
 title: "Joust"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1567550
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-07-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Joust_Flyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

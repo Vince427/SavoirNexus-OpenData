@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3042524
 title: "Mega Man Zero 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3042524
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Mmzero3box.jpg"
 tags: [jeu, heritage, action]
 ---
 

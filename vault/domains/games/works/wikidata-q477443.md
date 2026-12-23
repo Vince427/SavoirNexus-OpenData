@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q477443
 title: "Les Aventures de Willy Beamish"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q477443
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/The_Adventures_of_Willy_Beamish_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

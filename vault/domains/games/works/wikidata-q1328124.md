@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1328124
 title: "Yoshi's Cookie"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1328124
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/YoshisCookieSNESBoxArt.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

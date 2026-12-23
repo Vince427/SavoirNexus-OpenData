@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q372083
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/b2/GunBound_World_Champion_%28title_screen%29.jpg
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q372083:obs-coffre-aleatoire-01

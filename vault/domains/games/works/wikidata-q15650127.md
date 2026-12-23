@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q15650127
 title: "Dragon Slayer: The Legend of Heroes II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q15650127
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-03-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Legend_of_Heroes_II.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

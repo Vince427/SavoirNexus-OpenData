@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1046604
 title: "Mario Kart 64"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1046604
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Mario_Kart_64.jpg"
 tags: [jeu, heritage, racing]
 ---
 

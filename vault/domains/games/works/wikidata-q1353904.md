@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1353904
 title: "Otome wa Boku ni Koishiteru"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1353904
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/OtoBoku_original_game_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

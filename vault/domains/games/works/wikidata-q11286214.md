@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q11286214
 title: "Puyo Puyo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q11286214
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-10-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e2/PuyoPuyoArt.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

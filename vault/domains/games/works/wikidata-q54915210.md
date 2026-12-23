@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q54915210
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-10-25
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/65/Just_Dance_2019.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q54915210:obs-coffre-aleatoire-01

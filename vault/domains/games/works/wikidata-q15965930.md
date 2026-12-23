@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q15965930
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-07-10
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/cd/PPVolumeOne.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q15965930:obs-coffre-aleatoire-01

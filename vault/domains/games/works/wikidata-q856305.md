@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q856305
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/BibleAdventuresBoxart.jpg"
 tags: [jeu, heritage]
 ---
 

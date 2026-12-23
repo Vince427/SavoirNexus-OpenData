@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q869522
 title: "Crash Tag Team Racing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q869522
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/TagTeamCover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

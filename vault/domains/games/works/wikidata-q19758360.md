@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q19758360
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-06-11
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/cc/Rhythm_Heaven_Megamix_Cover_Art.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q19758360:obs-coffre-aleatoire-01

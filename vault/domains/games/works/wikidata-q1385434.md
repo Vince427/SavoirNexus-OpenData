@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1385434
 title: "Dragonshard"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1385434
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-21
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3843540/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/41/Dungeons_%26_Dragons_-_Dragonshard_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

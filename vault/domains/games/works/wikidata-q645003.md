@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q645003
 title: "Phoenix Wright: Ace Attorney - Justice for All"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q645003
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e6/Justice_for_All_cover_art.png"
 tags: [jeu, heritage, adventure]
 ---
 

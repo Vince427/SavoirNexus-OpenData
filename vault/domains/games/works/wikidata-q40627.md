@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q40627
 title: "Sly Raccoon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q40627
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/SlyCooper2002cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

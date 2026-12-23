@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1760261
 title: "Landstalker"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1760261
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/Landstalker_us.jpg"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

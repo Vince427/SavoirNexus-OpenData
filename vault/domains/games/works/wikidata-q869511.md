@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q869511
 title: "Crash Bandicoot : La Vengeance de Cortex"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q869511
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Wrathofcortex_boxart.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

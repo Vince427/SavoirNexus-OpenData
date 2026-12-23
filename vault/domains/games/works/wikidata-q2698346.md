@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2698346
 title: "Ridge Racer Revolution"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2698346
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Ridge_Racer_Revolution.jpg"
 tags: [jeu, heritage, racing]
 ---
 

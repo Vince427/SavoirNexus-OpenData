@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1758399
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-11
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/ec/PlayStation_Home_Logo.png
 tags: [jeu, audited, released, mmo]
 observations:
   - id: wikidata-q1758399:obs-coffre-aleatoire-01

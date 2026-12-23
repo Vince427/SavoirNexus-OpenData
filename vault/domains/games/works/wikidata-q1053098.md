@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1053098
 title: "Real Bout Fatal Fury 2: The Newcomers"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1053098
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-19
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3359900/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Real_Bout_Fatal_Fury_2_-_The_Newcomers_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

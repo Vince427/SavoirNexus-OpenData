@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3091076
 title: "World Cup Italia '90"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3091076
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/World_Championship_Soccer_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

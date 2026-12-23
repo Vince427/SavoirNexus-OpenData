@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q366171
 title: "Rescue on Fractalus!"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q366171
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-03-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Rescue_on_Fractalus_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

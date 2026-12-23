@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1797550
 title: "Mario and Luigi: Superstar Saga"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1797550
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/MarioAndLuigiSuperstarSagaGBACoverArtUS.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2716205
 title: "Wario's Woods"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2716205
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-02-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/Wario%27s_Woods_NES.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q13219473
 title: "Rayman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q13219473
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Rayman_1_cover.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1959943
 title: "NBA Jam"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1959943
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Nbajam.jpg"
 tags: [jeu, heritage, sports]
 ---
 

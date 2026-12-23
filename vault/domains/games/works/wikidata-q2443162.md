@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2443162
 title: "X-Men: Mutant Academy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2443162
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/X-Men_Mutant_Academy_Cover.png"
 tags: [jeu, heritage, fighting]
 ---
 

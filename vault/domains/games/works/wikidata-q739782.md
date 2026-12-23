@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q739782
 title: "Syphon Filter 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q739782
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Syphon_Filter_2_US_Cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

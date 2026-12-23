@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1411896
 title: "Albion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1411896
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9a/Albion_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

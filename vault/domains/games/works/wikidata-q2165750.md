@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2165750
 title: "Parasite Eve"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2165750
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/Parasite_Eve_Coverart.png"
 tags: [jeu, heritage, action, horror, rpg, survival]
 ---
 

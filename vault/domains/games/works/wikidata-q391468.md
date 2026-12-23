@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q391468
 title: "Une faim de loup"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q391468
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-05-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/Sheep_Dog_n_Wolf.jpg"
 tags: [jeu, heritage, platformer, puzzle]
 ---
 

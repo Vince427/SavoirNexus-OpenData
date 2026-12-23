@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q973459
 title: "Killer Instinct"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q973459
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d7/Killer_Instinct_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

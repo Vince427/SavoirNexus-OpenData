@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2648481
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-20
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/90/Jetpack_Joyride_iOS.png
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q2648481:obs-coffre-aleatoire-01

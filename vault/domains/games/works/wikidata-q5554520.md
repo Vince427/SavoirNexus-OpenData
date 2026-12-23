@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5554520
 title: "Getsu Fūma Den"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5554520
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-07-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/Getsu_fuma_den_boxart.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

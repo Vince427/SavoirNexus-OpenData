@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3493436
 title: "Spider-Man: Mysterio's Menace"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3493436
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Mysterio%27s_Menace.jpg"
 tags: [jeu, heritage, action]
 ---
 

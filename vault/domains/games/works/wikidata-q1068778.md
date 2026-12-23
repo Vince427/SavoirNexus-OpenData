@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1068778
 title: "Tom Clancy's Rainbow Six"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1068778
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-21
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13650/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Rb6box.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

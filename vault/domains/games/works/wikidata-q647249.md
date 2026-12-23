@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q647249
 title: "Super Mario Land"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q647249
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-04-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Super-mario-land-gameboy-boxart.png"
 tags: [jeu, heritage, platformer]
 ---
 

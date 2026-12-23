@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q647667
 title: "Scooby-Doo! Unmasked"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q647667
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/SD_Unmasked.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

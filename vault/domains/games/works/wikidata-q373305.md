@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q373305
 title: "Bloody Roar 4"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q373305
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Bloody_Roar_4_cover_art.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q115508
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-28
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/0d/The_Idolmaster_Cinderella_Girls_promo.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q115508:obs-coffre-aleatoire-01

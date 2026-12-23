@@ -14,6 +14,8 @@ published_by: /domains/games/orgs/2k
 wikidata_id: Q105269
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
+aliases:
+  - "BioShock: Legacy Edition"
 tags: [jeu, premium, action, rpg]
 observations:
   - id: bioshock-remastered:obs-coffre-aleatoire-01

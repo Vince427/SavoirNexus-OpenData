@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2386010
 title: "Heroes of Might and Magic: Quest for the DragonBone Staff"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2386010
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Heroes_of_Might_and_Magic_-_Quest_for_the_Dragon_Bone_Staff_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

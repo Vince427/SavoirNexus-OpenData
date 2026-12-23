@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2312762
 title: "Dragon Quest II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2312762
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fd/Dragon_Warrior_II.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

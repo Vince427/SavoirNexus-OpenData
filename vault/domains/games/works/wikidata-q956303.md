@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q956303
 title: "Ghosts 'n Goblins"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q956303
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/GhostsnGoblins_flyer.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

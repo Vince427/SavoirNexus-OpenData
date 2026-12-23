@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1196429
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-06
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/f2/Elite_Beat_Agents.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1196429:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1507141
 title: "Sensible World of Soccer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1507141
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Sensible_World_of_Soccer_cover_art.png"
 tags: [jeu, heritage, sports]
 ---
 

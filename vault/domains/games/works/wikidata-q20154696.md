@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q20154696
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-20
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/JustDance2016_NAboxart.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q20154696:obs-coffre-aleatoire-01

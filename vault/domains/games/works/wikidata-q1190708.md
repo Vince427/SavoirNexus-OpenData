@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1190708
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/fi/thumb/f/ff/Foodforce.jpg/500px-Foodforce.jpg"
 tags: [jeu, heritage]
 ---
 

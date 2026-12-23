@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1191912
 title: "Pokémon Dash"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1191912
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Pok%C3%A9mon_Dash_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

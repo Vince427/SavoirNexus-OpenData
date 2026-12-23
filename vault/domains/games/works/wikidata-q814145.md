@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q814145
 title: "Beetle Adventure Racing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q814145
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-02-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/BAR_gamebox.PNG"
 tags: [jeu, heritage, racing]
 ---
 

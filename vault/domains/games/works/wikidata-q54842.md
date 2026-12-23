@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54842
 title: "Star Wars Episode I: Obi-Wan's Adventures"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q54842
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/Star_Wars_Episode_I_Obi-Wan%27s_Adventures_cover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

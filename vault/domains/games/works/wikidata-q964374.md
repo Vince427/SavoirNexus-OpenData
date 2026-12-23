@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q964374
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/WWFSmackDown2KnowYourRole.jpg"
 tags: [jeu, heritage]
 ---
 

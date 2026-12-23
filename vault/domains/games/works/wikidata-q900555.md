@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q900555
 title: "Samorost"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q900555
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Samorost_%28video_game%29.jpg"
 tags: [jeu, heritage, adventure, puzzle]
 ---
 

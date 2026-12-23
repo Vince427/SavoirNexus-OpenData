@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q220665
 title: "Space Invaders"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q220665
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1978-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0f/Space_Invaders_flyer%2C_1978.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

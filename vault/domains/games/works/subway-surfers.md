@@ -11,7 +11,7 @@ publication_status: released
 coverage_status: audited
 first_release: 2012-05-24
 wikidata_id: Q9176944
-cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/bf/5a/3dbf5af4-cefb-7548-2cbe-fa2ae1954388/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+cover_url: https://thumb.wikimedia.org/wikipedia/fr/thumb/0/0d/589a3bf75aa6293a4aac489f.png/960px-589a3bf75aa6293a4aac489f.png
 published_by: /domains/games/orgs/sybo-games
 storefronts: [app-store]
 tags: [jeu, free-to-play, mobile, runner, casual]

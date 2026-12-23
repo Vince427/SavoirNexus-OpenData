@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q682463
 title: "Wild Guns"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q682463
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-08-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/SNES_Wild_Guns_cover_art.png"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2121419
 title: "The NewZealand Story"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2121419
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/TheNewZealandStory_arcadeflyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

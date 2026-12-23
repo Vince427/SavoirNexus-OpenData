@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1644673
 title: "MechCommander"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1644673
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/MechCommander_Coverart.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

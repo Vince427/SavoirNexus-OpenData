@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q976995
 title: "Ninja Gaiden"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q976995
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/Ninja_Gaiden_%282004_video_game%29.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

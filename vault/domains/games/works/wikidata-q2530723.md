@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2530723
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-08-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Metroid_boxart.jpg"
 tags: [jeu, heritage]
 ---
 

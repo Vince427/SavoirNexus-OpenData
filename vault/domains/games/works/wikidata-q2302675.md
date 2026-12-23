@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2302675
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/Sega_Pico_Logo.jpg"
 tags: [jeu, heritage]
 ---
 

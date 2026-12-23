@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3776897
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Amidar_Arcade_Flyer.png"
 tags: [jeu, heritage]
 ---
 

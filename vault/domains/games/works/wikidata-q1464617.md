@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1464617
 title: "24 Heures du Mans"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1464617
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/74/Test_Drive_Le_Mans_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

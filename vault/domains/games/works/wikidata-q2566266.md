@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2566266
 title: "Tiny Toon Adventures: ACME All-Stars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2566266
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/Tiny_Toon_Adventures_-_ACME_All-Stars.jpg"
 tags: [jeu, heritage, sports]
 ---
 

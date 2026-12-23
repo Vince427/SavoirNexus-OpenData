@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1671179
 title: "Leather Goddesses of Phobos"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1671179
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-07-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Leather_Goddesses_of_Phobos_boxart.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

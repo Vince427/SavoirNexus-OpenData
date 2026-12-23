@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3292201
 title: "NBA Live 95"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3292201
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Nba-live-95-e14932.jpg"
 tags: [jeu, heritage, sports]
 ---
 

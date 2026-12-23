@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1977905
 title: "Mighty Final Fight"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1977905
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Mighty_Final_Fight_NA_Cover.png"
 tags: [jeu, heritage, fighting]
 ---
 

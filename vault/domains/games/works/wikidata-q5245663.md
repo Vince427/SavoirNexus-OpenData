@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5245663
 title: "Deadly Towers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5245663
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f3/Deadly_Towers_boxart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

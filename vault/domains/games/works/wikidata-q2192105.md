@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2192105
 title: "Zork I: The Great Underground Empire"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2192105
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Zork_I_box_art.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

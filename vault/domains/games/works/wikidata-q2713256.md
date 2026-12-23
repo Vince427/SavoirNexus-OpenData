@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2713256
 title: "Road Rash II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2713256
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-07-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fd/Road_Rash_II.jpg"
 tags: [jeu, heritage, racing]
 ---
 

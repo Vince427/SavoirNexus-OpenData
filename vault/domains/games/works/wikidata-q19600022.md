@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q19600022
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/ce/Theatrhythm_Dragon_Quest_cover_art.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q19600022:obs-coffre-aleatoire-01

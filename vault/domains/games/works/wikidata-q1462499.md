@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1462499
 title: "Starflight"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1462499
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-08-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1c/Starflight_cover.jpg"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

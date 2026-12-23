@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2374347
 title: "Legend of Legaia"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2374347
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/Legend_of_Legaia_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

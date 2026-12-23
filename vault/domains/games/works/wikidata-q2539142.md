@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2539142
 title: "Cadillacs and Dinosaurs"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2539142
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Cadillacs_and_dinosaurs_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

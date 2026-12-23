@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q15087581
 title: "Ridge Racer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q15087581
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6c/Ridge_Racer_Arcade_Flyer.jpeg"
 tags: [jeu, heritage, racing]
 ---
 

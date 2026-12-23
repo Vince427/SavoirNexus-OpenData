@@ -104,14 +104,14 @@ observations:
 
 # Train Simulator
 
-**Train Simulator** est une oeuvre sortie initialement en 2009, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q2068279` (Wikidata : [Q2068279](https://www.wikidata.org/wiki/Q2068279)).
+**Train Simulator** est une œuvre sortie initialement en 2009, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q2068279` (Wikidata : [Q2068279](https://www.wikidata.org/wiki/Q2068279)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
 L'audit des six criteres structurels du Palier 1 (store-and-gameplay-review) a permis d'etablir le profil commercial suivant :
-- Absence de tirages aleatoires et coffres payants ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)).
+- Absence de tirages aléatoires et coffres payants ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)).
 - Presence documentee d'achats integres et microtransactions ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)).
-- Absence de passe saisonnier ephemere ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)).
+- Absence de passe saisonnier éphémère ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)).
 - Pas de boutique rotative exploitant la fausse urgence ([/patterns/fausse-urgence](/patterns/fausse-urgence)).
-- Progression fondee sur le gameplay sans avantage competitif payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)).
-- Temps de jeu non contraint par une jauge d'energie ([/patterns/systeme-energie](/patterns/systeme-energie)).
+- Progression fondée sur le gameplay sans avantage compétitif payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)).
+- Temps de jeu non contraint par une jauge d'énergie ([/patterns/systeme-energie](/patterns/systeme-energie)).

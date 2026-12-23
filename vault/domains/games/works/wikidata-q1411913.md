@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1411913
 title: "Fighting Force"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1411913
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/PlayStation_Fighting_Force_Cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

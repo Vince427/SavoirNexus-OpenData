@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3015143
 title: "Wipeout 64"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3015143
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Wipeout64.jpg"
 tags: [jeu, heritage, racing]
 ---
 

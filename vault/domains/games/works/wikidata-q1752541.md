@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1752541
 title: "Savage: The Battle for Newerth"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1752541
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Savage_The_Battle_for_Newerth_box_2003.jpg"
 tags: [jeu, heritage, shooter, strategy]
 ---
 

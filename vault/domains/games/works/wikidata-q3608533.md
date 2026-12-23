@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3608533
 title: "Tehkan World Cup"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3608533
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/Tehkan-World-Cup.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2634792
 title: "The Misadventures of Tron Bonne"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2634792
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/Misadvbox.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

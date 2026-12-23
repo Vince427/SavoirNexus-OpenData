@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2376909
 title: "Ultima VII"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2376909
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-04-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Ultima_VII_Black_Gate_box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

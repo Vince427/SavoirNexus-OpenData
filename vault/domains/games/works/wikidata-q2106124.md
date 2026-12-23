@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2106124
 title: "Cobra Triangle"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2106124
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/Cobratriangle.jpg"
 tags: [jeu, heritage, racing]
 ---
 

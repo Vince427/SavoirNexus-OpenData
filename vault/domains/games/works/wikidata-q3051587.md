@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3051587
 title: "Mega Man and Bass"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3051587
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/Mmandbass.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q341091
 title: "Achtung, die Kurve!"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q341091
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/75/Achtung%2C_die_Kurve%21.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

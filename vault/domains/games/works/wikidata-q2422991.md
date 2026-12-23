@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2422991
 title: "Knight Lore"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2422991
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-12-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/Knight_Lore_cover.jpg"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

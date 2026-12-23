@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q88972
 title: "River Raid"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q88972
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/River_Raid_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

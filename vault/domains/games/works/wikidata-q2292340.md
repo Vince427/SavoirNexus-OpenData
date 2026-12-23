@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2292340
 title: "Chack'n Pop"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2292340
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Chak_%27n_Pop.png"
 tags: [jeu, heritage, platformer]
 ---
 

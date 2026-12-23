@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q8028769
 title: "Wizardry V: Heart of the Maelstrom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q8028769
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Wizardry_5_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

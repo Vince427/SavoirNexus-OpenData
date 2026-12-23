@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2811828
 title: "1944: The Loop Master"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2811828
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/1944_The_Loop_Master_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

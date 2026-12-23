@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3050834
 title: "Elfmania"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3050834
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/Elfmania_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

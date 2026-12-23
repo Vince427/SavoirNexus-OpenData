@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3121523
 title: "Samurai Shodown III"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3121523
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Samurai_Shodown_III_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

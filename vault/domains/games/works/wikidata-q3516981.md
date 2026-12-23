@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3516981
 title: "Tecmo Bowl"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3516981
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/TecmoBowl_arcadeflyer.png"
 tags: [jeu, heritage, sports]
 ---
 

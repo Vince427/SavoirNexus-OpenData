@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2513509
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Nesprowrestlingbox.jpg"
 tags: [jeu, heritage]
 ---
 

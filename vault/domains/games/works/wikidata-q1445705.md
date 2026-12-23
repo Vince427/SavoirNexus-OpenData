@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1445705
 title: "Dragon Ball Z: Hyper Dimension"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1445705
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/SNES_Dragon_Ball_Z_-_Hyper_Dimension_cover_art.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

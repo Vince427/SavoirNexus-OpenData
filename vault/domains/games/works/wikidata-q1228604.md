@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1228604
 title: "Discworld II : Mortellement vôtre !"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1228604
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Discworld_2_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2060276
 title: "MechWarrior 2: 31st Century Combat"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2060276
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/MechWarrior_2_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

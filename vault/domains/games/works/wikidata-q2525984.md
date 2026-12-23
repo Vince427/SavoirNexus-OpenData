@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2525984
 title: "Hey You, Pikachu!"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2525984
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Hey_You%2C_Pikachu%21_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

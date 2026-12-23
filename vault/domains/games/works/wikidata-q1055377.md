@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1055377
 title: "Art of Fighting 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1055377
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Art_of_Fighting_2_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

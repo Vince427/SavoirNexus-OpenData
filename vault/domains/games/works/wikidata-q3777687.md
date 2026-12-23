@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3777687
 title: "Albert Odyssey"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3777687
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/AlbertOdysseyfront.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

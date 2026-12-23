@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2882468
 title: "Bangai-O"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2882468
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/95/Bangai-ON64Box.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

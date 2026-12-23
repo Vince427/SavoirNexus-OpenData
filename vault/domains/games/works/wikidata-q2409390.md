@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2409390
 title: "Mario Superstar Baseball"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2409390
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/Mario_Superstar_Baseball.jpg"
 tags: [jeu, heritage, sports]
 ---
 

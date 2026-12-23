@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2982169
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Fight_night_round_2_neutral_cover.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q842636
 title: "Ethnic Cleansing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q842636
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Ethnic_Cleansing_%28video_game%29_logo.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q829331
 title: "Berzerk"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q829331
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-11-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/Berzerk_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

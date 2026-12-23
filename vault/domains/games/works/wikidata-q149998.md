@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q149998
 title: "Paper Mario"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q149998
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Papermario.jpg"
 tags: [jeu, heritage, platformer, rpg]
 ---
 

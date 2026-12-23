@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3312139
 title: "Taz-Mania"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3312139
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Taz-Mania_game_cover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

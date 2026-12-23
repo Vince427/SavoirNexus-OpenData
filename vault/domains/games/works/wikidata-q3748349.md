@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3748349
 title: "Formula One 2001"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3748349
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/Formula_One_2001_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

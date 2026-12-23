@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q683422
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-18
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/af/Dynasty_Warriors_Gundam_2_Cover.jpg
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q683422:obs-coffre-aleatoire-01

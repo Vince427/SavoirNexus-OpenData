@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q30325600
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-09-15
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/16/Metroid_Samus_Returns.jpg
 tags: [jeu, audited, released, platformer]
 observations:
   - id: wikidata-q30325600:obs-coffre-aleatoire-01

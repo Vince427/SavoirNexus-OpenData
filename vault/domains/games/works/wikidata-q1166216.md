@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1166216
 title: "Dark Reign: The Future of War"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1166216
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Dark_Reign_-_The_Future_of_War_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

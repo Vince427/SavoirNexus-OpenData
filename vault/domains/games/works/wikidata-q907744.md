@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q907744
 title: "Street Fighter 2010: The Final Fight"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q907744
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-08-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/Street_Fighter_2010_box.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

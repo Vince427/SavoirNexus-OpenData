@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q604961
 title: "TD Overdrive: The Brotherhood of Speed"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q604961
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/TD_Overdrive-Xboxcover.JPG"
 tags: [jeu, heritage, racing]
 ---
 

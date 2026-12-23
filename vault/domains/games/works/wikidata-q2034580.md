@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2034580
 title: "Side Pocket"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2034580
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Side_Pocket_NES_cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3142187
 title: "SSX on Tour"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3142187
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/SSX_on_Tour.jpg"
 tags: [jeu, heritage, racing]
 ---
 

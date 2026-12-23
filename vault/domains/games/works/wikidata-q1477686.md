@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1477686
 title: "Lock On"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1477686
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Lock_On_Modern_Air_Combat.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

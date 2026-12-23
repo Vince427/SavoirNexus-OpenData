@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2631370
 title: "Rival Schools: United by Fate"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2631370
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Rival_Schools_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

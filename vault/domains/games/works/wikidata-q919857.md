@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q919857
 title: "Heroes of Might and Magic: A Strategic Quest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q919857
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/Heroes_of_Might_and_Magic_box.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

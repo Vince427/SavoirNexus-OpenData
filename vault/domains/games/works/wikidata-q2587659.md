@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2587659
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-30
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/cc/FFCC_Dark_Lord_logo.jpg
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q2587659:obs-coffre-aleatoire-01

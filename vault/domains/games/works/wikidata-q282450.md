@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q282450
 title: "Maken X"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q282450
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Maken_X.jpg"
 tags: [jeu, heritage, action]
 ---
 

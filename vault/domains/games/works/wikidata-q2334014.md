@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2334014
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-31
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/14/POTCO_logo.png
 tags: [jeu, audited, released, mmo]
 observations:
   - id: wikidata-q2334014:obs-coffre-aleatoire-01

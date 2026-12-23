@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q247161
 title: "Dynasty Warriors 5"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q247161
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/Dynasty_Warriors_5.jpg"
 tags: [jeu, heritage, hack-and-slash]
 ---
 

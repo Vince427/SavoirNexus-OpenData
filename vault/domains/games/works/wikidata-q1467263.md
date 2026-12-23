@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1467263
 title: "Dino Crisis 2"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1467263
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-13
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249140/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Dino_Crisis_2.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

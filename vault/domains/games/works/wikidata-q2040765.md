@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2040765
 title: "Red Zone"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2040765
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Red_Zone_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

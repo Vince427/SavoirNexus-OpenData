@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2603521
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-12-22
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/91/Guitar_Hero_Van_Halen.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2603521:obs-coffre-aleatoire-01

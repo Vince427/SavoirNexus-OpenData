@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q339571
 title: "X-Men 2: Clone Wars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q339571
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/X-Men_2_Clone_Wars_cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

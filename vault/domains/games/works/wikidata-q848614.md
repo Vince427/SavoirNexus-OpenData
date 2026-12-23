@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q848614
 title: "The Legend of Heroes II: Prophecy of the Moonlight Witch"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q848614
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Loh3_The_Legend_of_Heroes_II_Prophecy_of_the_Moonlight_Witch.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

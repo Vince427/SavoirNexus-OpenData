@@ -5,12 +5,14 @@ title: "Crash Team Racing: Nitro-Fueled"
 lang: fr
 platforms: [pc]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q59594323
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-06-21
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/36/Crash_Team_Racing_Nitro-Fueled_cover_art.jpg
 tags: [jeu, audited, racing]
 observations:
   - id: wikidata-q59594323:obs-coffre-aleatoire-01
@@ -101,18 +103,18 @@ observations:
 
 # Crash Team Racing: Nitro-Fueled
 
-**Crash Team Racing: Nitro-Fueled** est une oeuvre sortie initialement en 2019, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q59594323` (Wikidata : [Q59594323](https://www.wikidata.org/wiki/Q59594323)).
+**Crash Team Racing: Nitro-Fueled** est une œuvre sortie initialement en 2019, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q59594323` (Wikidata : [Q59594323](https://www.wikidata.org/wiki/Q59594323)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **premium**) met en evidence **3 pratique(s) observee(s)** sur 6 :
-- **[NON OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **3 pratique(s) observée(s)** sur 6 :
+- **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 Ajout post-lancement de l'achat de Wumpa Coins en argent réel, de la boutique Pit Stop à rotation quotidienne avec minuteur (FOMO) et des saisons Grand Prix à durée limitée avec jauge Nitro (pouvant être remplie instantanément contre des Wumpa Coins en fin d'événement).

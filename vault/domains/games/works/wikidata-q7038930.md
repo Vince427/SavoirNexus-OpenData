@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7038930
 title: "Ninja JaJaMaru-kun"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7038930
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/NinjaJaJaMaru-kun_boxart.png"
 tags: [jeu, heritage, action]
 ---
 

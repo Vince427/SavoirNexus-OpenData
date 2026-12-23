@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q351926
 title: "Labyrinth: The Computer Game"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q351926
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e8/Labyrinth_cover_art.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

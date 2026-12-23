@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2709671
 title: "Breath of Fire: Dragon Quarter"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2709671
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/96/Breath_of_Fire_-_Dragon_Quarter_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

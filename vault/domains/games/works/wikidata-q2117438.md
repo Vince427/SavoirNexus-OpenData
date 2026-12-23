@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2117438
 title: "Shining the Holy Ark"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2117438
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/Shiningtheholyark.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

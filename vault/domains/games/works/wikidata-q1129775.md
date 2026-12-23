@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1129775
 title: "Killzone"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1129775
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Killzonecoverart.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

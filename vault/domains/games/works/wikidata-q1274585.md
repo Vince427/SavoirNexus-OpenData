@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1274585
 title: "Kana: Little Sister"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1274585
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/07/Kana_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

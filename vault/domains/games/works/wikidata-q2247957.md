@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2247957
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Pac_%26_Pal_Coverart.png"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1941016
 title: "Wishbringer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1941016
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-05-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/11/Wishbringer_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

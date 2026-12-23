@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2459333
 title: "Burning Fight"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2459333
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/Burning_Fight_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

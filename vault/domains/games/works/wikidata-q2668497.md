@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2668497
 title: "Final Fantasy Chronicles"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2668497
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Ffcbox.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

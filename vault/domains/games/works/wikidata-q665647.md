@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q665647
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-08
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/fc/Google_Lively.png
 tags: [jeu, audited, released, mmo]
 observations:
   - id: wikidata-q665647:obs-coffre-aleatoire-01

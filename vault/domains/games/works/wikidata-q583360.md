@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q583360
 title: "Xenogears"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q583360
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-02-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/Xenogears_box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

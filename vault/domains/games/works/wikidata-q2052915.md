@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2052915
 title: "Fear Effect 2: Retro Helix"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2052915
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-21
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3509140/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Fear_effect_2.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

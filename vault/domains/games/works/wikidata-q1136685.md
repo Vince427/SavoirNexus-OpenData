@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1136685
 title: "Star Raiders"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1136685
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1979-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Star-Raiders-Box-Front.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

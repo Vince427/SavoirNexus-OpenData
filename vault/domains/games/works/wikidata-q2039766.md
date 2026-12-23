@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2039766
 title: "Magical Chase"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2039766
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/79/Magical_Chase_video_game_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

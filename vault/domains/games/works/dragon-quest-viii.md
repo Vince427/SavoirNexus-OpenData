@@ -7,7 +7,7 @@ platforms: [playstation, retro, ios, android]
 genres: [rpg]
 game_modes: [single-player]
 monetization_model: premium
-cover_url: https://upload.wikimedia.org/wikipedia/en/8/87/Dragon_Quest_VIII_Cover.jpg
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Dragon_Quest_VIII_Journey_of_the_Cursed_King.jpeg"
 coverage_status: heritage
 first_release: 2004-11-27
 published_by: /domains/games/orgs/square-enix

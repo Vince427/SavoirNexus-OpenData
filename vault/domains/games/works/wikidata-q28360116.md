@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q28360116
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-11-26
+cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/7/7d/Honor_of_Kings_logo.png/960px-Honor_of_Kings_logo.png
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q28360116:obs-coffre-aleatoire-01

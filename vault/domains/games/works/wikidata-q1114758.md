@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1114758
 title: "Alien Breed: Tower Assault"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1114758
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/Alien_Breed_-_Tower_Assault_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

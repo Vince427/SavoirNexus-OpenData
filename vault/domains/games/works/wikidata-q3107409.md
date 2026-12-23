@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3107409
 title: "Pulseman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3107409
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Pulseman_box_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

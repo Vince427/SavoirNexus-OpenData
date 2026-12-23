@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2742194
 title: "Arch Rivals"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2742194
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Archrival_box.jpg"
 tags: [jeu, heritage, sports]
 ---
 

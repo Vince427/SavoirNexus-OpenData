@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q383700
 title: "Marvel vs. Capcom 2: New Age of Heroes"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q383700
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/MVC2_Arcade_Flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

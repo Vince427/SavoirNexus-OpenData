@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3341398
 title: "Night Warriors: Darkstalkers' Revenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3341398
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Night_Warriors_cover.png"
 tags: [jeu, heritage, fighting]
 ---
 

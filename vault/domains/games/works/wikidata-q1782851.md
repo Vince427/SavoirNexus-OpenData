@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1782851
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-26
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/e4/Nintendogs%2Bcats_box_art.jpg
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q1782851:obs-coffre-aleatoire-01

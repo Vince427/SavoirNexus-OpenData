@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q880945
 title: "Blackhawk"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q880945
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/BlackthorneSNES.jpg"
 tags: [jeu, heritage, action]
 ---
 

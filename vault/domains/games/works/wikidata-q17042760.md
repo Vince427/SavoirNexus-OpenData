@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q17042760
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-06-19
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/b7/Pokemon_Art_Academyna.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q17042760:obs-coffre-aleatoire-01

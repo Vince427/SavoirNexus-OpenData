@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1255578
 title: "IL-2 Sturmovik: Forgotten Battles"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1255578
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/IL-2_Sturmovik_-_Forgotten_Battles_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

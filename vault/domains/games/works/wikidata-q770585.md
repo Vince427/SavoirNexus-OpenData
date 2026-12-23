@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q770585
 title: "Virtua Fighter 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q770585
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/Virtua_Fighter_3_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

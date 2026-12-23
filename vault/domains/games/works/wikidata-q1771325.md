@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1771325
 title: "MechWarrior 4: Vengeance"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1771325
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/MechWarrior_4_-_Vengeance_Coverart.png"
 tags: [jeu, heritage, action, simulation]
 ---
 

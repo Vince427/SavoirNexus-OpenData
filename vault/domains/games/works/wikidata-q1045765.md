@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1045765
 title: "Super Mario World 2: Yoshi's Island"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1045765
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9a/Yoshi%27s_Island_%28Super_Mario_World_2%29_box_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1142419
 title: "Crystal Warriors"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1142419
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Crystal_Warriors_Cover.JPG"
 tags: [jeu, heritage, strategy]
 ---
 

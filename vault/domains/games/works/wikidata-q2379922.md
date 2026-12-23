@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2379922
 title: "Zanac"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2379922
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-11-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/ZanacBoxArt.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

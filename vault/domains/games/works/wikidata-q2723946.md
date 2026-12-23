@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2723946
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-19
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/cd/WWE_Legends_of_WrestleMania_cover.jpg
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q2723946:obs-coffre-aleatoire-01

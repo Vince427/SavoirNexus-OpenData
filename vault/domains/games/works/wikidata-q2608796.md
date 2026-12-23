@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2608796
 title: "Dead or Alive 4"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2608796
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Doa4cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q700282
 title: "Dinosaur King"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q700282
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Dinosaur_King.jpg"
 tags: [jeu, heritage, card-game]
 ---
 

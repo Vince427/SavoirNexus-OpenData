@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2521841
 title: "Ultima VI"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2521841
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4a/Ultima_6_cover.png"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

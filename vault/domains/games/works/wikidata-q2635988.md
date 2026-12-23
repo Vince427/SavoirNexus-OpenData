@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2635988
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-21
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/48/Web_of_shadows_boxart.jpg
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q2635988:obs-coffre-aleatoire-01

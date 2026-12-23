@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1491657
 title: "Galaga '88"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1491657
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Galaga_88_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

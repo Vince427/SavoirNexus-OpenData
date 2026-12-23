@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4870132
 title: "B-Wings"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4870132
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Bwings_arcadeflyer.PNG"
 tags: [jeu, heritage, shooter]
 ---
 

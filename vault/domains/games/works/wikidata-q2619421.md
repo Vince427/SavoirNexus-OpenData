@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2619421
 title: "Kirby's Star Stacker"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2619421
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Kirbys-star-stacker-gameboy-boxart.png"
 tags: [jeu, heritage, puzzle]
 ---
 

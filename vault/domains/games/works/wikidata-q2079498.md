@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2079498
 title: "Binary Land"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2079498
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-12-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/BinaryLandBoxShotNES.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

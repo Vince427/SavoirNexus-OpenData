@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q444122
 title: "The Fall: Last Days of Gaia"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q444122
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/The_Fall_-_Last_Days_of_Gaia.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

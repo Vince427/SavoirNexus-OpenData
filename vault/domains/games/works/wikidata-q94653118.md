@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q94653118
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/d7/AxieInfinity_cover.png
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q94653118:obs-coffre-aleatoire-01

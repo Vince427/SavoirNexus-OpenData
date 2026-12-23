@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1475613
 title: "The Terminator: Future Shock"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1475613
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Futureshockcover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

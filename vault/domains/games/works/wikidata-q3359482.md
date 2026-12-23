@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3359482
 title: "P.O.W.: Prisoners of War"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3359482
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/P.O.W._Prisoners_of_War_arcadeflyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

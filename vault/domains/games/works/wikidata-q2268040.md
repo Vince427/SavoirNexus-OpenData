@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2268040
 title: "Sonic the Hedgehog Pocket Adventure"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2268040
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/Sonicpocketcover.png"
 tags: [jeu, heritage, platformer]
 ---
 

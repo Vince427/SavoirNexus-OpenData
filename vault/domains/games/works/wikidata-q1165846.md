@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1165846
 title: "Star Trek: Klingon Academy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1165846
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Star_Trek_Klingon_Academy_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

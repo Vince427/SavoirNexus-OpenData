@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q840308
 title: "Crash Bandicoot 3: Warped"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q840308
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Crash_Bandicoot_3_Warped_Original_Box_Art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

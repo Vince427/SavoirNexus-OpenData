@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q207885
 title: "Warcraft: Orcs and Humans"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q207885
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Warcraft_-_Orcs_%26_Humans_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

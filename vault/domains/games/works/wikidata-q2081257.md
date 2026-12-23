@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2081257
 title: "PuLiRuLa"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2081257
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Pulirula_cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1128569
 title: "The Lords of Midnight"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1128569
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/LordsOfMidnight.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

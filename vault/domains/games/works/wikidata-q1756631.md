@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1756631
 title: "Hack"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1756631
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Hack_1.0.3.png/500px-Hack_1.0.3.png"
 tags: [jeu, heritage, roguelike]
 ---
 

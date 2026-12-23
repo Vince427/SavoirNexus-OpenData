@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q610968
 title: "Mario Bros."
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q610968
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/Mariobrothers.png"
 tags: [jeu, heritage, platformer]
 ---
 

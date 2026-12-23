@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3334212
 title: "NBA 2K3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3334212
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/NBA_2K3_frontcover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

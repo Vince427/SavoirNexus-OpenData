@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q65056983
 title: "World of Warcraft Classique"
@@ -6,12 +6,14 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows"]
 genres: [mmo, rpg]
+game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q65056983
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-08-27
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/4f/World_of_Warcraft_Classic_logo.png
 tags: [jeu, audited, mmo, rpg]
 observations:
   - id: wikidata-q65056983:obs-coffre-aleatoire-01
@@ -102,18 +104,18 @@ observations:
 
 # World of Warcraft Classique
 
-**World of Warcraft Classique** est une oeuvre sortie initialement en 2019, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q65056983` (Wikidata : [Q65056983](https://www.wikidata.org/wiki/Q65056983)).
+**World of Warcraft Classique** est une œuvre sortie initialement en 2019, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q65056983` (Wikidata : [Q65056983](https://www.wikidata.org/wiki/Q65056983)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **subscription**) met en evidence **2 pratique(s) observee(s)** sur 6 :
-- **[NON OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **subscription**) met en évidence **2 pratique(s) observée(s)** sur 6 :
+- **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
+- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 MMORPG à abonnement mensuel obligatoire ; intègre le **WoW Token** (Jeton WoW achetable en argent réel et convertible en or) ainsi que des services de **Character Boost** (Sésame de niveau) payants.

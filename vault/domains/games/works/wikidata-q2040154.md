@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2040154
 title: "Viewpoint"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2040154
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Viewpoint_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

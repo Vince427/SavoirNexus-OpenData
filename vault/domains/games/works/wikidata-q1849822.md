@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1849822
 title: "Virtua Racing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1849822
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-08-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Virtua_Racing_arcade_flyer.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q375962
 title: "Soldier of Fortune II: Double Helix"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q375962
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/SOF2gamecover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

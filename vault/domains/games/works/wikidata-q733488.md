@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q733488
 title: "The King of Fighters XI"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q733488
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/KofXI_poster_06.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

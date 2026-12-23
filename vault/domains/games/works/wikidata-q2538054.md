@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2538054
 title: "Musashi: Samurai Legend"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2538054
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/Musashi_Samurai_Legend_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

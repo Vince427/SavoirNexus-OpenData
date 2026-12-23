@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1424444
 title: "Paradroid"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1424444
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/Paradroid_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q247210
 title: "Need for Speed: Underground"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q247210
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Need_for_Speed_Underground_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

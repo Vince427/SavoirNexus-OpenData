@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1087235
 title: "Imperivm: Great Battles of Rome"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1087235
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/Imperivm_RTC_-_Great_Battles_of_Rome_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

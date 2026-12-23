@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q160083
 title: ".kkrieger"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q160083
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/.kkrieger_title_screen.jpg/500px-.kkrieger_title_screen.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

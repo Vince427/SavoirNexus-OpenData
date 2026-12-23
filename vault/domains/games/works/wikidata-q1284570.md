@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1284570
 title: "MULE"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1284570
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Mule_box.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

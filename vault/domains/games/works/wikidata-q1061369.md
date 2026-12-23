@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1061369
 title: "Might and Magic IV : Les Nuages de Xeen"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1061369
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Might_and_Magic_IV_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

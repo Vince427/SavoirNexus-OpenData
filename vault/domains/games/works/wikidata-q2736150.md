@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2736150
 title: "Yoshi's Universal Gravitation"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2736150
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Universal_Gravitation.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q196255
 title: "Street Fighter II': Hyper Fighting"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q196255
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/81/Street_Fighter_II_Hyper_Fighting_cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

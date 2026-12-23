@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2147678
 title: "Unlimited Saga"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2147678
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/91/Unlimited_Saga_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

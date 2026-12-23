@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2451182
 title: "Armored Core: Master of Arena"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2451182
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-02-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Armored_Core_Master_of_Arena_cover.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

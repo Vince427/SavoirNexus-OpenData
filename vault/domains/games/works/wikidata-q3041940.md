@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3041940
 title: "Psycho Soldier"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3041940
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8a/Psycho_Soldier.png"
 tags: [jeu, heritage, action]
 ---
 

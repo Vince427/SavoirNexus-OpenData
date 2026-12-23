@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2277585
 title: "Drakengard 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2277585
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Drakengard_2_Coverart.png"
 tags: [jeu, heritage, action, rpg, simulation]
 ---
 

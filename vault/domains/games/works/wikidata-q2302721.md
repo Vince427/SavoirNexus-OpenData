@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2302721
 title: "Mega Man 8"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2302721
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Mega_Man_8_Japan_Sega_Saturn_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

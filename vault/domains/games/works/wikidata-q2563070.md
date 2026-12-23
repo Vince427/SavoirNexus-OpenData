@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2563070
 title: "Out Run Europa"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2563070
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/Out_Run_Europa_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

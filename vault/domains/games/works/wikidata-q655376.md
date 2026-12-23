@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q655376
 title: "Robinson's Requiem"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q655376
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Atari_ST_Robinson%27s_Requiem_cover_art.jpg"
 tags: [jeu, heritage, simulation, survival]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2708224
 title: "Aero the Acro-Bat"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2708224
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Sega_Genesis_Aero_the_Acro-Bat_cover_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

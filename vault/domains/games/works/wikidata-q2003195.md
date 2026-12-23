@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2003195
 title: "Shadow Hearts: Covenant"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2003195
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/79/SH_covenant.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

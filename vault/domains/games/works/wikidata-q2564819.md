@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2564819
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-07-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Abombercov.jpg"
 tags: [jeu, heritage]
 ---
 

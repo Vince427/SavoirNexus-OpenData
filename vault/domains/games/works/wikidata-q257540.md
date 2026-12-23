@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q257540
 title: "688 Attack Sub"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q257540
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/688_Attack_Sub_Coverart.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

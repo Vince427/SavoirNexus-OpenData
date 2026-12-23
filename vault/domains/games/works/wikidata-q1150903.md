@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1150903
 title: "Ninja Spirit"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1150903
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Ninja_Spirit_Arcade_Flyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

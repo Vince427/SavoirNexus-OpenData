@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3107412
 title: "ToeJam and Earl"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3107412
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-03-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/ToeJam_%26_Earl.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

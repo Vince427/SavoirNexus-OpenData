@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q553054
 title: "Gimmick!"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q553054
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/Gimmick_boxart.PNG"
 tags: [jeu, heritage, platformer]
 ---
 

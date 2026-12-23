@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3121514
 title: "Samurai Shodown IV: Amakusa's Revenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3121514
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Samurai_Shodown_IV_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

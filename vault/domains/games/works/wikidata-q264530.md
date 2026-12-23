@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q264530
 title: "Spasim"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q264530
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1974-03-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/ru/thumb/5/54/Spasim_gameplay.png/500px-Spasim_gameplay.png"
 tags: [jeu, heritage, shooter]
 ---
 

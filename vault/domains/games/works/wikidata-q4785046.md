@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4785046
 title: "Arc the Lad: End of Darkness"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q4785046
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/End_of_Darkness.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

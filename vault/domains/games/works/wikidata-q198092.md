@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q198092
 title: "The King of Fighters 2002"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q198092
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3b/The_King_of_Fighters_2002_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

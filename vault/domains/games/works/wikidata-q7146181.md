@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7146181
 title: "Harvest Moon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7146181
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Harvest_Moon_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

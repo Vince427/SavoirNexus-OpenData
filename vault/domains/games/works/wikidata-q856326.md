@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q856326
 title: "Bible Black"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q856326
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-07-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Bible_Black_US_Front.jpg"
 tags: [jeu, heritage, adventure, horror]
 ---
 

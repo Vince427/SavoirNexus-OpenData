@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2040819
 title: "Dragon Breed"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2040819
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Dragon_Breed_leaflet.png"
 tags: [jeu, heritage, action]
 ---
 

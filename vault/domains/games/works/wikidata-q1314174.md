@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1314174
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-20
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/a9/SmackDown_vs._Raw_2010.jpg
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q1314174:obs-coffre-aleatoire-01

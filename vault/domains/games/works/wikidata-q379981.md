@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q379981
 title: "Adventureland"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q379981
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1978-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Adventureland_1979.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

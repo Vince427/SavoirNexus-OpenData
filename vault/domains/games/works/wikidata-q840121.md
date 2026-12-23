@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q840121
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/5/5b/Wii_Fit_PAL_boxart.JPG
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q840121:obs-coffre-aleatoire-01

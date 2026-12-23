@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1063119
 title: "Super Mario RPG: Legend of the Seven Stars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1063119
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-03-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/SuperMarioRPGSNESCoverArtUS.jpg"
 tags: [jeu, heritage, action, rpg, strategy]
 ---
 

@@ -9,7 +9,7 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited
 first_release: 2022-11-18
-cover_url: https://upload.wikimedia.org/wikipedia/en/b/b8/Pokemon_Scarlet_and_Violet_banner.png
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/00/Pok%C3%A9mon_Scarlet_and_Violet_banner.png
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q111028885
 metadata_provenance: "Wikidata (CC0)"

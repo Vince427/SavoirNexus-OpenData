@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q5364877
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/8/88/Faithfighter_characters_screenshot.png
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q5364877:obs-coffre-aleatoire-01

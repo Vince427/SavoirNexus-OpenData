@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1994766
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-01-18
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/4c/Wariods.jpg
 tags: [jeu, audited, released, platformer]
 observations:
   - id: wikidata-q1994766:obs-coffre-aleatoire-01

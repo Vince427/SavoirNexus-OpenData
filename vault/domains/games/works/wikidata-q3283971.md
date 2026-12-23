@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3283971
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-19
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/b2/Metal_Gear_Solid_Mobile_Title_Screen.png
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q3283971:obs-coffre-aleatoire-01

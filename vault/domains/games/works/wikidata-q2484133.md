@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2484133
 title: "Megaman Zero"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2484133
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Mega_Man_Zero_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

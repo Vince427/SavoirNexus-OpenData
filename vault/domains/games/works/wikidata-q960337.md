@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q960337
 title: "James Pond: Underwater Agent"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q960337
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Pond.PNG"
 tags: [jeu, heritage, platformer]
 ---
 

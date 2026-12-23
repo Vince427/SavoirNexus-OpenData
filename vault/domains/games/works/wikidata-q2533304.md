@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2533304
 title: "Vendetta"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2533304
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/54/Vendetta_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

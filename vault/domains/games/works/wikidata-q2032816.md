@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2032816
 title: "Neon Genesis Evangelion: Girlfriend of Steel"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2032816
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e2/Evangelion_Iron_Maiden.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

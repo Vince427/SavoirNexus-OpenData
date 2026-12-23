@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q392778
 title: "007 : Espion pour cible"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q392778
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/James_Bond_007_-_Agent_Under_Fire_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

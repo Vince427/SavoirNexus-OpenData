@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5140145
 title: "Codename: Kids Next Door – Operation: V.I.D.E.O.G.A.M.E."
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5140145
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Codename_-_Kids_Next_Door_-_Operation_-_V.I.D.E.O.G.A.M.E.png"
 tags: [jeu, heritage, platformer]
 ---
 

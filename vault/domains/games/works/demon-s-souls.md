@@ -10,7 +10,7 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited
 first_release: 2020-11-12
-cover_url: https://upload.wikimedia.org/wikipedia/en/2/2c/Demon%27s_Souls_Cover_Art.jpg
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/11/Demons_Souls_remake_cover_art.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q96227146
 metadata_provenance: "Wikidata (CC0)"

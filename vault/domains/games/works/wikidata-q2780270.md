@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2780270
 title: "Lethal Weapon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2780270
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Lethal_Weapon_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

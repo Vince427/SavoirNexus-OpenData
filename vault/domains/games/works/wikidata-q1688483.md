@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1688483
 title: "Jet Force Gemini"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1688483
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Jet_Force_Gemini_box.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

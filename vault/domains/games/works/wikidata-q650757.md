@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q650757
 title: "Scramble"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q650757
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Scramble_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

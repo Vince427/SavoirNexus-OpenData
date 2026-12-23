@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2527906
 title: "The Death and Return of Superman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2527906
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/The_Death_and_Return_of_Superman.png"
 tags: [jeu, heritage, fighting]
 ---
 

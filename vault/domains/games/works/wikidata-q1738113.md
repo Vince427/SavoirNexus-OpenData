@@ -8,6 +8,7 @@ coverage_status: heritage
 wikidata_id: Q1738113
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Xenon_2_Megablast_Amiga_cover.jpg"
 tags: [jeu, heritage]
 ---
 

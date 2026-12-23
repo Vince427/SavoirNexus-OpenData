@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3455686
 title: "Moon Cresta"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3455686
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-05-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/MoonCresta_NBarcadeflyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2088354
 title: "Pokémon XD : Le Souffle des ténèbres"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2088354
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Pok%C3%A9mon_XD-_Gale_of_Darkness_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

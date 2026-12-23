@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2480473
 title: "The Itchy & Scratchy Game"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2480473
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/The_Itchy_and_Scratchy_Game_Coverart.png"
 tags: [jeu, heritage, action, platformer]
 ---
 

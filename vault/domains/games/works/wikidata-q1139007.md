@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1139007
 title: "Need for Speed III : Poursuite infernale"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1139007
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/NFS_III_Hot_Pursuit_%28PC%2C_US%29_cover_art.jpg"
 tags: [jeu, heritage, racing]
 ---
 

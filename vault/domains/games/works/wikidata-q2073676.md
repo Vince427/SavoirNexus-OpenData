@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2073676
 title: "John Madden Football"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2073676
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/John_madden_football.jpg"
 tags: [jeu, heritage, sports]
 ---
 

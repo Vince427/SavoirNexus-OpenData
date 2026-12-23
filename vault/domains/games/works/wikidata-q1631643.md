@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1631643
 title: "Hovertank 3D"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1631643
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/Hovertank_3D_title_screen.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

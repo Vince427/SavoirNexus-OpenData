@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2420170
 title: "FIFA Football 2001"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2420170
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/FIFA_2001.jpg"
 tags: [jeu, heritage, sports]
 ---
 

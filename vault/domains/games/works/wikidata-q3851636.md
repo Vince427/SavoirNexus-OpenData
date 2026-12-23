@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3851636
 title: "Masters of the Universe: The Power of He-Man"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3851636
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/77/The_Power_of_He-Man.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

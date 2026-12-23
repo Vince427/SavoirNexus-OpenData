@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q806598
 title: "Banjo-Tooie"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q806598
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/41/Banjo-Tooie_Coverart.png"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

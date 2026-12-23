@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2337816
 title: "Chaos Legion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2337816
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/62/Chaos_Legion.jpg"
 tags: [jeu, heritage, action, adventure, hack-and-slash]
 ---
 

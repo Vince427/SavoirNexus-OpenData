@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2044254
 title: "Solar Jetman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2044254
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/95/Solarjetmancover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

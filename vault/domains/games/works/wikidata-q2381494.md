@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2381494
 title: "Darkwing Duck"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2381494
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/Darkwing_Duck_NES_Cover.png"
 tags: [jeu, heritage, action]
 ---
 

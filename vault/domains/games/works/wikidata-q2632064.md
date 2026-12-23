@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2632064
 title: "Fire Emblem: Thracia 776"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2632064
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Fe5box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

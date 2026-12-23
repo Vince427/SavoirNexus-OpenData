@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q545072
 title: "Diddy Kong Racing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q545072
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/Diddy_Kong_Racing_Cover_Art.png"
 tags: [jeu, heritage, racing]
 ---
 

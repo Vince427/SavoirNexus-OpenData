@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q11091967
 title: "Dragon Slayer: The Legend of Heroes"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q11091967
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/Loh1_Dragon_Slayer_The_Legend_of_Heroes.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

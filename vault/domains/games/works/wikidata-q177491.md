@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q177491
 title: "Breakout"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q177491
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1976-05-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/BreakOut_arcadeflyer.png"
 tags: [jeu, heritage, action]
 ---
 

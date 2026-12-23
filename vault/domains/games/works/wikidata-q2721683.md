@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2721683
 title: "MediEvil Resurrection"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2721683
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/MediEvil_Resurrection.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

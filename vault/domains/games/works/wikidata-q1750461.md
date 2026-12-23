@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1750461
 title: "Shadow Man: 2econd Coming"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1750461
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Shadow_Man_Second_Coming.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

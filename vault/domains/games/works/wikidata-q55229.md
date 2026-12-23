@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55229
 title: "Star Wars: Jedi Starfighter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q55229
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Star_Wars_Jedi_Starfighter.jpg"
 tags: [jeu, heritage, action]
 ---
 

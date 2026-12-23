@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q567250
 title: "Anno 1602"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q567250
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Anno_1602_-_Creation_of_a_New_World_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

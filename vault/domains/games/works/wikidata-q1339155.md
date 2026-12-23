@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1339155
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-30
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/62/WWE_%2713_box_art.png
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q1339155:obs-coffre-aleatoire-01

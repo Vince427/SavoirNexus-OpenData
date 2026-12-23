@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q610749
 title: "Mega Man 7"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q610749
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/Mega_Man_7_Coverart.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

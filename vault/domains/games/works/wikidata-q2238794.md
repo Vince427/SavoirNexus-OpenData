@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2238794
 title: "Metro-Cross"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2238794
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-05-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Metrocross_arcadeflyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1316321
 title: "Klonoa 2: Lunatea's Veil"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1316321
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/Klonoa2.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

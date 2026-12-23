@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q536833
 title: "Nightmare Creatures"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q536833
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/Nightmare_creaturescover.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

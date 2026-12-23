@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5165990
 title: "Ghostbusters"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5165990
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c8/Gb_box_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q936413
 title: "Donkey Kong Jungle Beat"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q936413
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Donkey_Kong_Jungle_Beat_Coverart.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

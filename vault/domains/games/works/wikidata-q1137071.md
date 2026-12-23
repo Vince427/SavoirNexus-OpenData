@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1137071
 title: "Exit"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1137071
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/11/Exit-cover.jpg"
 tags: [jeu, heritage, action, puzzle]
 ---
 

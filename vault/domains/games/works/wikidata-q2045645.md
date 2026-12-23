@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2045645
 title: "Pokémon Émeraude"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2045645
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/PokemonEmeraldBox.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

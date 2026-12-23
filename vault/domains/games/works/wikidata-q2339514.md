@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2339514
 title: "Suki na mono wa suki dakara shōganai"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2339514
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/Suki_na_Mono_wa_Suki_Dakara_Sh%C5%8Dganai%21%21.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

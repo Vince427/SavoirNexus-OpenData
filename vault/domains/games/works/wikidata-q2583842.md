@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2583842
 title: "Ultimate Spider-Man"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2583842
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Ultimate_Spider-Man_boxart.jpg"
 tags: [jeu, heritage, action, adventure, fighting]
 ---
 

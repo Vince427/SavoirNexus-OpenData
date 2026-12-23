@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q859380
 title: "Harry Potter : Coupe du monde de quidditch"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q859380
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/Harry_Potter_-_Quidditch_World_Cup_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

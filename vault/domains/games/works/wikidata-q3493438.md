@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3493438
 title: "Spider-Man: Web of Fire"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3493438
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Spiderman_Web_Of_Fire_for_Sega_32X.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

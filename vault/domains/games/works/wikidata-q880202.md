@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q880202
 title: "Black Crypt"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q880202
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/Black_Crypt_coverart.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

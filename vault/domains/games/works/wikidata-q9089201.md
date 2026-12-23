@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q9089201
 title: "Totally Rad"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q9089201
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Totally_Rad_cover_NES.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

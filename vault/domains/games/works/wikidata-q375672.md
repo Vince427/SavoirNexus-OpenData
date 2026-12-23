@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q375672
 title: "X-Squad"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q375672
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/X-Squad_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

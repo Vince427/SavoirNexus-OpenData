@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2001106
 title: "Tetrinet"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2001106
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Tetrinet.png/500px-Tetrinet.png"
 tags: [jeu, heritage, puzzle]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1798154
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-07
+cover_url: https://upload.wikimedia.org/wikipedia/en/8/83/Guitar_Hero_II.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1798154:obs-coffre-aleatoire-01

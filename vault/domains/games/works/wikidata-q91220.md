@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q91220
 title: "Yie Ar Kung-Fu"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q91220
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/Yie_Ar_Kung-Fu_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

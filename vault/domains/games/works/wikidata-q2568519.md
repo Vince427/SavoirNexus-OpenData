@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2568519
 title: "Digimon Rumble Arena"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2568519
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/Digimon_Rumble_Arena_cover.png"
 tags: [jeu, heritage, fighting]
 ---
 

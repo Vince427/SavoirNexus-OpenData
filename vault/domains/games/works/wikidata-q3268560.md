@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3268560
 title: "SOCOM II: U.S. Navy SEALs"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3268560
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/Socom_2_Box_Art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

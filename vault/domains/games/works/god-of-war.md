@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: god-of-war
 title: God of War
@@ -7,7 +7,7 @@ platforms: [pc]
 genres: [action, adventure, rpg]
 game_modes: [single-player]
 monetization_model: premium
-cover_url: https://upload.wikimedia.org/wikipedia/en/b/b9/God_of_War_2005_cover.jpg
+cover_url: https://images.gog-statics.com/373a2f94eb35e1fb653999a3620c78d94f17d9db50191596a61c8a566374e3b7.png
 coverage_status: audited
 first_release: 2022-01-14
 published_by: /domains/games/orgs/playstation-publishing-llc

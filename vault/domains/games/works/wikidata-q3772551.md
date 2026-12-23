@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3772551
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-19
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/3b/DJ_Hero_2.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q3772551:obs-coffre-aleatoire-01

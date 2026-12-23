@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q740515
 title: "Madagascar"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q740515
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/Madagascar_front.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

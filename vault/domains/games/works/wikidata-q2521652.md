@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2521652
 title: "Zelda's Adventure"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2521652
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Zeldasadventure_packaging.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

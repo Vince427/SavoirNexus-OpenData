@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2356104
 title: "Kirby Tilt 'n' Tumble"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2356104
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Kirby_Tilt_%27n%27_Tumble_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

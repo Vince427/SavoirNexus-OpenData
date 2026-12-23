@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3275676
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Waiwaiworldcover.jpg"
 tags: [jeu, heritage]
 ---
 

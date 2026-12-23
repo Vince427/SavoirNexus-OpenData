@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1197149
 title: "Terranigma"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1197149
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-20
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4193690/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/SNES_Terranigma_cover_art.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2197045
 title: "Treasure Island Dizzy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2197045
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Treasure_Island_Dizzy_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q739784
 title: "Resident Evil 3: Nemesis"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q739784
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-22
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249120/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Resident_Evil_3_Cover.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

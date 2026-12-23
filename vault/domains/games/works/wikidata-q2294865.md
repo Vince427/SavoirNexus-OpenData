@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2294865
 title: "Dragon Quest VII"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2294865
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Dragonwarrior7cover.jpg"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2529609
 title: "SimHealth"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2529609
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/SimHealth_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

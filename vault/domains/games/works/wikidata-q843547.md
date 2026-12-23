@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q843547
 title: "Under Defeat"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q843547
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/69/Under_Defeat_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

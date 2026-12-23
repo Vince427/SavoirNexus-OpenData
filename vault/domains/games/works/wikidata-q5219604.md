@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5219604
 title: "F-Zero: GP Legend"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5219604
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/F-Zero_GP_Legend_packshot.gif"
 tags: [jeu, heritage, racing]
 ---
 

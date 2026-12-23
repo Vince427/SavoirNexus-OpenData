@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1209867
 title: "Samurai Shodown"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1209867
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Samurai_Shodown_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

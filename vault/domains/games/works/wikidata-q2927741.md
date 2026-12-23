@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2927741
 title: "Bugs Bunny: Rabbit Rampage"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2927741
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-02-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Bugs_Bunny_Rabbit_Rampage_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

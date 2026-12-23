@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1658920
 title: "Illusion of Time"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1658920
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Iogbox.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

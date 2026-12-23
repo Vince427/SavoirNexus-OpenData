@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1330428
 title: "Nox"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1330428
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Nox_%28video_game_-_box_art%29.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

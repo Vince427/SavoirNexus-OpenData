@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q831514
 title: "Reunion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q831514
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Reunion_Coverart.png"
 tags: [jeu, heritage, adventure, strategy]
 ---
 

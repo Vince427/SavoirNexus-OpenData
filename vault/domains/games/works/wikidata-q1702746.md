@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1702746
 title: "Constantine"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1702746
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/Constantine_%28video_game%29.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

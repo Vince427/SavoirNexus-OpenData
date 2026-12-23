@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2452376
 title: "Silent Line: Armored Core"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2452376
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/Silent_Line_-_Armored_Core.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

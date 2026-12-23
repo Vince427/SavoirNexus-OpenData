@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q20707146
 title: "The Flintstones"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q20707146
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/The_FlintstonesSega_Genesis_Box_Art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

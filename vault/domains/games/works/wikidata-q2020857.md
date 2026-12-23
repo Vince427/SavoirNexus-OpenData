@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2020857
 title: "Pro Evolution Soccer"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2020857
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Pro_Evolution_Soccer.jpg"
 tags: [jeu, heritage, sports]
 ---
 

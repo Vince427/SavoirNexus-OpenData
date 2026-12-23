@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2698085
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Castlevania_HoD_NA_Cover.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1752079
 title: "Virtua Cop 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1752079
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/Virtuacop2.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

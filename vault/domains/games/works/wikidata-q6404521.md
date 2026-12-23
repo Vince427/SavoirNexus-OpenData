@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6404521
 title: "Kid Niki: Radical Ninja"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6404521
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-10-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/KaiketsuYanchamaru_arcadeflyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

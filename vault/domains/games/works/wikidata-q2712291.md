@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2712291
 title: "FIFA Soccer 95"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2712291
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d4/FIFA95_coverart.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q9355182
 title: "Tajemnica Statuetki"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q9355182
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-02-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Tajemnica_Statuetki_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

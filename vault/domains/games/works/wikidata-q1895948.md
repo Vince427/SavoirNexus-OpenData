@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1895948
 title: "SegaSonic Cosmo Fighter Galaxy Patrol"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1895948
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/ru/3/3c/Segasoniccosmofighter.jpg"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q558962
 title: "Batman: Dark Tomorrow"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q558962
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/Batman_-_Dark_Tomorrow_Coverart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

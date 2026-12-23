@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1090190
 title: "F-1 Race"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1090190
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-11-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/F-1_Race_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

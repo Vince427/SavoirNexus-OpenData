@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q180434
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-05-12
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/c5/Hon_logo_box_art.jpg
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q180434:obs-coffre-aleatoire-01

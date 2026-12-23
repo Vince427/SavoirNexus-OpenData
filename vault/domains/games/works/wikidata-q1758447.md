@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1758447
 title: "Mario Golf"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1758447
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/Mario_Golf_box.jpg"
 tags: [jeu, heritage, sports]
 ---
 

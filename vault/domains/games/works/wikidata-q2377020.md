@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2377020
 title: "SSX Tricky"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2377020
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/SSX_Tricky.jpg"
 tags: [jeu, heritage, racing, sports]
 ---
 

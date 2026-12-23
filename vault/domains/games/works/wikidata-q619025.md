@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q619025
 title: "R-Type III: The Third Lightning"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q619025
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/R-Type_III_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

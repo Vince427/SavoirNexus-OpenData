@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5681947
 title: "Sqoon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5681947
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Sqoon_boxart.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

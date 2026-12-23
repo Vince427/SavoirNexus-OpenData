@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2212127
 title: "Rad Racer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2212127
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-08-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Rad_racer_box_front.jpg"
 tags: [jeu, heritage, racing]
 ---
 

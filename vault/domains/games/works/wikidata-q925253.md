@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q925253
 title: "Mortal Kombat 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q925253
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/Mortal_Kombat_3_cover.JPG"
 tags: [jeu, heritage, fighting]
 ---
 

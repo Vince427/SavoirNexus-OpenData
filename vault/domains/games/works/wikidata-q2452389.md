@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2452389
 title: "Rage of the Dragons"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2452389
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Rage_of_the_Dragons_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q16157982
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-25
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/ee/Iron_Man_3_The_Official_Game_logo.jpg
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q16157982:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3278817
 title: "WRC avec Sébastien Loeb : Édition 2005"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3278817
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/WRC_Rally_Evolved.jpg"
 tags: [jeu, heritage, racing]
 ---
 

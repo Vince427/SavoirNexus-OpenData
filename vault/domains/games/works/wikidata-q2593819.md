@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2593819
 title: "Mickey Mousecapade"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2593819
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-03-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/MickeyMousecapadeBoxart.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

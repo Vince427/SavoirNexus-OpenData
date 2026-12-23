@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7600719
 title: "Star Force"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7600719
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Star_Force_arcadeflyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

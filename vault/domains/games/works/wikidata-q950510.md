@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q950510
 title: "International Superstar Soccer 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q950510
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/International_Superstar_Soccer_3.jpg"
 tags: [jeu, heritage, sports]
 ---
 

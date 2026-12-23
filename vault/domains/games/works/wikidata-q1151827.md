@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1151827
 title: "Dark Colony"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1151827
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Dark_Colony_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

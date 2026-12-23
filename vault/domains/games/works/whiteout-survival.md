@@ -10,7 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 first_release: 2023-02-14
-cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/14/bf/4a14bfba-9642-f8e2-0ec5-85c8e3bf5d4e/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg
+cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/cb/1b/95cb1b73-f00f-9168-1c4f-16345638bb44/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
 published_by: /domains/games/orgs/century-games
 storefronts: [app-store, google-play]
 metadata_provenance: "Apple App Store (id1661263267) & Century Games"

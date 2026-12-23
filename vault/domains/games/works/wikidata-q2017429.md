@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2017429
 title: "American Gladiators"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2017429
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/American_Gladiators_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

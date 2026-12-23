@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q603874
 title: "Ice Hockey"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q603874
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3d/Icehockeyvideogame.jpg"
 tags: [jeu, heritage, sports]
 ---
 

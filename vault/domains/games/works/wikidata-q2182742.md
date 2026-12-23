@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2182742
 title: "Puzznic"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2182742
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Puzznic_Cover.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

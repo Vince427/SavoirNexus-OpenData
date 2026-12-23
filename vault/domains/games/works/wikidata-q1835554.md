@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1835554
 title: "Fester's Quest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1835554
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/FestersQuest.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1982333
 title: "Call of Duty : Le Jour de gloire"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1982333
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Codfhbox.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

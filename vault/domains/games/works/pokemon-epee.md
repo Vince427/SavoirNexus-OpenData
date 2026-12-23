@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q61897498
 metadata_provenance: "Wikidata (CC0) / Nintendo eShop"
 first_release: 2019-11-15
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/fa/Pok%C3%A9mon_Sword_and_Shield.jpg
 tags: [jeu, audited, released, rpg]
 observations:
   - id: pokemon-epee:obs-coffre-aleatoire-01

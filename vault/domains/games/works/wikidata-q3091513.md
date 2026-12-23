@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3091513
 title: "Mega Man Battle Network 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3091513
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/MegaMan_Battle_Network_3_Blue_Version_Coverart.jpg"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

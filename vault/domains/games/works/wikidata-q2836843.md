@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2836843
 title: "Alien Hominid"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2836843
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Alien_Hominid_cover.png"
 tags: [jeu, heritage, shooter]
 ---
 

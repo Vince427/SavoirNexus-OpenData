@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2701798
 title: "Rambo 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2701798
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Rambo_III_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

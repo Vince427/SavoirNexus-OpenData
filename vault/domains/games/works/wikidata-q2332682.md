@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2332682
 title: "Singles: Flirt Up Your Life"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2332682
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Singles_Flirt_Up_Your_Life.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

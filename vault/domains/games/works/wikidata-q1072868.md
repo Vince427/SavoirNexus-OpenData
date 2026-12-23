@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1072868
 title: "Final Fantasy Tactics Advance"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1072868
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/FinalFantasyTacticsAdvanceGBACoverArtUS.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

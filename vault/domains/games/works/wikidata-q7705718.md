@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7705718
 title: "Test Drive Off-Road Wide Open"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q7705718
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-08-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Test_Drive_Off-Road_Wide_Open_downscaled_cover_art.jpg"
 tags: [jeu, heritage, racing]
 ---
 

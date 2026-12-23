@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4036411
 title: "Colobot"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4036411
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Screenshot_of_Colobot.png/500px-Screenshot_of_Colobot.png"
 tags: [jeu, heritage, strategy]
 ---
 

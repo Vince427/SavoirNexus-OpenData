@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3110025
 title: "Golden Axe: The Revenge of Death Adder"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3110025
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/The_Revenge_of_Death_Adder_%28leaflet%29.png"
 tags: [jeu, heritage, fighting, hack-and-slash]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4051552
 title: "Shatterhand"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4051552
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-10-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/Shatterhand_cover.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

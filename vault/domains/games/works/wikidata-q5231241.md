@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5231241
 title: "The Tower of Druaga"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5231241
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-07-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/TheTowerofDruaga_arcadeflyer.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

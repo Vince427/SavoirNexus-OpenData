@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1154104
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-27
+cover_url: https://upload.wikimedia.org/wikipedia/en/8/87/Dj-hero-cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1154104:obs-coffre-aleatoire-01

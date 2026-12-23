@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q785735
 title: "Test Drive 2001"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q785735
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bc/Test_Drive_2001_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1408991
 title: "Final Fantasy Legend II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1408991
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a4/Final_Fantasy_Legend_II_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

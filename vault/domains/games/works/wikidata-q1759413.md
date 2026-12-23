@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1759413
 title: "Myth: History in the Making"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1759413
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/Myth_History_in_the_Making_Cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

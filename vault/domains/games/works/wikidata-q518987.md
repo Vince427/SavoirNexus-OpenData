@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q518987
 title: "Donkey Kong Country"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q518987
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Donkey_Kong_Country_SNES_cover.png"
 tags: [jeu, heritage, platformer]
 ---
 

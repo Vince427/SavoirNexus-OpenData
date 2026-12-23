@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q47493611
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-04-05
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/6d/Aikatsu_friends_poster.jpg
 tags: [jeu, audited, released, card-game]
 observations:
   - id: wikidata-q47493611:obs-coffre-aleatoire-01

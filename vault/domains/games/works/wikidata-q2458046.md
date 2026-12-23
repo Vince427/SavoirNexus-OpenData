@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2458046
 title: "Diner Dash"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2458046
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0e/Diner_Dash_box_art.png"
 tags: [jeu, heritage, strategy]
 ---
 

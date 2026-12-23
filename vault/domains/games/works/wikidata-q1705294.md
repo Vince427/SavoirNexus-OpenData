@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1705294
 title: "Pokémon Snap"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1705294
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Pok%C3%A9mon_Snap_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2738507
 title: "Shadow Hearts: From the New World"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2738507
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/From_The_New_World.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2137362
 title: "Jackie Chan Adventures"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2137362
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Jackie_Chan_Adventures_Ps2.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

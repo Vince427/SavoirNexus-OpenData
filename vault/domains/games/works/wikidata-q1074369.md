@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1074369
 title: "Fatal Fury Special"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1074369
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-09-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Fatal_Fury_Special_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

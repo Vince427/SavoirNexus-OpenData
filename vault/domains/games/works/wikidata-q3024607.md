@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3024607
 title: "Tintin : Objectif Aventure"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3024607
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Destination_Adventure.png"
 tags: [jeu, heritage, rpg]
 ---
 

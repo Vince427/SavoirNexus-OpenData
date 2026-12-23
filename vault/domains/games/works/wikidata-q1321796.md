@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1321796
 title: "Doraemon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1321796
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/Doraemon_Famicomboxart.png"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

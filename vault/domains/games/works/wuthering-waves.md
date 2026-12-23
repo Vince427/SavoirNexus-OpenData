@@ -11,7 +11,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 first_release: 2024-05-22
-cover_url: https://cdn2.unrealengine.com/egs-wutheringwaves-kurogame-s1-2560x1440-e17f7b5368a5.jpg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/0824607929996717a3e4a2506668567fbef60517/header.jpg
 published_by: /domains/games/orgs/kuro-games
 storefronts: [epic, app-store, google-play, psn]
 metadata_provenance: "Kuro Games Official & Epic Games Store"

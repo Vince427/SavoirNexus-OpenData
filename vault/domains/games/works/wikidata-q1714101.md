@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1714101
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-17
+cover_url: https://upload.wikimedia.org/wikipedia/en/5/50/Just_Dance_%28Wii%29_boxart.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1714101:obs-coffre-aleatoire-01

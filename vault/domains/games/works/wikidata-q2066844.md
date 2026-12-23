@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2066844
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-08
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/d2/Hatsune_Miku_and_Future_Stars_Project_Mirai.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2066844:obs-coffre-aleatoire-01

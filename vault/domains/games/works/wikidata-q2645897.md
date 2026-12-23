@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2645897
 title: "Home Alone 2: Lost in New York"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2645897
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/59/HomeAlone2LINY.jpg"
 tags: [jeu, heritage, action]
 ---
 

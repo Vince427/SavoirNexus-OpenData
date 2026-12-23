@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q102303
 title: "Akalabeth: World of Doom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q102303
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1979-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/Akalabeth_box.JPG"
 tags: [jeu, heritage, rpg]
 ---
 

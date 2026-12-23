@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2569791
 title: "Pac-Man World"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2569791
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Pac-Man_World.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

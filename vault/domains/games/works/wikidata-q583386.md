@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q583386
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-31
+cover_url: https://upload.wikimedia.org/wikipedia/en/5/55/The_last_guy_SCEJ_logo.png
 tags: [jeu, audited, released, puzzle]
 observations:
   - id: wikidata-q583386:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q100096
 title: "Mega Man X2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q100096
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cb/Mmx2_box.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

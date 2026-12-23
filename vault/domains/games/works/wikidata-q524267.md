@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q524267
 title: "Frogger"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q524267
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg/500px-Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg"
 tags: [jeu, heritage, action]
 ---
 

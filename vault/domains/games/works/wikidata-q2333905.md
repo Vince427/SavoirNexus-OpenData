@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2333905
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-07-24
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/a0/Gh-encore-rocks-the-80s-cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2333905:obs-coffre-aleatoire-01

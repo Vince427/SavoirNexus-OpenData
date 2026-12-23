@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1575476
 title: "Hang-On"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1575476
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-07-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Hang_on_arcade_flyer.png"
 tags: [jeu, heritage, racing]
 ---
 

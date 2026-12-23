@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q569822
 title: "Crash Bandicoot 2: Cortex Strikes Back"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q569822
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e6/Crash_Bandicoot_2_Cortex_Strikes_Back_Game_Cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

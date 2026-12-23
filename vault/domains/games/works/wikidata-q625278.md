@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q625278
 title: "Pocket Bomberman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q625278
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Pocket_Bomberman_cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

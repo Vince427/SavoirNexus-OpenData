@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1800074
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/Lady_Bug_Arcade_Flyer.png"
 tags: [jeu, heritage]
 ---
 

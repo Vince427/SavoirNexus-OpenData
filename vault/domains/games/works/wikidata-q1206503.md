@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1206503
 title: "Mario Party Advance"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1206503
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/Mario_Party_Advance_Box.jpg"
 tags: [jeu, heritage, party]
 ---
 

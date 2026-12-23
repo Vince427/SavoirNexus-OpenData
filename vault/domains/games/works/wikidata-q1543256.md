@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1543256
 title: "Thunder Force III"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1543256
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-06-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Thunder_Force_III_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

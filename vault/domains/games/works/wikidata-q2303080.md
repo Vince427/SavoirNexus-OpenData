@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2303080
 title: "Black Tiger"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2303080
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-08-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Black_Tiger_game_flyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

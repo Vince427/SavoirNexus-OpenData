@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1055893
 title: "School Days"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1055893
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/SchoolDays.png"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3007689
 title: "Disruptor"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3007689
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/65/Disruptor_cover_art.PNG"
 tags: [jeu, heritage, shooter]
 ---
 

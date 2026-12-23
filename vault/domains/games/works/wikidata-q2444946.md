@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2444946
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-21
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/b6/Valkyria_Chronicles_II.jpg
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q2444946:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2223652
 title: "RC Pro AM 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2223652
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/RC_Pro_Am_2_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q115806
 title: "Heavy Metal: FAKK2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q115806
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/Heavymetalfakk2box.jpg"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

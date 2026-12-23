@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3141541
 title: "Mega Bomberman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3141541
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Bomberman_94_PC_Engine_Cover_Art.jpg"
 tags: [jeu, heritage, action]
 ---
 

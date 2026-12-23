@@ -8,6 +8,7 @@ coverage_status: heritage
 wikidata_id: Q1431716
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1975-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Whacamole.jpg/500px-Whacamole.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7712517
 title: "Kuri Kuri Mix"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7712517
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Cookiecreamps2.PNG"
 tags: [jeu, heritage, action, adventure]
 ---
 

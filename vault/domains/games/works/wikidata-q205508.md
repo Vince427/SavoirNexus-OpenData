@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q205508
 title: "BallBlazer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q205508
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-03-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/Ballblazer_Coverart.png"
 tags: [jeu, heritage, action, sports]
 ---
 

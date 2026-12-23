@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q585951
 title: "Feeding Frenzy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q585951
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Feeding_frenzy_1_xbox_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

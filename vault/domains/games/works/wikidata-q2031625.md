@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2031625
 title: "Frank Herbert's Dune"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2031625
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/FH_Dune_Game.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

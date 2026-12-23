@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2713289
 title: "Monstres et Cie : L'Île de l'épouvante"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2713289
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ad/Monsters%2C_Inc._Scream_Team_cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

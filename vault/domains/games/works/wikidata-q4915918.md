@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4915918
 title: "Bird Week"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4915918
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-06-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/14/BirdWeekJPBoxShotforNES.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

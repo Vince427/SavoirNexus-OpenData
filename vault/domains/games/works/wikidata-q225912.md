@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q225912
 title: "Kingdom Hearts"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q225912
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/Kingdom_Hearts.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

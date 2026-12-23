@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2068074
 title: "Alexandre"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2068074
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/Alexander_%28video_game%29.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

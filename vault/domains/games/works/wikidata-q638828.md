@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q638828
 title: "Dr. Jekyll and Mr. Hyde"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q638828
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-04-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/DrJekyllAndMrHydeNESBoxart.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

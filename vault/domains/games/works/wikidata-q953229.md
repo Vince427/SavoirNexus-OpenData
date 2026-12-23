@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q953229
 title: "Advance Wars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q953229
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/Advance_Wars_Coverart.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1998483
 title: "Ronaldo V-Football"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1998483
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-05-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/RonaldoVFootballCOVER.jpg"
 tags: [jeu, heritage, sports]
 ---
 

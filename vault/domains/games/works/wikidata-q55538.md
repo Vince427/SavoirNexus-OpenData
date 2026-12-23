@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55538
 title: "007: Licence to Kill"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q55538
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-04-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/James_Bond_Licence_Atari.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

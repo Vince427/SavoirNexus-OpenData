@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3494344
 title: "La Guerre des mondes"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3494344
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Jeff_Wayne%27s_The_War_of_the_Worlds_cover.png"
 tags: [jeu, heritage, strategy]
 ---
 

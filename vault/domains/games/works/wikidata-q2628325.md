@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2628325
 title: "Demon's Crest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2628325
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/Demon%27s_Crest_Game_Cover.png"
 tags: [jeu, heritage, platformer]
 ---
 

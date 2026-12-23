@@ -8,6 +8,7 @@ coverage_status: heritage
 wikidata_id: Q389929
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Gnome-xbill_level_20_gnome-games_1.4.0.3_sshot20040803.png"
 tags: [jeu, heritage]
 ---
 

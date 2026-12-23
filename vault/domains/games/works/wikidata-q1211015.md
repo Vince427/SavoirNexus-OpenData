@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1211015
 title: "Mario Party 6"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1211015
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/Mario_Party_6_Coverart.png"
 tags: [jeu, heritage, party]
 ---
 

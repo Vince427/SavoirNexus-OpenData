@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2201706
 title: "The Simpsons: Night of the Living Treehouse of Horror"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2201706
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/The_Simpsons_-_Night_of_the_Living_Treehouse_of_Horror_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

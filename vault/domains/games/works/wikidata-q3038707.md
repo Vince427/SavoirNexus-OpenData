@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3038707
 title: "Dragon Ball Z: Budokai 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3038707
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/DBZ_Budokai_3.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

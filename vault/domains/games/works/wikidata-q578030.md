@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q578030
 title: "Albert Odyssey: Legend of Eldean"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q578030
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e6/Albert_Odyssey_Legend_of_Eldean.png"
 tags: [jeu, heritage, rpg]
 ---
 

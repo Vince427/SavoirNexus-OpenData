@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2844157
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f4/Amped_freestyle_snowboarding.jpg"
 tags: [jeu, heritage]
 ---
 

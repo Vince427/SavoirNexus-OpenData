@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1988293
 title: "Popotan"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1988293
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/PopotanDVDROM.png"
 tags: [jeu, heritage, adventure]
 ---
 

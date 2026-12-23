@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1141946
 title: "Final Fight Apocalypse Force"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1141946
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-11-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Final_Fight_Promo_Poster.png"
 tags: [jeu, heritage, fighting]
 ---
 

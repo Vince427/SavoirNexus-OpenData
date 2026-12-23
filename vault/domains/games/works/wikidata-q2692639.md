@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2692639
 title: "Crusaders of Might and Magic"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2692639
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/42/CrusadersOfMightAndMagicBox.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2110427
 title: "Super Monaco GP"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2110427
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-08-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2d/Super_Monaco_GP_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

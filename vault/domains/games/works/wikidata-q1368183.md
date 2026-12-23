@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1368183
 title: "Hotel Mario"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1368183
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-04-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Hotel_Mario.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

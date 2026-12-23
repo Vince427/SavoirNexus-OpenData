@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q477882
 title: "Wing Commander: Prophecy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q477882
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/WC_Prophecy_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

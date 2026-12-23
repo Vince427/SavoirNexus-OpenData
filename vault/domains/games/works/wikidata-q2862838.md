@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2862838
 title: "Army Men: Sarge's War"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2862838
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Army_Men_-_Sarge%27s_War_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

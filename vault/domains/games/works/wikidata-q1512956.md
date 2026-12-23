@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1512956
 title: "Tony Hawk's Pro Skater 4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1512956
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/THPS4.jpg"
 tags: [jeu, heritage, sports]
 ---
 

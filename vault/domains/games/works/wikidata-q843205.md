@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q843205
 title: "Kingdom Hearts: Chain of Memories"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q843205
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/KingdomHeartsCoMCover_.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

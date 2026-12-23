@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q11313808
 title: "Super Puzzle Bobble 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q11313808
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/Super_Puzzle_Bobble_2_PS2_cover.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

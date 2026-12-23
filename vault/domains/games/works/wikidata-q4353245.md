@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4353245
 title: "Alcahest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4353245
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Alcahest_cover_art.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

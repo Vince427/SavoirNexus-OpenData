@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q903406
 title: "Jack Bros."
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q903406
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/Jack_Bros_Virtual_Boy_North_American_release.png"
 tags: [jeu, heritage, action]
 ---
 

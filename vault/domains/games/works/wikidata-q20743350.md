@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: cataloged
+cover_url: https://upload.wikimedia.org/wikipedia/en/7/7f/THG_logo_current.webp
 wikidata_id: Q20743350
 metadata_provenance: "Wikidata (CC0)"
 publication_status: announced

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1142341
 title: "Crystal Castles"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1142341
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/Crystal_castles_poster.png"
 tags: [jeu, heritage, action]
 ---
 

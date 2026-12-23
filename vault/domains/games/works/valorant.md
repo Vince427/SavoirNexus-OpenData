@@ -9,7 +9,7 @@ game_modes: [multiplayer, pvp]
 monetization_model: free-to-play
 coverage_status: audited
 first_release: 2020-06-02
-cover_url: https://brand.riotgames.com/static/images/valorant/logo-thumbnail.png
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Valorant_logo_-_pink_color_version.svg/960px-Valorant_logo_-_pink_color_version.svg.png
 published_by: /domains/games/orgs/riot-games
 wikidata_id: Q86919275
 metadata_provenance: "Wikidata (CC0)"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1057155
 title: "Kimi ga nozomu eien"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1057155
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-08-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f4/Kiminozo_coverart.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

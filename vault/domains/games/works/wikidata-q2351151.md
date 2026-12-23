@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2351151
 title: "Dragon Quest Monsters: Terry's Wonderland"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2351151
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d7/Dragonwarrior1.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

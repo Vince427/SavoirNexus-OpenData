@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2710703
 title: "Blades of Steel"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2710703
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-07-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Blades_of_Steel_cover.png"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q692715
 title: "X-Men: Children of the Atom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q692715
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/X-Men_COTA_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

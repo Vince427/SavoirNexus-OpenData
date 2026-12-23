@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q598908
 title: "Power Strike"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q598908
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-02-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Aleste_Cover.png"
 tags: [jeu, heritage, shooter]
 ---
 

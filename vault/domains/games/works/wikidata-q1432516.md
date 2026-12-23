@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1432516
 title: "Daytona USA 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1432516
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Daytona_USA_2_flyer.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1133204
 title: "Street Fighter II : The World Warrior"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1133204
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-02-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/SF2_JPN_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

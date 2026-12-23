@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2927403
 title: "Bubsy 3D: Furbitten Planet"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2927403
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/11/Bubsy_3D.png"
 tags: [jeu, heritage, platformer]
 ---
 

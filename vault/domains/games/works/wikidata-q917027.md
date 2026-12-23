@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q917027
 title: "Pengo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q917027
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Pengo_arcade_flyer.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

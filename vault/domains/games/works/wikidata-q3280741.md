@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3280741
 title: "F1 2000"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3280741
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/F1_2000_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

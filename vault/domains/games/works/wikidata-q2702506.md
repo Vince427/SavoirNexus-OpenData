@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2702506
 title: "Harvest Moon 64"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2702506
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-02-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Harvest_Moon_64_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

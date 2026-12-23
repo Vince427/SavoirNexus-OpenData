@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q847471
 title: "Full Throttle"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q847471
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-04-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Full_Throttle_artwork.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

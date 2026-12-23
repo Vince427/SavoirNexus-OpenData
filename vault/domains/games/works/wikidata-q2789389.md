@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2789389
 title: "James Pond 3: Operation Starfish"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2789389
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/James_Pond_3.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q349327
 title: "The Adventures of Tom Sawyer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q349327
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-02-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cf/NES_Adventures_of_Tom_Sawyer_Box.JPG"
 tags: [jeu, heritage, action]
 ---
 

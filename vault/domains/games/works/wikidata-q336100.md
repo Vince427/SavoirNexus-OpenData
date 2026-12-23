@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q336100
 title: "Tales of Destiny"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q336100
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Todbox.jpeg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2849654
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Kelly_Slater%27s_Pro_Surfer_Coverart.png"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55673
 title: "R-Type"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q55673
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/80/R-Type_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

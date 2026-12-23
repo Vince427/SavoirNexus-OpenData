@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3284042
 title: "Ed, Edd n Eddy: Jawbreakers!"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3284042
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/Ed%2C_Edd_n_Eddy_-_Jawbreakers_%28cover_art%29.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

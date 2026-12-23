@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6453694
 title: "Monster Hunter Freedom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6453694
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/03/MonsterHunterFreedom-NorthAmericanVersion-FrontCover.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

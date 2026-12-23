@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q390291
 title: "Donkey Kong 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q390291
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-07-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/Dk3_arcade.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

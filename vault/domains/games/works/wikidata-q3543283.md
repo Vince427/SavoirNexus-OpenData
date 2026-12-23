@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3543283
 title: "DONKEY.BAS"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3543283
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/it/9/95/Donkey.png"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2329383
 title: "The Amazing Spider-Man vs. The Kingpin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2329383
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9a/The_Amazing_Spider-Man_vs._The_Kingpin_cover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

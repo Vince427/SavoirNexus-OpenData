@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q909130
 title: "Gradius IV: Fukkatsu"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q909130
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-02-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Gradius_IV_arcade_flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

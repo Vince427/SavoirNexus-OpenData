@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q764619
 title: "Space Squash"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q764619
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/Virtual_Boy_Space_Squash_cover_art.jpg"
 tags: [jeu, heritage, sports]
 ---
 

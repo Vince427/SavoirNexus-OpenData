@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3282596
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-14
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/3f/Everybody_Votes_Channel.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q3282596:obs-coffre-aleatoire-01

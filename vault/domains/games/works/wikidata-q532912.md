@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q532912
 title: "Heroes of Might and Magic II: The Succession Wars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q532912
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Heroes_2_cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1166169
 title: "Dark Cloud"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1166169
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/Dark_Cloud_PS2_Game_cover.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

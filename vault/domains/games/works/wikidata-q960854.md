@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q960854
 title: "Team Buddies"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q960854
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/Team_Buddies_Cover_Art.jpg"
 tags: [jeu, heritage, action, strategy]
 ---
 

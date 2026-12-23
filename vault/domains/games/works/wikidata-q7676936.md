@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7676936
 title: "Tak: The Great Juju Challenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7676936
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Tak_-_The_Great_Juju_Challenge_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

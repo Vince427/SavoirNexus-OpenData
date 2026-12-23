@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1575181
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-01-21
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/bb/Skate_2_Cover.jpg
 tags: [jeu, audited, released, sports]
 observations:
   - id: wikidata-q1575181:obs-coffre-aleatoire-01

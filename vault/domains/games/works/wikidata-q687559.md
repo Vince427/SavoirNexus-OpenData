@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q687559
 title: "Final Fantasy III"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q687559
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/Ff3cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

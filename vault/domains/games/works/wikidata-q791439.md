@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q791439
 title: "Battlefield 1942"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q791439
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/Battlefield_1942_Box_Art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1758708
 title: "Technomage"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1758708
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/Technomage_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q927730
 title: "NHL 2001"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q927730
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/NHL_2001_Coverart.jpg"
 tags: [jeu, heritage, sports]
 ---
 

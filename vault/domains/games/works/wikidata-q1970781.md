@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1970781
 title: "Jagged Alliance"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1970781
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Jagged_Alliance_cover.png"
 tags: [jeu, heritage, rpg]
 ---
 

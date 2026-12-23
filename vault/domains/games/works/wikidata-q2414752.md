@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2414752
 title: "Toy Story"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2414752
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e5/Toy_Story_Video_Game_SNES.png"
 tags: [jeu, heritage, platformer]
 ---
 

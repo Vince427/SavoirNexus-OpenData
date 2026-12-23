@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4389317
 title: "dispositif de jeu à tube cathodique"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q4389317
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1947-01-28
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Cathode_ray_tube_amusement_device_-_schematic.jpg/500px-Cathode_ray_tube_amusement_device_-_schematic.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

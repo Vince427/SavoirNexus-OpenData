@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1369501
 title: "Gran Turismo Concept"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1369501
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7f/Gran_turismo_concept_2001_pack.jpg"
 tags: [jeu, heritage, racing]
 ---
 

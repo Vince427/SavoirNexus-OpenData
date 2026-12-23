@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q17625797
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-18
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Trivia_Crack_Logo.png/960px-Trivia_Crack_Logo.png
 tags: [jeu, audited, released, puzzle]
 observations:
   - id: wikidata-q17625797:obs-coffre-aleatoire-01

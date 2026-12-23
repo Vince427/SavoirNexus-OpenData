@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1214813
 title: "Challenger"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1214813
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-10-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Challenger_boxart.png"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

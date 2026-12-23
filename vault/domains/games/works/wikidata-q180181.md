@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q180181
 title: "GoldenEye : Au service du mal"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q180181
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/Grabox.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

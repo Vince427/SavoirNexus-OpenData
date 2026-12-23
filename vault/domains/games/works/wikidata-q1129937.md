@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1129937
 title: "P.N.03"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1129937
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/PN03NTSCcover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

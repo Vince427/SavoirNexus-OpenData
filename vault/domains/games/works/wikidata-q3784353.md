@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3784353
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-13
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/6b/BookOfSpells.jpg
 tags: [jeu, audited, released, augmented-reality]
 observations:
   - id: wikidata-q3784353:obs-coffre-aleatoire-01

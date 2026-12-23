@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2421926
 title: "Castlevania: The New Generation"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2421926
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/Castlevania_Bloodlines.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1742195
 title: "King's Quest III: To Heir Is Human"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1742195
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-10-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/SierraOnLine-Box-KingsQuest3.jpg/500px-SierraOnLine-Box-KingsQuest3.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3542597
 title: "Two Crude"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3542597
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-05-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Two_Crude_Arcade_Flyer.png"
 tags: [jeu, heritage, fighting, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q608498
 title: "Lands of Lore 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q608498
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Lands_of_Lore_III.PNG"
 tags: [jeu, heritage, rpg]
 ---
 

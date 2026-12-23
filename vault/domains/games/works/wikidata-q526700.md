@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q526700
 title: "Jak II : Hors-la-loi"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q526700
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/JakIIbox.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

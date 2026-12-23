@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1998860
 title: "Grabbed by the Ghoulies"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1998860
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Gbtgntscboxart.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

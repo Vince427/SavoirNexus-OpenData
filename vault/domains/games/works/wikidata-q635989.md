@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q635989
 title: "Dragon Ball Z: Legends"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q635989
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/Sega_Saturn_Dragon_Ball_Z_-_Idainaru_Dragon_Ball_Densetsu_cover_art.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

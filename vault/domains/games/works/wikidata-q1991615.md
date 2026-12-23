@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1991615
 title: "Lunar: The Silver Star"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1991615
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-06-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/LTSS_E_Boxart.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

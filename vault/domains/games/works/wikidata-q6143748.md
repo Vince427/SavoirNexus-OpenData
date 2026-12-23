@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6143748
 title: "Lufia II: Rise of the Sinistrals"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6143748
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-02-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/Lufia_II.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

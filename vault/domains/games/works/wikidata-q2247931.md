@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2247931
 title: "Haunted Castle"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2247931
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-09-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Haunted_Castle_flyer.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

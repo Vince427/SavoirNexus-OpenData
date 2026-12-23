@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7750358
 title: "The Mark of Kri"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7750358
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/The_Mark_of_Kri_Coverart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

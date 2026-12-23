@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1950716
 title: "The Guardian Legend"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1950716
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-02-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/TGL_Box.jpg"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

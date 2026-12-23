@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4639069
 title: "4 Nin Uchi Mahjong"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4639069
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-11-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/4NinuchiMahjongBoxArt.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

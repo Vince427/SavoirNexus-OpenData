@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q17155554
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/17/Just_Dance_Now_cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q17155554:obs-coffre-aleatoire-01

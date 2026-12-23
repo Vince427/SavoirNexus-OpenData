@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2731595
 title: "Golf"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2731595
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Golf_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

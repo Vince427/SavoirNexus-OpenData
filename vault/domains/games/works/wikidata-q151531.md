@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q151531
 title: "Sonic the Hedgehog Chaos"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q151531
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/Sonic_the_Hedgehog_Chaos_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

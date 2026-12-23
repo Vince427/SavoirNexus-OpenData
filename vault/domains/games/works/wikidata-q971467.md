@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q971467
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-03-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Hitori.svg/500px-Hitori.svg.png"
 tags: [jeu, heritage, puzzle]
 ---
 

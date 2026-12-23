@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1760749
 title: "Lost in Blue"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1760749
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fb/Lost_in_Blue.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q932349
 title: "Medal of Honor : Batailles du Pacifique"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q932349
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/PacificAssaultBox.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2415823
 title: "Marvel vs. Capcom: Clash of Super Heroes"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2415823
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/MvC_Cover_Art.png"
 tags: [jeu, heritage, fighting]
 ---
 

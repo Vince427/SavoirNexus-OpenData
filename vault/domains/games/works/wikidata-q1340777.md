@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1340777
 title: "InkBall"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1340777
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/InkBall_Vista.png"
 tags: [jeu, heritage, puzzle]
 ---
 

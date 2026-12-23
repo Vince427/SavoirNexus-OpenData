@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3259252
 title: "Les Looney Tunes passent à l'action"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3259252
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/LTBA_front.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

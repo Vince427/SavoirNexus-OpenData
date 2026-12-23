@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q971188
 title: "Gargoyle's Quest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q971188
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-05-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cb/Gargoyles_Quest.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

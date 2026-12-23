@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1608476
 title: "Yakuza"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1608476
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Yakuza-sega.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1894954
 title: "Quartet"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1894954
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/Sega_Quartet_arcade_game_flyer.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

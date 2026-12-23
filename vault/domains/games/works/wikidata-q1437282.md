@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1437282
 title: "Forge of Empires"
@@ -6,12 +6,14 @@ lang: fr
 platforms: [pc, web]
 platforms_source: ["web browser", "personal computer", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [multiplayer]
 genres_source: ["online game", "strategy video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1437282
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-04-17
+cover_url: https://upload.wikimedia.org/wikipedia/fr/a/a9/Foe-logo.png
 tags: [jeu, audited, strategy]
 observations:
   - id: wikidata-q1437282:obs-coffre-aleatoire-01
@@ -102,18 +104,18 @@ observations:
 
 # Forge of Empires
 
-**Forge of Empires** est une oeuvre sortie initialement en 2012, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q1437282` (Wikidata : [Q1437282](https://www.wikidata.org/wiki/Q1437282)).
+**Forge of Empires** est une œuvre sortie initialement en 2012, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q1437282` (Wikidata : [Q1437282](https://www.wikidata.org/wiki/Q1437282)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **free-to-play**) met en evidence **6 pratique(s) observee(s)** sur 6 :
-- **[OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mecanique identifiee et documentee sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **free-to-play**) met en évidence **6 pratique(s) observée(s)** sur 6 :
+- **[OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mécanique identifiée et documentée sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 Stratégie MMO F2P (InnoGames) avec Diamants (monnaie premium), Event Passes saisonniers, coffres d'événements aléatoires, offres à minuteur, jauge de Points Forge horaire et avantages militaires/économiques payants.

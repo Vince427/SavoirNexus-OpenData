@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1166163
 title: "Dark Chronicle"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1166163
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/Dark_Chronicle_Coverart.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

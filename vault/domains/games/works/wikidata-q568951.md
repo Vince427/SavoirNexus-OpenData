@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q568951
 title: "Tales of Rebirth"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q568951
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Tales_of_Rebirth_%28game_box_art%29.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

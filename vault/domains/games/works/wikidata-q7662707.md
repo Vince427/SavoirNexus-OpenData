@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q7662707
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-01
+cover_url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Synthesia_logo.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q7662707:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q913223
 title: "FIFA 98 : En route pour la Coupe du monde"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q913223
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9a/FIFA_98_cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

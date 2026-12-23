@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q20647705
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-04-30
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/38/Marvel_Future_Fight_loading_screen.jpg
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q20647705:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2074302
 title: "Shining Force Gaiden II"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2074302
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Shining_Force_Hajya.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

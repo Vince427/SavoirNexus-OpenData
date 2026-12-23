@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2361559
 title: "To the Earth"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2361559
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/Totheaf.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

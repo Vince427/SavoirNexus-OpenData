@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1776302
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Doaxbvbox.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1314490
 title: "MUGEN"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1314490
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-27
+cover_url: "https://thumb.wikimedia.org/wikipedia/it/thumb/3/3c/Mugen.jpg/500px-Mugen.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

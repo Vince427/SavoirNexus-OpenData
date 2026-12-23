@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q386925
 title: "Empire City: 1931"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q386925
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a4/Empire_City_1931_Flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

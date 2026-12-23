@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q634293
 title: "Magic Carpet"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q634293
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Magic_Carpet_cover.png"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2483289
 title: "Drakan : Les Chevaliers du feu"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2483289
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/Drakan_-_Order_of_the_Flame_Coverart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

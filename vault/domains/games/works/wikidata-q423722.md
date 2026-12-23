@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q423722
 title: "Akuma-kun"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q423722
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Akuma-kun_1.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

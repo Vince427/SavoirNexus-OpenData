@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2201095
 title: "Bloody Roar 2: Bringer of the New Age"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2201095
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/Bloody_Roar_2.webp"
 tags: [jeu, heritage, fighting]
 ---
 

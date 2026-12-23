@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q547836
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-19
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/9b/SimCity_Creator_Wii_Game_Cover_Art.jpg
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q547836:obs-coffre-aleatoire-01

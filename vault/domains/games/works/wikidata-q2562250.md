@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2562250
 title: "The Legend of Dragoon"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2562250
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Legend_of_Dragoon.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

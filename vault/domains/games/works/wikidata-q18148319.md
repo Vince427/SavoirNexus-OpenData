@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q18148319
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-24
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/ef/Asphalt_Overdrive_screenshot.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q18148319:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2756701
 title: "R: Racing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2756701
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/Racingbox.jpg"
 tags: [jeu, heritage, racing]
 ---
 

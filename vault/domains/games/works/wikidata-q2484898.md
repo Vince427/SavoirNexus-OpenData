@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2484898
 title: "Tiny Toon Adventures 2: Montana's Movie Madness"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2484898
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/TT_MMM.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

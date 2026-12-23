@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2662055
 title: "Gothic II : La Nuit des Corbeaux"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2662055
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/G2-NotR_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

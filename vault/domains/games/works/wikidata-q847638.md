@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q847638
 title: "Planescape: Torment"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q847638
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Planescape-torment-box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

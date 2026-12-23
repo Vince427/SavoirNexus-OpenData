@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2039873
 title: "Musha Aleste: Full Metal Fighter Ellinor"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2039873
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/MUSHA.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

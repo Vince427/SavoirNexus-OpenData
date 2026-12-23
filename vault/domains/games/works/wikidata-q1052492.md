@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1052492
 title: "B-17 Flying Fortress"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1052492
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/B-17_Flying_Fortress_%28video_game%29.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

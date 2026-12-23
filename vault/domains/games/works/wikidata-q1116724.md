@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1116724
 title: "Homeworld"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1116724
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/Homeworld_%28video_game%29_box_art.jpg"
 tags: [jeu, heritage, simulation, strategy]
 ---
 

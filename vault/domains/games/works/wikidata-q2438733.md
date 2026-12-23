@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2438733
 title: "The Simpsons: Bart's House of Weirdness"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2438733
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/Weirdness.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

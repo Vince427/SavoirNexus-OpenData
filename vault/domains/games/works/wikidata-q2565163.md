@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2565163
 title: "The Flintstones: The Rescue of Dino and Hoppy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2565163
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/Flintstones_Rescue_of_Dino_%26_Hoppy.png"
 tags: [jeu, heritage, platformer]
 ---
 

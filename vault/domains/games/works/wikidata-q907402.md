@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q907402
 title: "Racing Lagoon"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q907402
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Racing_Lagoon_cover.jpg"
 tags: [jeu, heritage, racing, rpg]
 ---
 

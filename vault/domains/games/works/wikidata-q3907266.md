@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3907266
 title: "Police Quest II: The Vengeance"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3907266
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-11-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/SierraOnLine-Box-PoliceQuest2.jpg/500px-SierraOnLine-Box-PoliceQuest2.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

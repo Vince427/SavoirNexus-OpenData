@@ -9,8 +9,9 @@ game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage
 first_release: 2001-09-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/95/Silent_Hill_2.jpg"
 published_by: /domains/games/orgs/konami
-wikidata_id: Q835564
+wikidata_id: Q752835
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "SH2 Classic"

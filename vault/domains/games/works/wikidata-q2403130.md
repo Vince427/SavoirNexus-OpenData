@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2403130
 title: "NARC"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2403130
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Narc_arcade_flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

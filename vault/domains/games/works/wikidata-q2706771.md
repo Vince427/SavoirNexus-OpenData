@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2706771
 title: "Tomb Raider : La Malédiction de l'épée"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2706771
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Tomb_Raider_-_Curse_of_the_Sword.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

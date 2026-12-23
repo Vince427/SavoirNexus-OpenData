@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5470030
 title: "Formation Z"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5470030
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Formation_Z_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

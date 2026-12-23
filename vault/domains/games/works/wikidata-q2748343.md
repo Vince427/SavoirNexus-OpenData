@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2748343
 title: "Spider-Man and the X-Men: Arcade's Revenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2748343
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Spider-Man_and_the_X-Men_-_Arcade%27s_Revenge_Coverart.png"
 tags: [jeu, heritage, action, platformer]
 ---
 

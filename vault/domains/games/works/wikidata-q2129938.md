@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2129938
 title: "Operation Jupiter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2129938
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/00/Hostages_box.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

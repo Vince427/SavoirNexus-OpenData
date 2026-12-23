@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2736071
 title: "Stuntman"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2736071
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Stuntman.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

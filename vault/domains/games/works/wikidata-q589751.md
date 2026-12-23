@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q589751
 title: "Project Gotham Racing"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q589751
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/Project_Gotham_Racing_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

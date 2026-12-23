@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q4726421
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-09-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Alien_Crush_Coverart.png"
 tags: [jeu, heritage]
 ---
 

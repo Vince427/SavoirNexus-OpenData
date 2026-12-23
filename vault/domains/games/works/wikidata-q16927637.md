@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q16927637
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-28
+cover_url: https://upload.wikimedia.org/wikipedia/commons/1/13/Don%27t_Tap_the_White_Tile_screenshot.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q16927637:obs-coffre-aleatoire-01

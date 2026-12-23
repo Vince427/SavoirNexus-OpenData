@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7578980
 title: "Bob l'éponge : Revenge of the Flying Dutchman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7578980
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e8/Spongebob_Squarepants_-_Revenge_of_the_Flying_Dutchman_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

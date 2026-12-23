@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q607073
 title: "NHL Hockey 94"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q607073
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/NHL_%2794_Cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

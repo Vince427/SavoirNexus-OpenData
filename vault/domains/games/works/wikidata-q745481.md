@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q745481
 title: "Dragon Quest X"
@@ -6,12 +6,14 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Docomo Market", "Nintendo 3DS", "Wii U", "Wii", "Microsoft Windows"]
 genres: [mmo, rpg, strategy]
+game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game", "turn-based Japanese role-playing game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q745481
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-08-02
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/67/Dragon_Quest_X_Box_Art.jpg
 tags: [jeu, audited, mmo, rpg, strategy]
 observations:
   - id: wikidata-q745481:obs-coffre-aleatoire-01
@@ -102,18 +104,18 @@ observations:
 
 # Dragon Quest X
 
-**Dragon Quest X** est une oeuvre sortie initialement en 2012, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q745481` (Wikidata : [Q745481](https://www.wikidata.org/wiki/Q745481)).
+**Dragon Quest X** est une œuvre sortie initialement en 2012, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q745481` (Wikidata : [Q745481](https://www.wikidata.org/wiki/Q745481)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **subscription**) met en evidence **3 pratique(s) observee(s)** sur 6 :
-- **[OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **subscription**) met en évidence **3 pratique(s) observée(s)** sur 6 :
+- **[OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
+- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 MMORPG à abonnement mensuel (Square Enix) : loteries/coffres dans l'outil compagnon, devises **Crysta** / **Gems** payantes et vente de trèfles de bonus XP/butin dans le DQX Shop.

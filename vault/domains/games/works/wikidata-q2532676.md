@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2532676
 title: "Battletoads and Double Dragon: The Ultimate Team"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2532676
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/BattleToadsDoubleDragon.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

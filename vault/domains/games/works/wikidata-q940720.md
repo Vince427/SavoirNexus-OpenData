@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q940720
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-15
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/ef/Retro_Game_Challenge_Coverart.png
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q940720:obs-coffre-aleatoire-01

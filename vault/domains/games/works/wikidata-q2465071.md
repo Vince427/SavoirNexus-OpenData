@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2465071
 title: "Evil Dead: Regeneration"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2465071
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Evil_Dead_Regeneration.jpg"
 tags: [jeu, heritage, action]
 ---
 

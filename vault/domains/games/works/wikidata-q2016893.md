@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2016893
 title: "TouchDown Fever"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2016893
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/TouchDownFever_arcadeflyer.png"
 tags: [jeu, heritage, sports]
 ---
 

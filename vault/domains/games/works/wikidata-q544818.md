@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q544818
 title: "Les Chevaliers de Baphomet : Les Boucliers de Quetzalcoatl"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q544818
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bc/Broken_Sword_2_cover.png"
 tags: [jeu, heritage, adventure]
 ---
 

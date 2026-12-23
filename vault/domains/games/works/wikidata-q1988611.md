@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1988611
 title: "Pro Evolution Soccer 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1988611
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Pro_Evolution_Soccer_2.jpg"
 tags: [jeu, heritage, sports]
 ---
 

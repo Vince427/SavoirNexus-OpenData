@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5229996
 title: "Ys IV: Mask of the Sun"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5229996
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/Ys_4_Mask_of_the_Sun_cover.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

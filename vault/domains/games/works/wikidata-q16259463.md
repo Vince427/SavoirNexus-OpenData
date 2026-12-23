@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q16259463
 title: "Echo Night"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q16259463
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/10/Echo_Night_cover.png"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2664169
 title: "Two Thrones"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2664169
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/Two-thrones-cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

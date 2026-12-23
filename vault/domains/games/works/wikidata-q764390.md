@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q764390
 title: "Desert Demolition"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q764390
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/60/Desert_Demolition_front.jpg"
 tags: [jeu, heritage, action]
 ---
 

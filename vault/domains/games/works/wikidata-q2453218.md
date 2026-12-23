@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2453218
 title: "Armored Core: Nexus"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2453218
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Armored_Core_-_Nexus_cover.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

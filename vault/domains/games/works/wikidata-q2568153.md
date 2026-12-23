@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2568153
 title: "Raid on Bungeling Bay"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2568153
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/Raid_on_Bungeling_Bay_Cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

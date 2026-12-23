@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q98893729
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-11-13
+cover_url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Game_%26_Watch-_Super_Mario_Bros._logo.png
 tags: [jeu, audited, released, platformer]
 observations:
   - id: wikidata-q98893729:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1648458
 title: "Omega Boost"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1648458
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Omega_Boost_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

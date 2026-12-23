@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1865060
 title: "Gauntlet II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1865060
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/Gauntlet_II_game_flyer.png"
 tags: [jeu, heritage, action, hack-and-slash]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1002503
 title: "Buggy Boy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1002503
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Buggy_Boy_arcade_flyer.jpg"
 tags: [jeu, heritage, racing]
 ---
 

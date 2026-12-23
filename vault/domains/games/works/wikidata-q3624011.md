@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3624011
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-14
+cover_url: https://upload.wikimedia.org/wikipedia/en/7/7c/ArtAcademyUSBoxart.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q3624011:obs-coffre-aleatoire-01

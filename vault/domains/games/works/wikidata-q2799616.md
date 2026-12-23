@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2799616
 title: "F1 Championship : Saison 2000"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2799616
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/F1_Championship_Season_2000_PS2_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

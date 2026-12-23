@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q21129987
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/cb/Yo-kai_Watch_2_Bony_Spirits_artwork.png
 tags: [jeu, audited, released, rpg]
 observations:
   - id: wikidata-q21129987:obs-coffre-aleatoire-01

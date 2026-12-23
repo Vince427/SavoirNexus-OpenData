@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2265268
 title: "Streets of SimCity"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2265268
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Streets_of_SimCity_cover.png"
 tags: [jeu, heritage, racing]
 ---
 

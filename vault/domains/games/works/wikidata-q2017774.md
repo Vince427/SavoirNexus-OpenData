@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2017774
 title: "Super Off Road"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2017774
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Super_Off_Road_Racer_ZX_Spectrum_Inlay.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55605
 title: "Boulder Dash"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q55605
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/Boulder_Dash_Original_Cover_Art.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

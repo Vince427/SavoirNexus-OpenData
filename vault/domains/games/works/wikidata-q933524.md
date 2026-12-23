@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q933524
 title: "Pilotwings 64"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q933524
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-06-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Pilotwings_64_box.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

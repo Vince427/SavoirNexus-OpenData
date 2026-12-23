@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2454468
 title: "Castlevania Legends"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2454468
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Castlevania_Legends.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

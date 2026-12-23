@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3038754
 title: "Dragon Quest Monsters 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3038754
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Tarasbox.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q267368
 title: "U.N. Squadron"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q267368
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/UN_Squadron_game_flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

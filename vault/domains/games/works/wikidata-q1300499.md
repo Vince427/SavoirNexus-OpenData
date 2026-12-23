@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1300499
 title: "Mortal Kombat Trilogy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1300499
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/MKTBox.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

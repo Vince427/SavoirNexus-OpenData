@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q340141
 title: "Ace of Aces"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q340141
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/69/Ace_of_Aces_%28video_game%29_Cover_Art.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

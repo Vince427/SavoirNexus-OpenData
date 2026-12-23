@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q768821
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/4a/The_Simpsons_-_Tapped_Out.png
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q768821:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q866397
 title: "Need for Speed : Poursuite infernale 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q866397
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/30/NFS_Hot_Pursuit_2_box_art.jpg"
 tags: [jeu, heritage, racing]
 ---
 

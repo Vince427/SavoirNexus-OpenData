@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q848547
 title: "The Legend of Heroes: A Tear of Vermillion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q848547
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/Loh4_The_Legend_of_Heroes_A_Tear_of_Vermillion.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

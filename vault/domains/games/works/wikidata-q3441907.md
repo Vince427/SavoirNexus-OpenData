@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3441907
 title: "Legends of Wrestling"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3441907
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Legends_of_Wrestling_Coverart.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

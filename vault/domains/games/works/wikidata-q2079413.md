@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2079413
 title: "Traverse USA"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2079413
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e2/MotoraceUSA_arcadeflyer.png"
 tags: [jeu, heritage, racing]
 ---
 

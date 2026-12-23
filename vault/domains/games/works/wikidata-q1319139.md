@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1319139
 title: "Kung-Fu Master"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1319139
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/KungFuMaster_arcadeflyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

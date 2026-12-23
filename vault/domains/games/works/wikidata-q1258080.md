@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1258080
 title: "Eternal Darkness: Sanity's Requiem"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1258080
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Eternal_Darkness_box.jpg"
 tags: [jeu, heritage, action, adventure, horror]
 ---
 

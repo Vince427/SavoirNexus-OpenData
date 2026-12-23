@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2067832
 title: "SoulCalibur II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2067832
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Soulcalibur_II_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

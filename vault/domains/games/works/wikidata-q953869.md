@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q953869
 title: "F-Zero: Maximum Velocity"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q953869
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/00/Fzmvpackshot_us.jpg"
 tags: [jeu, heritage, racing]
 ---
 

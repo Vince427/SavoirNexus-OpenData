@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2104578
 title: "Porsche Challenge"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2104578
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-06-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/Porsche_Challenge_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

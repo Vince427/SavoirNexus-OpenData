@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1638078
 title: "Chasse au Wumpus"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1638078
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1973-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/77/Ti_hunt_the_wumpus_boxart.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55536
 title: "10th Frame"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q55536
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/10th_frame_Cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

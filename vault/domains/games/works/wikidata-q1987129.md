@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1987129
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/The_Simpsons_Wrestling_Coverart.png"
 tags: [jeu, heritage]
 ---
 

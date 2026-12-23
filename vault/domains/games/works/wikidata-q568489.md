@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q568489
 title: "Adventure Island"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q568489
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-09-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Adventureisland.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q22019728
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-12-15
+cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/335670/header.jpg
 tags: [jeu, audited, released, rpg]
 observations:
   - id: wikidata-q22019728:obs-coffre-aleatoire-01

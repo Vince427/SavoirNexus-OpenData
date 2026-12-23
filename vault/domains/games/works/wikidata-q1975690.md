@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1975690
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-28
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/ca/Dance_Dance_Revolution_SuperNova_PS2.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1975690:obs-coffre-aleatoire-01

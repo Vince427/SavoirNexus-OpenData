@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2551647
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-25
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/f3/Ffccmlaaklogo.jpg
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q2551647:obs-coffre-aleatoire-01

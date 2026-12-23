@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2527040
 title: "Lemmings 2: The Tribes"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2527040
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Lemmings_2_box_art.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

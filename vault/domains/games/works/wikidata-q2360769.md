@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2360769
 title: "Les Quatre Fantastiques"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2360769
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/Fantastic_Four_PS2.jpg"
 tags: [jeu, heritage, action, adventure, fighting]
 ---
 

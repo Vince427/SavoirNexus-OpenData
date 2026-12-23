@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2473951
 title: "The Adventures of Rocky and Bullwinkle and Friends"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2473951
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Adventures_of_Rocky_and_Bullwinkle_NES_box_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

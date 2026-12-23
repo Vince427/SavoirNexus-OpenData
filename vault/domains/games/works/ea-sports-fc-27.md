@@ -10,6 +10,7 @@ monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
 first_release: 2026-09-25
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/48/FC_27_Cover.png
 published_by: /domains/games/orgs/electronic-arts
 wikidata_id: Q139548684
 metadata_provenance: "Wikidata (CC0) / EA"

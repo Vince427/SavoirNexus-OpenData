@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1382986
 title: "Rocket Knight Adventures"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1382986
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Rocket_Knight_Adventures_North_American_Genesis_box_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

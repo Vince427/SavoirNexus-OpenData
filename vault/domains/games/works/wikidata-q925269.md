@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q925269
 title: "Mortal Kombat 4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q925269
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Mortal_Kombat_4_cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

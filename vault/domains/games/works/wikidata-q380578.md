@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q380578
 title: "Asheron's Call"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q380578
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/Asheron%27s_Call_Coverart.jpg"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

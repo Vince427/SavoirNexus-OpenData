@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1404540
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-03-13
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/6/68/Gnugo-logo.png"
 tags: [jeu, heritage]
 ---
 

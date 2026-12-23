@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2601200
 title: "Donald Duck : Qui est PK ?"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2601200
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/Disney%27s_PK_-_Out_of_the_Shadows_Coverart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

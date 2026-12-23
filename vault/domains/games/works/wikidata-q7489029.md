@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q7489029
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/Shantae_Cover.jpg"
 tags: [jeu, heritage]
 ---
 

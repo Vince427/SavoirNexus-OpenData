@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1353918
 title: "Thexder"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1353918
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Thexder_cover.png"
 tags: [jeu, heritage, adventure]
 ---
 

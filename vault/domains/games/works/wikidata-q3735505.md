@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3735505
 title: "Everybody's Golf 4"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3735505
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Everybody%27s_Golf_4_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

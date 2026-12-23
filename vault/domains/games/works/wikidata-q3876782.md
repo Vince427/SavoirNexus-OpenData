@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3876782
 title: "L'Étrange Noël de monsieur Jack : La Revanche d'Oogie"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3876782
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/The_Nightmare_Before_Christmas_-_Oogie%27s_Revenge_Coverart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

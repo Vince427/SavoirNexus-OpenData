@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2498075
 title: "Blue Shadow"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2498075
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-08-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/Shadow_of_the_Ninja_cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2336957
 title: "Worms 4: Mayhem"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2336957
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1c/W4m-ps2-cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

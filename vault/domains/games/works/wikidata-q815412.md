@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q815412
 title: "Akari"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q815412
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lightup.PNG"
 tags: [jeu, heritage, puzzle]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4051689
 title: "TrackMania Sunrise"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4051689
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bd/TrackMania_Sunrise_cover.jpeg"
 tags: [jeu, heritage, racing]
 ---
 

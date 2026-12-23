@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2568036
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/Kirbys-Pinball-Land-Gameboy-Boxart.png"
 tags: [jeu, heritage]
 ---
 

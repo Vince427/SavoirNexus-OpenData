@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2700507
 title: "Shining Tears"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2700507
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Shining_Tears_PS2_cover.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

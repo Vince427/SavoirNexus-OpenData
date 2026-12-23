@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2909725
 title: "Bomberman Max"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2909725
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Bomberman_Max_Blue_Champion_box.jpg"
 tags: [jeu, heritage, action]
 ---
 

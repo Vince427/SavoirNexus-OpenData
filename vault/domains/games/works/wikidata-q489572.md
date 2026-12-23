@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q489572
 title: "Shattered Galaxy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q489572
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-08-30
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/ShatteredGalaxy_cover.jpg/500px-ShatteredGalaxy_cover.jpg"
 tags: [jeu, heritage, mmo, strategy]
 ---
 

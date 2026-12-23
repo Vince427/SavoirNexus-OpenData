@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7780684
 title: "Zelda: The Wand of Gamelon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7780684
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Link_facesofevil_packaging.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

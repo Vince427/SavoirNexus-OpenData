@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3493437
 title: "Spider-Man: Return of the Sinister Six"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3493437
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Spiderman_return_of_the_sinister_six_NES.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

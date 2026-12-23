@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q19689776
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-12-22
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/1b/Stella_Pop_Icon.png
 tags: [jeu, audited, released, puzzle]
 observations:
   - id: wikidata-q19689776:obs-coffre-aleatoire-01

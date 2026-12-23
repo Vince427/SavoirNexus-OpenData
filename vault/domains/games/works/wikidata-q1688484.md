@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1688484
 title: "Jet Set Willy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1688484
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4a/Jet_Set_Willy_%28game_box_art%29.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

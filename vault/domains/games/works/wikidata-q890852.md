@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q890852
 title: "The Adventures of Batman & Robin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q890852
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/BatmanRobinSNES.jpg"
 tags: [jeu, heritage, action]
 ---
 

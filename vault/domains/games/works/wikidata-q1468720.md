@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1468720
 title: "Space Panic"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1468720
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Space-panic-arcade-flyer.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

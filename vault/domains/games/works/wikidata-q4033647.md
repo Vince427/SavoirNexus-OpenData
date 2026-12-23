@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4033647
 title: "Akumajō Special: Boku Dracula-kun"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4033647
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-10-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/Akumajo_Special-Boku_Dracula-kun%21%28cover%29.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

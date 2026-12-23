@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q840889
 title: "Devil May Cry"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q840889
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-08-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1e/DMC1FrontCover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

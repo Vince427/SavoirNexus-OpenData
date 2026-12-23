@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4035706
 title: "C: The Contra Adventure"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q4035706
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/C_-_The_Contra_Adventure_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

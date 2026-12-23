@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1207763
 title: "Alien vs. Predator"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1207763
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-05-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Alien_Predator_arcade.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

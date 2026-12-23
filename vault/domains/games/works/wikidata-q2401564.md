@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2401564
 title: "Midnight Club: Street Racing"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2401564
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/Midnight_Club_-_Street_Racing_Coverart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

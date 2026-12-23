@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q15553298
 title: "Monument Valley"
@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Windows Phone", "Microsoft Windows"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
@@ -103,14 +104,14 @@ observations:
 
 # Monument Valley
 
-**Monument Valley** est une oeuvre sortie initialement en 2014, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q15553298` (Wikidata : [Q15553298](https://www.wikidata.org/wiki/Q15553298)).
+**Monument Valley** est une œuvre sortie initialement en 2014, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q15553298` (Wikidata : [Q15553298](https://www.wikidata.org/wiki/Q15553298)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit des six criteres structurels du Palier 1 (store-and-gameplay-review) confirme que le titre repond aux exigences d'integrite commerciale :
-- Absence de tirages aleatoires et coffres payants ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)).
-- Economie fermee sans devise virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)).
-- Absence de passe saisonnier ephemere ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)).
+L'audit des six critères structurels du Palier 1 (store-and-gameplay-review) confirme que le titre répond aux exigences d'intégrité commerciale :
+- Absence de tirages aléatoires et coffres payants ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)).
+- Économie fermée sans devise virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)).
+- Absence de passe saisonnier éphémère ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)).
 - Pas de boutique rotative exploitant la fausse urgence ([/patterns/fausse-urgence](/patterns/fausse-urgence)).
-- Progression fondee sur le gameplay sans avantage competitif payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)).
-- Temps de jeu non contraint par une jauge d'energie ([/patterns/systeme-energie](/patterns/systeme-energie)).
+- Progression fondée sur le gameplay sans avantage compétitif payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)).
+- Temps de jeu non contraint par une jauge d'énergie ([/patterns/systeme-energie](/patterns/systeme-energie)).

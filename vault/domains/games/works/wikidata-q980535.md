@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q980535
 title: "Gran Turismo 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q980535
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/GranTurismo2.jpg"
 tags: [jeu, heritage, racing]
 ---
 

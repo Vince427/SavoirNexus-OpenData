@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1629190
 title: "Tail Concerto"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1629190
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Tail_Concerto_Coverart.png"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

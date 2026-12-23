@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3179262
 title: "Megaman Legends"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3179262
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3d/MMLegendsBox.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

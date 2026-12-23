@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2475330
 title: "Will Rock"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2475330
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Will_Rock_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

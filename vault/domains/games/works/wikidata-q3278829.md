@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3278829
 title: "Ridge Racer 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3278829
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/Ridge_Racer_2_Flyer.png"
 tags: [jeu, heritage, racing]
 ---
 

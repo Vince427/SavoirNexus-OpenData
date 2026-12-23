@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1707792
 title: "Space Harrier"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1707792
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-10-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/SpaceHarrier_arcadeflyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

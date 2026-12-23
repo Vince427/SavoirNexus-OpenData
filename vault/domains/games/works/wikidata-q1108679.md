@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1108679
 title: "Waku Waku 7"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1108679
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/Waku_Waku_7_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

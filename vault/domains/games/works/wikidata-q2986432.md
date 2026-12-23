@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2986432
 title: "Neon Genesis Evangelion: Ayanami Raising Project"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2986432
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/Ayanami_Raising_Project.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

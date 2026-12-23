@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q583601
 title: "Devil May Cry 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q583601
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/DMC2FrontCover.jpg"
 tags: [jeu, heritage, action, adventure, hack-and-slash]
 ---
 

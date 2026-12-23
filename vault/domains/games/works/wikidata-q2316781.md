@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2316781
 title: "Les Urbz : Les Sims in the City"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2316781
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/The_Urbz_-_Sims_in_the_City_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

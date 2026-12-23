@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2287900
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-16
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/f2/Portrait_of_Ruin.jpg
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q2287900:obs-coffre-aleatoire-01

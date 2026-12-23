@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q648228
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-25
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Spider_%28solitaire%29.jpg/500px-Spider_%28solitaire%29.jpg"
 tags: [jeu, heritage]
 ---
 

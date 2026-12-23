@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2266449
 title: "Cadash"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2266449
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/96/Cadash_Arcade_Flyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

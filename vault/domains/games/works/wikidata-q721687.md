@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q721687
 title: "Ascendancy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q721687
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Ascendancy_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

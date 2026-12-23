@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2351501
 title: "Evil Zone"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2351501
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/Evil_Zone.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q16611924
 title: "Ninja-kun's Demon Castle Adventure"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q16611924
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Ninja-Kid_Arcade_Flyer.jpeg"
 tags: [jeu, heritage, action, platformer]
 ---
 

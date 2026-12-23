@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2264526
 title: "Centurion: Defender of Rome"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2264526
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/Centurion_game_cover.jpg"
 tags: [jeu, heritage, action, strategy]
 ---
 

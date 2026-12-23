@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2517563
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Mario_Is_Missing_cover.jpg"
 tags: [jeu, heritage]
 ---
 

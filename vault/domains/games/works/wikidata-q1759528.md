@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1759528
 title: "Snake Rattle 'n' Roll"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1759528
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Snake_Rattle_n_Roll_gamebox.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

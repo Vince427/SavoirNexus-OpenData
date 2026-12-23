@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2338138
 title: "Street Fighter EX 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2338138
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-05-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Street_Fighter_EX2_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

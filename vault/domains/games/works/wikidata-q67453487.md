@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q67453487
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1964-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/95/TheSumerianGame_gameplay.png"
 tags: [jeu, heritage, simulation]
 ---
 

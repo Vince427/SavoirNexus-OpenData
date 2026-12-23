@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q134208
 title: "X-Men Legends II : L'Avènement d'Apocalypse"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q134208
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/30/X-Men_Legends_II_-_Rise_of_Apocalypse_Coverart.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

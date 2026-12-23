@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2394821
 title: "Ratchet and Clank: Going Mobile"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2394821
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b9/Going_Mobile_Cover.JPG"
 tags: [jeu, heritage, platformer, shooter]
 ---
 

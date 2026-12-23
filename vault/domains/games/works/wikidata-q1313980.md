@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1313980
 title: "Ultimate Mortal Kombat 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1313980
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Ultimate_MK3.png"
 tags: [jeu, heritage, fighting]
 ---
 

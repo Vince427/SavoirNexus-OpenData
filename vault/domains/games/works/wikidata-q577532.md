@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q577532
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/SmackDown%21vsRAW2006.jpg"
 tags: [jeu, heritage]
 ---
 

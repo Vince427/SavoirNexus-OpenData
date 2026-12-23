@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2017137
 title: "3 Count Bout"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2017137
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/3_Count_Bout_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1188338
 title: "Mappy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1188338
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Mappy_arcadeflyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

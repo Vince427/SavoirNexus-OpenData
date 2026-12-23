@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2016892
 title: "Battletoads in Battlemaniacs"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2016892
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/Battletoads_in_Battlemaniacs.png"
 tags: [jeu, heritage, fighting, platformer]
 ---
 

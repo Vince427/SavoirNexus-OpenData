@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2326787
 title: "Test Drive 5"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2326787
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Test_Drive_5.jpg"
 tags: [jeu, heritage, racing]
 ---
 

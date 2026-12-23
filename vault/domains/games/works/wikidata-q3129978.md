@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3129978
 title: "Super Bomberman 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3129978
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-04-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/41/SNES_Super_Bomberman_2_cover_art.jpg"
 tags: [jeu, heritage, action]
 ---
 

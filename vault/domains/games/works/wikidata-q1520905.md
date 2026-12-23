@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1520905
 title: "X-Plane"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1520905
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/RV-10_Appleton_Airport_in_X-Plane_12.png"
 tags: [jeu, heritage, simulation]
 ---
 

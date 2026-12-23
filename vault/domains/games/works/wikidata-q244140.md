@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q244140
 title: "Angband"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q244140
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Angband.png/500px-Angband.png"
 tags: [jeu, heritage, roguelike]
 ---
 

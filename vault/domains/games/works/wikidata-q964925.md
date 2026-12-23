@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q964925
 title: "Urban Reign"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q964925
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Urb-cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

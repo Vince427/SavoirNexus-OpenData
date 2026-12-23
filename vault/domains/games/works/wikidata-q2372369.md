@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2372369
 title: "Loco-Motion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2372369
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Guttang_Gottong_Arcade_Flyer.png"
 tags: [jeu, heritage, puzzle]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3283304
 title: "Formula 1 98"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3283304
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e2/Formula_1_98-front.jpg"
 tags: [jeu, heritage, racing]
 ---
 

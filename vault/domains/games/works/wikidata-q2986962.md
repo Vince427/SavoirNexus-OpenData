@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2986962
 title: "Kirby's Avalanche"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2986962
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-02-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/Kirby%27s_Avalanche_Coverart.png"
 tags: [jeu, heritage, puzzle]
 ---
 

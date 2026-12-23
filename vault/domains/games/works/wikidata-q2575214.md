@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2575214
 title: "Mario Kart Arcade GP"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2575214
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-19
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Mario_Kart_Arcade_GP_cabinet.jpg/500px-Mario_Kart_Arcade_GP_cabinet.jpg"
 tags: [jeu, heritage, racing]
 ---
 

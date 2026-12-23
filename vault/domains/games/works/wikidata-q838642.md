@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q838642
 title: "Doom RPG"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q838642
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Doom_RPG_logo.jpg"
 tags: [jeu, heritage, rpg, shooter]
 ---
 

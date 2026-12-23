@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1313985
 title: "Harvest Moon: Friends of Mineral Town"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1313985
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/Harvest_Moon-_FoMT.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

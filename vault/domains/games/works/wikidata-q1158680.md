@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1158680
 title: "Madden NFL 06"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1158680
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Madden06.jpg"
 tags: [jeu, heritage, sports]
 ---
 

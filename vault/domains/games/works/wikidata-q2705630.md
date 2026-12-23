@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2705630
 title: "Yume Kōjō: Doki Doki Panic"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2705630
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-07-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Super_Mario_Bros._2_box_art.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3062930
 title: "F-Zero: Climax"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3062930
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/34/F-Zero_Climax_box.png"
 tags: [jeu, heritage, racing]
 ---
 

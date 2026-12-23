@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2585545
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Art_Alive%21_cover.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2204162
 title: "Les Experts : Meurtres à Las Vegas"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2204162
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/CSI_-_Dark_Motives_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

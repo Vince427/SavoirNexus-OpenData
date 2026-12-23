@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3342056
 title: "Nintendo Puzzle Collection"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3342056
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Nintendo_Puzzle_Collection_Boxart.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

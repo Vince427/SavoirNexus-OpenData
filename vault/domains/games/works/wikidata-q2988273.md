@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2988273
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Vigilante_8.jpg"
 tags: [jeu, heritage]
 ---
 

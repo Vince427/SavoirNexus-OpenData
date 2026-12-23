@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q743841
 title: "F-1 World Grand Prix II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q743841
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/F-1_World_Grand_Prix_II_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

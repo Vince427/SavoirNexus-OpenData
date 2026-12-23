@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6113095
 title: "The House of the Dead"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6113095
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2a/House_of_the_Dead_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

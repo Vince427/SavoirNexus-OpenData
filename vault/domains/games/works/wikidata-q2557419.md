@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2557419
 title: "King Kong"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2557419
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/King-kong-cover-pc.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

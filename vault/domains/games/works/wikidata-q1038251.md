@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1038251
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-15
+cover_url: https://upload.wikimedia.org/wikipedia/en/2/2e/Revolution.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1038251:obs-coffre-aleatoire-01

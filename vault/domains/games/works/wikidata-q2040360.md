@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2040360
 title: "Mr. Heli"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2040360
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/MrHelinoDaibouken_arcadeflyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

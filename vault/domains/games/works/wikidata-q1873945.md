@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1873945
 title: "War Gods"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1873945
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-05-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/War_Gods_pal.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

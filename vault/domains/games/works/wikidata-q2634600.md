@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2634600
 title: "Gumshoe"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2634600
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-06-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/Gumshoebox.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

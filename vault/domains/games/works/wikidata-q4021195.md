@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4021195
 title: "X-Men: Mutant Academy 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q4021195
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/48/X-Men_-_Mutant_Academy_2_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1083081
 title: "Might and Magic VII : Pour le sang et l'honneur"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1083081
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/MightAndMagic7Box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

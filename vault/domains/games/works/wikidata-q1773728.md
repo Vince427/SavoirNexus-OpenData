@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1773728
 title: "Super Double Dragon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1773728
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8f/SNS-WD-USA.gif"
 tags: [jeu, heritage, fighting]
 ---
 

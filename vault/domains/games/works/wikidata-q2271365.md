@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2271365
 title: "NBA Street V3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2271365
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7f/NBA_Street_V3_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2667534
 title: "Far Cry Instincts"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2667534
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Far_Cry_Instincts_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

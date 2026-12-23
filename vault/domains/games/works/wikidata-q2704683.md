@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2704683
 title: "Capcom vs. SNK: Millennium Fight 2000"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2704683
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/Capcom_vs_SNK_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2293119
 title: "Alex Kidd in High-Tech World"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2293119
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-07-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/Alex_Kidd_in_High-Tech_World_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

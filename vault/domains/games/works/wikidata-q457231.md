@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q457231
 title: "Ambermoon"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q457231
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/91/Ambermoon_German_Cover_art.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

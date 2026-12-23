@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2289666
 title: "Burnout"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2289666
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Burnout_%28video_game%29.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3325286
 title: "Motor Toon Grand Prix"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3325286
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/MTGP_front.jpg"
 tags: [jeu, heritage, racing]
 ---
 

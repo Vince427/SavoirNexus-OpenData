@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1817198
 title: "Moon."
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1817198
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Moon._Tactics_game.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

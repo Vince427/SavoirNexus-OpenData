@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2069785
 title: "Pepsi Invaders"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2069785
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Pepsi_Invaders.png/500px-Pepsi_Invaders.png"
 tags: [jeu, heritage, shooter]
 ---
 

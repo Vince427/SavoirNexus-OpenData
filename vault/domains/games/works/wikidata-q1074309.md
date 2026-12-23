@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1074309
 title: "Fatal Fury 3: Road to the Final Victory"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1074309
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Fatal_Fury_3_-_Road_to_the_Final_Victory_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

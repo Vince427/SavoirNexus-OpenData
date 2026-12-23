@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4052993
 title: "Way of the Samurai 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4052993
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Way_of_the_Samurai_2_cover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

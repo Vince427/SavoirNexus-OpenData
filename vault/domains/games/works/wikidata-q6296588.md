@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6296588
 title: "Slalom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6296588
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-08-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/NES_Slalom.jpg"
 tags: [jeu, heritage, racing]
 ---
 

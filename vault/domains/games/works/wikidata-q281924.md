@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q281924
 title: "Battle Tank"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q281924
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Battle_Tank_cover.png"
 tags: [jeu, heritage, simulation]
 ---
 

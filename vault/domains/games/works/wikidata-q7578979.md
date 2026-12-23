@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7578979
 title: "Bob l'éponge : Legend of the Lost Spatula"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7578979
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/SpongeBob_SquarePants_-_Legend_of_the_Lost_Spatula_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

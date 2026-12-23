@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1933044
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-01
+cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/09/83/200983cb-7bfc-1667-be6f-3e05b6d41311/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
 tags: [jeu, audited, released, board-game]
 observations:
   - id: wikidata-q1933044:obs-coffre-aleatoire-01

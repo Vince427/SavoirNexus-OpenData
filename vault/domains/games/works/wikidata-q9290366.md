@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q9290366
 title: "Dynasty Warriors 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q9290366
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/DW2_front-1-.jpg"
 tags: [jeu, heritage, hack-and-slash]
 ---
 

@@ -10,7 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 first_release: 2021-02-25
-cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/a3/52/35a3524c-b715-db14-f5dc-db8e82dd1a31/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/f5/Royal_Match_app_icon.png
 published_by: /domains/games/orgs/dream-games
 storefronts: [app-store, google-play]
 metadata_provenance: "Apple App Store (id1482155844) & Dream Games"

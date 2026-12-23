@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2633382
 title: "OutRun 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2633382
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Outruncover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

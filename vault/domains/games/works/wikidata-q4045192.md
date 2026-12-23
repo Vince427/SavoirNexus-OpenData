@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4045192
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/69/Shinji_Ikari_Raising_Project_%28game%29.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

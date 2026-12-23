@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1152295
 title: "Snow Bros.: Nick and Tom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1152295
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-05-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Snow_Bros._arcade_flyer.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

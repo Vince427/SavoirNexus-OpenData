@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2086466
 title: "Mario Golf: Advance Tour"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2086466
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Advance_Tour_Cover.jpg"
 tags: [jeu, heritage, rpg, sports]
 ---
 

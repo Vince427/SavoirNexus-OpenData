@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1421541
 title: "The Killing Game Show"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1421541
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1c/Killing_Game_Show_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

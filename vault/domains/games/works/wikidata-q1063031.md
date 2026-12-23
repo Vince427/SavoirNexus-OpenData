@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1063031
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-26
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Nintendo_Headquarters_-_panoramio.jpg/960px-Nintendo_Headquarters_-_panoramio.jpg
 tags: [jeu, audited, released, puzzle]
 observations:
   - id: wikidata-q1063031:obs-coffre-aleatoire-01

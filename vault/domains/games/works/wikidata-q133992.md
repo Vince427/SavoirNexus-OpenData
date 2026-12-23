@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q133992
 title: "X-Men 2 : La Vengeance de Wolverine"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q133992
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3d/X2_-_Wolverine%27s_Revenge_Coverart.jpg"
 tags: [jeu, heritage, action]
 ---
 

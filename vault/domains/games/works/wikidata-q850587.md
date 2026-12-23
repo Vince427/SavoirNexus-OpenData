@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q850587
 title: "Vampire Night"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q850587
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Vampire_Night_Flyer.jpeg"
 tags: [jeu, heritage, shooter]
 ---
 

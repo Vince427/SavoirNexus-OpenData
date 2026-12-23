@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2705249
 title: "The Addams Family: Pugsley's Scavenger Hunt"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2705249
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Pugley%27s_Scavenger_Hunt_cover_art.png"
 tags: [jeu, heritage, platformer]
 ---
 

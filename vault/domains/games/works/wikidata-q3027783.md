@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3027783
 title: "Digimon Digital Card Battle"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3027783
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Digimondigitalcardbattle.jpg"
 tags: [jeu, heritage, card-game, strategy]
 ---
 

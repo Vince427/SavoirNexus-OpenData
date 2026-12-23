@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2736286
 title: "Dino Stalker"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2736286
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Dinostalker.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

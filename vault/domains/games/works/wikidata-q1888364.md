@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1888364
 title: "The Battle of Olympus"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1888364
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-03-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/Battle_of_olympus.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1501376
 title: "GeneRally"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1501376
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-16
+cover_url: "https://thumb.wikimedia.org/wikipedia/ru/thumb/b/b1/GeneRally.gif/500px-GeneRally.gif"
 tags: [jeu, heritage, racing]
 ---
 

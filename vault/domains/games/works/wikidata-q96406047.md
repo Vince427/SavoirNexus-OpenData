@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q96406047
 title: "Pokémon Café ReMix"
@@ -11,6 +11,7 @@ coverage_status: audited
 wikidata_id: Q96406047
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-06-23
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/93/Pok%C3%A9mon_Caf%C3%A9_Mix_Cover_Art.jpg
 tags: [jeu, audited, puzzle]
 observations:
   - id: wikidata-q96406047:obs-coffre-aleatoire-01
@@ -101,18 +102,18 @@ observations:
 
 # Pokémon Café ReMix
 
-**Pokémon Café ReMix** est une oeuvre sortie initialement en 2020, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q96406047` (Wikidata : [Q96406047](https://www.wikidata.org/wiki/Q96406047)).
+**Pokémon Café ReMix** est une œuvre sortie initialement en 2020, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q96406047` (Wikidata : [Q96406047](https://www.wikidata.org/wiki/Q96406047)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **free-to-play**) met en evidence **6 pratique(s) observee(s)** sur 6 :
-- **[OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mecanique identifiee et documentee sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **free-to-play**) met en évidence **6 pratique(s) observée(s)** sur 6 :
+- **[OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mécanique identifiée et documentée sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 Puzzle game F2P sur Switch/mobile réunissant les 6 critères : système gacha (**Delivery** / Livraison Pelipper), devise payante (**Golden Acorns** / Glands dorés), **Monthly Goals Pass** expirant, bannières temporaires, achat de coups supplémentaires/boosters et jauge de **Stamina** (5 vies).

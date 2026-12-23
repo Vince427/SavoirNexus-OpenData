@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q719176
 title: "Crash Bandicoot"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q719176
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png"
 tags: [jeu, heritage, platformer]
 ---
 

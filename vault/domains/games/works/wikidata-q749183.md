@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q749183
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/bc/PetSocietylogo.png
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q749183:obs-coffre-aleatoire-01

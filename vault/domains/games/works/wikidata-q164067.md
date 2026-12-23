@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q164067
 title: "Herzog Zwei"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q164067
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/HerzogZwei-Cover.png"
 tags: [jeu, heritage, strategy]
 ---
 

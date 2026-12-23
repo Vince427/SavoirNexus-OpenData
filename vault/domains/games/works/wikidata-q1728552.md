@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1728552
 title: "Work Time Fun"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1728552
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/PSP-WorkTimeFun-USVersion-FrontCover.jpg"
 tags: [jeu, heritage, action]
 ---
 

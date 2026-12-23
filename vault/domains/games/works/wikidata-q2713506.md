@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2713506
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/75/Tomba%21_NTSC.png"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1661310
 title: "Indiana Jones' Greatest Adventures"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1661310
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/IJ-GA.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

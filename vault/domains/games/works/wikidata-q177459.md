@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q177459
 title: "King's Quest II: Romancing the Throne"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q177459
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-05-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/SierraOnLine-Box-KingsQuest2.jpg/500px-SierraOnLine-Box-KingsQuest2.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

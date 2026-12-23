@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2333557
 title: "Mystic Quest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2333557
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-06-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Final-Fantasy-Adventure-GameBoy-Boxart.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

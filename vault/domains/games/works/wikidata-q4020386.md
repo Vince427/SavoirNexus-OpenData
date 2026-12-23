@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4020386
 title: "Wing Commander: Armada"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4020386
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/Armada-coverart.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

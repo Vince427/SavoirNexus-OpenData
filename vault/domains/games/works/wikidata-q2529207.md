@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2529207
 title: "International Superstar Soccer Deluxe"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2529207
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3a/ISS_Deluxe.jpg"
 tags: [jeu, heritage, sports]
 ---
 

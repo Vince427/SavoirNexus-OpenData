@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q770700
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-30
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/bd/Dead_or_Alive_Paradise_Cover_Art.jpg
 tags: [jeu, audited, released, sports]
 observations:
   - id: wikidata-q770700:obs-coffre-aleatoire-01

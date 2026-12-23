@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
 first_release: 2023-02-08
-cover_url: https://upload.wikimedia.org/wikipedia/en/4/43/Metroid_Prime_Remastered_cover_art.png
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q116734796
 metadata_provenance: "Wikidata (CC0)"

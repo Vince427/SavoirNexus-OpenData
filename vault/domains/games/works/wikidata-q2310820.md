@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2310820
 title: "Mega Man Xtreme"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2310820
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/MegaManXtreme.jpg"
 tags: [jeu, heritage, action]
 ---
 

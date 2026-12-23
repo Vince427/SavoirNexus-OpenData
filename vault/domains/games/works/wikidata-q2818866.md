@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2818866
 title: "A-10 Cuba!"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2818866
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/A-10_Cuba%21_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

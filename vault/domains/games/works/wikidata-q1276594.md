@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1276594
 title: "Pang"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1276594
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Buster_Bros._arcade_flyer.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

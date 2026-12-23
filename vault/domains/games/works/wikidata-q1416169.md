@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1416169
 title: "Gunman Chronicles"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1416169
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cd/Gunman_Chronicles_%28video_game_box_art_-_US_version%29.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

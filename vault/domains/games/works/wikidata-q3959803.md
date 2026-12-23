@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3959803
 title: "Shrek SuperSlam"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3959803
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Shrek_SuperSlam_Cover.png"
 tags: [jeu, heritage, fighting]
 ---
 

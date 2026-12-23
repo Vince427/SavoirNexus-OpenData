@@ -5,6 +5,7 @@ title: "DokeV"
 lang: fr
 platforms: [pc, playstation, xbox]
 genres: [action, adventure]
+game_modes: [single-player]
 publication_status: announced
 coverage_status: cataloged
 wikidata_id: Q85977056

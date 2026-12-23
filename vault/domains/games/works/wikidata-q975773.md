@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q975773
 title: "Gran Turismo 3: A-Spec"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q975773
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Gran_Turismo_3_%28Original%29.jpg"
 tags: [jeu, heritage, racing]
 ---
 

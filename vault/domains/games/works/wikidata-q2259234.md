@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2259234
 title: "Mortal Kombat: Tournament Edition"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2259234
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/fr/0/05/Mortal_Kombat_Tournament_Edition_Logo.png"
 tags: [jeu, heritage, fighting]
 ---
 

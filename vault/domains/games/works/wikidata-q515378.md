@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q515378
 title: "Panzer Dragoon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q515378
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/PanzerDragoon_JeanGiraud.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

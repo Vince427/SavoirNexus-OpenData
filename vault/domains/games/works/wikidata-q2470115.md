@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2470115
 title: "Dangerous Dave in the Haunted Mansion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2470115
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/ru/7/74/Dangerous_Dave_2.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

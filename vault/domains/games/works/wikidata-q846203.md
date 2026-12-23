@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q846203
 title: "Super R-Type"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q846203
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/SuperrtypeSNES_boxart.JPG"
 tags: [jeu, heritage, shooter]
 ---
 

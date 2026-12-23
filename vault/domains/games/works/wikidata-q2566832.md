@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2566832
 title: "Forgotten Realms: Demon Stone"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2566832
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-16
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3843530/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Forgotten_Realms_-_Demon_Stone_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

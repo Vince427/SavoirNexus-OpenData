@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3968325
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Demolitiongamecover.jpg"
 tags: [jeu, heritage]
 ---
 

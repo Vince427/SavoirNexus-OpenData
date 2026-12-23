@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q745044
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-10-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/DevilWorldBoxart.jpg"
 tags: [jeu, heritage]
 ---
 

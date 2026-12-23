@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q214232
 title: "Final Fantasy VII"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q214232
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-31
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3837340/header.jpg"
+cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39140/header.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

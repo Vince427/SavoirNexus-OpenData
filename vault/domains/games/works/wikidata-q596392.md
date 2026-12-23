@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q596392
 title: "Super Mario Land 2: 6 Golden Coins"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q596392
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Super_Mario_Land_2_box_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

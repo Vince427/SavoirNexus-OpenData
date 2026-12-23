@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q150146
 title: "Fire Emblem: Shadow Dragon & the Blade of Light"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q150146
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Fe1box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

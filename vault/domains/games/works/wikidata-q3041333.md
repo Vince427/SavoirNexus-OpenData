@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3041333
 title: "Dungeons and Dragons: Tower of Doom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3041333
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/Tower_of_Doom_sales_flyer.png"
 tags: [jeu, heritage, fighting, rpg]
 ---
 

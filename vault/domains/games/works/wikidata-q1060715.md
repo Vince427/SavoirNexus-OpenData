@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1060715
 title: "SoulCalibur"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1060715
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Soulcalibur_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

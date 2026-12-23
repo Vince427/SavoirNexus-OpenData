@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3282885
 title: "Zombie Nation"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3282885
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Zombienation.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

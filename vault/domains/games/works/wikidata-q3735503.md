@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3735503
 title: "Everybody's Golf 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3735503
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-07-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Everybody%27s_Golf_3_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

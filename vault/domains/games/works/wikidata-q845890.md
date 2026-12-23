@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q845890
 title: "Bos Wars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q845890
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-06
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bos_wars_2_5.png/500px-Bos_wars_2_5.png"
 tags: [jeu, heritage, strategy]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1987120
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-04-21
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/c5/FruitNinja_logo.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1987120:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q376785
 title: "Ferrari Grand Prix Challenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q376785
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-05-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/F-1_Hero_MD.jpg"
 tags: [jeu, heritage, racing]
 ---
 

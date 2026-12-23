@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2743846
 title: "Phelios"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2743846
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-02-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Phelios.png"
 tags: [jeu, heritage, shooter]
 ---
 

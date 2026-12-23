@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2669580
 title: "10-Yard Fight"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2669580
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/10YardFight_arcadeflyer.png"
 tags: [jeu, heritage, sports]
 ---
 

@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2512977
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/77/Spider_Solitaire_7.png"
 tags: [jeu, heritage]
 ---
 

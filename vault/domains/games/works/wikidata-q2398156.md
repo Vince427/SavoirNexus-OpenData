@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2398156
 title: "International Superstar Soccer 98"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2398156
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/ISS_98_N64.jpg"
 tags: [jeu, heritage, sports]
 ---
 

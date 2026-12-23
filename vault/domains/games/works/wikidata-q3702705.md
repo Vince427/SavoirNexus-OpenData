@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3702705
 title: "Dark Angel"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3702705
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Dark_Angel_cover.png"
 tags: [jeu, heritage, fighting]
 ---
 

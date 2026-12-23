@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3263157
 title: "Deflektor"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3263157
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Deflektor.png"
 tags: [jeu, heritage, action, puzzle]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2014882
 title: "Mega Man 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2014882
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-12-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Megaman2_box.jpg"
 tags: [jeu, heritage, action]
 ---
 

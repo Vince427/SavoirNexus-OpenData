@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1053093
 title: "1941: Counter Attack"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1053093
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/1941_-_Counter_Attack_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

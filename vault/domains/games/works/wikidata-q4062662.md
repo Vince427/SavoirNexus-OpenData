@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4062662
 title: "Sortilèges : Rage of Mages II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4062662
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Rage_of_Mages_II_-_Necromancer_1999_Windows_Cover_Art.jpg"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

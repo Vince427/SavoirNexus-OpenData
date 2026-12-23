@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2099970
 title: "Virtual Springfield"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2099970
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/The_Simpsons_-_Virtual_Springfield_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3987555
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-13
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/40/The_Hip_Hop_Dance_Experience_cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q3987555:obs-coffre-aleatoire-01

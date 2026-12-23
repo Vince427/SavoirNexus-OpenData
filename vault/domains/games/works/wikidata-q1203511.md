@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1203511
 title: "Mega Man X4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1203511
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bf/Mega_Man_X4_PSX.jpg"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1115082
 title: "Syndicate Wars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1115082
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Syndicate_Wars_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

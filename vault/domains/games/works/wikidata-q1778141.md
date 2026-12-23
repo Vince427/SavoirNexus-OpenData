@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1778141
 title: "The Hobbit"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1778141
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Hobbit_adventure_packaging.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

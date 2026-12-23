@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q932875
 title: "Jaguar XJ220"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q932875
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/Jaguar_XJ220_Amiga.jpg"
 tags: [jeu, heritage, racing]
 ---
 

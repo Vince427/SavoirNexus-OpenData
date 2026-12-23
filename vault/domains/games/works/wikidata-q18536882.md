@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q18536882
 title: "Sonic Boom: Shattered Crystal"
@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q18536882
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-11-11
+cover_url: https://upload.wikimedia.org/wikipedia/en/7/74/Sonic_Boom_Shattered_Crystal_boxart.png
 tags: [jeu, audited, action, adventure]
 observations:
   - id: wikidata-q18536882:obs-coffre-aleatoire-01
@@ -102,14 +103,14 @@ observations:
 
 # Sonic Boom: Shattered Crystal
 
-**Sonic Boom: Shattered Crystal** est une oeuvre sortie initialement en 2014, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q18536882` (Wikidata : [Q18536882](https://www.wikidata.org/wiki/Q18536882)).
+**Sonic Boom: Shattered Crystal** est une œuvre sortie initialement en 2014, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q18536882` (Wikidata : [Q18536882](https://www.wikidata.org/wiki/Q18536882)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit des six criteres structurels du Palier 1 (store-and-gameplay-review) confirme que le titre repond aux exigences d'integrite commerciale :
-- Absence de tirages aleatoires et coffres payants ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)).
-- Economie fermee sans devise virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)).
-- Absence de passe saisonnier ephemere ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)).
+L'audit des six critères structurels du Palier 1 (store-and-gameplay-review) confirme que le titre répond aux exigences d'intégrité commerciale :
+- Absence de tirages aléatoires et coffres payants ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)).
+- Économie fermée sans devise virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)).
+- Absence de passe saisonnier éphémère ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)).
 - Pas de boutique rotative exploitant la fausse urgence ([/patterns/fausse-urgence](/patterns/fausse-urgence)).
-- Progression fondee sur le gameplay sans avantage competitif payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)).
-- Temps de jeu non contraint par une jauge d'energie ([/patterns/systeme-energie](/patterns/systeme-energie)).
+- Progression fondée sur le gameplay sans avantage compétitif payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)).
+- Temps de jeu non contraint par une jauge d'énergie ([/patterns/systeme-energie](/patterns/systeme-energie)).

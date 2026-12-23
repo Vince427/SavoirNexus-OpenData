@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2338283
 title: "Soccer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2338283
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-04-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Soccer_Cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

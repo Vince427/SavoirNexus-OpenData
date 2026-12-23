@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1131234
 title: "Soul Link"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1131234
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Soullink_Cover_PremiumBox.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q806590
 title: "Banjo-Kazooie : La Revanche de Grunty"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q806590
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Bkgruntysrevengentsc.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

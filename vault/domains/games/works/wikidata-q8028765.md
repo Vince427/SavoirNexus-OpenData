@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q8028765
 title: "Wizardry III: Legacy of Llylgamyn"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q8028765
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/Wizardry_3_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

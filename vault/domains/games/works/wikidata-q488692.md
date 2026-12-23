@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q488692
 title: "Wizard of Wor"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q488692
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-06-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Wizard_of_Wor_arcade_flyer.png"
 tags: [jeu, heritage, action]
 ---
 

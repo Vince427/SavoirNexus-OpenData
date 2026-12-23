@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2420037
 title: "The Simpsons: Bart's Nightmare"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2420037
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c0/Bart%27s_Nightmare.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

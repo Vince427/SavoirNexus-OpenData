@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2128100
 title: "Adventure Island III"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2128100
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cf/Adventure_Island_3_Boxart.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

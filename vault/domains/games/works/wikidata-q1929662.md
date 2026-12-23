@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1929662
 title: "Turrican"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1929662
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Front_Cover_of_Turrican_Game_Box%2C_May_2014.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

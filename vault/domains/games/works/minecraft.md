@@ -9,6 +9,7 @@ game_modes: [single-player, multiplayer, co-op]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 first_release: 2011-11-18
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Minecraft_-_Block_breaking_%28Full_frame%29.png/960px-Minecraft_-_Block_breaking_%28Full_frame%29.png
 published_by: /domains/games/orgs/xbox-game-studios
 wikidata_id: Q49740
 metadata_provenance: "Wikidata (CC0)"

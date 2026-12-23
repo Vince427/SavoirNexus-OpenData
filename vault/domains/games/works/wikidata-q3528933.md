@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3528933
 title: "Time Crisis II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3528933
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/Time_Crisis_II_Flyer.jpeg"
 tags: [jeu, heritage, shooter]
 ---
 

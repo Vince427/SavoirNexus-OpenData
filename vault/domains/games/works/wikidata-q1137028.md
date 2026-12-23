@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1137028
 title: "Fatal Fury: Wild Ambition"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1137028
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0f/Fatal_Fury_Wild_Ambition_Cover.png"
 tags: [jeu, heritage, fighting]
 ---
 

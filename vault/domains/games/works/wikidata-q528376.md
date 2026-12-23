@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q528376
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-31
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/38/RhythmHeaven.PNG
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q528376:obs-coffre-aleatoire-01

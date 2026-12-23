@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1815131
 title: "Super Cobra"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1815131
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Super_Cobra_Arcade_Flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

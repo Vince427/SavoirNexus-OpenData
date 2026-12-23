@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1536626
 title: "Vagrant Story"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1536626
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Vagrantstorybox.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

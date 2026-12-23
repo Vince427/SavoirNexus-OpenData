@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2000330
 title: "North and South"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2000330
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/North_%26_South_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2137570
 title: "OverBlood"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2137570
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Overblood_Cover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3112747
 title: "Hellnight"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3112747
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/Hellnight.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

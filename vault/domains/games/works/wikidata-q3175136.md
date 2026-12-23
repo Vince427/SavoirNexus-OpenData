@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3175136
 title: "Project Gotham Racing 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3175136
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Project_Gotham_Racing_2_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1058179
 title: "Puyo Pop Fever"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1058179
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Puyopopfever.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

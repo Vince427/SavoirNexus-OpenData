@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3504240
 title: "Super Monkey Ball 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3504240
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d5/Super_Monkey_Ball_2_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

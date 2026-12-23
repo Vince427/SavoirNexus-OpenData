@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2053920
 title: "State of Emergency"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2053920
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/State-of-emergency-cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

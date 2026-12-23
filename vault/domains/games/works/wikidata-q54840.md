@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54840
 title: "Star Wars: Battle for Naboo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q54840
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Star_Wars_Battle_for_Naboo_Nintendo64.jpg"
 tags: [jeu, heritage, action]
 ---
 

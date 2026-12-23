@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3071624
 title: "Fight Fever"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3071624
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Fight_Fever_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

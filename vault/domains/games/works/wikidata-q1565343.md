@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1565343
 title: "Q*bert"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1565343
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Q%2Abert_Arcade_Flyer.png"
 tags: [jeu, heritage, action, platformer, puzzle]
 ---
 

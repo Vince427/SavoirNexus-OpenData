@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2598607
 title: "Mortal Kombat Gold"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2598607
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/Mortal_Kombat_Gold.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

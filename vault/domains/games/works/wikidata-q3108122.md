@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3108122
 title: "The Lucky Dime Caper starring Donald Duck"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3108122
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f2/SMS_Lucky_Dime_Caper_Cover_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

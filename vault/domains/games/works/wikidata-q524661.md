@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q524661
 title: "Perfect Dark Zero"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q524661
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Perfect_Dark_Zero_Coverart.png"
 tags: [jeu, heritage, action, shooter]
 ---
 

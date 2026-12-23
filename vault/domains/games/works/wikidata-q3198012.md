@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3198012
 title: "Knights of the Round"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3198012
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7f/Knights_of_the_Round_%28arcade_game_-_promo_art%29.png"
 tags: [jeu, heritage, fighting, hack-and-slash]
 ---
 

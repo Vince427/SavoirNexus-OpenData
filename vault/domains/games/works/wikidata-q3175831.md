@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3175831
 title: "Midtown Madness 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3175831
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Midtown_Madness_3_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

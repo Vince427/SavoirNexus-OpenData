@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2340473
 title: "Teenage Mutant Ninja Turtles: Manhattan Missions"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2340473
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/TMNT_Manhattan_Missions_PC_box.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

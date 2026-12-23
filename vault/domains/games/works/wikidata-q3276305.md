@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3276305
 title: "Mr. Driller"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3276305
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-05-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Mr._Driller_European_arcade_flyer.png"
 tags: [jeu, heritage, puzzle]
 ---
 

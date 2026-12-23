@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2686690
 title: "Utopia"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2686690
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/Utopia_%28video_game%29_boxart.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

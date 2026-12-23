@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q693500
 title: "Frozen Bubble"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q693500
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-08
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Frozen_Bubble_2_-_Single_player.png/500px-Frozen_Bubble_2_-_Single_player.png"
 tags: [jeu, heritage, puzzle]
 ---
 

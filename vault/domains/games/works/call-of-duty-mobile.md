@@ -11,7 +11,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 first_release: 2019-10-01
-cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/a4/bc/bfa4bcde-0f2c-63b7-781e-ee1b305c7a52/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+cover_url: https://upload.wikimedia.org/wikipedia/commons/b/b1/Call_of_Duty_Mobile_Logo.png
 published_by: /domains/games/orgs/activision
 storefronts: [app-store]
 aliases:

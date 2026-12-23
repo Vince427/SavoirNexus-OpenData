@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2442006
 title: "Atelier Iris 2: The Azoth of Destiny"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2442006
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/Azoth.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

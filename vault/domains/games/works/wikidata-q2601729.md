@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2601729
 title: "The Bouncer"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2601729
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Bouncerbox.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

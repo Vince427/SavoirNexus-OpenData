@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3997507
 title: "The Transformers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3997507
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Transformers_1986_video_game_cover_art.jpg"
 tags: [jeu, heritage, platformer, shooter]
 ---
 

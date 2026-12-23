@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q866149
 title: "Remember 11: The Age of Infinity"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q866149
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/Remember_11_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

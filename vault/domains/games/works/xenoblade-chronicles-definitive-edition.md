@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
 first_release: 2020-05-29
-cover_url: https://upload.wikimedia.org/wikipedia/en/5/53/Xenoblade_Chronicles_Definitive_Edition_Box_Art.png
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/d9/Xenoblade_box_artwork.png
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q67160751
 metadata_provenance: "Wikidata (CC0)"

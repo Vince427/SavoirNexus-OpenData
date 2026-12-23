@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q6307321
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-06
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/39/Sonic_Dash.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q6307321:obs-coffre-aleatoire-01

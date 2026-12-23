@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q544667
 title: "Heart of Darkness"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q544667
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-07-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/Heart_of_Darkness_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1199043
 title: "Metal Slug 5"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1199043
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Metal_Slug_5_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

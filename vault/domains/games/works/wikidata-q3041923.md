@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3041923
 title: "Samurai Shodown V"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3041923
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/Samurai_Shodown_V_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

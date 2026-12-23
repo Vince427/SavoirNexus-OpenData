@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q839768
 title: "Wipeout 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q839768
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Wipeout3.png"
 tags: [jeu, heritage, racing]
 ---
 

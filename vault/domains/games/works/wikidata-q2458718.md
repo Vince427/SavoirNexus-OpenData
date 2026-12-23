@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2458718
 title: "Le Seigneur des anneaux : Tactics"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2458718
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/The_Lord_of_the_Rings_-_Tactics.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

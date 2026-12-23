@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1845090
 title: "ECW Hardcore Revolution"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1845090
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/Ecw_hardcore_revolution.jpg"
 tags: [jeu, heritage, fighting, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1228607
 title: "Discworld"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1228607
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Discworld_Cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

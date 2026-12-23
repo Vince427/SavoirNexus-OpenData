@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q926901
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-09
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/6a/Just_Dance_Kids.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q926901:obs-coffre-aleatoire-01

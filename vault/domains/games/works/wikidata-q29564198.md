@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q29564198
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-07-14
+cover_url: https://upload.wikimedia.org/wikipedia/commons/7/78/MobileIsLegends.png
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q29564198:obs-coffre-aleatoire-01

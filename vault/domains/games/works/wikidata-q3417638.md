@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3417638
 title: "Raiden II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3417638
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/RaidenII_arcadeflyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

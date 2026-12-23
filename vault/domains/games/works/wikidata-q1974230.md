@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1974230
 title: "The Warriors"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1974230
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Thewarriorscover.jpg"
 tags: [jeu, heritage, action, adventure, fighting]
 ---
 

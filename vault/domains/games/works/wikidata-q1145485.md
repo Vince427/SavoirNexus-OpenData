@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1145485
 title: "Nintendo World Cup"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1145485
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-05-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Nintendo_World_Cup_Cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2288749
 title: "Atomic Runner"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2288749
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Atomic_Runner_Chelnov_arcade_flyer.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1523333
 title: "Sweet Home"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1523333
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Sweet_Home_Japanese_Famicom_box_art.jpg"
 tags: [jeu, heritage, horror, rpg]
 ---
 

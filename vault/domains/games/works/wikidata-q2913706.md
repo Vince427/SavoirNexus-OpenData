@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2913706
 title: "Super Street Fighter II: The New Challengers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2913706
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-09-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/SSF2_US_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

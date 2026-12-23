@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3041328
 title: "Dungeons and Dragons: Shadow over Mystara"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3041328
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/Shadow_over_Mystara_sales_flyer.png"
 tags: [jeu, heritage, fighting, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q748754
 title: "Fallout: Brotherhood of Steel"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q748754
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Fallout-_Brotherhood_of_Steel_Box.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

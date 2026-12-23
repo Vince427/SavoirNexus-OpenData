@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3939307
 title: "RoboCop 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3939307
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/RoboCop_2_game_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

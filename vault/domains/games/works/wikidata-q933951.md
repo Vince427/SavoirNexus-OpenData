@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q933951
 title: "GigaWing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q933951
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Giga_Wing_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

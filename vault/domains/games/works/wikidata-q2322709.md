@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2322709
 title: "Coupe du monde FIFA 2002"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2322709
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/2002_FIFA_World_Cup_Coverart.jpg"
 tags: [jeu, heritage, sports]
 ---
 

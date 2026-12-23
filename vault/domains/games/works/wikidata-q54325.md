@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54325
 title: "Star Wars: The Empire Strikes Back"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q54325
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0e/Star_Wars_-_The_Empire_Strikes_Back_-_Atari_2600.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

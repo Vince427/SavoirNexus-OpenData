@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2565289
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fd/Seumas_McNally.jpg"
 tags: [jeu, heritage]
 ---
 

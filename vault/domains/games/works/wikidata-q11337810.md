@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q11337810
 title: "Hopping Mappy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q11337810
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Hopping_Mappy_arcade_flyer.jpg"
 tags: [jeu, heritage, action]
 ---
 

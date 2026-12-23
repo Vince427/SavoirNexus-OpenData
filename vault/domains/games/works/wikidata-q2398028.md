@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2398028
 title: "Gemfire"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2398028
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-08-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Gemfire_NES_Box_Art.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

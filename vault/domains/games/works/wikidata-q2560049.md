@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2560049
 title: "Pokémon Trading Card Game"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2560049
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Pok%C3%A9mon_Trading_Card_Game_Coverart.png"
 tags: [jeu, heritage, card-game]
 ---
 

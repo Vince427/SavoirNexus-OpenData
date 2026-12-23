@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2074706
 title: "Shining Force Gaiden"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2074706
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Shiningforcegaiden-front1.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

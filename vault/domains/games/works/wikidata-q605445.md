@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q605445
 title: "Sokoban"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q605445
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/KSokoban-screenshot.png/500px-KSokoban-screenshot.png"
 tags: [jeu, heritage, puzzle]
 ---
 

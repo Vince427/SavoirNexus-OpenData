@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q17162624
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-10-21
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/b0/Just_Dance_2015.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q17162624:obs-coffre-aleatoire-01

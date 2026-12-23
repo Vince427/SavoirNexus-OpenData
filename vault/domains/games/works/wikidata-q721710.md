@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q721710
 title: "Phoenix Wright: Ace Attorney - Trials and Tribulations"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q721710
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Pw3-cover-english.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

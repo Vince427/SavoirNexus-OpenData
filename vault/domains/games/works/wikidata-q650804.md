@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q650804
 title: "Dungeon Explorer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q650804
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-03-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ae/TurboGrafx-16_Dungeon_Explorer_cover_art.jpg"
 tags: [jeu, heritage, action, hack-and-slash, rpg]
 ---
 

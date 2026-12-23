@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3334242
 title: "NBA Live 2003"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3334242
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bc/NBA_Live_2003_cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

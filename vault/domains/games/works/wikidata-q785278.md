@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q785278
 title: "Pac-Mania"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q785278
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Pac-Mania_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

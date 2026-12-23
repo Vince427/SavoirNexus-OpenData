@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6586317
 title: "Mega Man"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6586317
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Rockman_1987.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

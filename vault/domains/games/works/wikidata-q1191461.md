@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1191461
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-21
+cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/0/08/O2Jam_Logo.webp/500px-O2Jam_Logo.webp"
 tags: [jeu, heritage]
 ---
 

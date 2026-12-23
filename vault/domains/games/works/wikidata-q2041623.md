@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2041623
 title: "Bart vs. The Juggernauts"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2041623
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Simpsons_-_Bart_vs._the_Juggernauts_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

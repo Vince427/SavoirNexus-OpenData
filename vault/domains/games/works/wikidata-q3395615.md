@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3395615
 title: "Livingstone supongo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3395615
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/ru/6/68/Livingstone_intro.png"
 tags: [jeu, heritage, adventure, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q74061
 title: "Star Wars: Rebel Assault II - The Hidden Empire"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q74061
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/80/RAIIbox.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2835899
 title: "Enduro"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2835899
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-02-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Enduro_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

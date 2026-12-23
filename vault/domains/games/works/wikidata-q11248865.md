@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q11248865
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-02-27
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/6f/Idolmaster_Million_Live%21_LTD01_CD_Cover.png
 tags: [jeu, audited, released, gacha]
 observations:
   - id: wikidata-q11248865:obs-coffre-aleatoire-01

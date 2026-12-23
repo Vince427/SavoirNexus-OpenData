@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2878962
 title: "McDonald's Videogame"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2878962
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mcgameshot.png/500px-Mcgameshot.png"
 tags: [jeu, heritage, simulation]
 ---
 

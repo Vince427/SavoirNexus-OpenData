@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2140297
 title: "Rock N' Roll Racing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2140297
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Rock_N%27_Roll_Racing_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

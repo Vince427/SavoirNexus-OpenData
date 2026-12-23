@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q269487
 title: "Catacomb 3D"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q269487
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/Catacomb_3-D_The_Descent_title_screen.png"
 tags: [jeu, heritage, shooter]
 ---
 

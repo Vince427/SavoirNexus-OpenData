@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2014874
 title: "Megaman 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2014874
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Megaman3_box.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

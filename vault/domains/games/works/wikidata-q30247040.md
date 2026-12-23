@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q30247040
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-10-24
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/3b/Just_Dance_2018_Switch_cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q30247040:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1886140
 title: "Wizardry: Proving Grounds of the Mad Overlord"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1886140
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Wizardry_pgotmo.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4036427
 title: "Combat Mission: Barbarossa to Berlin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4036427
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Combat_Mission_-_Barbarossa_to_Berlin_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

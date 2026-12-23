@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2404768
 title: "Winter Olympics: Lillehammer '94"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2404768
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/Winter_Olympics_-_Lillehammer_94_Coverart.jpg"
 tags: [jeu, heritage, sports]
 ---
 

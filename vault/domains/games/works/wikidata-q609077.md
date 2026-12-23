@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q609077
 title: "Orbiter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q609077
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-27
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Atlantis_in_Orbiter_2016_%2820_July_2024%29.png/500px-Atlantis_in_Orbiter_2016_%2820_July_2024%29.png"
 tags: [jeu, heritage, simulation]
 ---
 

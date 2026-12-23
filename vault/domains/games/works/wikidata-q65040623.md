@@ -146,17 +146,17 @@ observations:
 
 # NBA 2K20
 
-**NBA 2K20** est une oeuvre sortie initialement en 2019, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q65040623` (Wikidata : [Q65040623](https://www.wikidata.org/wiki/Q65040623)).
+**NBA 2K20** est une œuvre sortie initialement en 2019, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q65040623` (Wikidata : [Q65040623](https://www.wikidata.org/wiki/Q65040623)).
 
-## Audit de conformite structurelle (Palier 1)
+## Audit de conformité structurelle (Palier 1)
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **premium**) met en evidence **5 pratique(s) observee(s)** sur 6 :
-- **[OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mecanique identifiee et documentee sur ce titre.
-- **[OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mecanique identifiee et documentee sur ce titre.
-- **[NON OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **5 pratique(s) observée(s)** sur 6 :
+- **[OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mécanique identifiée et documentée sur ce titre.
+- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
 ## Audit des indicateurs contextuels & Dark Patterns (Palier 2)
 
@@ -165,6 +165,6 @@ L'audit approfondi de Palier 2 met en évidence **3 pratiques contextuelles acti
 - **[OBSERVE] Pression sociale** ([/patterns/pression-sociale](/patterns/pression-sociale)) : affichage public des OVR et cosmétiques stigmatisant les débutants sans microtransactions.
 - **[OBSERVE] Récompense quotidienne** ([/patterns/recompense-quotidienne](/patterns/recompense-quotidienne)) : roue journalière Daily Spin créant une routine de connexion forcée.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 Jeu vendu au prix fort cumulant les casinos de cartes MyTEAM, l'achat de VC obligatoire pour progresser normalement en multijoueur et des dark patterns de pression sociale.

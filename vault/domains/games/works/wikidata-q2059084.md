@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2059084
 title: "Wild Arms 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2059084
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/Wild_ARMs_2_Cover_Art.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

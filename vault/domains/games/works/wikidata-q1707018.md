@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1707018
 title: "The Simpsons: Arcade Game"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1707018
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-03-04
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_Simpsons_Arcade_Game.jpg/500px-The_Simpsons_Arcade_Game.jpg"
 tags: [jeu, heritage, action, adventure, fighting]
 ---
 

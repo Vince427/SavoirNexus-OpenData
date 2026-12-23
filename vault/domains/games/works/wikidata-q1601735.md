@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1601735
 title: "Jail Break"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1601735
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Jail_Break_Arcade_Flyer.png"
 tags: [jeu, heritage, action]
 ---
 

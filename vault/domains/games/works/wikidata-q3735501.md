@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3735501
 title: "Everybody's Golf 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3735501
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/73/EverybodysGolf2.jpg"
 tags: [jeu, heritage, sports]
 ---
 

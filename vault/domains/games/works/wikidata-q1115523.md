@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1115523
 title: "Xenon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1115523
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/60/Xenon_Amiga_Cover_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

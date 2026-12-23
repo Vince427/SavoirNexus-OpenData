@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2450491
 title: "Ys V: Lost Kefin, Kingdom of Sand"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2450491
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Ys_5_cover.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

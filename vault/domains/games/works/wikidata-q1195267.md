@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1195267
 title: "WarioWare, Inc. : Mega Mini-Jeux"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1195267
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Warioware1box.jpg"
 tags: [jeu, heritage, party]
 ---
 

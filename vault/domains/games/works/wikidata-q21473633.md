@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q21473633
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-12-17
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/3e/Nintendo_BadgeArcadeImgeng.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q21473633:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2345869
 title: "Formula One 2003"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2345869
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/Foormula103cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

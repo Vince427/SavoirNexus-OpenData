@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2212243
 title: "Area 51"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2212243
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/Area_51_cover_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

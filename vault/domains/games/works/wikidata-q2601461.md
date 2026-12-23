@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2601461
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-20
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/e9/Fightnightround3.jpg
 tags: [jeu, audited, released, sports]
 observations:
   - id: wikidata-q2601461:obs-coffre-aleatoire-01

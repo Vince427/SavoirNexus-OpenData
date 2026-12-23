@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3965806
 title: "Space Quest III: The Pirates of Pestulon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3965806
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-03-24
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/SierraOnLine-Box-SpaceQuest3.jpg/500px-SierraOnLine-Box-SpaceQuest3.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

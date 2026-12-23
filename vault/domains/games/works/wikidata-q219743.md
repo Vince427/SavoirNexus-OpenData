@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q219743
 title: "OGame"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q219743
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Ogame.png"
 tags: [jeu, heritage, mmo, strategy]
 ---
 

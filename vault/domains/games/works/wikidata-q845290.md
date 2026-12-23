@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q845290
 title: "Civilization II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q845290
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-02-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/73/Civ2boxart.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

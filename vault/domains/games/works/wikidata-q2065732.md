@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2065732
 title: "Æon Flux"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2065732
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Aeonfluxgame.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

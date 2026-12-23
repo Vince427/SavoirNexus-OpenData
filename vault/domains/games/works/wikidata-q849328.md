@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q849328
 title: "Probotector"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q849328
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-02-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/65/Contra_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

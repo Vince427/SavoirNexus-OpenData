@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3092703
 title: "Férias Frustradas do Pica-Pau"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3092703
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/F%C3%A9rias_Frustradas_do_Pica-Pau_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

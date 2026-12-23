@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q81777
 title: "Panzer Dragoon Saga"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q81777
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/PanzerDragoonSagaBox.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

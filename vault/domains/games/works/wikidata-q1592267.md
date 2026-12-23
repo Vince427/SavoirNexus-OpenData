@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1592267
 title: "Head over Heels"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1592267
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Head_over_heels_cover_art.jpg"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

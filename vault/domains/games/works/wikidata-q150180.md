@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q150180
 title: "Fire Emblem: The Blazing Blade"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q150180
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e2/GBA_Fire_Emblem_Box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

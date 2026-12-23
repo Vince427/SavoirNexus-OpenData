@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q605032
 title: "Mega Man IV"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q605032
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Megamanivbox.jpg"
 tags: [jeu, heritage, action]
 ---
 

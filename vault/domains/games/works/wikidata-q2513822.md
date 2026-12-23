@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2513822
 title: "Rayman : La Revanche des Hoodlums"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2513822
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Rayman-gba.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

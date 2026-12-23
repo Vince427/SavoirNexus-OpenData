@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1957354
 title: "Dr. Mario 64"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1957354
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Dr._Mario_64.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

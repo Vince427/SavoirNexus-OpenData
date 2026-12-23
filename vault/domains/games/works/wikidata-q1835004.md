@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1835004
 title: "Les Experts: Une Aventure Palpitante au Coeur Du Crime"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1835004
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/CSI_-_Crime_Scene_Investigation_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

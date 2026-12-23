@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1865940
 title: "International Superstar Soccer 2000"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1865940
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5c/International_Superstar_Soccer_2000_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

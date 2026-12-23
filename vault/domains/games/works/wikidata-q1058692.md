@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1058692
 title: "Zone of the Enders: The 2nd Runner"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1058692
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Zone_of_the_enders_2nd_runner.jpg"
 tags: [jeu, heritage, hack-and-slash, shooter]
 ---
 

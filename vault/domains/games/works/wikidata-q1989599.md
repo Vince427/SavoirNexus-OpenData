@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1989599
 title: "The Addams Family"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1989599
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/Addams_Family_video_game_box_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

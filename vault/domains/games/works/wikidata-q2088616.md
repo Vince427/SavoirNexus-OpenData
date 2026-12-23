@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2088616
 title: "Resident Evil Outbreak"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2088616
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ad/Re_outbreak_a.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1476209
 title: "Mario Smash Football"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1476209
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Supermariostrikersbox.jpg"
 tags: [jeu, heritage, sports]
 ---
 

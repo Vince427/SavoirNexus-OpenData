@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1308224
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-23
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/30/Michael_Jackson_The_Experience_Game_Cover.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1308224:obs-coffre-aleatoire-01

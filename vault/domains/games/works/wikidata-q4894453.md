@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4894453
 title: "La abadía del crimen"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4894453
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/68/La_Abadia_del_Crimen_DOS_box_art.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

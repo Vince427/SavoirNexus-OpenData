@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q753850
 title: "Ataxx"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q753850
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Ataxx_JP_box_art.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

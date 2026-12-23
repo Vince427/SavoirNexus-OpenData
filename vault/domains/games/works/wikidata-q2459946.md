@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2459946
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Arkanoid_Revenge_of_Doh_Arcade_Flyer.png"
 tags: [jeu, heritage]
 ---
 

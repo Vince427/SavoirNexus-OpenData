@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2585558
 title: "The Legend of Kage"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2585558
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-04-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Kageflyer.jpg"
 tags: [jeu, heritage, action]
 ---
 

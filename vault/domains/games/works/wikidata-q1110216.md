@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1110216
 title: "Project-X"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1110216
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/ProjectX-Box_Art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

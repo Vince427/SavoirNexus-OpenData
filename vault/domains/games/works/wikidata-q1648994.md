@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1648994
 title: "Bugs Bunny in Double Trouble"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1648994
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4f/Bugs_Bunny_in_Double_Trouble_cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

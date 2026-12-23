@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2746198
 title: "Rolling Thunder"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2746198
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Rolling_Thunder_game_flyer.png"
 tags: [jeu, heritage, platformer, shooter]
 ---
 

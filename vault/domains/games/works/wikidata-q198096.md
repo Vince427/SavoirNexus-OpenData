@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q198096
 title: "The King of Fighters '98: The Slugfest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q198096
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-07-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/The_King_of_Fighters_%2798_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

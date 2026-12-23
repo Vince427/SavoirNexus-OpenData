@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1241900
 title: "Shaiya"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1241900
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/5/56/Shaiya_Logo.png/500px-Shaiya_Logo.png"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

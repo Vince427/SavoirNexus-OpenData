@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1137949
 title: "Icewind Dale"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1137949
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Icewind_dale_1_box_shot.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q233753
 title: "42 Jeux indémodables"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q233753
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Clubhouse_Games_cover.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

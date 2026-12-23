@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7446148
 title: "Sega GT 2002"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q7446148
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/Sega_GT_2002_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2414858
 title: "Dragon Ball Z: Budokai Tenkaichi"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2414858
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-06
+cover_url: "https://upload.wikimedia.org/wikipedia/it/b/ba/DBZ_BT1_Vegeta_Grande_Scimmia.png"
 tags: [jeu, heritage, fighting]
 ---
 

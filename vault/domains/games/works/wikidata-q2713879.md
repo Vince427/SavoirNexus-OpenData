@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2713879
 title: "Auto Modellista"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2713879
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/Auto_Modellista_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

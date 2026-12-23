@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q440060
 title: "Le Seigneur des anneaux : La Bataille pour la Terre du Milieu"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q440060
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/The_Lord_of_the_Rings_-_The_Battle_for_Middle-earth_%28video_game_box_art%29.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3038744
 title: "Dragon Force"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3038744
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-03-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/Dragon_Force_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

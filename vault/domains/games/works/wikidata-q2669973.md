@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2669973
 title: "Empire"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2669973
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1977-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/4/4b/EmpireDeluxe.png"
 tags: [jeu, heritage, strategy]
 ---
 

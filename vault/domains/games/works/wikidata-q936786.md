@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q936786
 title: "Teenage Mutant Hero Turtles II: Back from the Sewers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q936786
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Teenage_Mutant_Ninja_Turtles_II_-_Back_from_the_Sewers_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

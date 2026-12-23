@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q11319329
 title: "Tetris 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q11319329
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Tetris_2_NES.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

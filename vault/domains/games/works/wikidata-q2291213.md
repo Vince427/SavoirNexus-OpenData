@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2291213
 title: "Before Crisis: Final Fantasy VII"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2291213
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/Final_fantasy_vii_before_crisis_logo.PNG"
 tags: [jeu, heritage, action, rpg]
 ---
 

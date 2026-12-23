@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1886919
 title: "Super Mario Advance 4: Super Mario Bros. 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1886919
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/Super_Mario_Advance_4_cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

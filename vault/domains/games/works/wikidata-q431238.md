@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q431238
 title: "The King of Fighters: Maximum Impact"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q431238
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/KOF_Maximum_Impact_%28cover_art%29.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

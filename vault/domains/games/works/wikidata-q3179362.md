@@ -6,12 +6,14 @@ lang: fr
 platforms: [playstation, xbox]
 platforms_source: ["Xbox Series X and Series S", "personal computer", "PlayStation 3"]
 genres: [action, adventure, fighting, horror]
+game_modes: [single-player, multiplayer]
 genres_source: ["adventure video game", "action game", "fighting game", "horror video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3179362
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-29
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/9f/JoJosBizarreAdventureAllStarBattle.jpg
 tags: [jeu, audited, action, adventure, fighting, horror]
 observations:
   - id: wikidata-q3179362:obs-coffre-aleatoire-01
@@ -102,18 +104,18 @@ observations:
 
 # JoJo's Bizarre Adventure : All Star Battle
 
-**JoJo's Bizarre Adventure : All Star Battle** est une oeuvre sortie initialement en 2013, repertoriee dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q3179362` (Wikidata : [Q3179362](https://www.wikidata.org/wiki/Q3179362)).
+**JoJo's Bizarre Adventure : All Star Battle** est une œuvre sortie initialement en 2013, répertoriée dans l'Observatoire SavoirNexus sous l'identifiant canonique `wikidata-q3179362` (Wikidata : [Q3179362](https://www.wikidata.org/wiki/Q3179362)).
 
-## Audit de conformite structurelle
+## Audit de conformité structurelle
 
-L'audit contradictoire des six criteres structurels du Palier 1 (`store-and-gameplay-review`, modele **premium**) met en evidence **1 pratique(s) observee(s)** sur 6 :
-- **[NON OBSERVE]** Coffres aleatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Monnaie virtuelle intermediaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[NON OBSERVE]** Avantage competitif ou d'acceleration payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVE]** Systeme d'energie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mecanique identifiee et documentee sur ce titre.
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **1 pratique(s) observée(s)** sur 6 :
+- **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
+- **[NON OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
+- **[OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : mécanique identifiée et documentée sur ce titre.
 
-### Synthese factuelle de la monetisation
+### Synthèse factuelle de la monétisation
 
 La version PS3 de 2013 intégrait dans son mode Campagne principal une jauge d'énergie à 10 barres (1 barre régénérée toutes les 20 minutes) rechargeable contre de l'argent réel sur le PlayStation Store.

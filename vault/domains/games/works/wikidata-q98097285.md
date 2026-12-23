@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q98097285
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-01
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Logo_de_Sorare.png/960px-Logo_de_Sorare.png
 tags: [jeu, audited, released, sports, card-game]
 observations:
   - id: wikidata-q98097285:obs-coffre-aleatoire-01

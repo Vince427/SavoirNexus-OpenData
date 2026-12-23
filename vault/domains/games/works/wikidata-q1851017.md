@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1851017
 title: "International Superstar Soccer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1851017
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/ISS_snes_cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2563834
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/0a/Guitar_Hero_-_On_Tour_Coverart.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2563834:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q286165
 title: "Dracula Unleashed"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q286165
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/98/Dracula_Unleashed.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2710857
 title: "Saturn Bomberman"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2710857
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-07-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/Saturn_Bomberman_cover_art.png"
 tags: [jeu, heritage, action]
 ---
 

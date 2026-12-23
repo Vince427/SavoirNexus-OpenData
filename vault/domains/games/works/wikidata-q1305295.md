@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1305295
 title: "Pilotwings"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1305295
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Pilotwings_Box.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

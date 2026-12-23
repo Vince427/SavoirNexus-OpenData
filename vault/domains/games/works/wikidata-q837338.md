@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q837338
 title: "Silent Hill 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q837338
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Sh3_boxart.jpg"
 tags: [jeu, heritage, horror]
 ---
 

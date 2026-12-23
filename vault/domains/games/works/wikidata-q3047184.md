@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3047184
 title: "Three Wonders"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3047184
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-05-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/3_Wonders_sales_flyer.png"
 tags: [jeu, heritage, puzzle]
 ---
 

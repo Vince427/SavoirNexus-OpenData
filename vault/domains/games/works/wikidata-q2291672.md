@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2291672
 title: "Harvest Moon: Magical Melody"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2291672
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Harvest_Moon_-_Magical_Melody_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q13743368
 title: "Killer Instinct Gold"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q13743368
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Killer_Instinct_Gold_cover_art.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

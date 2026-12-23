@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4876931
 title: "Beat Down: Fists of Vengeance"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q4876931
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/55/Beat_Down.jpg"
 tags: [jeu, heritage, action, fighting]
 ---
 

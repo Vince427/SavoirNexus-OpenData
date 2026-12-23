@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q304643
 title: "Bureaucracy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q304643
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-02-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Bureaucracy_box_art.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

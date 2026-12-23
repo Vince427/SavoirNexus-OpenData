@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2002026
 title: "Jazz Jackrabbit 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2002026
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Jazz_Jackrabbit_2.PNG"
 tags: [jeu, heritage, action, platformer]
 ---
 

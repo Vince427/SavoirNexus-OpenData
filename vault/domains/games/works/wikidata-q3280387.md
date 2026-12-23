@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3280387
 title: "Chubby Cherub"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3280387
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Chubby_Cherub_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

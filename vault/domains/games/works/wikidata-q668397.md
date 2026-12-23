@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q668397
 title: "AeroGauge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q668397
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/AeroGauge_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q211858
 title: "DK King of Swing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q211858
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Dk-king-of-swing-20050630070154301.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

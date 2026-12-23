@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2540072
 title: "Mario & Wario"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2540072
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/MariowarioSFC_boxart.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

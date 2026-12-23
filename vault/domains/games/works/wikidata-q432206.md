@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q432206
 title: "Bomberman Generation"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q432206
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Bomberman_Generation_box.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

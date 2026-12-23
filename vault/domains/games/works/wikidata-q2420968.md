@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2420968
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-25
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/6d/Fight_Night_Round_4.jpg
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q2420968:obs-coffre-aleatoire-01

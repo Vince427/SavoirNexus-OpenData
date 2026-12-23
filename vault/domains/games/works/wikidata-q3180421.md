@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3180421
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-18
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/04/Punch-Out%21%21.jpg
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q3180421:obs-coffre-aleatoire-01

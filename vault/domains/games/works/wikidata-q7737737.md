@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7737737
 title: "La Grande Évasion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7737737
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-23
+cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/434800/header.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2562585
 title: "Castlevania II: Belmont's Revenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2562585
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Castlevania_II_Belmont%27s_Revenge.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

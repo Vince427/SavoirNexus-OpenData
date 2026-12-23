@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2414743
 title: "Breath of Fire II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2414743
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Breath_of_Fire_II_cover_art.png"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

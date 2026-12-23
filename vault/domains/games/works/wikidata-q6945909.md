@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q6945909
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-08
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/69/My_Little_Pony_Friendship_Is_Magic_mobile_game_cover_art.jpg
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q6945909:obs-coffre-aleatoire-01

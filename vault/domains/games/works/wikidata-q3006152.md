@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3006152
 title: "Metal Slader Glory"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3006152
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-08-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/Metal_Slader_Glory_cover.png"
 tags: [jeu, heritage, adventure]
 ---
 

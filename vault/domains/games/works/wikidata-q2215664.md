@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2215664
 title: "Mario Clash"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2215664
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/Mario_Clash_-_Nintendo_Virtual_Boy_box_art.png"
 tags: [jeu, heritage, action, platformer]
 ---
 

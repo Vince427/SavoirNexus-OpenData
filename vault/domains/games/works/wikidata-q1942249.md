@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1942249
 title: "Back to the Future Part II & III"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1942249
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/BTTFIIandIII.jpg"
 tags: [jeu, heritage, action, adventure, platformer, puzzle]
 ---
 

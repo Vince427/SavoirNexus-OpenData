@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q147789
 title: "Dizzy – The Ultimate Cartoon Adventure"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q147789
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Dizzy_inlay.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

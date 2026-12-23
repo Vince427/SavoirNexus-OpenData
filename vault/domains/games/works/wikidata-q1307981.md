@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1307981
 title: "Einhänder"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1307981
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Einhander.JPG"
 tags: [jeu, heritage, shooter]
 ---
 

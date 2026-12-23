@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2836804
 title: "Alien 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2836804
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/Alien3_game_cover_art.jpg"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3043129
 title: "Défi au Tetris magique"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3043129
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bc/Magical_Tetris_Challenge_arcade_flyer.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

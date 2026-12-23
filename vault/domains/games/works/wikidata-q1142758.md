@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1142758
 title: "Vietcong 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1142758
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Vietcong_2_Coverart.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

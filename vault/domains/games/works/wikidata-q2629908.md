@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2629908
 title: "Guilty Gear X"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2629908
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/GuiltyGearXCover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q508293
 title: "Bubsy in: Fractured Furry Tales"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q508293
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Bubsy_Jaguar_cover.png"
 tags: [jeu, heritage, platformer]
 ---
 

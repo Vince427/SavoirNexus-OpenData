@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1573435
 title: "Oni"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1573435
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Oni_Coverart.jpg"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

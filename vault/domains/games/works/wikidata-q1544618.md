@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1544618
 title: "Green Green"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1544618
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Green_Green_%28visual_novel%29_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

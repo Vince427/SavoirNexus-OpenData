@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2684056
 title: "Indiana Jones and the Last Crusade: The Action Game"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2684056
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Indiana_Jones_and_the_Last_Crusade_Action_Game_cover.jpeg"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

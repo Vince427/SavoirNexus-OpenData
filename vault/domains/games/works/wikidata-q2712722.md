@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2712722
 title: "Arkanoid: Doh It Again"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2712722
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/00/Arkanoiddohitagainbox.jpg"
 tags: [jeu, heritage, action]
 ---
 

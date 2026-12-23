@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2332733
 title: "Dead or Alive 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2332733
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Dead_or_Alive_2_cover_art.png"
 tags: [jeu, heritage, fighting]
 ---
 

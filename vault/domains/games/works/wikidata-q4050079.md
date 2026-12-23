@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4050079
 title: "Les Enquêtes de Nancy Drew : Stay Tuned for Danger"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4050079
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Nancy_Drew_-_Stay_Tuned_for_Danger_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

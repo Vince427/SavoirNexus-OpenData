@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q846818
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-20
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/13/SpongeBob_SquarePants_featuring_Nicktoons_-_Globs_of_Doom_Coverart.png
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q846818:obs-coffre-aleatoire-01

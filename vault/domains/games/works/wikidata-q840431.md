@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q840431
 title: "Shin Megami Tensei if..."
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q840431
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Smt_if.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

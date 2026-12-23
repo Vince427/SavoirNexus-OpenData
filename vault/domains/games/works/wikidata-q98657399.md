@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q98657399
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-11-12
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/af/Just_Dance_2021.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q98657399:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2526022
 title: "Front Mission"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2526022
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-02-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Front_Mission.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

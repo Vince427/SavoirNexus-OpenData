@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5308263
 title: "Drome Racers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5308263
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/Lego_Drome_Racers_PS2_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

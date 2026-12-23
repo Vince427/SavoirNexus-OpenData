@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2713183
 title: "Burning Rangers"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2713183
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-02-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/75/Burning_Rangers_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

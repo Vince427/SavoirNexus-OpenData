@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1797666
 title: "Mario et Luigi : Les Frères du temps"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1797666
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/Mario_%26_Luigi_-_Parnters_In_Time_%28box_art%29.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

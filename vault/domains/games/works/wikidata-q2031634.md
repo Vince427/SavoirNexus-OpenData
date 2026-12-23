@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2031634
 title: "The Simpsons: Road Rage"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2031634
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/The_Simpsons_Road_Rage.jpg"
 tags: [jeu, heritage, racing]
 ---
 

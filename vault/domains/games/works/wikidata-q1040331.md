@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1040331
 title: "Polarium"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1040331
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Polariumbox.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

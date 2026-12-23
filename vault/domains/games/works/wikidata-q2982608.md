@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2982608
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/Ski_or_Die_cover.jpg"
 tags: [jeu, heritage]
 ---
 

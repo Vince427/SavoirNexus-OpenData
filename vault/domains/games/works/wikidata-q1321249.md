@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1321249
 title: "Final Fight 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1321249
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Final_Fight_2_NA_Cover.png"
 tags: [jeu, heritage, fighting]
 ---
 

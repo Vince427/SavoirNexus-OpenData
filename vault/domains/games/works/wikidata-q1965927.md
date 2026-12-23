@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1965927
 title: "Zoo Tycoon DS"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1965927
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Zoo_Tycoon_DS_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

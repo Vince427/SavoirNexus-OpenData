@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q4353087
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-04
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Kinectimals.jpg
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q4353087:obs-coffre-aleatoire-01

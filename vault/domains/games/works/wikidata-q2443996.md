@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2443996
 title: "Terminator 3 : La Guerre des machines"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2443996
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/Terminator_3_War_of_the_Machines.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

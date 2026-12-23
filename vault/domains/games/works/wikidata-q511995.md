@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q511995
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-02-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f3/P_NES.PNG"
 tags: [jeu, heritage]
 ---
 

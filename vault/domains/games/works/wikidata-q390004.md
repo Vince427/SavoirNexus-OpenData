@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q390004
 title: "The King of Fighters 2001"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q390004
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/The_King_of_Fighters_2001_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

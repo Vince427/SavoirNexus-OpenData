@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2483310
 title: "Global Gladiators"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2483310
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Global_Gladiators_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

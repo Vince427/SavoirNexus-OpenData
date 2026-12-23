@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q783839
 title: "Midnight Club 3: DUB Edition"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q783839
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/69/Midnight_Club_3_-_DUB_Edition_Coverart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

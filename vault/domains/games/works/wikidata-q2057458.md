@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2057458
 title: "Mission: Impossible - Operation Surma"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2057458
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Mission_Impossible_Operation_Surma_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

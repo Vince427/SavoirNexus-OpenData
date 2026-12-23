@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q662253
 title: "Star Trek"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q662253
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1971-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Star_Trek_text_game.png/500px-Star_Trek_text_game.png"
 tags: [jeu, heritage, strategy]
 ---
 

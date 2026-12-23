@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1970728
 title: "Rings of Power"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1970728
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Rings_of_Power.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

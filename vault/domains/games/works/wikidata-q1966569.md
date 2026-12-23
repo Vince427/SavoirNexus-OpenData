@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1966569
 title: "Crazy Cars 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1966569
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/Lamborghini_American_Challenge.jpg"
 tags: [jeu, heritage, racing]
 ---
 

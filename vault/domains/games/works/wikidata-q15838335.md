@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q15838335
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-15
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/d0/Llsiflogo.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q15838335:obs-coffre-aleatoire-01

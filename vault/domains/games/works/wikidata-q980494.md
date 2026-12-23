@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q980494
 title: "UEFA Euro 2000"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q980494
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c5/UEFA_Euro_2000_-_EA_Sports.jpg"
 tags: [jeu, heritage, sports]
 ---
 

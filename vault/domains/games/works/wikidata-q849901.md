@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q849901
 title: "Harry Potter et la Coupe de feu"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q849901
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/HP_goblet_of_fire.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

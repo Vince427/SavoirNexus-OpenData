@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1395352
 title: "Ultima VIII"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1395352
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Ultima_VIII_box_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

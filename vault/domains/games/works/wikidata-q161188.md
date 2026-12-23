@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q161188
 title: "007: Nightfire"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q161188
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/007_-_Nightfire_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

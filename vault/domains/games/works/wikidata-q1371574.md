@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1371574
 title: "Samurai Warriors"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1371574
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Samurai_Warriors_Coverart.png"
 tags: [jeu, heritage, hack-and-slash]
 ---
 

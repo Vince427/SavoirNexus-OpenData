@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4686640
 title: "Adventures of Dino Riki"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4686640
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-02-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/AdventuresofDinoRiki.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

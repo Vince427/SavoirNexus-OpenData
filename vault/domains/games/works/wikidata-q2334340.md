@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2334340
 title: "Little Fighter 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2334340
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Lf2_logo.png"
 tags: [jeu, heritage, fighting]
 ---
 

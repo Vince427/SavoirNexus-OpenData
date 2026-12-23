@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6382691
 title: "Keef the Thief"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6382691
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/Keef_the_Thief_Cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

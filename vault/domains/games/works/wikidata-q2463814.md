@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2463814
 title: "Fire Emblem: Path of Radiance"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2463814
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Fire_Emblem_PoR_Boxart.JPG"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2699797
 title: "Secret Maryo Chronicles"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2699797
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-23
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Secretmaryochronicles.png/500px-Secretmaryochronicles.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q428548
 title: "NBA Live 97"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q428548
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ae/NBA_Live_97_Cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

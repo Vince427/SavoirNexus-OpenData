@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2006880
 title: "Space Race"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2006880
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1973-07-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/Space_Race_%28video_game%29_poster.jpg"
 tags: [jeu, heritage, racing]
 ---
 

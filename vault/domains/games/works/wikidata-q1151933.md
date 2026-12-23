@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1151933
 title: "SWAT 4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1151933
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/SWAT_4_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

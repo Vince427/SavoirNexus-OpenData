@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1156917
 title: "Mario Power Tennis"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1156917
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Mario_Power_Tennis_box.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1309618
 title: "Doraemon: Nobita to mittsu no seireiseki"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1309618
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-21
+cover_url: "https://thumb.wikimedia.org/wikipedia/it/thumb/b/b5/Doraemon_Nobita_to_Mittsu_no_Seireiseki.jpg/500px-Doraemon_Nobita_to_Mittsu_no_Seireiseki.jpg"
 tags: [jeu, heritage, action]
 ---
 

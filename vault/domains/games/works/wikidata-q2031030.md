@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2031030
 title: "The Getaway"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2031030
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/The_Getaway_PS2.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

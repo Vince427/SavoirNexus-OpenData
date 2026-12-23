@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2421908
 title: "Akumajō Dracula X: Chi no Rondo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2421908
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Dracula_x_%28j%29_front.jpg"
 tags: [jeu, heritage, action, adventure, horror, platformer, survival]
 ---
 

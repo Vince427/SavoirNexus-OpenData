@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2110492
 title: "Penguin Adventure"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2110492
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-10-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Penguin_Adventure.jpg"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

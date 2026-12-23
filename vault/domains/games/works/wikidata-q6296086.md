@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q6296086
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-09
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/f4/Rock_band_unplugged.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q6296086:obs-coffre-aleatoire-01

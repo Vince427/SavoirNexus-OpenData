@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1415817
 title: "Sensible Soccer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1415817
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/fr/b/bb/Sensible_Soccer_Logo.jpg"
 tags: [jeu, heritage, sports]
 ---
 

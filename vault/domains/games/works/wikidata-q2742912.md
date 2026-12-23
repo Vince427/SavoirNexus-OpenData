@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2742912
 title: "Puzzle Bobble 4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2742912
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/74/Puzzle_Bobble_4_Arcade_Flyer.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2617004
 title: "The Black Onyx"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2617004
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/MSX_Black_Onyx_front.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

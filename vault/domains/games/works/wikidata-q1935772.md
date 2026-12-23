@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1935772
 title: "Disney's Chip'n Dale: Rescue Rangers 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1935772
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Chip-and-dale-rescue-rangers-2-cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

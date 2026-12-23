@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q857823
 title: "Fate/stay night"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q857823
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d4/Fate-stay_night.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

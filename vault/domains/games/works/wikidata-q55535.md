@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55535
 title: "1943: The Battle of Midway"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q55535
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/1943_The_Battle_of_Midway_flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

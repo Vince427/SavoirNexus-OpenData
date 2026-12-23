@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3283206
 title: "Dog's Life"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3283206
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/80/Dog%27s_Life_Coverart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

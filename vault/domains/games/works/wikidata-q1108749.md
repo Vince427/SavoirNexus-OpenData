@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1108749
 title: "Bubble Symphony"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1108749
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/54/Bubble_Symphony_flyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

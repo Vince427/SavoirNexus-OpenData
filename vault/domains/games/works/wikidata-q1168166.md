@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1168166
 title: "G-Darius"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1168166
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/14/G-Darius_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

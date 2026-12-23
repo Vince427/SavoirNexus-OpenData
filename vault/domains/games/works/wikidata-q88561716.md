@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q88561716
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-03-18
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/63/Disney-Twisted-Wonderland.jpg
 tags: [jeu, audited, released, rpg, gacha]
 observations:
   - id: wikidata-q88561716:obs-coffre-aleatoire-01

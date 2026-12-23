@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q11859818
 title: "Formula One 2000"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q11859818
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/F1_2000.jpg"
 tags: [jeu, heritage, racing]
 ---
 

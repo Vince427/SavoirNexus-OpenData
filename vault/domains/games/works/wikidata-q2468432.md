@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2468432
 title: "Motor City Online"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2468432
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8b/Motor_City_Online_%28game_box_art%29.jpg"
 tags: [jeu, heritage, mmo]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2660330
 title: "Abadox"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2660330
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-04-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Abadox_box_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

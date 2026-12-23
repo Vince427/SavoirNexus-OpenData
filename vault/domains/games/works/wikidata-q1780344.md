@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1780344
 title: "Strider"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1780344
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-03-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/54/Strider_Hiryu_arcade_flyer.png"
 tags: [jeu, heritage, action, platformer]
 ---
 

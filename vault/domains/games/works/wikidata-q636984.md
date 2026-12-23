@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q636984
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-01
+cover_url: https://upload.wikimedia.org/wikipedia/commons/c/ca/QWOP_screenshot.jpg
 tags: [jeu, audited, released, sports]
 observations:
   - id: wikidata-q636984:obs-coffre-aleatoire-01

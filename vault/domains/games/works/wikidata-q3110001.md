@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3110001
 title: "Jackie Chan Stuntmaster"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3110001
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e6/JackieChanStuntmaster.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: heritage
 wikidata_id: Q2301093
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-07
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ultrastar_082_pre-alpha_01.jpg/500px-Ultrastar_082_pre-alpha_01.jpg"
 tags: [jeu, heritage, released, casual]
 ---
 

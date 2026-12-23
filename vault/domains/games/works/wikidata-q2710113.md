@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2710113
 title: "Vandal Hearts"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2710113
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Vandal_Hearts_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

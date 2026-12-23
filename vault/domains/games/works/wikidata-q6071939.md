@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6071939
 title: "Pepsiman"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q6071939
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Pepsiman_%28PS1%29_cover_art.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

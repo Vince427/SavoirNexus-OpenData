@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2562085
 title: "The Ooze"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2562085
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/The_Ooze_Cover_art.JPG"
 tags: [jeu, heritage, action]
 ---
 

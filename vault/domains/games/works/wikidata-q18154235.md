@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q18154235
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-10
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/aa/Spider-Man_Unlimited.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q18154235:obs-coffre-aleatoire-01

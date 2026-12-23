@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q627021
 title: "Wonder Boy III: The Dragon's Trap"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q627021
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Wonder_Boy_III_-_The_Dragon%27s_Trap_boxart.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

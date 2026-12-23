@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2757037
 title: "JoJo's Bizarre Adventure: Heritage for the Future"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2757037
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/JoJo%27s_Venture_sales_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

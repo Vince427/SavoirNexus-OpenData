@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1280928
 title: "Panzer General II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1280928
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Panzer_General_II_cover.png"
 tags: [jeu, heritage, strategy]
 ---
 

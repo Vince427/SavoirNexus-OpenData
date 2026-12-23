@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2700588
 title: "Tennis"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2700588
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/98/Tennis_%28video_game%29.jpg"
 tags: [jeu, heritage, sports]
 ---
 

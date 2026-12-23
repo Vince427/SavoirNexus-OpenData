@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1153074
 title: "City Connection"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1153074
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/City_Connection_arcade_flyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1900111
 title: "Double Dragon V: The Shadow Falls"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1900111
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/SNES_Double_Dragon_V_-_The_Shadow_Falls_cover_art.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

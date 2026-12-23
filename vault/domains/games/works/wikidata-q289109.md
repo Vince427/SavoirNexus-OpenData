@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q289109
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Radar_Rat_Race_cover.jpg"
 tags: [jeu, heritage]
 ---
 

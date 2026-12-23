@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55257
 title: "Star Wars: Masters of Teräs Käsi"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q55257
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/81/Mastersbox.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

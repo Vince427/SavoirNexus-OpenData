@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q912708
 title: "Thunder Force IV"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q912708
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/60/Thunder_Force_IV_cover.png"
 tags: [jeu, heritage, shooter]
 ---
 

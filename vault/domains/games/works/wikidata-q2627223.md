@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2627223
 title: "Friday the 13th"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2627223
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-02-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Friday_the_13th_NES.png"
 tags: [jeu, heritage, horror, survival]
 ---
 

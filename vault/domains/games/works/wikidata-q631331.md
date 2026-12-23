@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q631331
 title: "Super Mario Bros.: The Lost Levels"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q631331
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-06-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/Mariobros2japanbox.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

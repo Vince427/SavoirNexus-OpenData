@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1143512
 title: "Gradius V"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1143512
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/Gradius_V_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

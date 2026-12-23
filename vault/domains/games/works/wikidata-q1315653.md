@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1315653
 title: "Ghouls 'n Ghosts"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1315653
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-10-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Ghouls_and_Ghosts_sales_flyer.png"
 tags: [jeu, heritage, hack-and-slash, platformer]
 ---
 

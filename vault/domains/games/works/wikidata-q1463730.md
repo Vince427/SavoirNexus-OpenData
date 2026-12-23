@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1463730
 title: "Tony Hawk's Pro Skater 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1463730
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Tony_Hawk%27s_Pro_Skater_3_Coverart.jpg"
 tags: [jeu, heritage, sports]
 ---
 

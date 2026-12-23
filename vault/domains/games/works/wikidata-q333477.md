@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q333477
 title: "Jaws"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q333477
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1e/Jaws_%28NES%29.jpg"
 tags: [jeu, heritage, action]
 ---
 

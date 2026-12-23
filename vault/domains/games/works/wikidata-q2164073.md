@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2164073
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/UmJammer_Lammy_Coverart.png"
 tags: [jeu, heritage]
 ---
 

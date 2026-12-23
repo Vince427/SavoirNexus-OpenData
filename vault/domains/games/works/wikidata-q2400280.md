@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2400280
 title: "Ratchet: Gladiator"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2400280
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Deadlocked.jpg"
 tags: [jeu, heritage, platformer, shooter]
 ---
 

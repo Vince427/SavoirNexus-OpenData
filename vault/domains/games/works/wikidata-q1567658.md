@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1567658
 title: "The Adventures of Lomax"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1567658
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c8/The_Adventures_of_Lomax.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

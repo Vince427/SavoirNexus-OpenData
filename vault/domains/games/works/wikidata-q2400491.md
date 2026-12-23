@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2400491
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-13
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/f2/Dead_or_Alive_Xtreme_2_Xbox_Game_Cover.jpg
 tags: [jeu, audited, released, sports]
 observations:
   - id: wikidata-q2400491:obs-coffre-aleatoire-01

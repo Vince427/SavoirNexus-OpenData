@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q595334
 title: "Space Travel"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q595334
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1969-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/4/46/Space_Travel_Screenshot.png"
 tags: [jeu, heritage, simulation]
 ---
 

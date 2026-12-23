@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5400123
 title: "Sid Meier's Railroad Tycoon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5400123
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Sid_Meier%27s_Railroad_Tycoon.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

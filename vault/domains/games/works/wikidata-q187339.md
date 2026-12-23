@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q187339
 title: "Zelda II: The Adventure of Link"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q187339
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fd/Zelda_II_The_Adventure_of_Link_box.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2389052
 title: "Turok Evolution"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2389052
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/Turokevolutionbox.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

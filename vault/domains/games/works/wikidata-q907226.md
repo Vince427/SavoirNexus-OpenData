@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q907226
 title: "Metal Gear Solid 2: Sons of Liberty"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q907226
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Metalgear2boxart.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

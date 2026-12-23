@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1188638
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-05
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/ca/I_Wanna_Be_the_Guy_title_screen.png
 tags: [jeu, audited, released, platformer]
 observations:
   - id: wikidata-q1188638:obs-coffre-aleatoire-01

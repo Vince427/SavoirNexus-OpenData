@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1750390
 title: "Formula One 99"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1750390
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e5/Formula_1_99-front.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1194064
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-01-01
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Akinator.svg/960px-Akinator.svg.png
 tags: [jeu, audited, released, puzzle]
 observations:
   - id: wikidata-q1194064:obs-coffre-aleatoire-01

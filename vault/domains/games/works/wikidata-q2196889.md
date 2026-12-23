@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2196889
 title: "Teenage Mutant Ninja Turtles"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2196889
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/Teenage_Mutant_Ninja_Turtles_%282003%29_Coverart.png"
 tags: [jeu, heritage, action, fighting]
 ---
 

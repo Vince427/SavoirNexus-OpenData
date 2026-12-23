@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2332380
 title: "F-22 Interceptor"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2332380
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-02-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/F-22_Interceptor_box.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

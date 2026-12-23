@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3876783
 title: "Nightmare Creatures II"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3876783
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/Nightmare_Creatures_II.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

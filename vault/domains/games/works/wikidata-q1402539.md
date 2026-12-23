@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1402539
 title: "Tom Clancy's Ghost Recon 2: Summit Strike"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1402539
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/GhostRecon2SSCover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

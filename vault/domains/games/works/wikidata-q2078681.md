@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2078681
 title: "Air Fortress"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2078681
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-08-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Air_Fortress_Cover.png"
 tags: [jeu, heritage, shooter]
 ---
 

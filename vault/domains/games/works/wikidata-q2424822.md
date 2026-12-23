@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2424822
 title: "I.G.I.-2: Covert Strike"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2424822
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/Igi2box.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3489281
 title: "Soldiers of Anarchy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3489281
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Soldiers_of_Anarchy_Windows_Cover_Art.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

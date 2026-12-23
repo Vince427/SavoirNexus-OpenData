@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q512624
 title: "Loopz"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q512624
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/Loopz_Coverart.png"
 tags: [jeu, heritage, puzzle]
 ---
 

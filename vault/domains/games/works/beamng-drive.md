@@ -3,7 +3,7 @@ type: game
 id: beamng-drive
 title: BeamNG.drive
 lang: fr
-platforms: [pc]
+platforms: [pc, playstation]
 genres: [racing, simulation]
 game_modes: [single-player]
 monetization_model: premium
@@ -105,4 +105,4 @@ observations:
 
 # BeamNG.drive
 
-Un simulateur de vhicules bas sur la dynamique des corps mous et capable de faire  peu prs n'importe quoi.
+Un simulateur de véhicules basé sur la dynamique des corps mous et capable de faire à peu près n'importe quoi. Toujours en accès anticipé sur PC (depuis le 29 mai 2015) et PlayStation 5 (depuis le 19 octobre 2026).

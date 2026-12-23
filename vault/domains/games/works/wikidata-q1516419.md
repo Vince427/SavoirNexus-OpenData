@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1516419
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-20
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/aa/Patapon.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1516419:obs-coffre-aleatoire-01

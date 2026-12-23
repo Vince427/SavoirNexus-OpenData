@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1045002
 title: "Warriors of Fate"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1045002
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-03-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Warriors_of_Fate_sales_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

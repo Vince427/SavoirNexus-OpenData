@@ -8,6 +8,7 @@ coverage_status: heritage
 wikidata_id: Q1146147
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-10-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/CustersRevenge.jpg"
 tags: [jeu, heritage]
 ---
 

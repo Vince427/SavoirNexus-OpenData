@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q429246
 title: "The Need for Speed"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q429246
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/The_NFS_Video_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

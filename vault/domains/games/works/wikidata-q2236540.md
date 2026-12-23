@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2236540
 title: "Tecmo Super Bowl"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2236540
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Tecmo_Super_Bowl.jpg"
 tags: [jeu, heritage, sports]
 ---
 

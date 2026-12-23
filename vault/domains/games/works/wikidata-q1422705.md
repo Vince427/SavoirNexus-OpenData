@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1422705
 title: "Warsow"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1422705
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-08
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Warsow_logo.svg/500px-Warsow_logo.svg.png"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3178198
 title: "Tony Hawk's American Sk8land"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3178198
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Tony_Hawk_DS.jpg"
 tags: [jeu, heritage, sports]
 ---
 

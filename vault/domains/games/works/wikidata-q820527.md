@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q820527
 title: "Kuzco, l'empereur mégalo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q820527
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/The_Emperor%27s_New_Groove_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

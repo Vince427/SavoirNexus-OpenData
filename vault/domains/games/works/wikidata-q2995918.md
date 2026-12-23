@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2995918
 title: "Contra Force"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2995918
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/48/Contraforcecover.gif"
 tags: [jeu, heritage, shooter]
 ---
 

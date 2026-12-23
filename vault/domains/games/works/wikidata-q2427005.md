@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2427005
 title: "King's Field"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2427005
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/Kingsfield1_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

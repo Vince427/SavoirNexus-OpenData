@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2300289
 title: "Ace Combat 3: Electrosphere"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2300289
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-05-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Ace_Combat_3_cover.jpg"
 tags: [jeu, heritage, action, simulation]
 ---
 

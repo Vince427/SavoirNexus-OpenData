@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2099056
 title: "Omerta"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2099056
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Omerta_logo.PNG"
 tags: [jeu, heritage, action]
 ---
 

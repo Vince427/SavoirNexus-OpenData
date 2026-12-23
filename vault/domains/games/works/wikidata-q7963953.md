@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7963953
 title: "Walt Disney World Quest: Magical Racing Tour"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7963953
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Walt_Disney_World_Quest_-_Magical_Racing_Tour_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1930159
 title: "Port Royale : Argent, Pouvoir et Pirates"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1930159
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Port_Royale_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

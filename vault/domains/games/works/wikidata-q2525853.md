@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2525853
 title: "Rallisport Challenge 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2525853
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2a/Rallisport_Challenge_2.jpg"
 tags: [jeu, heritage, racing]
 ---
 

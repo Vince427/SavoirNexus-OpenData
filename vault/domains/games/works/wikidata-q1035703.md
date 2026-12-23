@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1035703
 title: "Heroes of Might and Magic III: The Shadow of Death"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1035703
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/77/HoMM3_Shadow_of_Death_box_art.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

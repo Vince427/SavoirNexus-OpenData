@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q762130
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/The_Chaos_Engine_box_art.jpg"
 tags: [jeu, heritage]
 ---
 

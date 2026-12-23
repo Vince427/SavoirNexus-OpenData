@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2702756
 title: "Super Bomberman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2702756
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/Super.Bomberman.Box.Art.SNES.PAL.png"
 tags: [jeu, heritage, action]
 ---
 

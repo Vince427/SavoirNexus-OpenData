@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q719960
 title: "Harry Potter à l'école des sorciers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q719960
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-16
+cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/7/72/Harry_potter_%C3%A0_l%27%C3%A9cole_des_sorciers.png/500px-Harry_potter_%C3%A0_l%27%C3%A9cole_des_sorciers.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

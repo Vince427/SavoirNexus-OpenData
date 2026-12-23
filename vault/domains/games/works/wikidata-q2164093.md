@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2164093
 title: "Wave Race"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2164093
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Game_Boy_Wave_Race_cover_art.jpg"
 tags: [jeu, heritage, racing]
 ---
 

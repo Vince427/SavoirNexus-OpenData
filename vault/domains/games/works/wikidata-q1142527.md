@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1142527
 title: "Tekken Tag Tournament"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1142527
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Tekken_Tag_Tournament.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

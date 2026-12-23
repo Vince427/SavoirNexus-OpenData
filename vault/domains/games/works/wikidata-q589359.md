@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q589359
 title: "Tekken 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q589359
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/Tekken_2_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

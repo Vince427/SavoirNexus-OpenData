@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3957907
 title: "Serious Sam Advance"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3957907
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/Serious_Sam_Advance_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

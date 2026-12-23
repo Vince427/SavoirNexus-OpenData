@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q12170990
 title: "Bubsy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q12170990
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3b/Bubsy_1_cover.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1742190
 title: "King's Quest : Masque d'éternité"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1742190
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/King%27s_Quest_-_Mask_of_Eternity_Coverart.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3327040
 title: "Sabre Wulf"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3327040
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/68/Sabre_Wulf_cover_art.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

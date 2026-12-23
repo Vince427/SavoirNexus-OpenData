@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2558736
 title: "Ace Combat: Distant Thunder"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2558736
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Ac04box.jpg"
 tags: [jeu, heritage, action, simulation]
 ---
 

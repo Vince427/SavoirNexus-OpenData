@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1151856
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-04-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e6/Rygar_arcade_game_flyer.png"
 tags: [jeu, heritage]
 ---
 

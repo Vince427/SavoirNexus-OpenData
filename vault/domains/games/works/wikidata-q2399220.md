@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2399220
 title: "Adventures in the Magic Kingdom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2399220
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/Adventures_in_the_Magic_Kingdom.png"
 tags: [jeu, heritage, action]
 ---
 

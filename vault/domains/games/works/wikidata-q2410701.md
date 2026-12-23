@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2410701
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-17
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/f6/Dark_Mod_logo.png
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q2410701:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q909573
 title: "Silpheed"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q909573
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Silpheed_cover.png"
 tags: [jeu, heritage, shooter]
 ---
 

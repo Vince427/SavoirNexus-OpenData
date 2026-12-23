@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1192945
 title: "The Dagger of Amon Ra"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1192945
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/SierraOnLine-Box-DaggerofAmonRa.jpg/500px-SierraOnLine-Box-DaggerofAmonRa.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1071721
 title: "The King of Fighters '95"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1071721
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/The_King_of_Fighters_%2795_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2347711
 title: "Tear Ring Saga"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2347711
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-05-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Tearringsaga_boxart.PNG"
 tags: [jeu, heritage, rpg]
 ---
 

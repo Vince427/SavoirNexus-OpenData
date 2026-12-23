@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1417303
 title: "Spartan: Total Warrior"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1417303
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/SpartanTWbox.jpg"
 tags: [jeu, heritage, action, adventure, hack-and-slash]
 ---
 

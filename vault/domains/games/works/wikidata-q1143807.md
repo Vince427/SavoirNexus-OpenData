@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1143807
 title: "Icewind Dale II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1143807
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cd/Icewind_dale_II_box_shot_211.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

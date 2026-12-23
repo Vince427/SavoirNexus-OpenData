@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q943377
 title: "Spyro: Enter the Dragonfly"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q943377
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Spyro-_Enter_the_Dragonfly_NTSC_PS2_coverart.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2279868
 title: "Les Sims Online"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2279868
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/The_Sims_Online_Cover.jpg"
 tags: [jeu, heritage, mmo]
 ---
 

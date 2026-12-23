@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1387759
 title: "Maze War"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1387759
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1974-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Maze_war.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

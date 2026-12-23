@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q361644
 title: "Starlancer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q361644
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/Starlancer_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

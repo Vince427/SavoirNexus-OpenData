@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q579105
 title: "The Suffering"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q579105
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Suffering_coverart.jpg"
 tags: [jeu, heritage, horror, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2907892
 title: "Bob l'éponge : Super Vengeur !"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2907892
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ad/SpongeBob_Yellow_Avenger.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

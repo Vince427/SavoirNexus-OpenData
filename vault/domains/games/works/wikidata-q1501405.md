@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1501405
 title: "Unreal Tournament 2003"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1501405
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c8/Unreal_Tournament_2003_cover.png"
 tags: [jeu, heritage, shooter]
 ---
 

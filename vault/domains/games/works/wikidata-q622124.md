@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q622124
 title: "R-Type II"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q622124
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/R-Type_II_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

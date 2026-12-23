@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2340376
 title: "Advance Wars: Dual Strike"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2340376
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e8/Advance_Wars_DS_cover_art.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

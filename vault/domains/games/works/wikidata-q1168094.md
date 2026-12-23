@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1168094
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/11/Tokimemo3_coverart.jpg"
 tags: [jeu, heritage]
 ---
 

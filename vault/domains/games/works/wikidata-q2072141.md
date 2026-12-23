@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2072141
 title: "Oil's Well"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2072141
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/SierraOnLine-Box-OilsWell.jpg/500px-SierraOnLine-Box-OilsWell.jpg"
 tags: [jeu, heritage, action]
 ---
 

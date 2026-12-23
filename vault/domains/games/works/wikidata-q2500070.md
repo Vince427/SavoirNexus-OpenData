@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2500070
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-03
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/0a/Lego_Rock_Band.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2500070:obs-coffre-aleatoire-01

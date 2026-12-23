@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q841712
 title: "Conker's Bad Fur Day"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q841712
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/Conkersbfdbox.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

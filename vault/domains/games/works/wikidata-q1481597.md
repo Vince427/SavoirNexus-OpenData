@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1481597
 title: "Shadow of the Beast"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1481597
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Shadow_of_the_beast_cover_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

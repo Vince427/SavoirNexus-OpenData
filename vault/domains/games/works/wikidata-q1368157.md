@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1368157
 title: "WarioWare: Twisted!"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1368157
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/Wario_Ware_Twisted.jpg"
 tags: [jeu, heritage, action, puzzle]
 ---
 

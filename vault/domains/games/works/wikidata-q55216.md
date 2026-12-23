@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55216
 title: "Lego Star Wars, le jeu vidéo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q55216
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/81/Legostarwarsthevideogame.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

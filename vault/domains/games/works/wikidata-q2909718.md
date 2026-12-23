@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2909718
 title: "Bomberman Kart"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2909718
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/03/Bomberman_Kart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

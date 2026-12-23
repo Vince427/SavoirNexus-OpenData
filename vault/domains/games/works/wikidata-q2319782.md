@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2319782
 title: "Curse of Enchantia"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2319782
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Curse_of_Enchantia_box_artwork.png"
 tags: [jeu, heritage, action, adventure, puzzle]
 ---
 

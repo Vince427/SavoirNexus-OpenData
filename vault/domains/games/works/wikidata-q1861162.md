@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1861162
 title: "Top Spin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1861162
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/TopSpin_front-1-.jpg"
 tags: [jeu, heritage, sports]
 ---
 

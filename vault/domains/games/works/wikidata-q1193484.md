@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1193484
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/ActiveWorlds_SW_City.jpg"
 tags: [jeu, heritage]
 ---
 

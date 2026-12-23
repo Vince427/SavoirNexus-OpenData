@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1072003
 title: "The King of Fighters 2000"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1072003
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-07-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/The_King_of_Fighters_2000_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

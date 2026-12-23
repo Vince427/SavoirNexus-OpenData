@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2320677
 title: "Digimon World"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2320677
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/Digimonworld.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

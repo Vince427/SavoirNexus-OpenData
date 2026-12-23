@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1094360
 title: "Destiny of an Emperor"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1094360
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-05-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Destiny_of_an_Emperor_Cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

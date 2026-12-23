@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q953855
 title: "Def Jam Vendetta"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q953855
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Def_Jam_Vendetta_-_Front_Cover_-_NTSC_-_Gamecube.jpg"
 tags: [jeu, heritage, sports]
 ---
 

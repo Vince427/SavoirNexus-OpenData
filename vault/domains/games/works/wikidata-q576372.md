@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q576372
 title: "Bozo View Express"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q576372
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/M-train_08CT_screenshot.jpg/500px-M-train_08CT_screenshot.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

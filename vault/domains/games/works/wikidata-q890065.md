@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q890065
 title: "Body Harvest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q890065
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Body_Harvest.jpg"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

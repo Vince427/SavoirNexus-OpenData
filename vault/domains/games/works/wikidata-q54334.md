@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54334
 title: "Star Wars: Return of the Jedi"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q54334
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Jedi_arcade.png"
 tags: [jeu, heritage, racing, shooter]
 ---
 

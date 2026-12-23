@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q24834045
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-05-26
+cover_url: https://upload.wikimedia.org/wikipedia/en/8/8f/SwitchVOEZ.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q24834045:obs-coffre-aleatoire-01

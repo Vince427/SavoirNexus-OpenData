@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q7208758
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-31
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/960px-International_Pok%C3%A9mon_logo.svg.png
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q7208758:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3108064
 title: "X-Men"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3108064
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/X-Men_%281993_Sega_video_game_cover%29.jpg"
 tags: [jeu, heritage, action]
 ---
 

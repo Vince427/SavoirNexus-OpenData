@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q842498
 title: "Shin Megami Tensei: Devil Summoner"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q842498
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Devsum.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

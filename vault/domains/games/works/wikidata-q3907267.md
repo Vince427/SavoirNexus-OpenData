@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3907267
 title: "Police Quest III: The Kindred"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3907267
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/SierraOnLine-Box-PoliceQuest3.jpg/500px-SierraOnLine-Box-PoliceQuest3.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

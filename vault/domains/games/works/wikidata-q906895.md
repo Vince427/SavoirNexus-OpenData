@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q906895
 title: "Prince of Persia 2: The Shadow and the Flame"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q906895
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Pop2-saf.JPG"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1300673
 title: "Mortal Kombat Mythologies: Sub-Zero"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1300673
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Mortal_Kombat_Mythologies.jpg"
 tags: [jeu, heritage, action, adventure, fighting, platformer]
 ---
 

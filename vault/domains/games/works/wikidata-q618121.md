@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q618121
 title: "Ape Escape 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q618121
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/Ape_Escape_2_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

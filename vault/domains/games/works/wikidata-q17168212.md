@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q17168212
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-04-21
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/b7/Star_Fox_Guard_2.png
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q17168212:obs-coffre-aleatoire-01

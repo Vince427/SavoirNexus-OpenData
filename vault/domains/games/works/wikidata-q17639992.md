@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q17639992
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-05-31
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/d5/Zombie_Carnaval_cover.jpg
 tags: [jeu, audited, released, platformer]
 observations:
   - id: wikidata-q17639992:obs-coffre-aleatoire-01

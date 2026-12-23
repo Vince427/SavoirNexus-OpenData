@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1408193
 title: "Ardy Lightfoot"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1408193
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/SNES_Ardy_Lightfoot_cover_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

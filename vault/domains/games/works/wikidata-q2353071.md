@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2353071
 title: "Le Seigneur des anneaux : Les Deux Tours"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2353071
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Twotowersbox1.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

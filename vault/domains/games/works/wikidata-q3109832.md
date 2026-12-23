@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3109832
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Goemon_Mononoke_Sugoroku_Coverart.png"
 tags: [jeu, heritage]
 ---
 

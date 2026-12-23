@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3038704
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/32/Dragonball_Heroes_cover.png
 tags: [jeu, audited, released, card-game]
 observations:
   - id: wikidata-q3038704:obs-coffre-aleatoire-01

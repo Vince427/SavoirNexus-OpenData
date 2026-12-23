@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2001228
 title: "Dynasty Warriors Advance"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2001228
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/DynastyWarriorsAdvance.jpg"
 tags: [jeu, heritage, action, hack-and-slash]
 ---
 

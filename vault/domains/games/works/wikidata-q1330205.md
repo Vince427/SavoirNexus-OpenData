@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1330205
 title: "Paperboy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1330205
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Paperboy_arcadeflyer.png"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3989775
 title: "The Uncanny X-Men"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3989775
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bd/The_Uncanny_X-Men_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

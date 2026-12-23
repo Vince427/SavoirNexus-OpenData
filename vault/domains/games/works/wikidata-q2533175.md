@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2533175
 title: "The Blues Brothers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2533175
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/The_Blues_Brothers_%28video_game%29_intro_screen.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1432081
 title: "Starship Troopers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1432081
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Starship_Troopers_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

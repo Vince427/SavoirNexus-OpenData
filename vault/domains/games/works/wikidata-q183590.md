@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q183590
 title: "TOCA Race Driver 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q183590
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/TOCA_Race_Driver_2_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

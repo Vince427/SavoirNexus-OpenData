@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2891790
 title: "Battle Circuit"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2891790
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/46/Battle_Circuit_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

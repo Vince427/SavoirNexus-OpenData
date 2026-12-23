@@ -10,7 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 first_release: 2023-08-01
-cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/25/7f/bf257f89-72f8-958b-9ffb-944a9e64e5aa/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg
+cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/63/92/ac639204-6da4-43cc-7955-6893c5243633/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
 published_by: /domains/games/orgs/firstfun
 storefronts: [app-store, google-play]
 metadata_provenance: "Apple App Store (id6448786147) & FirstFun"

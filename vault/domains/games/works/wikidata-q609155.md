@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q609155
 title: "Aerobiz Supersonic"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q609155
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Aerobiz_Supersonic_box_art.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

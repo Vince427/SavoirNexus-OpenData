@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q113106
 title: "Soleil"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q113106
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Sega_Genesis_Crusader_of_Centy_cover_art.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

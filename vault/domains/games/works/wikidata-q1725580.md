@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1725580
 title: "The Getaway: Black Monday"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1725580
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c5/The_Getaway_Black_Monday.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

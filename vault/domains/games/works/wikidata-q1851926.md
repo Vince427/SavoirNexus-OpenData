@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1851926
 title: "Alley Cat"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1851926
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/Alley_Cat_%281983%29%28Synapse%29.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

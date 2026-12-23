@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2140881
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-07
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Spacecraft_approaching_a_capital_starship_in_Vega_Strike.png/500px-Spacecraft_approaching_a_capital_starship_in_Vega_Strike.png"
 tags: [jeu, heritage, simulation]
 ---
 

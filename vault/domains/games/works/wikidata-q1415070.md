@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1415070
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/Bard%27s_Tale_Box_Cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

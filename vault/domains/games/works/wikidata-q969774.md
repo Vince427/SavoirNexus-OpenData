@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q969774
 title: "Hulk"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q969774
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/80/Hulk_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

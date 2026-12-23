@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1892615
 title: "Last Battle"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1892615
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Last_Battle.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

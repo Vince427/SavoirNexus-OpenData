@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q492225
 title: "Tribes 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q492225
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/Tribes_2_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

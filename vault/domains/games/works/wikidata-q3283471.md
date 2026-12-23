@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3283471
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-07-07
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/65/Ontamarama.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q3283471:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6028249
 title: "IndyCar Series"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6028249
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/IndyCar_Series_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

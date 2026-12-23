@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2066662
 title: "Le Cinquième Élément"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2066662
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Fifth_Element%2C_video_game_cover_for_Playstation.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

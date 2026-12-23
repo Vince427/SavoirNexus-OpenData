@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2534184
 title: "Xenosaga Episode II"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2534184
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/Xenosaga_Episode_II_-_Jenseits_von_Gut_und_Bose_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

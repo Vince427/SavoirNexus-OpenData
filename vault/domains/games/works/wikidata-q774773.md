@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q774773
 title: "Donkey Kong 64"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q774773
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ae/DonkeyKong64CoverArt.jpg"
 tags: [jeu, heritage, adventure, platformer]
 ---
 

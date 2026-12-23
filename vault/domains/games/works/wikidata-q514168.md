@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q514168
 title: "Die Hard Trilogy 2: Viva Las Vegas"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q514168
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/68/Die_Hard_Trilogy_2_-_Viva_Las_Vegas_Coverart.png"
 tags: [jeu, heritage, racing, shooter]
 ---
 

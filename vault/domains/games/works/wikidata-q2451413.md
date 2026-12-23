@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2451413
 title: "Neon Genesis Evangelion: Girlfriend of Steel 2nd"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2451413
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Girlfriend_of_Steel_box.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

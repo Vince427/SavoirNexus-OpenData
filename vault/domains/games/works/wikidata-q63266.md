@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q63266
 title: "SimIsle"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q63266
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/SimIsle_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

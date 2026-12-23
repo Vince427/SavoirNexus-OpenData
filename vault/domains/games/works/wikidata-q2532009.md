@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2532009
 title: "Wrecking Crew"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2532009
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-07-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bb/Wrecking_Crew_cover.jpg"
 tags: [jeu, heritage, action, puzzle]
 ---
 

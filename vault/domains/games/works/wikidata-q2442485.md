@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2442485
 title: "Raptor: Call of the Shadows"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2442485
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Raptor_Call_of_the_Shadows_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q23992
 title: "Gunvalkyrie"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q23992
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Gunvalkyriecover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2709391
 title: "X-Men: Mutant Apocalypse"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2709391
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/XmenSNES_boxart.JPG"
 tags: [jeu, heritage, action, platformer]
 ---
 

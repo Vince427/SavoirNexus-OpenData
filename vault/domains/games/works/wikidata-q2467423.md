@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2467423
 title: "Street Fighter III: New Generation"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2467423
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/Street_Fighter_III_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

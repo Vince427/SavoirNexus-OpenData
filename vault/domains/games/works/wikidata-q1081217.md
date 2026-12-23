@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1081217
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/33/Metal_Gear_Solid_cover_art.png
 tags: [jeu, audited, released, adventure]
 observations:
   - id: wikidata-q1081217:obs-coffre-aleatoire-01

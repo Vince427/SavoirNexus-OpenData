@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q641684
 title: "Heroes of Might and Magic IV"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q641684
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Heroes_of_Might_and_Magic_IV_box.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

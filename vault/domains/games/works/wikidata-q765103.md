@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q765103
 title: "Europa Universalis 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q765103
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Europa_Universalis_II_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

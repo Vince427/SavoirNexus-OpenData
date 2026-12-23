@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q921957
 title: "Final Fantasy II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q921957
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-12-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Ff2cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

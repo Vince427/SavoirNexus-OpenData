@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2386992
 title: "The Simpsons: Bart and the Beanstalk"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2386992
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-02-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/TSBB_front-1-.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

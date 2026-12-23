@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1956319
 title: "Legends of Might and Magic"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1956319
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7d/Legends_of_Might_and_Magic.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

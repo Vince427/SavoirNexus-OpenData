@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1961677
 title: "Heroes of Might and Magic 3½: In the Wake of Gods"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1961677
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/ru/b/ba/Heroes_of_Might_and_Magic_3%C2%BD_In_the_Wake_of_Gods.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

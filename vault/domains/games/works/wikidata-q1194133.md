@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1194133
 title: "Gradius III"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1194133
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/Gradius_III_Japanese_Arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1330641
 title: "Adventures of Lolo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1330641
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/BoxArtLolo1%28US%29.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

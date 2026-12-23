@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1992329
 title: "The Combatribes"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1992329
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Combatribes.png"
 tags: [jeu, heritage, action, fighting]
 ---
 

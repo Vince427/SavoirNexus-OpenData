@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2452886
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-21
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/18/Castlevania_ooe_front_cover.jpg
 tags: [jeu, audited, released, platformer]
 observations:
   - id: wikidata-q2452886:obs-coffre-aleatoire-01

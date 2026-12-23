@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q530973
 title: "South Park Rally"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q530973
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/South_Park_Rally_PS.jpg"
 tags: [jeu, heritage, racing]
 ---
 

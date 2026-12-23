@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1125773
 title: "Congo Bongo"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1125773
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-02-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Congo_Bongo_arcade_flyer.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q127328367
 metadata_provenance: "Wikidata (CC0) / Nintendo eShop"
 first_release: 2024-08-29
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/9c/Emio_The_Smiling_Man.jpg
 tags: [jeu, audited, released, adventure]
 observations:
   - id: emio-lhomme-au-sourire-famicom-detective-club:obs-coffre-aleatoire-01

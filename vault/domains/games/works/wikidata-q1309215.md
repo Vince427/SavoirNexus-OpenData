@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1309215
 title: "Doraemon 3: Nobita no machi SOS!"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1309215
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-07-28
+cover_url: "https://thumb.wikimedia.org/wikipedia/it/thumb/6/6d/Doraemon_SOS.jpg/500px-Doraemon_SOS.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

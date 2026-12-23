@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q959892
 title: "The Matrix Online"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q959892
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/The_Matrix_Online_Coverart.png"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

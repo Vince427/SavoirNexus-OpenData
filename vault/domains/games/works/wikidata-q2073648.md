@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2073648
 title: "ESPN NBA 2K5"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2073648
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/ESPN_NBA_2K5_front.jpg"
 tags: [jeu, heritage, sports]
 ---
 

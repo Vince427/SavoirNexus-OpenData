@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3010914
 title: "Dragon Ball: Advanced Adventure"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3010914
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/Dragonball-gba.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

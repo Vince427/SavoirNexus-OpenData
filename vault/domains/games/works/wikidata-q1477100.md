@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1477100
 title: "Jade Cocoon : La Légende de Tamamayu"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1477100
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Jade_Cocoon.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

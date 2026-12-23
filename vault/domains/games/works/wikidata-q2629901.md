@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2629901
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-02-16
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/f4/Theatrhythm.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2629901:obs-coffre-aleatoire-01

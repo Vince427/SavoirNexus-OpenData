@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2052640
 title: "Teenage Mutant Ninja Turtles 2: Battle Nexus"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2052640
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Tmnt2cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 first_release: 2021-11-11
+cover_url: https://upload.wikimedia.org/wikipedia/en/7/7f/Grand_Theft_Auto_-_The_Trilogy_-_The_Definitive_Edition.jpg
 published_by: /domains/games/orgs/rockstar-games
 wikidata_id: Q108757235
 metadata_provenance: "Wikidata (CC0)"

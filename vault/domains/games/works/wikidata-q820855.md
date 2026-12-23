@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q820855
 title: "Secret Weapons Over Normandy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q820855
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Secret_Weapons_Over_Normandy_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

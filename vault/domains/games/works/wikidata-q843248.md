@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q843248
 title: "Ninja Baseball Bat Man"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q843248
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/NinjaBaseballBatMan_arcadeflyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

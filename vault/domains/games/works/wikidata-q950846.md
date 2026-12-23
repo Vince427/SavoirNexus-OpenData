@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q950846
 title: "Crusader: No Remorse"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q950846
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Crusader_-_No_Remorse_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

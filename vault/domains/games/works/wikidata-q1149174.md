@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1149174
 title: "Mobile Golf"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1149174
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-05-11
+cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/9/90/Mobile_Golf_Logo.png/500px-Mobile_Golf_Logo.png"
 tags: [jeu, heritage, rpg, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2107567
 title: "Clu Clu Land"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2107567
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/41/Clu_Clu_Land_Cover.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

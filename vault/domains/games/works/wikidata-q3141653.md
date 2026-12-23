@@ -12,6 +12,7 @@ coverage_status: heritage
 wikidata_id: Q3141653
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-23
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/OpenCity-0.0.5-mainstatusbar.jpg/500px-OpenCity-0.0.5-mainstatusbar.jpg"
 tags: [jeu, heritage, released, strategy]
 ---
 

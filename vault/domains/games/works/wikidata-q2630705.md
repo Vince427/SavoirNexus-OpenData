@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2630705
 title: "Conker: Live and Reloaded"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2630705
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/Conker_-_Live_%26_Reloaded_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

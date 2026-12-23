@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q88828
 title: "L'Arche du Captain Blood"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q88828
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Captain_Blood_front_cover_uk.jpg"
 tags: [jeu, heritage, adventure, simulation]
 ---
 

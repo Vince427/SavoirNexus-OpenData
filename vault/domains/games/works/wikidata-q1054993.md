@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1054993
 title: "Sheriff"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1054993
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1979-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/Sheriff_arcadeflyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

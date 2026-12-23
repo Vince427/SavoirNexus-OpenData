@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1137268
 title: "Real Bout Fatal Fury Special"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1137268
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/Real_Bout_Fatal_Fury_Special_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

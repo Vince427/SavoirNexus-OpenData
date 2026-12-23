@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q343033
 title: "ActRaiser"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q343033
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/42/ActRaiser_Coverart.png"
 tags: [jeu, heritage, action, platformer]
 ---
 

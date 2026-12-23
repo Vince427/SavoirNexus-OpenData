@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q23804986
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/ae/Paragon_cover_art.jpg
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q23804986:obs-coffre-aleatoire-01

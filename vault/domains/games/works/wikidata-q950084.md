@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q950084
 title: "Trojan"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q950084
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Trojan_%28video_game_brochure%29.png"
 tags: [jeu, heritage, hack-and-slash]
 ---
 

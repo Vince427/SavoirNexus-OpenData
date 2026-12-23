@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3107876
 title: "World Cup USA '94"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3107876
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/World_Cup_USA_%2794_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

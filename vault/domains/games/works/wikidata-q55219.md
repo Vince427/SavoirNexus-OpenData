@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55219
 title: "Star Wars: Bounty Hunter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q55219
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Star_Wars_Bounty_Hunter_PS2.JPG"
 tags: [jeu, heritage, action]
 ---
 

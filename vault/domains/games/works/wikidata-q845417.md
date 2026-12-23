@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q845417
 title: "LSD"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q845417
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/LSD_Coverart.png"
 tags: [jeu, heritage, action, adventure, simulation]
 ---
 

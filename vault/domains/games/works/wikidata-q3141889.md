@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3141889
 title: "Pac 'n Roll"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3141889
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Pacnrollbox.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

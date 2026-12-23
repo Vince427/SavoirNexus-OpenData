@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2444696
 title: "The 7th Saga"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2444696
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/The_7th_Saga_Box_Art.png"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

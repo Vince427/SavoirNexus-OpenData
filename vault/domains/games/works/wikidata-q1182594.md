@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1182594
 title: "Defender of the Crown"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1182594
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/09/DefenderOfTheCrown.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

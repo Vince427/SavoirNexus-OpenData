@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3280422
 title: "Segagaga"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3280422
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c0/Segagagaboxarttemp.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

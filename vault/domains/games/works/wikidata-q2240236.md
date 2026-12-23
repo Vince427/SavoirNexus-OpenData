@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2240236
 title: "Ultima III"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2240236
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-08-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/Ultima_III_Exodus_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

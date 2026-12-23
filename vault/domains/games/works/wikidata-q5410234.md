@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5410234
 title: "Nuts & Milk"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5410234
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-07-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Nutsmilkmsx.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

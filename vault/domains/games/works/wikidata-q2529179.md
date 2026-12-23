@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2529179
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-23
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/0e/EyePet_Box.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2529179:obs-coffre-aleatoire-01

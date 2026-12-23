@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54338
 title: "Star Wars, épisode I : La Menace fantôme"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q54338
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/The_phantom_menace_video_game.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

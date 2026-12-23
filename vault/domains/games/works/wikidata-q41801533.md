@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q41801533
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/69/Persona_3_and_5_Dancing_combination_cover.webp
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q41801533:obs-coffre-aleatoire-01

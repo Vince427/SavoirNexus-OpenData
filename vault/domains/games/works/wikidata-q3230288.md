@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3230288
 title: "Les 102 Dalmatiens : Les Chiots disparus"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3230288
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/102_Dalmatians_-_Puppies_to_the_Rescue_Coverart.png"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

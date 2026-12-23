@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1756741
 title: "Star Soldier"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1756741
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-06-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Star_Soldier_Cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

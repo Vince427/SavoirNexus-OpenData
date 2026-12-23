@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q612844
 title: "Tales of Destiny 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q612844
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/Tod2cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

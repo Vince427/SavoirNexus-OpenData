@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2721899
 title: "Top Gear"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2721899
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/SNES_Top_Gear_cover_art.jpg"
 tags: [jeu, heritage, racing]
 ---
 

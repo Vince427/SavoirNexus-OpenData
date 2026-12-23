@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3093445
 title: "GT 64: Championship Edition"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3093445
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Gt64.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2196086
 title: "Cannon Fodder 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2196086
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d2/Cannon_Fodder_2_cover_art.png"
 tags: [jeu, heritage, action, shooter, strategy]
 ---
 

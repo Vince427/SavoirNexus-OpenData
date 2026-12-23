@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2339542
 title: "Clockwork Knight"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2339542
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/Clockwork_Knight.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

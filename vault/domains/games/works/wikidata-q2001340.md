@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2001340
 title: "One Piece: Grand Battle!"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2001340
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f1/From_TV_Animation%2C_One_Piece%2C_Grand_Battle%21.jpg"
 tags: [jeu, heritage, action]
 ---
 

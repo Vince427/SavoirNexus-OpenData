@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q677353
 title: "Stinger"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q677353
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-11-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Stinger_Box_Art.png"
 tags: [jeu, heritage, shooter]
 ---
 

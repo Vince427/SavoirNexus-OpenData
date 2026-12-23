@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q284064
 title: "Stunt Race FX"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q284064
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/StuntraceSNES_boxart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

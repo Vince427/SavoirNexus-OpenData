@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2394736
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bf/Lego_Loco_Cover.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q775543
 title: "Mortal Kombat: Deadly Alliance"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q775543
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/MK_Deadly_Alliance_Cover_Art.png"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q772925
 title: "Anvil of Dawn"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q772925
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/AnvilofDawnCover.jpg"
 tags: [jeu, heritage, adventure, rpg]
 ---
 

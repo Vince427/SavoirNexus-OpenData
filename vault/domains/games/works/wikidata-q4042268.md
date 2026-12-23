@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4042268
 title: "Knights of the Temple II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4042268
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Knights_of_the_Temple_II.jpg"
 tags: [jeu, heritage, action, adventure, hack-and-slash]
 ---
 

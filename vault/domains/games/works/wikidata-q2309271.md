@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2309271
 title: "Dragon Quest V : La Fiancée céleste"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2309271
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Dragon_Quest_V_Box_Art.png"
 tags: [jeu, heritage, rpg]
 ---
 

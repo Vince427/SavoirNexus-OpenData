@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q953541
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-26
+cover_url: https://upload.wikimedia.org/wikipedia/en/7/79/Wwe_svr_11_cover_art.jpg
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q953541:obs-coffre-aleatoire-01

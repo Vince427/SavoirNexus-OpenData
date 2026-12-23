@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q20732394
 title: "Echo Night 2: The Lord of Nightmares"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q20732394
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Echo_Night_2_-_The_Lord_of_Nightmares_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

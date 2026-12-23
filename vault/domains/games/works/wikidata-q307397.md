@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q307397
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-08-22
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/FG_A-10_2.png/960px-FG_A-10_2.png
 tags: [jeu, audited, released, puzzle]
 observations:
   - id: wikidata-q307397:obs-coffre-aleatoire-01

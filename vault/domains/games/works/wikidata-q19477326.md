@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q19477326
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-06
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Rock_band_4_cover.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q19477326:obs-coffre-aleatoire-01

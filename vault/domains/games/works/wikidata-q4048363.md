@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4048363
 title: "Robotrek"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4048363
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Robotrekboxart.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1398972
 title: "Faxanadu"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1398972
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-11-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Faxanadu_NES_US_box.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

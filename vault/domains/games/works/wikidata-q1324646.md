@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1324646
 title: "Gradius"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1324646
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-05-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Gradius.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

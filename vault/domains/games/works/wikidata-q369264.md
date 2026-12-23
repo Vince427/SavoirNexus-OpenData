@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q369264
 title: "Super Bomberman 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q369264
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/SNES_Super_Bomberman_3_cover_art.jpg"
 tags: [jeu, heritage, action]
 ---
 

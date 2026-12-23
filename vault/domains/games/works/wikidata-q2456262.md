@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2456262
 title: "True Crime : Streets of LA"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2456262
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/62/True_Crime_-_Streets_of_LA_coverart.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

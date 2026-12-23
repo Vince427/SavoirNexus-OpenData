@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q569172
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-15
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/6/63/Neopets_logo_2024.png/500px-Neopets_logo_2024.png"
 tags: [jeu, heritage]
 ---
 

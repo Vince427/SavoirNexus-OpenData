@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1056763
 title: "Super Dodge Ball"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1056763
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-03-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Super_Dodgeball_poster.png"
 tags: [jeu, heritage, sports]
 ---
 

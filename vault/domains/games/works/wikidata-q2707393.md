@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2707393
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/WWFSmackDownJustBringIt.jpg"
 tags: [jeu, heritage]
 ---
 

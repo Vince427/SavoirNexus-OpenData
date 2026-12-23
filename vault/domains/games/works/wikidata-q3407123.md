@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3407123
 title: "Project Eden"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3407123
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Drath_ProjectEden_10382543.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

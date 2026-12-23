@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q643018
 title: "The Final Fantasy Legend"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q643018
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3a/Final-fantasy-legend-boxart.png"
 tags: [jeu, heritage, rpg]
 ---
 

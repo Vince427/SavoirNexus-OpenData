@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2425269
 title: "Libero Grande"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2425269
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Libero_Grande_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

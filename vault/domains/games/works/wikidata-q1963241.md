@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1963241
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-05
+cover_url: "https://upload.wikimedia.org/wikipedia/fr/a/a6/Tails_and_the_Music_Maker_Logo.png"
 tags: [jeu, heritage]
 ---
 

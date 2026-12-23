@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3281100
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c0/Kingofthering.jpg"
 tags: [jeu, heritage]
 ---
 

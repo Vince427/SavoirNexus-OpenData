@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2059122
 title: "Wild Arms 4"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2059122
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Wild_Arms_4_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

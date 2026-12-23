@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3280284
 title: "Super Bomberman 4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3280284
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-04-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/SFC_Super_Bomberman_4_cover_art.jpg"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3985728
 title: "The Astyanax"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3985728
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/The_Astyanax_arcade_flyer.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

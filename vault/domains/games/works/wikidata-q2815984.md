@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2815984
 title: "3-D WorldRunner"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2815984
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-03-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/NES3dworldrunnerbox_mod.png"
 tags: [jeu, heritage, platformer, shooter]
 ---
 

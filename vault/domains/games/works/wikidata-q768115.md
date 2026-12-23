@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q768115
 title: "Trouble Shooter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q768115
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-03-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/Sega_Genesis_Trouble_Shooter_cover_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

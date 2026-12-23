@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2507740
 title: "LFP Manager 2005"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2507740
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-22
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/5/50/FIFA_Manager_series_logo.png"
 tags: [jeu, heritage, sports]
 ---
 

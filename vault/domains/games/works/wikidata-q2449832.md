@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2449832
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-16
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/dc/Guitar_hero_smash_hits.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2449832:obs-coffre-aleatoire-01

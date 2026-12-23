@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3020568
 title: "Dead or Alive Ultimate"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3020568
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Dead_or_Alive_Ultimate.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

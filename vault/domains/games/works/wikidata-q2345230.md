@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2345230
 title: "Sonic Shuffle"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2345230
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Sonicshufflebox.png"
 tags: [jeu, heritage, party]
 ---
 

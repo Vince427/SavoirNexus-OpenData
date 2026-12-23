@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q731466
 title: "OXO"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q731466
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1952-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/5/59/OXO_emulated_screenshot.png/500px-OXO_emulated_screenshot.png"
 tags: [jeu, heritage, puzzle]
 ---
 

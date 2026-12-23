@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3129137
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Heavy_barrel_arcadeflyer.png"
 tags: [jeu, heritage]
 ---
 

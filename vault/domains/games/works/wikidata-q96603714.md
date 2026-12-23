@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q96603714
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-11-11
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/c0/KINGDOM_HEARTS_Melody_of_Memory_box_art.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q96603714:obs-coffre-aleatoire-01

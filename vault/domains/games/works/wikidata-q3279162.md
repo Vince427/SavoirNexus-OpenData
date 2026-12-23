@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3279162
 title: "Super Bomberman 5"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3279162
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-02-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/SuperBomberman5.jpg"
 tags: [jeu, heritage, action]
 ---
 

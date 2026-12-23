@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1037535
 title: "Championship Manager: Season 01/02"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1037535
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Championship_Manager_01_02_cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

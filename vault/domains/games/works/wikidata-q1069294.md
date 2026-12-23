@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1069294
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-06-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/Far_East_of_Eden_-_Kabuki_Klash_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

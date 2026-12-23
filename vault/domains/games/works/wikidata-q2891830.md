@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2891830
 title: "Battlefield 1942 : La Campagne d'Italie"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2891830
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/Battlefield_1942-_The_Road_to_Rome.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

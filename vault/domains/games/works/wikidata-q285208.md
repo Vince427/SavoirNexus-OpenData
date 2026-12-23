@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q285208
 title: "Syphon Filter: The Omega Strain"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q285208
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Syphon_Filter_The_Omega_Strain.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

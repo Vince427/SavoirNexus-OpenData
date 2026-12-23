@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3281387
 title: "NBA Live 2001"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3281387
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/NBA_Live_01_Cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

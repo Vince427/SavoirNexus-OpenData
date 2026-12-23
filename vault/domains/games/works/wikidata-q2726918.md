@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2726918
 title: "Football Manager 2006"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2726918
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Fm2006cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

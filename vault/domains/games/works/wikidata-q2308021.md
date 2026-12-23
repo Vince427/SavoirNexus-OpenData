@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2308021
 title: "50 Cent: Bulletproof"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2308021
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/50_Cent_Bulletproof.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

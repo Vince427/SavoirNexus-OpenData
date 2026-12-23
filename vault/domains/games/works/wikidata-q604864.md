@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q604864
 title: "Batman et Robin"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q604864
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/46/Batman_%26_Robin_PS1.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

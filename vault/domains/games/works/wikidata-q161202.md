@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q161202
 title: "007 : Quitte ou double"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q161202
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Everything_or_Nothing.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

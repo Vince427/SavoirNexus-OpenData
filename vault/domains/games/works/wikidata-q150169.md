@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q150169
 title: "Fire Emblem: The Sacred Stones"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q150169
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1e/Fire_Emblem_The_Sacred_Stones.JPG"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q142972
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Perfect_World_logo.png"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2713448
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-02-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cd/Power_Stone_Dreamcast.jpg"
 tags: [jeu, heritage]
 ---
 

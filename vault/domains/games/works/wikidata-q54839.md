@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54839
 title: "Star Wars Episode I: Jedi Power Battles"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q54839
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2d/Jedipowercov.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

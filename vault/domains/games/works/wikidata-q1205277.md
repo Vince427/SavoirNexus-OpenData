@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1205277
 title: "Mario Party 7"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1205277
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/60/Mario_Party_7_Coverart.png"
 tags: [jeu, heritage, party]
 ---
 

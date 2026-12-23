@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2079604
 title: "Burnout 3: Takedown"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2079604
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Burnout_3_-_Takedown_Coverart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

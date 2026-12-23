@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7765991
 title: "Bob l'éponge, le film"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7765991
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/The_SpongeBob_SquarePants_Movie_Game.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

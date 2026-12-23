@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1192514
 title: "Galaxian"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1192514
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1979-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/Galaxian_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

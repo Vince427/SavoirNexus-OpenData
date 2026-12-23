@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1118490
 title: "Aidyn Chronicles: The First Mage"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1118490
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/62/Aidyn_Chronicles-_The_First_Mage_game_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q998293
 title: "Midnight Resistance"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q998293
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Midnight_Resistance_Arcade_Flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

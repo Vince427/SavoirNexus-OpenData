@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2268736
 title: "Softporn Adventure"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2268736
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/On-Line_Systems_-_Softporn_Adventure.jpg/500px-On-Line_Systems_-_Softporn_Adventure.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

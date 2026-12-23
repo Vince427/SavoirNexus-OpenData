@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2738597
 title: "Shadow Hearts"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2738597
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/ShadowHearts.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

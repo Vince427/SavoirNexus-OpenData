@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q22074964
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/62/EA_Sports_UFC_2_cover_art.jpg
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q22074964:obs-coffre-aleatoire-01

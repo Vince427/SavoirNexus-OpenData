@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2243689
 title: "Jikkyō Oshaberi Parodius"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2243689
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Jikky%C5%8D-Oshaberi-Parodius-SFC-cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q285827
 title: "4x4 Evo 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q285827
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/4x4_EVO_2_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

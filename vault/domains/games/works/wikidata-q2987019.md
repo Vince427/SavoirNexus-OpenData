@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2987019
 title: "Mega Man: Dr. Wily's Revenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2987019
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/60/Megamanibox.jpg"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2295559
 title: "Ogre Battle 64: Person of Lordly Caliber"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2295559
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/OgreBattle64.jpg"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2411036
 title: "Action Fighter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2411036
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Action_Fighter.jpg"
 tags: [jeu, heritage, action]
 ---
 

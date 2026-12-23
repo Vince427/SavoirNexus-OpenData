@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2441816
 title: "Rogue Galaxy"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2441816
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/RG_EU_Cover_300.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

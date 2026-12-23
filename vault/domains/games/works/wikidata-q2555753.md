@@ -6,9 +6,11 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, adventure, rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["action-adventure game", "action role-playing game"]
 monetization_model: premium
 coverage_status: cataloged
+cover_url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Beyond_Good_and_Evil_2_boxshot.jpg
 wikidata_id: Q2555753
 metadata_provenance: "Wikidata (CC0)"
 publication_status: announced

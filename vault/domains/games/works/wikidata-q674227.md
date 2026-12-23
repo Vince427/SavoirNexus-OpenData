@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q674227
 title: "Ninja Gaiden III: The Ancient Ship of Doom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q674227
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-06-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Ninja_Gaiden_III_The_Ancient_Ship_of_Doom.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

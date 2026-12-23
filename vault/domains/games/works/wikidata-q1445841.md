@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1445841
 title: "One on One"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1445841
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/One_on_One_-_Dr._J_vs._Larry_Bird_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

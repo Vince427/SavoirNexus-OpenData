@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2565269
 title: "ChuChu Rocket!"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2565269
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/ChuChu_Rocket%21_Artwork.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2584456
 title: "Project Zero 3: The Tormented"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2584456
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/FatalFrame3Box.jpg"
 tags: [jeu, heritage, horror]
 ---
 

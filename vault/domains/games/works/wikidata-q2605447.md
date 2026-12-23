@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2605447
 title: "Formula One 2002"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2605447
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/55/Formula_One_2002_Coverart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

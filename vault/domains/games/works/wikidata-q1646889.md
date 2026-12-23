@@ -8,6 +8,7 @@ coverage_status: heritage
 wikidata_id: Q1646889
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ad/Taitolegends.jpg"
 tags: [jeu, heritage]
 ---
 

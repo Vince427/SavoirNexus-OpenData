@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3005559
 title: "Cruis'n Exotica"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3005559
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Cruis%27n_Exotica_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

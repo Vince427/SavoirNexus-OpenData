@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2141862
 title: "TibiaME"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2141862
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-20
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/TibiaME-Logo.png/500px-TibiaME-Logo.png"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

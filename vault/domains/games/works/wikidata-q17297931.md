@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q17297931
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-25
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/a9/AB_Transformers-Logo.png
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q17297931:obs-coffre-aleatoire-01

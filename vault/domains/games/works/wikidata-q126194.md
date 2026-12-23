@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q126194
 title: "Démineur"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q126194
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kmines_Expert_Game_with_Numbers_1-8.png/500px-Kmines_Expert_Game_with_Numbers_1-8.png"
 tags: [jeu, heritage, puzzle]
 ---
 

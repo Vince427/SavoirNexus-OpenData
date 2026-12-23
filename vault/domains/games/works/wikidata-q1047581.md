@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1047581
 title: "Undercover Cops"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1047581
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/UndercoverCops_arcadeflyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

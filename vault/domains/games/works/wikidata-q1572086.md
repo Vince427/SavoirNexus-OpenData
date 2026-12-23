@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1572086
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-08-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/Jr_pac_flyer.png"
 tags: [jeu, heritage]
 ---
 

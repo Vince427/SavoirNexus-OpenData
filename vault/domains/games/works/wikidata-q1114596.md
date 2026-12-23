@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1114596
 title: "Space Quest V : La Mutation suivante"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1114596
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-02-05
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/SierraOnLine-Box-SpaceQuest_5.jpg/500px-SierraOnLine-Box-SpaceQuest_5.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

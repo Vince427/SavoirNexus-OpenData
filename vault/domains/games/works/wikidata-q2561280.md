@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2561280
 title: "Dragon Ball Z: Super Butōden"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2561280
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/SNES_Dragon_Ball_Z_-_Super_But%C5%8Dden_cover_art.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

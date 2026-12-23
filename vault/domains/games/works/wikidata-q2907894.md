@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2907894
 title: "Bob l'éponge et ses amis : Un pour tous, tous pour un !"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2907894
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Nicktoons_Unite%21.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

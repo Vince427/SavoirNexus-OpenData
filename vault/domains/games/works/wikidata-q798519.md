@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q798519
 title: "Mission: Impossible"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q798519
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/MissionImpossibleNESBoxart.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1953575
 title: "Qix"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1953575
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/Qix_Poster.png"
 tags: [jeu, heritage, action]
 ---
 

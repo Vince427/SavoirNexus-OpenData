@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q305027
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_deepolis.png/960px-Logo_deepolis.png
 tags: [jeu, audited, released, mmo]
 observations:
   - id: wikidata-q305027:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2907889
 title: "Bob l'éponge : Silence on tourne !"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2907889
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/SpongeBob_SquarePants_-_Lights%21%2C_Camera%21%2C_Pants%21_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

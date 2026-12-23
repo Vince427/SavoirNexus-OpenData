@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q754335
 title: "Command and Conquer : Soleil de Tiberium"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q754335
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Cncts-win-cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

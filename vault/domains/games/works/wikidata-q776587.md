@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q776587
 title: "Shin Megami Tensei: Digital Devil Saga 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q776587
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Shin_Megami_Tensei_-_Digital_Devil_Saga_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

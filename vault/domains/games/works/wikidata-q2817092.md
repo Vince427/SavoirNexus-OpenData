@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2817092
 title: "4x4 Evolution"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2817092
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/09/4x4_Evolution_DC.jpg"
 tags: [jeu, heritage, racing]
 ---
 

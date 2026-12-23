@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q741716
 title: "Warcraft II: Tides of Darkness"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q741716
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/Warcraft-2-Tides-Of-Darkness-Pc.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

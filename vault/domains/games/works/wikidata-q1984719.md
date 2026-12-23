@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1984719
 title: "Spider-Man and Venom: Maximum Carnage"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1984719
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e8/MaximumcarnageSNES_boxart.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

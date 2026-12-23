@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q810761
 title: "Baten Kaitos : Les Ailes éternelles et l'Océan perdu"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q810761
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/BatenKaitosCover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

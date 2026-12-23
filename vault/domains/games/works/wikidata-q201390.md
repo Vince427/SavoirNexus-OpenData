@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q201390
 title: "SimTown"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q201390
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/SimTown_Coverart.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

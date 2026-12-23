@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3176640
 title: "Puzzle Bobble 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3176640
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-03-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/Puzzle_Bobble_2_arcade_flyer.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

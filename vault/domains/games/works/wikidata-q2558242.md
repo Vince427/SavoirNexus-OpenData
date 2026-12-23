@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2558242
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/2/27/Crystal_Defenders_logo.jpg
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q2558242:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4992301
 title: "Aventures sur l'île Lego"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4992301
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Lego-island.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

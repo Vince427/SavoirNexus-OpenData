@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3173980
 title: "Super Dragon Ball Z"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3173980
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e5/Super_Dragon_Ball_Z_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

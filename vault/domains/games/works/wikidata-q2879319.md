@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2879319
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/6/61/Donkey_Konga_Coverart.jpg/500px-Donkey_Konga_Coverart.jpg"
 tags: [jeu, heritage]
 ---
 

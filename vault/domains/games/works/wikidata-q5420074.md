@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5420074
 title: "Exerion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5420074
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-10-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Exerion_Flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

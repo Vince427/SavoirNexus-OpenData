@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3088033
 title: "Unirally"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3088033
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/SNES_Uniracers_cover_art.jpg"
 tags: [jeu, heritage, racing]
 ---
 

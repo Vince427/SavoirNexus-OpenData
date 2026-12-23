@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q499021
 title: "Miner 2049er"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q499021
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Miner2049er-Atari800-game-cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

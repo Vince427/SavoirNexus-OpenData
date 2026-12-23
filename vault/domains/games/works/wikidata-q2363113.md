@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2363113
 title: "Godzilla: Destroy All Monsters Melee"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2363113
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/Godzilla_-_Destroy_All_Monsters_Melee_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

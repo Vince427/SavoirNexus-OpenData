@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3085756
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Mars_Matrix_Promotional_Flyer.png"
 tags: [jeu, heritage]
 ---
 

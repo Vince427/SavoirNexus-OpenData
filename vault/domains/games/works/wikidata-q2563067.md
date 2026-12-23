@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2563067
 title: "Kiss: Psycho Circus - The Nightmare Child"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2563067
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-07-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/Kiss_-_Psycho_Circus_-_The_Nightmare_Child_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

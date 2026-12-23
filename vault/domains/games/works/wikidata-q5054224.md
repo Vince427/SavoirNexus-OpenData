@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5054224
 title: "Catwoman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5054224
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Catwoman_Box_Art.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

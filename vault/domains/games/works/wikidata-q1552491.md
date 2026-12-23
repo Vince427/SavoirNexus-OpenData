@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1552491
 title: "King's Quest IV: The Perils of Rosella"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1552491
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-09-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/SierraOnLine-Box-KingsQuest4.jpg/500px-SierraOnLine-Box-KingsQuest4.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

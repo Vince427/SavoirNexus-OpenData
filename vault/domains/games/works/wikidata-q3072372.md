@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3072372
 title: "Final Lap"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3072372
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Final_Lap_arcade_flyer.jpg"
 tags: [jeu, heritage, racing]
 ---
 

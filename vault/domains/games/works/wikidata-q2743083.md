@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2743083
 title: "Mega Man X7"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2743083
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Mmx7box.jpg"
 tags: [jeu, heritage, action]
 ---
 

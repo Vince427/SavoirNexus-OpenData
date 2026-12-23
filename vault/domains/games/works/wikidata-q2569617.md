@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2569617
 title: "The X-Files: Resist or Serve"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2569617
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Xfilesresistorserve.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

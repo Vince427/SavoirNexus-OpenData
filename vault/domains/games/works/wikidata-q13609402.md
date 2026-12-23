@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q13609402
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-08-05
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Pou_by_Paul_Salameh.svg/960px-Pou_by_Paul_Salameh.svg.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q13609402:obs-coffre-aleatoire-01

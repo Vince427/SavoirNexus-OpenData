@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1213291
 title: "Die Hard Arcade"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1213291
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bb/Die_Hard_Arcade.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

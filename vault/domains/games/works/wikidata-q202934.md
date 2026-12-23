@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q202934
 title: "Hattrick"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q202934
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-30
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Hattrick_logo_ambra.jpg"
 tags: [jeu, heritage, mmo, sports]
 ---
 

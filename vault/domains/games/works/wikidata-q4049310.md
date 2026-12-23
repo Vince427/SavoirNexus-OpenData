@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4049310
 title: "Ultima VII Part Two: Serpent Isle"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4049310
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ad/Ultima_VII_Serpent_Isle_box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

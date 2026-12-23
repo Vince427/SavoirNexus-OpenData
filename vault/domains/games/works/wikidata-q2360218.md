@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2360218
 title: "Mega Man 6"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2360218
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Megaman6_box.jpg"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2325366
 title: "Civilization II: Test of Time"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2325366
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/Civilization_2_Test_of_Time_cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

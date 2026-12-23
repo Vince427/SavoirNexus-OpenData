@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1830454
 title: "Les Royaumes renaissants"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1830454
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/Renaissance_Kingdoms_logo.png"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

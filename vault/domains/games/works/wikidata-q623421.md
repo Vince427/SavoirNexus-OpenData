@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q623421
 title: "Sudden Attack"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q623421
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Suddenattacklogo.PNG"
 tags: [jeu, heritage, shooter]
 ---
 

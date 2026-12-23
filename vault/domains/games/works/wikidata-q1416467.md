@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1416467
 title: "Lazy Jones"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1416467
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/Lazy_Jones.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

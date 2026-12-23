@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3089600
 title: "Mischief Makers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3089600
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-06-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Mischief_Makers.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

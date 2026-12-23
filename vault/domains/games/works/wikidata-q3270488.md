@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3270488
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-06
+cover_url: https://upload.wikimedia.org/wikipedia/en/7/74/Pacmancelogo.png
 tags: [jeu, audited, released, puzzle]
 observations:
   - id: wikidata-q3270488:obs-coffre-aleatoire-01

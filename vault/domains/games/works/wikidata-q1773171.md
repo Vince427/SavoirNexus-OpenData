@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1773171
 title: "Programme d'entraînement cérébral du Dr Kawashima : Quel âge a votre cerveau ?"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1773171
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/NDS_BrainTrainingForAdults.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

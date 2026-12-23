@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q66105341
 title: "Seven Kingdoms"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q66105341
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Seven_Kingdoms_cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3569363
 title: "Winnie l'ourson : La Chasse au miel de Tigrou"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3569363
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/Tigger%27s_Honey_Hunt_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q610923
 title: "Sonic Battle"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q610923
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Sonic_Battle_Coverart.png"
 tags: [jeu, heritage, adventure, fighting]
 ---
 

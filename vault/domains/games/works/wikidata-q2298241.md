@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2298241
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-04
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/9d/Dance_Central_boxart.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2298241:obs-coffre-aleatoire-01

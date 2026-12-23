@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1289512
 title: "18 Wheeler: American Pro Trucker"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1289512
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/80/18_Wheeler_American_Pro_Trucker_cover_art.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q7144890
 title: "Pathways into Darkness"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q7144890
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b9/Pathways_into_darkness-93_box_art.png"
 tags: [jeu, heritage, adventure, shooter]
 ---
 

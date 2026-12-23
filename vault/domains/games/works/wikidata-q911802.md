@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q911802
 title: "Parodius"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q911802
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Parodius_NES.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

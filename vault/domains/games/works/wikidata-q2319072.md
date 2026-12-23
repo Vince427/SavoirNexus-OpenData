@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2319072
 title: "Rise of the Dragon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2319072
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Rise_of_the_Dragon_Game_Cover.JPG"
 tags: [jeu, heritage, adventure]
 ---
 

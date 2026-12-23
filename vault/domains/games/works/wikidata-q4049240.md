@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4049240
 title: "Les Enquêtes de Nancy Drew : Secrets mortels"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4049240
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/Secrets_Can_Kill_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

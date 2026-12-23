@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5175651
 title: "Cotton: Fantastic Night Dreams"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5175651
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-02-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Cotton_-_Fantastic_Night_Dreams_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q633011
 title: "Final Fantasy X-2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q633011
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/Final_Fantasy_X-2_cover_art.png"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2332808
 title: "Metal Max"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2332808
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-05-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Famicom_Metal_Max_cover_art.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3965803
 title: "Space Quest: The Sarien Encounter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3965803
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-10-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/SierraOnLine-Box-SpaceQuest1_EGA.jpg/500px-SierraOnLine-Box-SpaceQuest1_EGA.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

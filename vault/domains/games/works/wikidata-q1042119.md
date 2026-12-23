@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1042119
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Th07cover.jpg"
 tags: [jeu, heritage]
 ---
 

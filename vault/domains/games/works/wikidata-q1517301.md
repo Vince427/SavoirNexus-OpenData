@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1517301
 title: "Gorf"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1517301
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/34/Gorf_flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

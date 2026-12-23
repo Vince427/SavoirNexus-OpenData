@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1871848
 title: "Kirby Super Star"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1871848
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-03-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3a/Kirby_Super_Star_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

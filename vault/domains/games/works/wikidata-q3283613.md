@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3283613
 title: "NBA 2K6"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3283613
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/NBA_2K6_cover_art.jpg"
 tags: [jeu, heritage, sports]
 ---
 

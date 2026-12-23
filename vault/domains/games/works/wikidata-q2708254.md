@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2708254
 title: "Meteos"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2708254
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Meteos.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

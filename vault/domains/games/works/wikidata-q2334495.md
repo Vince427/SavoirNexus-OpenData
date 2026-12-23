@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2334495
 title: "Tony Hawk's Underground"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2334495
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/98/Tony_Hawk%27s_Underground_PlayStation2_box_art_cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

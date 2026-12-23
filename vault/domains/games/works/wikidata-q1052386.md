@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1052386
 title: "The Lost Vikings"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1052386
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/74/The_Lost_Vikings_SNES_cover.jpg"
 tags: [jeu, heritage, platformer, puzzle]
 ---
 

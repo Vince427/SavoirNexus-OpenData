@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1063640
 title: "Mad TV"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1063640
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/MadTVBoxShotPC.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

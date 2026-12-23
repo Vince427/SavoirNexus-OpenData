@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q15588417
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/2/2b/Uta_Kumi_575_cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q15588417:obs-coffre-aleatoire-01

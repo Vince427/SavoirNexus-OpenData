@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6444450
 title: "Kung Fu Heroes"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6444450
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5c/KungFuHeroes_frontcover.png"
 tags: [jeu, heritage, action]
 ---
 

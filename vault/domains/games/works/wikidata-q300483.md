@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q300483
 title: "A Mind Forever Voyaging"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q300483
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-08-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/A_Mind_Forever_Voyaging_Coverart.png"
 tags: [jeu, heritage, adventure]
 ---
 

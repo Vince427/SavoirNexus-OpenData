@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1439988
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Karate_Champ_flyer.png"
 tags: [jeu, heritage]
 ---
 

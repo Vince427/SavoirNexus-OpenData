@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3986142
 title: "Mickey Mouse"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3986142
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-04-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/CrazyCastle2.jpg"
 tags: [jeu, heritage, action]
 ---
 

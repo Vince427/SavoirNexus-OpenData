@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3048043
 title: "Mickey's Speedway USA"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3048043
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/Mickeys_Speedway_USA.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q692320
 title: "Syphon Filter 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q692320
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Syphon_Filter_3.jpg"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

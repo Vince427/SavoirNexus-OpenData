@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q639619
 title: "Super Mario Bros. 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q639619
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-10-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Super_Mario_Bros._3_coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

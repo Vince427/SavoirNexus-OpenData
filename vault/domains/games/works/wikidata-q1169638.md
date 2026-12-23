@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1169638
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-04
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/db/Alvin_and_the_Chipmunks_Cover.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1169638:obs-coffre-aleatoire-01

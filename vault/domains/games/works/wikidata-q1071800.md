@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1071800
 title: "The Chronicles of Riddick: Escape from Butcher Bay"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1071800
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/RiddickButcherBay.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

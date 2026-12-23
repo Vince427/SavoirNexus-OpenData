@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2073636
 title: "NBA 2K2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2073636
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/NBA_2K2_Cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q726167
 title: "Harry Potter et la Chambre des secrets"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q726167
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Harry_Potter_and_the_Chamber_of_Secrets_Coverart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

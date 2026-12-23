@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1431857
 title: "Tank"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1431857
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1974-11-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Tank_%28arcade_game%29.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

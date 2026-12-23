@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q220174
 title: "Zool"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q220174
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Zool_cover.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

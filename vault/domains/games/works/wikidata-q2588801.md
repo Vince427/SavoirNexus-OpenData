@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2588801
 title: "Trials of Mana"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2588801
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Seiken_Densetsu_3_Front_Cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

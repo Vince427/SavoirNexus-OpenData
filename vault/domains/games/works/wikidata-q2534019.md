@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2534019
 title: "The Simpsons: Bart vs. the World"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2534019
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Bart_world_front.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

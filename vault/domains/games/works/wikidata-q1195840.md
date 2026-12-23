@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1195840
 title: "One: Kagayaku Kisetsu e"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1195840
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-05-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/65/One_original_game_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

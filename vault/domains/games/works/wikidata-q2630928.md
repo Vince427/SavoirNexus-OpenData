@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2630928
 title: "Dragon Ball Z : Le Plan d'éradication des Super Saïyens"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2630928
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Dragon_Ball_Z_Plan_to_Eradicate_the_Saiyans_Video_1.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

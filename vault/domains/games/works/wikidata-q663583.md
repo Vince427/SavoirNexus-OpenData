@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q663583
 title: "Baldur's Gate"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q663583
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/Baldur%27s_Gate_box.PNG"
 tags: [jeu, heritage, rpg]
 ---
 

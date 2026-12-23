@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54335
 title: "Super Star Wars: Return of the Jedi"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q54335
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/59/Super_Return_of_the_Jedi_box_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

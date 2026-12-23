@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2164524
 title: "Wild Arms"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2164524
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Wildarmscase.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

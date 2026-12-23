@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1299587
 title: "Jurassic Park: Trespasser"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1299587
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Jp-trespasser-cover.png"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

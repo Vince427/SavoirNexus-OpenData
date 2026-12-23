@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q594124
 title: "Might and Magic IX"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q594124
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f2/Might_and_Magic_IX_box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q687360
 title: "Indianapolis 500: The Simulation"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q687360
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Indianapolis_500_The_Simulation_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

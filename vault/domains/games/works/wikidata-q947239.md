@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q947239
 title: "Doraemon: Giga Zombie no Gyakushū"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q947239
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-14
+cover_url: "https://thumb.wikimedia.org/wikipedia/it/thumb/3/3d/Doraemon_Zombie.jpg/500px-Doraemon_Zombie.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

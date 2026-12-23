@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q994428
 title: "Akai Ito"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q994428
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Akai_Ito.jpg"
 tags: [jeu, heritage, adventure, horror]
 ---
 

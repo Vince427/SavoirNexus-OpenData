@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6552947
 title: "Metal Gear"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6552947
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-07-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bd/Metal_Gear_cover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

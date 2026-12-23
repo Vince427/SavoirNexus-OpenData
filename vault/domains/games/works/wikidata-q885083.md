@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q885083
 title: "Blood"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q885083
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-05-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Blood_logo.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

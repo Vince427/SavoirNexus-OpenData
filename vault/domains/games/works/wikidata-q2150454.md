@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2150454
 title: "Mario Tennis: Power Tour"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2150454
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/68/Mario_Tennis_-_Power_Tour_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2471057
 title: "Garfield: Caught in the Act"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2471057
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/Garfield_-_Caught_in_the_Act_Coverart.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

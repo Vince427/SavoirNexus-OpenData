@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q390223
 title: "Club Penguin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q390223
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-24
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/7/78/Club_Penguin_Logo_2012_-_2017.png"
 tags: [jeu, heritage, mmo]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q865277
 title: "Hong Kong 97"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q865277
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/Hong_Kong_97_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1092945
 title: "Battlefield 2: Modern Combat"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1092945
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Battlefield_2_-_Modern_Combat_Coverart.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

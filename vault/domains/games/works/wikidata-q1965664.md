@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1965664
 title: "Zero the Kamikaze Squirrel"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1965664
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Zero_the_Kamikaze_Squirrel.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

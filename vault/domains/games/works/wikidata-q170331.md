@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q170331
 title: "Travian"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q170331
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/Travian_%28video_game%29.png"
 tags: [jeu, heritage, mmo, strategy]
 ---
 

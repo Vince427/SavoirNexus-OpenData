@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2337890
 title: "Resident Evil: Outbreak File 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2337890
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Resident_Evil_Outbreak_File_2.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

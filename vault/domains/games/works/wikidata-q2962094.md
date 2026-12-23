@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2962094
 title: "Fantasy Zone"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2962094
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-03-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/09/Fantasy_zone_arcadeflyer.PNG"
 tags: [jeu, heritage, shooter]
 ---
 

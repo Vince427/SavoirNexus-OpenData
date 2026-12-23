@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1153713
 title: "Sora no Iro, Mizu no Iro"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1153713
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Sora_no_Iro%2C_Mizu_no_Iro_game_DVD-ROM_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q13390015
 title: "Wing Commander"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q13390015
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/WingCommanderBox-front.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

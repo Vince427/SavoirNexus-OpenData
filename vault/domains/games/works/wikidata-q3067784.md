@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3067784
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-08
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/e7/The_Black_Eyed_Peas_Experience_Coverart.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q3067784:obs-coffre-aleatoire-01

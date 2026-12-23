@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1543280
 title: "Theme Park"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1543280
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/Theme_Park_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

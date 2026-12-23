@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3045091
 title: "Samurai Shodown VI"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3045091
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c5/Samurai_Spirits_-_Tenkakichi_Kenkakuden_%28cover%29.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

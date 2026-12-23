@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2658381
 title: "Shadow Warriors"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2658381
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-12-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Ninja_Gaiden_%28NES%29.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

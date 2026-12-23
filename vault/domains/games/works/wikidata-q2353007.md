@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2353007
 title: "Le Seigneur des anneaux : La Communauté de l'anneau"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2353007
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_coverart.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

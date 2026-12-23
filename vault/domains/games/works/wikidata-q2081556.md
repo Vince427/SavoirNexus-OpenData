@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2081556
 title: "Tiny Toon Adventures 2: Trouble in Wackyland"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2081556
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-11-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Tiny_Toon_Adventures_2_Trouble_in_Wackyland_cover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q282941
 title: "Fade to Black"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q282941
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/Fade_to_Black_PC_box_art.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

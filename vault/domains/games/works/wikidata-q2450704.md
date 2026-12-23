@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2450704
 title: "Armored Core 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2450704
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4f/Armored_Core_2_cover_art.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

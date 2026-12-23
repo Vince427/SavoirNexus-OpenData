@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5575485
 title: "Street Fighter II' : Champion Edition"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5575485
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/Street_Fighter_II_Dash_%28flyer%29.png"
 tags: [jeu, heritage, fighting]
 ---
 

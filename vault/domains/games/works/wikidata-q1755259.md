@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1755259
 title: "Project Firestart"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1755259
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-08-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Project_Firestart_Coverart.png"
 tags: [jeu, heritage, horror, survival]
 ---
 

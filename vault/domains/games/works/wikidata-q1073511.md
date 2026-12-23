@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1073511
 title: "Tekken 4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1073511
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/Tekken_4_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

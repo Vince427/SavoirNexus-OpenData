@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1194412
 title: "Street Gangs"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1194412
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-04-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/46/River_City_Ransom-front.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

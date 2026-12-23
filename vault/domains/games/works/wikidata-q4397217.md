@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q4397217
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Digger_T._Rock_-_Legend_of_the_Lost_City_Coverart.png"
 tags: [jeu, heritage]
 ---
 

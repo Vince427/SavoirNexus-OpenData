@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3965805
 title: "Space Quest VI: The Spinal Frontier"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3965805
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/SierraOnLine-Box-SpaceQuest6.jpg/500px-SierraOnLine-Box-SpaceQuest6.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3046535
 title: "Super Monaco GP II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3046535
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/Ayrton_Senna%27s_Super_Monaco_GP_II_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

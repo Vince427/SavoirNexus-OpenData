@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2558619
 title: "Grand Prix 4"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2558619
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-21
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3603740/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Grand_Prix_4_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

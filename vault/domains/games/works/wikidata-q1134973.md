@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1134973
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/40/Super-Famicom-Angelique-1994-image_on-Cartridge.jpg
 tags: [jeu, audited, released, adventure]
 observations:
   - id: wikidata-q1134973:obs-coffre-aleatoire-01

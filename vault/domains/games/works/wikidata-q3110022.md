@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3110022
 title: "Golden Axe Warrior"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3110022
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Golden_Axe_Warrior.PNG"
 tags: [jeu, heritage, action, adventure, rpg]
 ---
 

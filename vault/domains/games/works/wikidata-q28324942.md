@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q28324942
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-11-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/0b/Quick%2C_Draw%21_cover.png
 tags: [jeu, audited, released, puzzle]
 observations:
   - id: wikidata-q28324942:obs-coffre-aleatoire-01

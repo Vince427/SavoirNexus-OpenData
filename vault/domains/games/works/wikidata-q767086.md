@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q767086
 title: "Persona 2: Innocent Sin"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q767086
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Persona_2_IS_Box_art.png"
 tags: [jeu, heritage, rpg]
 ---
 

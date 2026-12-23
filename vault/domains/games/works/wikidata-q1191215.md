@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1191215
 title: "Tales of Phantasia"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1191215
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/Tales_of_Phantasia_SFC_boxart.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

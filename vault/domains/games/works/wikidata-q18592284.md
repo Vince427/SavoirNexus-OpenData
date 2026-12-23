@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q18592284
 title: "Turochamp"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q18592284
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1948-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/TUROCHAMP_vs_Glennie%2C_1952.gif/500px-TUROCHAMP_vs_Glennie%2C_1952.gif"
 tags: [jeu, heritage, board-game]
 ---
 

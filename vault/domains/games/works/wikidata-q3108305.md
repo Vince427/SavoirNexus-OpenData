@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3108305
 title: "Shadowland"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3108305
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Yokai_douchuuki_arcadeflyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

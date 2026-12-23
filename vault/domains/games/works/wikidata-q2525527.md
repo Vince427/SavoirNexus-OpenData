@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2525527
 title: "The Suffering : Les liens qui nous unissent"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2525527
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/The_Suffering_-_Ties_That_Bind_Coverart.jpg"
 tags: [jeu, heritage, horror, shooter]
 ---
 

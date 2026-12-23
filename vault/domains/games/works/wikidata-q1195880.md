@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1195880
 title: "Demain ne meurt jamais"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1195880
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Tomorrow_Never_Dies_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

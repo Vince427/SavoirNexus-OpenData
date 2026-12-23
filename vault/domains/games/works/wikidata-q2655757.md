@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2655757
 title: "Kuon"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2655757
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/Kuon_NA_cover.jpg"
 tags: [jeu, heritage, horror]
 ---
 

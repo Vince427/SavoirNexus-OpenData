@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2980741
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-16
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/c6/Hard_Corps_Uprising_%28cover_art%29.png
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q2980741:obs-coffre-aleatoire-01

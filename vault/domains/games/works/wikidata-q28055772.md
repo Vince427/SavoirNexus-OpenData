@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q28055772
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-08-20
+cover_url: https://upload.wikimedia.org/wikipedia/en/5/59/Idolish_Seven.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q28055772:obs-coffre-aleatoire-01

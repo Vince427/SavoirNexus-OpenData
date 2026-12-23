@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2361509
 title: "Phantasy Star"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2361509
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/34/Phantasy_Star_MS_cover.png"
 tags: [jeu, heritage, rpg]
 ---
 

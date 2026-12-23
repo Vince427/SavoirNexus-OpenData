@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q924462
 title: "Bruce Lee"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q924462
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cf/BruceLee_ataricover.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

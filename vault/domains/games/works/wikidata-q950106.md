@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q950106
 title: "Equideow"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q950106
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/69/Howrse.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

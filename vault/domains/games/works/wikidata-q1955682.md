@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1955682
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/7/77/Guitar_Hero_5_Game_Cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1955682:obs-coffre-aleatoire-01

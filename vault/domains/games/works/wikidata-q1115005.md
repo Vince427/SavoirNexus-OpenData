@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1115005
 title: "Star Trek: Elite Force II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1115005
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/55/STEF2_Cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

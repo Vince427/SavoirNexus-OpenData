@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1987042
 title: "3 Ninjas Kick Back"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1987042
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/3_Ninjas_Kick_Back_Coverart.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

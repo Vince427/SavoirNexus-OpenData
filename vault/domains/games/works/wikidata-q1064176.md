@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1064176
 title: "Medal of Honor : Résistance"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1064176
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Medal_of_Honor_-_Underground_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

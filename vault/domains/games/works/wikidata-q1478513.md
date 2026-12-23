@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1478513
 title: "Holy Magic Century"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1478513
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ae/Quest64_big.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

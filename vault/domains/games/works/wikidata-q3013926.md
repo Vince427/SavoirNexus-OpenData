@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3013926
 title: "Sega Classics Arcade Collection"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3013926
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/SegaClassicArcade-Cover.jpg"
 tags: [jeu, heritage, fighting, platformer, puzzle]
 ---
 

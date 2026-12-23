@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2778488
 title: "The Italian Job"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2778488
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/The_Italian_Job_%282001%29_coverart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

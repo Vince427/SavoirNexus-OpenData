@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2201608
 title: "Medal of Honor : Les Faucons de guerre"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2201608
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Medal_of_Honor_-_European_Assault_Coverart.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

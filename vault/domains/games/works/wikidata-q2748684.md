@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2748684
 title: "Sonic Advance 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2748684
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Sonic_Advance_2_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

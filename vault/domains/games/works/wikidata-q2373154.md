@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2373154
 title: "Taz in Escape from Mars"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2373154
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-08-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Taz_in_Escape_from_Mars.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

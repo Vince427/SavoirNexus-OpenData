@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q307507
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-23
+cover_url: https://upload.wikimedia.org/wikipedia/en/8/8b/H2O_Footprints_in_the_Sand_game_cover.jpg
 tags: [jeu, audited, released, adventure]
 observations:
   - id: wikidata-q307507:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2712020
 title: "Kameo: Elements of Power"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2712020
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0f/Kameocover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

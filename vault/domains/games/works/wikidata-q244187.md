@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q244187
 title: "Moria"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q244187
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-03-25
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Moria-like-game.png"
 tags: [jeu, heritage, roguelike]
 ---
 

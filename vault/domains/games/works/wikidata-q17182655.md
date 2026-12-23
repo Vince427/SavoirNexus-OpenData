@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q17182655
 title: "Lost Luggage"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q17182655
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/96/Lost_Luggage_box.jpg"
 tags: [jeu, heritage, action]
 ---
 

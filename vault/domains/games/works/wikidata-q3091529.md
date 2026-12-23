@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3091529
 title: "Mega Man Battle Network 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3091529
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cb/Mega_Man_Battle_Network_2_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

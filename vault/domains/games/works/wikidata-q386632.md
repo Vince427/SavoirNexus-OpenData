@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q386632
 title: "Warzone 2100"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q386632
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/Warzone_2100_cover.png"
 tags: [jeu, heritage, strategy]
 ---
 

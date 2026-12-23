@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q535344
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/WWE_Raw_2_Coverart.png"
 tags: [jeu, heritage]
 ---
 

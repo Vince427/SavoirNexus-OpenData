@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1408723
 title: "Perfect Dark"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1408723
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-05-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Perfect_dark_box.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

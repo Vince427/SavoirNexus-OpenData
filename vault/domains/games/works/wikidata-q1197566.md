@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1197566
 title: "Lode Runner"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1197566
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-06-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/Lode_Runner_Coverart.png"
 tags: [jeu, heritage, platformer, puzzle]
 ---
 

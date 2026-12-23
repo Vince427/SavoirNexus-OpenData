@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q521272
 title: "Digital Devil Story: Megami Tensei II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q521272
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/Digital_Devil_Story_Megami_Tensei_II.JPG"
 tags: [jeu, heritage, rpg]
 ---
 

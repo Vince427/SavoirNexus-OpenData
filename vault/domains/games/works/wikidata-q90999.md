@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q90999
 title: "Zombi"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q90999
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/Zombi_Amstrad_CPC_cover.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

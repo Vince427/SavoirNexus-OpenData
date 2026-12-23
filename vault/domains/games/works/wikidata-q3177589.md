@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3177589
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-16
+cover_url: https://thumb.wikimedia.org/wikipedia/fr/thumb/5/50/Sega_Mega_Drive_Collection_Logo.jpg/960px-Sega_Mega_Drive_Collection_Logo.jpg
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q3177589:obs-coffre-aleatoire-01

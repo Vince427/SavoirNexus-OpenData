@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q937066
 title: "Freelancer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q937066
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Fl_box.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

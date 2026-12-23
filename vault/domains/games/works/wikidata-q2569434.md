@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2569434
 title: "Grand Prix 3"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2569434
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-24
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3603730/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Grand_Prix_3_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

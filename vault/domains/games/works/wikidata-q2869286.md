@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2869286
 title: "Athènes 2004"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2869286
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/46/Athens_2004.jpg"
 tags: [jeu, heritage, sports]
 ---
 

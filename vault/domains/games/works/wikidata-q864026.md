@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q864026
 title: "Coupe du Monde 98"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q864026
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/World_Cup_98_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

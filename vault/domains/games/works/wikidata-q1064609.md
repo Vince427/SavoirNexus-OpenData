@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1064609
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Eternity_II_2.jpg/500px-Eternity_II_2.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

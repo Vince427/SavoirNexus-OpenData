@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1421188
 title: "SWIV"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1421188
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/SWIV_Cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

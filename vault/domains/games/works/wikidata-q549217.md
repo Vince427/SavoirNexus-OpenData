@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q549217
 title: "Neverwinter Nights"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q549217
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/Neverwinter_Nights_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

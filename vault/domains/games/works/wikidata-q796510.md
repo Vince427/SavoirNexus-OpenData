@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q796510
 title: "Breath of Fire IV"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q796510
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-27
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249150/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/BoFIVBox.png"
 tags: [jeu, heritage, rpg]
 ---
 

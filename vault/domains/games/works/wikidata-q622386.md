@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q622386
 title: "Konami Krazy Racers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q622386
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Konami_Krazy_Racers_box.jpg"
 tags: [jeu, heritage, racing]
 ---
 

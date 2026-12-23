@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q100042
 title: "Blasteroids"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q100042
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/Blasteroids_arcade.png"
 tags: [jeu, heritage, action, shooter]
 ---
 

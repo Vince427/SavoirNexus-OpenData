@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2774261
 title: "Golgo 13: Top Secret Episode"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2774261
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-03-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bd/Golgo_13_Top_Secret_Episode_%28cover_art%29.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

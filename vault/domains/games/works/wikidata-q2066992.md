@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2066992
 title: "Braquage à l'italienne"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2066992
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Italian_Job_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

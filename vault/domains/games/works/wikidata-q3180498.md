@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3180498
 title: "Mega Man Battle Network 6"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3180498
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/MegaManBattleNetwork6_1.jpg"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

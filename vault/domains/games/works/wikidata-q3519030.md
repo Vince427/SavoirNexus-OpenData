@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3519030
 title: "Test Drive Off-Road 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3519030
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Test_Drive_Off-Road_2_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1309459
 title: "Need for Speed : Conduite en état de liberté"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1309459
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e2/NFS_High_Stakes_box.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1416931
 title: "Rayman 3: Hoodlum Havoc"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1416931
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/34/Rayman_3_Box_Art.png"
 tags: [jeu, heritage, platformer]
 ---
 

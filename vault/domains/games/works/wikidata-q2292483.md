@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2292483
 title: "Ratchet and Clank 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2292483
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/73/Ratchetandclank3box.jpg"
 tags: [jeu, heritage, platformer, shooter]
 ---
 

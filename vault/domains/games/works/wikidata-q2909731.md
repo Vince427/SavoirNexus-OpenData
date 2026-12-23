@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2909731
 title: "Bomberman Max 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2909731
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/30/Bomberman_Max_2_Blue_Advance_box.jpg"
 tags: [jeu, heritage, action]
 ---
 

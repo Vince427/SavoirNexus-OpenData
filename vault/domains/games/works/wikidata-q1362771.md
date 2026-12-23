@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1362771
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-08-03
+cover_url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Fretsonfire4.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1362771:obs-coffre-aleatoire-01

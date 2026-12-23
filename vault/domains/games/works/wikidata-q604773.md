@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q604773
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/Immortal_Cities_-_Children_of_the_Nile_Coverart.png"
 tags: [jeu, heritage]
 ---
 

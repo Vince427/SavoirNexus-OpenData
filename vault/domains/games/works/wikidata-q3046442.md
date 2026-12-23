@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3046442
 title: "Earnest Evans"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3046442
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/Eevans.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

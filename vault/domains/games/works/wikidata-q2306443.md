@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2306443
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Kirby_%26_the_Amazing_Mirror.jpg"
 tags: [jeu, heritage]
 ---
 

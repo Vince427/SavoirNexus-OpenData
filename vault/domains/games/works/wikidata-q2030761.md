@@ -5,8 +5,10 @@ title: "The Crossing"
 lang: fr
 platforms: [pc, xbox]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 publication_status: cancelled
 coverage_status: cataloged
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/af/The_crossing_cvg_logo.png
 wikidata_id: Q2030761
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, cancelled, shooter]

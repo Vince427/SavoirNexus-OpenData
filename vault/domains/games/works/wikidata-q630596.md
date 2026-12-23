@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q630596
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-27
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/dc/Guitar_hero_aerosmith_cover_neutral.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q630596:obs-coffre-aleatoire-01

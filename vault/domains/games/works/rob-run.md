@@ -10,8 +10,10 @@ monetization_model: free-to-play
 publication_status: early-access
 coverage_status: cataloged
 first_release: 2026-11-04
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062
 storefronts: [steam]
-metadata_provenance: "Steam API (app/4262460)"
+wikidata_id: Q142311959
+metadata_provenance: "Steam API (app/4262460) & Wikidata (CC0)"
 tags: [jeu, cataloged, early-access, free-to-play, action, mmo, rpg, simulation]
 ---
 

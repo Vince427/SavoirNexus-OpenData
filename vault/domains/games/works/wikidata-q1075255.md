@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1075255
 title: "Paper Mario : La Porte Millénaire"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1075255
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Paper_Mario_The_Thousand-Year_Door_%28artwork%29.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

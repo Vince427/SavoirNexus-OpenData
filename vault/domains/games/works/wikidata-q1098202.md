@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1098202
 title: "Quarth"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1098202
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-03-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Quarth_Poster.png"
 tags: [jeu, heritage, shooter]
 ---
 

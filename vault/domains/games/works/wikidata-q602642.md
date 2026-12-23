@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q602642
 title: "Banjo-Pilot"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q602642
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cd/Banjopilotboxart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

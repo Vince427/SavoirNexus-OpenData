@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q624526
 title: "I, Robot"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q624526
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/10/I%2C_Robot_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

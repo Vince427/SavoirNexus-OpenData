@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2642660
 title: "Aladdin : La Revanche de Nasira"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2642660
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Nasira%27s_Revenge.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

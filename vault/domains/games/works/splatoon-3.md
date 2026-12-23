@@ -9,7 +9,7 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited
 first_release: 2022-09-09
-cover_url: https://upload.wikimedia.org/wikipedia/en/8/8f/Splatoon_3_box_art.png
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/4f/Splatoon.3.jpg
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q105552720
 metadata_provenance: "Wikidata (CC0)"

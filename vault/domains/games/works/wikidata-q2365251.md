@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2365251
 title: "Berserk: Millennium Falcon Hen Seima Senki no Shō"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2365251
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Berserk_PS2_JP.jpeg"
 tags: [jeu, heritage, action, adventure]
 ---
 

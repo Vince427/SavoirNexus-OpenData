@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3011830
 title: "Daffy Duck dans le rôle de Duck Dodgers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3011830
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/50/Duckdodgers.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

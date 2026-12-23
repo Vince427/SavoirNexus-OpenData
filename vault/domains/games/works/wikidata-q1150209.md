@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1150209
 title: "Naruto: Ultimate Ninja 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1150209
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Naruto_Ultimate_Ninja_2_cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

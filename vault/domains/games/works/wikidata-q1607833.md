@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1607833
 title: "Street Fighter EX 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1607833
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bd/Street_Fighter_EX3_cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

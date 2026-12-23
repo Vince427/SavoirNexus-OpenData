@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1168322
 title: "F1 2001"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1168322
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/EA_Sports_F1_2001_PS2_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

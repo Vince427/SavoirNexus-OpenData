@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
 first_release: 2019-07-26
-cover_url: https://upload.wikimedia.org/wikipedia/en/3/30/Fire_Emblem_Three_Houses_box_art.jpg
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/16/Fire_Emblem_Three_Houses.jpg
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q54960673
 metadata_provenance: "Wikidata (CC0)"

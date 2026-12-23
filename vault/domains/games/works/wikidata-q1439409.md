@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1439409
 title: "JFK: Reloaded"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1439409
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/JFK_Reloaded_logo.jpg"
 tags: [jeu, heritage, shooter, simulation]
 ---
 

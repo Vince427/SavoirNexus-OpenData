@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2701304
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/Mario%27s_Time_Machine_SNES.jpg"
 tags: [jeu, heritage]
 ---
 

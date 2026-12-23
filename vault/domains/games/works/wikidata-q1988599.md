@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1988599
 title: "Pro Evolution Soccer 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1988599
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Pro_Evolution_Soccer_3.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q616830
 title: "F355 Challenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q616830
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/F355-jpnflyer.jpg"
 tags: [jeu, heritage, racing]
 ---
 

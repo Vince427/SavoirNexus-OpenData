@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1080921
 title: "Might and Magic VIII : Le Jour du destructeur"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1080921
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/Might_and_Magic_VIII_-_Day_of_the_Destroyer_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

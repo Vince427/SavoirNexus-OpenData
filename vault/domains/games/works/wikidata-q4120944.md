@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q4120944
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-16
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/98/Temple_Run_2.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q4120944:obs-coffre-aleatoire-01

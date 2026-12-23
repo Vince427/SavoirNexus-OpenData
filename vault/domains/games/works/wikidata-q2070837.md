@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2070837
 title: "Wargames"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2070837
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/WarGames_-_Defcon_1_Coverart.png"
 tags: [jeu, heritage, shooter, strategy]
 ---
 

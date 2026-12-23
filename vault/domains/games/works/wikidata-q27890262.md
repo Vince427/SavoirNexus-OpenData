@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q27890262
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-08-07
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/d0/Mystic_Messenger_logo.png
 tags: [jeu, audited, released, adventure]
 observations:
   - id: wikidata-q27890262:obs-coffre-aleatoire-01

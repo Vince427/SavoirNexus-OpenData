@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q927012
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-14
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/62/WWE_SmackDown_vs._Raw_2007.jpg
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q927012:obs-coffre-aleatoire-01

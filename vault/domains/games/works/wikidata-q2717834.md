@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2717834
 title: "Wizardry II: The Knight of Diamonds"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2717834
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Wizardry_II_-_The_Knight_of_Diamonds_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

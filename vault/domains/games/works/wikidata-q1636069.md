@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1636069
 title: "Wing Commander III : Cœur de tigre"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1636069
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Wc3boxart.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

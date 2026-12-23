@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1750568
 title: "FIFA 06"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1750568
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/FIFA_06_UK_cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q18202464
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-29
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Infiniminer_cave_scene.png/960px-Infiniminer_cave_scene.png
 tags: [jeu, audited, released, sandbox]
 observations:
   - id: wikidata-q18202464:obs-coffre-aleatoire-01

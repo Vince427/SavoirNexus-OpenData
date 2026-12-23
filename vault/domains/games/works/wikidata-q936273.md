@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q936273
 title: "Lemmings Revolution"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q936273
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/Lemmings_Revolution_Coverart.png"
 tags: [jeu, heritage, puzzle]
 ---
 

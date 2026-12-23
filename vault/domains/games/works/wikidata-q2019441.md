@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2019441
 title: "Saturday Night Slam Masters"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2019441
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-07-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/Saturday_Night_Slam_Masters_arcade_flyer_Capcom.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

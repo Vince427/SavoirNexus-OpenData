@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q388929
 title: "After Burner"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q388929
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-07-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/AfterBurner_JParcadeflyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

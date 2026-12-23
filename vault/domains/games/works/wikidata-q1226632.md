@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1226632
 title: "Dino Crisis"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1226632
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-01
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249130/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Dino_Crisis.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

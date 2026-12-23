@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q906679
 title: "Puyo Puyo 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q906679
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Puyo_Puyo_2_PS_cover_art.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

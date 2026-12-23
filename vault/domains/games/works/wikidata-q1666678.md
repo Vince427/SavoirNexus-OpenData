@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1666678
 title: "International Karate +"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1666678
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/International_Karate_%2B_cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

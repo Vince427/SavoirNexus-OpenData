@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1120846
 title: "F1 Grand Prix"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1120846
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/F1_Grand_Prix.jpg"
 tags: [jeu, heritage, racing]
 ---
 

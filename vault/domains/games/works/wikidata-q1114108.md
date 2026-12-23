@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1114108
 title: "Alien Breed II: The Horror Continues"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1114108
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c0/Alien_Breed_II_-The_Horror_Continues_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

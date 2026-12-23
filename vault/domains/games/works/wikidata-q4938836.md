@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4938836
 title: "Boku no Natsuyasumi"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4938836
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Boku_no_Natsuyasumi.png"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3477465
 title: "Section Z"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3477465
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-12-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Section_Z_%28brochure%29.png"
 tags: [jeu, heritage, shooter]
 ---
 

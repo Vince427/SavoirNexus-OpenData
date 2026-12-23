@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3062973
 title: "F1 Career Challenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3062973
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/F1_career_challenge_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

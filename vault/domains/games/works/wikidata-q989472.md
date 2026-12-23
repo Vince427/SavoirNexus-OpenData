@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q989472
 title: "Empereur : La Bataille pour Dune"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q989472
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/EmperorBoxshot.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

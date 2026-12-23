@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q635706
 title: "V-Rally"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q635706
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/V-Rally_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

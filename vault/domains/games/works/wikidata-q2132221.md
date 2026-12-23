@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2132221
 title: "L'Île LEGO 2 : La Revanche de Casbrick"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2132221
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Lego_island_2.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

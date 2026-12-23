@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q307441
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-16
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Osu%21_logo_2024.png/960px-Osu%21_logo_2024.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q307441:obs-coffre-aleatoire-01

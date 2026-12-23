@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1050712
 title: "Cybermorph"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1050712
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Atari_Jaguar_Cybermorph_cover_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

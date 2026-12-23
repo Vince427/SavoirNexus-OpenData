@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1582779
 title: "Resident Evil: Dead Aim"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1582779
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Residentevildeadaim.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

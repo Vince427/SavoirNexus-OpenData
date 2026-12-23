@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54846
 title: "Star Wars, épisode III : La Revanche des Sith"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q54846
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Star_Wars_Episode_III_cover.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

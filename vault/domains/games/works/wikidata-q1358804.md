@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1358804
 title: "The Legend of Zelda: A Link to the Past / Four Swords"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1358804
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/The_Legend_of_Zelda_A_Link_to_the_Past_%26_Four_Swords_Game_Cover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

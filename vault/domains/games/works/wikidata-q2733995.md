@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2733995
 title: "Grand Prix 2"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2733995
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-30
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3603720/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/Grand_Prix_2_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1839174
 title: "Sonic Pinball Party"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1839174
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/Sonicpp.png"
 tags: [jeu, heritage, action]
 ---
 

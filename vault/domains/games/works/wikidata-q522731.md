@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q522731
 title: "UFO: Alien Invasion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q522731
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-30
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ufo_2.4_Farm.png/500px-Ufo_2.4_Farm.png"
 tags: [jeu, heritage, strategy]
 ---
 

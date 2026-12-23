@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2151598
 title: "Pit-Fighter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2151598
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/ATARI_-_PIT-FIGHTER_1990.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

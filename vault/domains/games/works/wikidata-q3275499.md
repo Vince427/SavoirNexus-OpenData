@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3275499
 title: "Madden NFL 2002"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3275499
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Madden_NFL_2002_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

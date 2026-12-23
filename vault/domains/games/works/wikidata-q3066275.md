@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3066275
 title: "Famista 64"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3066275
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Famista_64_cover_art.jpg"
 tags: [jeu, heritage, sports]
 ---
 

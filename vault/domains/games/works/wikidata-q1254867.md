@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1254867
 title: "Dragon Knight 4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1254867
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-02-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/PC-98_Dragon_Knight_4_cover_art.jpg"
 tags: [jeu, heritage, adventure, rpg]
 ---
 

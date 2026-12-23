@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2753199
 title: "Juno First"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2753199
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/JunoFirst.png"
 tags: [jeu, heritage, shooter]
 ---
 

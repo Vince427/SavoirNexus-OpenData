@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2751109
 title: "Kid Klown in Crazy Chase"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2751109
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-09-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Kid_Klown_in_Crazy_Chase_box.png"
 tags: [jeu, heritage, platformer]
 ---
 

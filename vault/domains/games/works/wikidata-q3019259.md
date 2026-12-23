@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3019259
 title: "Dawn of Magic"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3019259
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Dawn_of_Magic_.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

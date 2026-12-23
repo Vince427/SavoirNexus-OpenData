@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2001294
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-23
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/35/Style_Savvy_Coverart.png
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q2001294:obs-coffre-aleatoire-01

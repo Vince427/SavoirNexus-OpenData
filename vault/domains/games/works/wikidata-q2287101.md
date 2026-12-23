@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2287101
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/QuackShot_-_Starring_Donald_Duck.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2431192
 title: "Crazy Taxi 3: High Roller"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2431192
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Crazy_Taxi_3_-_High_Roller_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

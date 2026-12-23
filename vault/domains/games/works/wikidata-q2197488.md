@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2197488
 title: "Sonic Labyrinth"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2197488
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/Sonic_Labyrinth_Coverart.png"
 tags: [jeu, heritage, platformer, puzzle]
 ---
 

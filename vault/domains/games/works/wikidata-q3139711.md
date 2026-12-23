@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3139711
 title: "Homeworld: Cataclysm"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3139711
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/Homeworld_-_Cataclysm_Coverart.png"
 tags: [jeu, heritage, simulation, strategy]
 ---
 

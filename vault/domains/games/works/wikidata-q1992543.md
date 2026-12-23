@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1992543
 title: "Ghosthunter"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1992543
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Ghosthunter.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

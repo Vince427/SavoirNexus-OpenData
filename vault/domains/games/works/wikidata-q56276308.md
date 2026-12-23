@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q56276308
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-11-29
+cover_url: https://upload.wikimedia.org/wikipedia/en/7/71/PersonaQ2newcinemalabyrinth.jpg
 tags: [jeu, audited, released, rpg]
 observations:
   - id: wikidata-q56276308:obs-coffre-aleatoire-01

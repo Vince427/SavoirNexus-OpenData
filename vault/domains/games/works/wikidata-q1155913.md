@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1155913
 title: "TOCA Race Driver"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1155913
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/TOCA_Race_Driver_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

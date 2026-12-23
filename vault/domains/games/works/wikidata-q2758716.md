@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2758716
 title: "Driver 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2758716
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Driver_2_Coverart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

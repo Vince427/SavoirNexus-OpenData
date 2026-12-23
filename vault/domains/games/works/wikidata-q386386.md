@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q386386
 title: "Galaxy Game"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q386386
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1971-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Galaxy_Game_1971_first_arcade_game.jpg/500px-Galaxy_Game_1971_first_arcade_game.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

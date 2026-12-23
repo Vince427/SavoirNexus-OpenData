@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2028799
 title: "F-1 World Grand Prix"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2028799
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-07-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/F-1_World_Grand_Prix_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

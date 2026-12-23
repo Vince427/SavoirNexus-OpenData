@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3030323
 title: "Disney's Magical Mirror starring Mickey Mouse"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3030323
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d4/Magical_Mirror.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

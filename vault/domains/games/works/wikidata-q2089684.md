@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2089684
 title: "Magic Jewelry"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2089684
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/it/thumb/f/f9/Magic_Jewelry.jpg/500px-Magic_Jewelry.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

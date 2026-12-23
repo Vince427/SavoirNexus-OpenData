@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1234084
 title: "Yami to Bōshi to Hon no Tabibito"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1234084
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Yami_to_B%C5%8Dshi_to_Hon_no_Tabibito_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

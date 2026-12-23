@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q17048660
 title: "The Settlers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q17048660
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/Settlers_boxscan_amiga.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

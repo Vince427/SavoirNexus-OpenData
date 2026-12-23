@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2963395
 title: "Chicken Run"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2963395
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Chicken_Run_%28video_game%29.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

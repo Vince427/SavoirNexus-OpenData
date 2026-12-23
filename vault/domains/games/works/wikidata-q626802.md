@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q626802
 title: "Kingdom Hearts 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q626802
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Kingdom_Hearts_II_%28PS2%29.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

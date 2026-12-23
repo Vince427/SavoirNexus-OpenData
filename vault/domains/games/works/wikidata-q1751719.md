@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1751719
 title: "Scud Race"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1751719
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/Scud_Race_flyer.png"
 tags: [jeu, heritage, racing]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q5492363
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-07-19
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/49/Just_Dance_Summer_Party_boxart.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q5492363:obs-coffre-aleatoire-01

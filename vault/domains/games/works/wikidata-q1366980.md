@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1366980
 title: "Kirby 64: The Crystal Shards"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1366980
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/Kirby64_box.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

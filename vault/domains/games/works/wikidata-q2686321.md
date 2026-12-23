@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2686321
 title: "Navy Seals"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2686321
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8a/Navy_SEALS_cover_art.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

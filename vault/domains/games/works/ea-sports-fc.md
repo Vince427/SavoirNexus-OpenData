@@ -7,7 +7,7 @@ platforms: [pc, playstation, xbox, nintendo-switch, ios, android]
 genres: [sports, simulation]
 game_modes: [single-player, multiplayer, co-op, pvp]
 monetization_model: premium-plus-mtx
-cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/header.jpg
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/EA_Sports_FC_logo.svg/960px-EA_Sports_FC_logo.svg.png
 coverage_status: audited
 published_by: /domains/games/orgs/electronic-arts
 aliases:

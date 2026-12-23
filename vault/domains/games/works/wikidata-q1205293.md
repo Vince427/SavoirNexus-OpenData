@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1205293
 title: "Mario Party 4"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1205293
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Mario_Party_4.jpg"
 tags: [jeu, heritage, party]
 ---
 

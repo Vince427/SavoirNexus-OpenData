@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2742954
 title: "EA Hockey"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2742954
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/NHL_Hockey_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

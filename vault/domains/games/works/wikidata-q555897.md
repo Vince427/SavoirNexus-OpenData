@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q555897
 title: "Batman: Return of the Joker"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q555897
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e6/Batman_Return_of_the_Joker_NES.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

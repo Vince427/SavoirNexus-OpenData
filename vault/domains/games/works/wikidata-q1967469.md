@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1967469
 title: "RoadBlasters"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1967469
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/RoadBlasters.jpg"
 tags: [jeu, heritage, racing]
 ---
 

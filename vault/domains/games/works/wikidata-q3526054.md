@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3526054
 title: "Thunder Force V"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3526054
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-07-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Thunder_Force_V_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

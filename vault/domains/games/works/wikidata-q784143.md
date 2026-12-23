@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q784143
 title: "Call of Duty 2: Big Red One"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q784143
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Cod2bre.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

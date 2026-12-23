@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q229447
 title: "Tyrannosaure rex"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q229447
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6c/3DMonsterMaze.JKGS.tape-cover.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q632256
 title: "Might and Magic V : La Face cachée de Xeen"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q632256
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/Might_and_Magic_V_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

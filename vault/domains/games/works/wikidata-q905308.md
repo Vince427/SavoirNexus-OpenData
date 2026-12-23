@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q905308
 title: "Un voisin d'enfer !"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q905308
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Neighbors_from_Hell_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

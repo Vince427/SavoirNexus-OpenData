@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1341807
 title: "Gran Trak 10"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1341807
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1974-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Gran_Trak_10_1974_Flyer.jpg"
 tags: [jeu, heritage, racing]
 ---
 

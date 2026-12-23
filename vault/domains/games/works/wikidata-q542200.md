@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q542200
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-19
+cover_url: https://upload.wikimedia.org/wikipedia/en/2/2f/UFC_2009_Undisputed_cover.jpg
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q542200:obs-coffre-aleatoire-01

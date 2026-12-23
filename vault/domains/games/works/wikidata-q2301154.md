@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2301154
 title: "Tales of Eternia"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2301154
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/ToE_Cover.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

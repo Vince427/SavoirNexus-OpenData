@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q4672965
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-12-03
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/da/Ace_Combat_Xi_Skies_of_Incursion_logo.jpg
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q4672965:obs-coffre-aleatoire-01

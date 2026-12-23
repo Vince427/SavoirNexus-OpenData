@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2891460
 title: "Batman: Rise of Sin Tzu"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2891460
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/Batman_-_Rise_of_Sin_Tzu_Coverart.png"
 tags: [jeu, heritage, action, fighting]
 ---
 

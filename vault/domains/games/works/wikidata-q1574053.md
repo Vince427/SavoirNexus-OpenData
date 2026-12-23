@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1574053
 title: "The Oregon Trail"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1574053
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1971-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/2/26/TheOregonTrail1971Gameplay.png/500px-TheOregonTrail1971Gameplay.png"
 tags: [jeu, heritage, simulation]
 ---
 

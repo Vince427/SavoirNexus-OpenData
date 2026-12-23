@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3067738
 title: "Façade"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3067738
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/Facade_Video_Game_Splash.png"
 tags: [jeu, heritage, adventure]
 ---
 

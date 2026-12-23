@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3233977
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/New_Rally-X_Coverart.png"
 tags: [jeu, heritage]
 ---
 

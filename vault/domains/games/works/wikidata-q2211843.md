@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2211843
 title: "All-Pro Basketball"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2211843
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-07-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/09/All-Pro_Basketball_Cover.png"
 tags: [jeu, heritage, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6726002
 title: "Mad Max"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q6726002
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/03/Mad_Max_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

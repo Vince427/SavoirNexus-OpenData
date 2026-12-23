@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1072198
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Akane_maniax.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

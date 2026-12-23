@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3108852
 title: "Gley Lancer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3108852
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3a/Gley_Lancer_Japanese_Mega_Drive_cover_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

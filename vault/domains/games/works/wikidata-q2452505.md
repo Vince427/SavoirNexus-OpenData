@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2452505
 title: "Armored Core: Nine Breaker"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2452505
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/Armored_Core_-_Nine_Breaker.jpg"
 tags: [jeu, heritage, action, shooter]
 ---
 

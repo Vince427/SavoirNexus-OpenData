@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1927695
 title: "Radical Dreamers - Le Trésor Interdit -"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1927695
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-02-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/Radical_dreamers.png"
 tags: [jeu, heritage, adventure]
 ---
 

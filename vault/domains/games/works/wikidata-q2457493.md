@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2457493
 title: "Night Slashers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2457493
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/Night_Slashers_arcadeflyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

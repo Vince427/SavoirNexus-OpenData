@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2413273
 title: "4D Sports Boxing"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2413273
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-06-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/4D_Sports_Boxing_cover.png"
 tags: [jeu, heritage, sports]
 ---
 

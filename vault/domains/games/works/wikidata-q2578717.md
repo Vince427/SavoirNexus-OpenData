@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2578717
 title: "Star Fox Adventures"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2578717
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Star_Fox_Adventures_GCN_Game_Box.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

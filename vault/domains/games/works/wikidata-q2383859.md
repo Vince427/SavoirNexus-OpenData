@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2383859
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Goonies2.jpg"
 tags: [jeu, heritage]
 ---
 

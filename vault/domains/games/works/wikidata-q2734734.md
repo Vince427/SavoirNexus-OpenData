@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2734734
 title: "Blinx: The Time Sweeper"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2734734
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-07
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/d/de/Blinx_the_Time_Sweeper.png"
 tags: [jeu, heritage, platformer]
 ---
 

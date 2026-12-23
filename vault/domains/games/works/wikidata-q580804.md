@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q580804
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-26
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/cf/Glory_of_the_Roman_Empire.jpg
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q580804:obs-coffre-aleatoire-01

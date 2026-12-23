@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1313975
 title: "Mortal Kombat: Shaolin Monks"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1313975
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/PS2MKSM.JPG"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q173626
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-05-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/Pac_flyer.png"
 tags: [jeu, heritage]
 ---
 

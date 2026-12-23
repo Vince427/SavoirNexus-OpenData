@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2877818
 title: "Babel no Tō"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2877818
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-07-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/TowerofBabel_boxart.png"
 tags: [jeu, heritage, puzzle]
 ---
 

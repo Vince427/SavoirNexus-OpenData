@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q22908430
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-06-15
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sad_Satan_Title_Screen_HQ.png/960px-Sad_Satan_Title_Screen_HQ.png
 tags: [jeu, audited, released, horror]
 observations:
   - id: wikidata-q22908430:obs-coffre-aleatoire-01

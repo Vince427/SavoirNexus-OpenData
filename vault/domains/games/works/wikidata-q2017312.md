@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2017312
 title: "Aaahh!!! Real Monsters"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2017312
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/AaahhRealMonsters.jpg"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3133608
 title: "Spider-Man 2 : La Revanche d'Electro"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3133608
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/Spider-Man_2_Enter_Electro_US_Cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

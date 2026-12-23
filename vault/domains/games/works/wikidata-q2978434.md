@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2978434
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/Twisted_Metal_Black.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q726190
 title: "Need for Speed: Underground 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q726190
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/10/Nfsu2-win-cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2656687
 title: "Sonic Drift 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2656687
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/SD2_cover_art.jpg"
 tags: [jeu, heritage, racing]
 ---
 

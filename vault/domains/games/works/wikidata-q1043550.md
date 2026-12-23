@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1043550
 title: "Ultima Online"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1043550
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Ultima_Online_cover.jpg"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

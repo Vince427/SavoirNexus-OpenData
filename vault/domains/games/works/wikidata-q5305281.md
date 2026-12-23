@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5305281
 title: "Xanadu"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5305281
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-11-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Xanadu_MSX_Cover.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

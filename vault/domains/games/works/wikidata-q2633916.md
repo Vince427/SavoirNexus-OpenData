@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2633916
 title: "The Punisher"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2633916
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Punisher_game_flyer.png"
 tags: [jeu, heritage, fighting]
 ---
 

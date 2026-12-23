@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3099600
 title: "Sin and Punishment: Hoshi no Keishōsha"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3099600
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/68/N64_-_Sin_%26_Punishment.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

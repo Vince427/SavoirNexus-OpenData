@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2043898
 title: "Gangsters : Le Crime organisé"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2043898
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Gangsters_Organized_Crime_Cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q968020
 title: "Millipede"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q968020
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/Millipede_Poster.png"
 tags: [jeu, heritage, shooter]
 ---
 

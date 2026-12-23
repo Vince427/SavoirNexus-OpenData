@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3049929
 title: "FIFA 06 : En route pour la Coupe du monde"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3049929
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Fifa06worldcupcover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

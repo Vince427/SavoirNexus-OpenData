@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2471974
 title: "Arc - Le Clan des Deimos"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2471974
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/75/Arc_the_Lad%3B_Twilight_of_the_Spirits_English_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

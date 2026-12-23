@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q840560
 title: "Death Race"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q840560
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1976-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/DeathRace_arcadeflyer.png"
 tags: [jeu, heritage, racing]
 ---
 

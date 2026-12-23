@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q18643731
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-12-10
+cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3127280/header.jpg
 tags: [jeu, audited, released, gacha]
 observations:
   - id: wikidata-q18643731:obs-coffre-aleatoire-01

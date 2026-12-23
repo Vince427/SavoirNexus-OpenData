@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q826005
 title: "Evolution: The World of Sacred Device"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q826005
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Evolution_-_The_World_of_Sacred_Device_Coverart.png"
 tags: [jeu, heritage, roguelike, rpg]
 ---
 

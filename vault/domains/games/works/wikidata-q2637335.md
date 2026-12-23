@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2637335
 title: "Lufia and the Fortress of Doom"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2637335
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Lufia_Fortress_of_Doom.jpg"
 tags: [jeu, heritage, rpg, strategy]
 ---
 

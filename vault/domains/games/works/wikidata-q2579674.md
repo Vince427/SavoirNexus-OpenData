@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2579674
 title: "The Settlers III"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2579674
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a4/Settlers_3_cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

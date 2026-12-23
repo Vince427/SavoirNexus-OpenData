@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q686865
 title: "Shin Megami Tensei: Nine"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q686865
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Shin_Megami_Tensei_Nine.png"
 tags: [jeu, heritage, rpg]
 ---
 

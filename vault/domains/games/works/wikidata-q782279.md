@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q782279
 title: "Project Gotham Racing 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q782279
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/ProjectGothamRacing3_CoverArt.jpg"
 tags: [jeu, heritage, racing]
 ---
 

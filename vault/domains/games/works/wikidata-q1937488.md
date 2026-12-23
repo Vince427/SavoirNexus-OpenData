@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1937488
 title: "Double Dragon 3: The Rosetta Stone"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1937488
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-05-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/Double_Dragon_3_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

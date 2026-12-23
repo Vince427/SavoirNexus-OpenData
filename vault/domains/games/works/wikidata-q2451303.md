@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2451303
 title: "Armored Core 2: Another Age"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2451303
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Armored_Core_2_-_Another_Age.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

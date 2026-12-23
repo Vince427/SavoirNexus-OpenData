@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3545637
 title: "Sword of the Berserk: Guts' Rage"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3545637
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d7/Sword_of_the_Berserk_Guts%27_Rage.jpeg"
 tags: [jeu, heritage, action, adventure]
 ---
 

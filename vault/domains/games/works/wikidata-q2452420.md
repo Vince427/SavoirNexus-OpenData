@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2452420
 title: "Dino Crisis 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2452420
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/Dinocrisis3box.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

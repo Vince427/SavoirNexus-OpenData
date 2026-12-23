@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2313869
 title: "Dragon Quest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2313869
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Dragon_Warrior.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

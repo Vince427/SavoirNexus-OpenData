@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2666099
 title: "Duke Nukem: Time to Kill"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2666099
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c8/Duke_Nukem_-_Time_to_Kill_Coverart.png"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

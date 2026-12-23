@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2655866
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/07/WWFSmackDownPlaystation.jpg"
 tags: [jeu, heritage]
 ---
 

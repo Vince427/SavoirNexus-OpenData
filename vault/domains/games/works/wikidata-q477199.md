@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q477199
 title: "Lineage II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q477199
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Lineage2_Gracia_Final_Poster.jpg"
 tags: [jeu, heritage, mmo, rpg]
 ---
 

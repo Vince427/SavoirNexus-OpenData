@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1165046
 title: "Urban Terror"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1165046
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-05
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Urban_Terror_4.X_logo.png"
 tags: [jeu, heritage, shooter]
 ---
 

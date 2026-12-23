@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q69557147
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-10-18
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/0e/Ringfitadventure.jpg
 tags: [jeu, audited, released, rpg]
 observations:
   - id: wikidata-q69557147:obs-coffre-aleatoire-01

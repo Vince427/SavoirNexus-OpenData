@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2624732
 title: "Little Nemo: The Dream Master"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2624732
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Littlenemocover.png"
 tags: [jeu, heritage, platformer]
 ---
 

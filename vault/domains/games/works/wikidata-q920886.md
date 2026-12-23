@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q920886
 title: "Transformers: Beast Wars Transmetals"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q920886
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Transformers_Beast_Wars_Transmetals_Nintendo_64_cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

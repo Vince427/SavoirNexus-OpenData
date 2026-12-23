@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3005563
 title: "Cruis'n USA"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3005563
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/Cruis%27n_USA_for_N64%2C_Front_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3651774
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-24
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/44/The_idolmaster_2_cover.png
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q3651774:obs-coffre-aleatoire-01

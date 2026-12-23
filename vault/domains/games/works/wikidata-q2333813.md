@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2333813
 title: "Dead or Alive 3"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2333813
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Dead_or_Alive_3_cover_art.png"
 tags: [jeu, heritage, fighting]
 ---
 

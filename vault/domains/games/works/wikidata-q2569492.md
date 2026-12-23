@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2569492
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-14
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/01/Rock_Band_2_Game_Cover.JPG
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2569492:obs-coffre-aleatoire-01

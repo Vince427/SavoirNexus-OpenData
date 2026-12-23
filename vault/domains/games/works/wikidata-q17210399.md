@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q17210399
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-24
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/a0/Theatrhythm_Final_Fantasy_Curtain_Call_US_cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q17210399:obs-coffre-aleatoire-01

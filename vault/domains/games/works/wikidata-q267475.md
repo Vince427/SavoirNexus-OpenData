@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q267475
 title: "ISS Pro Evolution"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q267475
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bb/Issproevo.jpg"
 tags: [jeu, heritage, sports]
 ---
 

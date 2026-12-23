@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1750824
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-08-21
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/StepMania_5.0.5_Demo.jpg/500px-StepMania_5.0.5_Demo.jpg"
 tags: [jeu, heritage]
 ---
 

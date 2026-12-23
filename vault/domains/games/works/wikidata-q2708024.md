@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2708024
 title: "Ultima II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2708024
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-08-24
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/On-Line-Systems-Ultima2.jpg/500px-On-Line-Systems-Ultima2.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

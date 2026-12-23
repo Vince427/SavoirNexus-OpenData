@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1992748
 title: "Shin Megami Tensei II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1992748
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Shin_Megami_Tensei_II.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

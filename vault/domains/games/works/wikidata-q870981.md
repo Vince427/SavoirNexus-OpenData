@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q870981
 title: "Super Smash Bros."
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q870981
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/42/Supersmashbox.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

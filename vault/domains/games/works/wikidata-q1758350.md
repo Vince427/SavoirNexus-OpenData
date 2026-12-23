@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1758350
 title: "Stunts"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1758350
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/Stunts-dos-cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

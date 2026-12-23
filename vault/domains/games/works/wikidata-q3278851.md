@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3278851
 title: "SOCOM 3: U.S. Navy SEALs"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3278851
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/Socom3box.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

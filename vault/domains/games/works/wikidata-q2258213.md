@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2258213
 title: "Virtua Fighter 4"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2258213
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/Virtua-fighter-4-box.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

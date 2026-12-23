@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2521832
 title: "Ultima V"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2521832
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-10-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Ultima5box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

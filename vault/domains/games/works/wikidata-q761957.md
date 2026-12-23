@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q761957
 title: "Crash Bandicoot XS"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q761957
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fb/Crash_Bandicoot-_The_Huge_Adventure_%282002%29_North_American_Box_Art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2060664
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-20
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/6b/Cooking_guide_coverart.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2060664:obs-coffre-aleatoire-01

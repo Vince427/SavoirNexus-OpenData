@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q749023
 title: "Harry Potter et le Prisonnier d'Azkaban"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q749023
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/HP_prisoner_of_azkaban.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

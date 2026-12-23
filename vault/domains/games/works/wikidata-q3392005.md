@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3392005
 title: "Platoon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3392005
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/75/Platoon_Amiga.jpg"
 tags: [jeu, heritage, platformer, shooter]
 ---
 

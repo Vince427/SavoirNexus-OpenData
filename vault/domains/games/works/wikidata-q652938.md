@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q652938
 title: "NBA Live 2005"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q652938
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/Nbalive05_cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

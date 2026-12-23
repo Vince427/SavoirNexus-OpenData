@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2052574
 title: "DreamMix TV World Fighters"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2052574
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/DreamMix_TV_World_Fighters_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

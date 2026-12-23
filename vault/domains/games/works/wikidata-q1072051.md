@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1072051
 title: "Donkey Kong Country 2: Diddy's Kong Quest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1072051
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/DK_Country_2.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

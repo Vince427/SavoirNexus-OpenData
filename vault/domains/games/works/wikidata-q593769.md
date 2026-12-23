@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q593769
 title: "Star Ocean: The Second Story"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q593769
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-07-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/Star_Ocean_Second_Story.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

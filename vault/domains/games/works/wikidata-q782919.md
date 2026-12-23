@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q782919
 title: "Spacewar!"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q782919
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1962-01-01
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/480/header.jpg"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Spacewar%21-PDP-1-20070512.jpg/500px-Spacewar%21-PDP-1-20070512.jpg"
 tags: [jeu, heritage, shooter, simulation]
 ---
 

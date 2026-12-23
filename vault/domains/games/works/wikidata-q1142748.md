@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1142748
 title: "Gradius 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1142748
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-08-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/Nemesis_2_MSX_cover.png"
 tags: [jeu, heritage, shooter]
 ---
 

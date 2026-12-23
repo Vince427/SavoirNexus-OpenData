@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q207948
 title: "Warcraft III: Reign of Chaos"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q207948
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/WarcraftIII.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

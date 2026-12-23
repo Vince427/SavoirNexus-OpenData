@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q517640
 title: "Phoenix"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q517640
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/Phoenix_arcade_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

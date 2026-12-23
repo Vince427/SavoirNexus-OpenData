@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1470373
 title: "Final Fantasy Crystal Chronicles"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1470373
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/Final_Fantasy_Crystal_Chronicles_%28box_art%29.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

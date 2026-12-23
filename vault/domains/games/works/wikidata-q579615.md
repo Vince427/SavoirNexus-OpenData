@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q579615
 title: "TOCA Touring Car Championship"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q579615
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/ToCATCCCoverPS.jpg"
 tags: [jeu, heritage, racing]
 ---
 

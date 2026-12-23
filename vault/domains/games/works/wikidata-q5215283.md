@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q5215283
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-06-15
+cover_url: https://upload.wikimedia.org/wikipedia/en/8/80/Dance_on_Broadway.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q5215283:obs-coffre-aleatoire-01

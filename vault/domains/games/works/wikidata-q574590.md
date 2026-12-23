@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q574590
 title: "King's Quest VII: The Princeless Bride"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q574590
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d5/King%27s_Quest_VII_-_The_Princeless_Bride_Coverart.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

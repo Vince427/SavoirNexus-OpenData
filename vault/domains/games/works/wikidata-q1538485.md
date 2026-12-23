@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1538485
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/41/Tony_Hawk%27s_Pro_Skater_2_cover.png"
 tags: [jeu, heritage]
 ---
 

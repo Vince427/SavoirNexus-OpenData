@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3016113
 title: "Motocross Madness"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3016113
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/Motocross_Madness_cover.jpg"
 tags: [jeu, heritage, racing, simulation]
 ---
 

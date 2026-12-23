@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1200778
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-03
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/0c/Screenshot_Desktop_Tower_Defense_01.jpg
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q1200778:obs-coffre-aleatoire-01

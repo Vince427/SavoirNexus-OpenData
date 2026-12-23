@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3411121
 title: "Puyo Puyo Sun 64"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3411121
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/Puyopuyosun.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

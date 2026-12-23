@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2000727
 title: "Medal of Honor : Soleil levant"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2000727
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/MOHRSbox.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

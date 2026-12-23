@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3927705
 title: "Quest for Glory II: Trial by Fire"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3927705
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bb/Quest_for_Glory_2_Box_Cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

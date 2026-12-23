@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2568609
 title: "Captain Commando"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2568609
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/Captain_Commando.png"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q44896
 title: "Stronghold"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q44896
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/Stronghold_%281993%29_Coverart.png"
 tags: [jeu, heritage, strategy]
 ---
 

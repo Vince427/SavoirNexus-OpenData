@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3362109
 title: "Panic Bomber: Bomberman"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3362109
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/BombermanPanicBomber_frontcover.png"
 tags: [jeu, heritage, puzzle]
 ---
 

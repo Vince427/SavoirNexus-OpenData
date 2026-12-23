@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1648866
 title: "The Bugs Bunny Blowout"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1648866
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/50/Bugs_Bunny_Birthday_Blowout.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2985661
 title: "Chocobo Racing"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2985661
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Cracingbox.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1515687
 title: "Total Overdose"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1515687
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fb/Total_Overdose_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

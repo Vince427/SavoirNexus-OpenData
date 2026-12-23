@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q20712563
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/RoadRashCover.jpg"
 tags: [jeu, heritage]
 ---
 

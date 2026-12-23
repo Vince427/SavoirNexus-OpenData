@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1995487
 title: "The Settlers II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1995487
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-04-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Settlers_2_cover.png"
 tags: [jeu, heritage, strategy]
 ---
 

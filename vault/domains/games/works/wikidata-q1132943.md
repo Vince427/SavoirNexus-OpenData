@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1132943
 title: "Queen: The Eye"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1132943
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Queentheeyecover.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

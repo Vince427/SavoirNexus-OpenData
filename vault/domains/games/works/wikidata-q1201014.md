@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1201014
 title: "Balloon Fight"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1201014
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/BalloonFightnesboxart.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

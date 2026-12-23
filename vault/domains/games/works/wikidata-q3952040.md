@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3952040
 title: "Disney's The Little Mermaid"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3952040
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/Little_Mermaid_game_cover.jpg"
 tags: [jeu, heritage, action]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q753164
 title: "Silent Hill"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q753164
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-02-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/96/Silent_Hill_video_game_cover.png"
 tags: [jeu, heritage, horror, survival]
 ---
 

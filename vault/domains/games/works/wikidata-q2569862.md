@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2569862
 title: "Spyro 2: Season of Flame"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2569862
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Spyro_2_Season_of_Flame_box_art.JPG"
 tags: [jeu, heritage, platformer]
 ---
 

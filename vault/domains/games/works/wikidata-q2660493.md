@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2660493
 title: "SaGa Frontier 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2660493
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/SaGa_Frontier_2_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

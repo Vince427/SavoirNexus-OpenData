@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3278677
 title: "Shaq Fu"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3278677
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/ShaqFu_logo.png"
 tags: [jeu, heritage, fighting]
 ---
 

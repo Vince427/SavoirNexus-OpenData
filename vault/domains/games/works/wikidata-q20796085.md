@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q20796085
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-12-15
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/dd/SimCity_BuildIt_screenshot.png
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q20796085:obs-coffre-aleatoire-01

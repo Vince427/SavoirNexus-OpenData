@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4043876
 title: "Battletech"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4043876
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/MechWarriorJPBoxShotSNES.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

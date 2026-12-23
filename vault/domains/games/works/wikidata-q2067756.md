@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2067756
 title: "F-15 Strike Eagle II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2067756
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Box_F15SE_500.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

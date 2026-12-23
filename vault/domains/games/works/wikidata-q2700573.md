@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2700573
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-21
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/Disney_Sing_It.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2700573:obs-coffre-aleatoire-01

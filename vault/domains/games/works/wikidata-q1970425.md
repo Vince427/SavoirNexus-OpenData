@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1970425
 title: "Virtua Cop"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1970425
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Virtuacop.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

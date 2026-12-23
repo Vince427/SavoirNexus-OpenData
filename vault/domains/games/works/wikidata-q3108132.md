@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3108132
 title: "Dragon Ball Z: Budokai 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3108132
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/07/Dragon_Ball_Z_Budokai_2_cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

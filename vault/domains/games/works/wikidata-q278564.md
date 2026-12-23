@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q278564
 title: "Colin McRae Rally 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q278564
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/91/Colin_McRae_Rally_3_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

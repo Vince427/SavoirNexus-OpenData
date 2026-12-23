@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q784447
 title: "Puzzle Bobble 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q784447
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Puzzle_Bobble_3_Arcade_Flyer.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

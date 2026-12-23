@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1121317
 title: "Ehrgeiz"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1121317
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Ehrgeiz_Pal.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

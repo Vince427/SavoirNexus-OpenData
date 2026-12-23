@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q613124
 title: "Silent Hill 4: The Room"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q613124
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/Silent2002.jpg"
 tags: [jeu, heritage, horror, survival]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2291002
 title: "Pokémon Colosseum"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2291002
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d5/Pok%C3%A9mon_Colosseum_Coverart.png"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1066134
 title: "Prince of Persia 3D"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1066134
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bc/Prince_of_Persia_3D_Coverart.png"
 tags: [jeu, heritage, action, adventure, platformer, puzzle]
 ---
 

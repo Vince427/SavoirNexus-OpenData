@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4299798
 title: "Supremacy: Your Will Be Done"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4299798
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/SupremacyCoverArt.png"
 tags: [jeu, heritage, strategy]
 ---
 

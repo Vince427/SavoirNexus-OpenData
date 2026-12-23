@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q20442642
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-10-20
+cover_url: https://upload.wikimedia.org/wikipedia/en/8/83/Neko_atsume_logo.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q20442642:obs-coffre-aleatoire-01

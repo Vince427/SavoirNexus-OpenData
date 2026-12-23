@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2639811
 title: "Godzilla: Save the Earth"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2639811
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3b/Godzilla_-_Save_the_Earth_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

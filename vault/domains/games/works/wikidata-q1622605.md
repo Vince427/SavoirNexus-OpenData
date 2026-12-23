@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1622605
 title: "Tactical Ops: Assault on Terror"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1622605
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Tactical_Ops_AoT_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

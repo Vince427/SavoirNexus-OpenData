@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2598257
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-18
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/d1/Let%27s_Tap.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2598257:obs-coffre-aleatoire-01

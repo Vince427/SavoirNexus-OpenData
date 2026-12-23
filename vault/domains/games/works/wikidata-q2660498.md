@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2660498
 title: "SaGa Frontier"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2660498
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-07-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/SaGa_Frontier_US_box_art.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

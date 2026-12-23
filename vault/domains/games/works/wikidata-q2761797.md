@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2761797
 title: "Special Criminal Investigation"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2761797
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Special_criminal_investigation_arcadeflyer.png"
 tags: [jeu, heritage, action, racing]
 ---
 

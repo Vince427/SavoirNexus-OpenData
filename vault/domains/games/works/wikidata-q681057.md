@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q681057
 title: "Powermonger"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q681057
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/Powermonger_cover.png"
 tags: [jeu, heritage, strategy]
 ---
 

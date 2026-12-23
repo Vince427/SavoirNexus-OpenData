@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q427337
 title: "FIFA 97"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q427337
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/FIFA97PCCDEurope.jpg"
 tags: [jeu, heritage, sports]
 ---
 

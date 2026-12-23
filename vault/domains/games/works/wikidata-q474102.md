@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q474102
 title: "Night Driver"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q474102
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1976-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8a/Night_Driver_Cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

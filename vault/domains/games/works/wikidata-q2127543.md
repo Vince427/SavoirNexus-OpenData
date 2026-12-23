@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2127543
 title: "Hired Guns"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2127543
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Hired_guns.jpg"
 tags: [jeu, heritage, rpg, shooter]
 ---
 

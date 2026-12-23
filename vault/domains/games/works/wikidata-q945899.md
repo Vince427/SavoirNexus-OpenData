@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q945899
 title: "Spy vs. Spy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q945899
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/Spy_vs_Spy_cover.jpg"
 tags: [jeu, heritage, action, adventure, party]
 ---
 

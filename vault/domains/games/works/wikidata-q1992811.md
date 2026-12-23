@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1992811
 title: "The Adventures of Bayou Billy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1992811
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-08-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Bayou_Billy_box.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

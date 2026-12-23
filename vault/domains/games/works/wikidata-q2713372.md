@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2713372
 title: "Football Manager 2005"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2713372
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-05
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2a/Fm2005cover.jpg"
 tags: [jeu, heritage, sports]
 ---
 

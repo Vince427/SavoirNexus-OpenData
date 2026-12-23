@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2059628
 title: "Street Racer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2059628
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-01
+cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672340/header.jpg"
 tags: [jeu, heritage, racing]
 ---
 

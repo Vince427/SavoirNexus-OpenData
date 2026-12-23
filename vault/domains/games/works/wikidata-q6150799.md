@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6150799
 title: "Shadow Tower"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q6150799
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Shadow_tower_box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

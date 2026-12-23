@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2711870
 title: "Zone of the Enders"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2711870
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8b/Zone_of_the_Enders_Cover.jpg"
 tags: [jeu, heritage, hack-and-slash, shooter]
 ---
 

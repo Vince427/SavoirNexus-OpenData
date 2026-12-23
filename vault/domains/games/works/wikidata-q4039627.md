@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q4039627
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1973-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Gotcha_flyer.jpg"
 tags: [jeu, heritage]
 ---
 

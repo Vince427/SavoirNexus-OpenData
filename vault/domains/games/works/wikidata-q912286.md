@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q912286
 title: "NES Open Tournament Golf"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q912286
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Nesopen.jpg"
 tags: [jeu, heritage, sports]
 ---
 

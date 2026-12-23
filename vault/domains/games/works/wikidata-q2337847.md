@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2337847
 title: "The Sims : Unleashed"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2337847
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-03
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/46/The_Sims_Unleashed_Cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

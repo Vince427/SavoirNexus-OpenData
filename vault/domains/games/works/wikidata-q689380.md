@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q689380
 title: "Elvira: Mistress of the Dark"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q689380
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/68/Elvira_Mistress_of_the_Dark_Cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

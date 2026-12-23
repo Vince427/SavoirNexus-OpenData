@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2321007
 title: "Adventures of Lolo 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2321007
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/BoxArtLolo3%28US%29.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

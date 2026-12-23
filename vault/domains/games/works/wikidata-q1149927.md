@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1149927
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-17
+cover_url: https://upload.wikimedia.org/wikipedia/en/2/26/Ouendan2.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1149927:obs-coffre-aleatoire-01

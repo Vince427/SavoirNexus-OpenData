@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3305288
 title: "Virtual Kasparov"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3305288
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Virtual_Kasparov_Coverart.png"
 tags: [jeu, heritage, board-game]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2013519
 title: "Siren"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2013519
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Siren_art_box.jpg"
 tags: [jeu, heritage, horror]
 ---
 

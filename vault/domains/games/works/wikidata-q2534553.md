@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2534553
 title: "Enthusia Professional Racing"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2534553
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Enthusia_Professional_Racing_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

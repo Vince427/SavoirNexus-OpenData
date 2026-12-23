@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2088772
 title: "Legendary Wings"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2088772
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Legendary_Wings_game_flyer.png"
 tags: [jeu, heritage, platformer]
 ---
 

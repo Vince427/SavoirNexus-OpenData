@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2660086
 title: "Little Samson"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2660086
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-06-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/Nintendo_Entertainment_System_Little_Samson_cover_art.jpg"
 tags: [jeu, heritage, action]
 ---
 

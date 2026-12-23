@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1198491
 title: "F-Zero"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1198491
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-11-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/SNES_F-Zero_boxart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

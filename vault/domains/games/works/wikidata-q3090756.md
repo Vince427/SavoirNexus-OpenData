@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3090756
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/Galactic_pinball.jpg"
 tags: [jeu, heritage]
 ---
 

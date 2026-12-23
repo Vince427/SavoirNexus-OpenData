@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q947420
 title: "Revelations: Persona"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q947420
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/Revelations_Persona_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2484974
 title: "WWF No Mercy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2484974
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/NoMercyGameBox.jpg"
 tags: [jeu, heritage, fighting, sports]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q942896
 title: "Spyro 2: Gateway to Glimmer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q942896
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/91/Spyro_2_-_Ripto%27s_Rage%21_Coverart.png"
 tags: [jeu, heritage, platformer]
 ---
 

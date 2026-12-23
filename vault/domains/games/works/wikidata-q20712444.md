@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q20712444
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-24
+cover_url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Pok%C3%A9mon_TCG_Online_Logo.png
 tags: [jeu, audited, released, card-game]
 observations:
   - id: wikidata-q20712444:obs-coffre-aleatoire-01

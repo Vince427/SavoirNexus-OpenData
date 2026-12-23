@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2927096
 title: "Brutal: Paws of Fury"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2927096
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Brutal_-_Paws_of_Fury_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

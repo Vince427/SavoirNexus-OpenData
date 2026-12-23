@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2015785
 title: "WWE Crush Hour"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2015785
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d4/WWE_Crush_Hour_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

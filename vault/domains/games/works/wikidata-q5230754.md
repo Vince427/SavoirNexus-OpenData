@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5230754
 title: "Street Fighter III: 3rd Strike - Fight for the Future"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5230754
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-05-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e6/Street_Fighter_III_3rd_Strike_%28flyer%29.png"
 tags: [jeu, heritage, fighting]
 ---
 

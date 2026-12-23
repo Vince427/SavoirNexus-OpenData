@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2135136
 title: "Wario Land 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2135136
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cb/Warioland3.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2595747
 title: "Bushido Blade"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2595747
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Bushidoblade_boxart.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2787136
 title: "Manhunter: New York"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2787136
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/Manhunter_NewYork_Cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

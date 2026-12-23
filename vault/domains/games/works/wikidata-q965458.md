@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q965458
 title: "Alien Breed"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q965458
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Alien_Breed_cover_art.jpg"
 tags: [jeu, heritage, action]
 ---
 

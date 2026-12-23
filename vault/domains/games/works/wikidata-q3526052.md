@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3526052
 title: "Thunder Force II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3526052
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-06-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/X68000_Thunder_Force_II_cover_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

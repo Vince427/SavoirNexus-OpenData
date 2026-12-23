@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q652481
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/Twisted_Metal_Head_On.jpg"
 tags: [jeu, heritage]
 ---
 

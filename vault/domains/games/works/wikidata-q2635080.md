@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2635080
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/In_the_Groove_game_cover.jpg"
 tags: [jeu, heritage]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q3285362
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-29
+cover_url: https://upload.wikimedia.org/wikipedia/en/3/35/Just_Dance_-_Best_Of_Coverart.png
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q3285362:obs-coffre-aleatoire-01

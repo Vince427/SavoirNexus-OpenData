@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4348549
 title: "Mega Man Battle and Chase"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q4348549
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/Mmb%26ccoverart.jpg"
 tags: [jeu, heritage, racing]
 ---
 

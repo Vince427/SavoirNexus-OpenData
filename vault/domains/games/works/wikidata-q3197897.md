@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3197897
 title: "Klonoa: Moonlight Museum"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3197897
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-05-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/Klonoa_Moonlight_Museum_Packaging.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q445295
 title: "Wings of Fury"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q445295
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Wings_of_Fury_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

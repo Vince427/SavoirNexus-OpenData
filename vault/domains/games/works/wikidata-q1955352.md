@@ -8,6 +8,7 @@ coverage_status: heritage
 wikidata_id: Q1955352
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Universal_Studios_Theme_Parks_Adventure_Coverart.png"
 tags: [jeu, heritage]
 ---
 

@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3274230
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-10-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c0/Mach_rider_boxart.png"
 tags: [jeu, heritage]
 ---
 

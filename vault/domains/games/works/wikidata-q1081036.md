@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1081036
 title: "Rocket Ranger"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1081036
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e5/Rocket_ranger.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1442104
 title: "Test Drive II: The Duel"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1442104
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5c/The_Duel_Test_Drive_II_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

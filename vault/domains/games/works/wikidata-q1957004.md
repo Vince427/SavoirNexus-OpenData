@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1957004
 title: "X-Men Legends"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1957004
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/X-Men_Legends_Coverart.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

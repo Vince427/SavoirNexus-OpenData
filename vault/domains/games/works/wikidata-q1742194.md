@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1742194
 title: "King's Quest: Quest for the Crown"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1742194
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-05-10
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/SierraOnLine-Box-KingsQuest1.jpg/500px-SierraOnLine-Box-KingsQuest1.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

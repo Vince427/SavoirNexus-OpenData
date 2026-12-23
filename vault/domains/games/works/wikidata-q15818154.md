@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q15818154
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/5/5d/Persona_4_Dancing_All_Night_North_American_cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q15818154:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2883767
 title: "Baraduke"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2883767
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-07-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/BaRaDuke_arcadeflyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

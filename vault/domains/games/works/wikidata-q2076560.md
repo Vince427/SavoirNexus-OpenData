@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2076560
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-03
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/b5/Band_Hero.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2076560:obs-coffre-aleatoire-01

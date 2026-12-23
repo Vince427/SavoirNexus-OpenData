@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q2671323
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-27
+cover_url: https://upload.wikimedia.org/wikipedia/en/a/a8/Patapon2Box.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q2671323:obs-coffre-aleatoire-01

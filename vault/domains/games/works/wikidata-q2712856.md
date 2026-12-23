@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2712856
 title: "Mega Man Zero 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2712856
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Mmzero2box.jpg"
 tags: [jeu, heritage, action]
 ---
 

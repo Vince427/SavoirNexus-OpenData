@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1870692
 title: "Tempest 2000"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1870692
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-04-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/Atari_Jaguar_Tempest_2000_cover_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1415970
 title: "Final Fantasy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1415970
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/FF1_USA_boxart.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

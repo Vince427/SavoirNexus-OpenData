@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2609107
 title: "Megaman Battle Network"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2609107
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cb/Megamanbattlenetwork_boxshot.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

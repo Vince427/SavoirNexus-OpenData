@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q738725
 title: "Pokémon Puzzle Challenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q738725
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/Pok%C3%A9mon_Puzzle_Challenge_Coverart.png"
 tags: [jeu, heritage, puzzle]
 ---
 

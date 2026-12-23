@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q4927225
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1976-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Blockade_Arcade_US_flyer.jpg"
 tags: [jeu, heritage]
 ---
 

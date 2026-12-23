@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2663381
 title: "Alundra 2 : Une légende est née"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2663381
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/54/Alundra_2.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

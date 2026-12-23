@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1192794
 title: "Missile Command"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1192794
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/Missile_Command_flyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

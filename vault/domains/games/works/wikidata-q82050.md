@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q82050
 title: "Tales of the Abyss"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q82050
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Talesoftheabyss_us.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

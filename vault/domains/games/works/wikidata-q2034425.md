@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2034425
 title: "Pokémon Stadium"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2034425
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Pokemonstadiumbox.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

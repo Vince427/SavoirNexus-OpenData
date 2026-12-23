@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q3129158
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1976-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9a/Heavyweight_Champ_arcade_flyer.jpg"
 tags: [jeu, heritage]
 ---
 

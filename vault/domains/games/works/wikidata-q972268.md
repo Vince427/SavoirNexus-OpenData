@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q972268
 title: "Resident Evil Gaiden"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q972268
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Resident_Evil_Gaiden_Boxart.gif"
 tags: [jeu, heritage, action, adventure]
 ---
 

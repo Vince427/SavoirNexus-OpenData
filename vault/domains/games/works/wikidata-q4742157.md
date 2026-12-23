@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4742157
 title: "Le Roi Lion : La Formidable Aventure de Simba"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4742157
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/The_Lion_King_Simba%27s_Mighty_Adventure_cover.jpg"
 tags: [jeu, heritage, adventure, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q909812
 title: "Ridge Racer 6"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q909812
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Ridge_Racer_6.jpg"
 tags: [jeu, heritage, racing]
 ---
 

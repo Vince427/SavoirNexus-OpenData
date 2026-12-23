@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q796132
 title: "Neon Genesis Evangelion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q796132
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cf/Neon_Genesis_Evangelion_64_Game_Box.jpg"
 tags: [jeu, heritage, action]
 ---
 

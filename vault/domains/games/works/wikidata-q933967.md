@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q933967
 title: "Tumblepop"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q933967
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Tumblepop_arcade_flyer.jpg"
 tags: [jeu, heritage, action]
 ---
 

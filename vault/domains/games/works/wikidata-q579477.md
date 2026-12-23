@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q579477
 title: "Rise to Honour"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q579477
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Jet_Li_Rise_to_Honour_256x362.jpg"
 tags: [jeu, heritage, action]
 ---
 

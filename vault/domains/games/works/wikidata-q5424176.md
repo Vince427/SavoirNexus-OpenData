@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5424176
 title: "F1 Racing Championship"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5424176
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/F1_Racing_Championship_Coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

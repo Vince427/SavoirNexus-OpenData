@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1891559
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Unknown_horizons_3176.PNG/960px-Unknown_horizons_3176.PNG
 tags: [jeu, audited, released, strategy]
 observations:
   - id: wikidata-q1891559:obs-coffre-aleatoire-01

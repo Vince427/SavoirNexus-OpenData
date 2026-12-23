@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q630393
 title: "Wacky Races"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q630393
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Wacky_Races_front.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

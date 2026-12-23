@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1537200
 title: "Mercenaries: Playground of Destruction"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1537200
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4f/Mercenaries_-_Playground_of_Destruction_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2330052
 title: "Billy Hatcher and the Giant Egg"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2330052
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f1/Bill_hatch_GC.png"
 tags: [jeu, heritage, platformer]
 ---
 

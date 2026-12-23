@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q880022
 title: "Black and White"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q880022
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Black_%26_White_Coverart.png"
 tags: [jeu, heritage, simulation]
 ---
 

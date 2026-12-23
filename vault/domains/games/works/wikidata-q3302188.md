@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3302188
 title: "Sky Destroyer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3302188
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-11-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Sky_Destroyer_cover_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

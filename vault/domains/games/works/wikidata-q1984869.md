@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1984869
 title: "Superman: Shadow of Apokolips"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1984869
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Shadow_of_Apokolips_Box_Art.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

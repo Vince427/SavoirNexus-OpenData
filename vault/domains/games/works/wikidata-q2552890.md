@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2552890
 title: "Beyond Castle Wolfenstein"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2552890
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Beyond_Castle_Wolfenstein_Coverart.jpg"
 tags: [jeu, heritage, action, adventure, shooter]
 ---
 

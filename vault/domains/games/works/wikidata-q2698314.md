@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2698314
 title: "Mario's Tennis"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2698314
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Mario%27s_Tennis.jpg"
 tags: [jeu, heritage, sports]
 ---
 

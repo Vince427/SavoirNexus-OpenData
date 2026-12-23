@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q4650032
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-15
+cover_url: https://upload.wikimedia.org/wikipedia/en/0/09/ABBA_You_Can_Dance_box_art.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q4650032:obs-coffre-aleatoire-01

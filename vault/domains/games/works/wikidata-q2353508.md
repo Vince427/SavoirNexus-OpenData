@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2353508
 title: "Splatterhouse 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2353508
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Splatterhouse_3_Box_Art.png"
 tags: [jeu, heritage, fighting]
 ---
 

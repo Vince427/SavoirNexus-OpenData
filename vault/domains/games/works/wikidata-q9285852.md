@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q9285852
 title: "Timon & Pumbaa's Jungle Games"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q9285852
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Timon_%26_Pumbaa%27s_Jungle_Games_Coverart.png"
 tags: [jeu, heritage, party]
 ---
 

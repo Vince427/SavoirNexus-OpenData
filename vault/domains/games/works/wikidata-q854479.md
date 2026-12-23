@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q854479
 title: "Super Mario Bros. 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q854479
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Super_Mario_Bros._2_box_art.png"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2287853
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d5/Castlevania_Dawn_of_Sorrow_NA_Cover.jpg"
 tags: [jeu, heritage]
 ---
 

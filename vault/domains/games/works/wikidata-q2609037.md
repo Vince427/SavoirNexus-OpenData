@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2609037
 title: "SimSafari"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2609037
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/SimSafari_Coverart.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

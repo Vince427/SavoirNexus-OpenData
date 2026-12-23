@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1255566
 title: "Drakengard"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1255566
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fb/Drakengard_US_Cover_art.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

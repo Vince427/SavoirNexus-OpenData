@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2420183
 title: "FIFA Football 2002"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2420183
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/Fifa_2002_soccer.jpg"
 tags: [jeu, heritage, sports]
 ---
 

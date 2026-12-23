@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2290426
 title: "Myth : Les Seigneurs damnés"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2290426
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/Myth_-_The_Fallen_Lords.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

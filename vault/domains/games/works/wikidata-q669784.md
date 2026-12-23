@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q669784
 title: "Digital Devil Story: Megami Tensei"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q669784
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-09-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Digital_Devil_Story_Megami_Tensei.png"
 tags: [jeu, heritage, rpg]
 ---
 

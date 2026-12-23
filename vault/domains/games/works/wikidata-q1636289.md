@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1636289
 title: "SkyRoads"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1636289
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/SkyRoads_game_screen_and_logo.jpg"
 tags: [jeu, heritage, racing]
 ---
 

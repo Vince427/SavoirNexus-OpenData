@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2000432
 title: "Dynasty Warriors"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2000432
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-02-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Dynastry_Warriors_cover.jpg"
 tags: [jeu, heritage, hack-and-slash]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q979571
 title: "Alien Breed 3D"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q979571
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Alien_Breed_3D_cover.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

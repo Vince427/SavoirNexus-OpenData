@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2485696
 title: "4x4 World Trophy"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2485696
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/Test_Drive_Off-Road_3_cover.png"
 tags: [jeu, heritage, racing]
 ---
 

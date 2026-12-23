@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
 first_release: 2022-01-28
-cover_url: https://upload.wikimedia.org/wikipedia/en/6/69/Pokemon_Legends_Arceus_cover.jpg
+cover_url: https://upload.wikimedia.org/wikipedia/en/9/9c/Pokemon_Legends_Arceus_cover.jpg
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q105688771
 metadata_provenance: "Wikidata (CC0)"

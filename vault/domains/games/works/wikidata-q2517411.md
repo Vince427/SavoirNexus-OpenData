@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2517411
 title: "Star Trek: Voyager - Elite Force"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2517411
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/48/Star_Trek_Voyager_Elite_Force.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

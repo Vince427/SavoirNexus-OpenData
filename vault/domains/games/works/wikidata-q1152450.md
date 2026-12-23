@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1152450
 title: "Fatal Fury 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1152450
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/30/Fatal_Fury_2_arcade_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

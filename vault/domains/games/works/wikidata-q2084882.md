@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2084882
 title: "Phantasy Star Online"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2084882
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/Phantasy_Star_Online_cover_art_jp.png"
 tags: [jeu, heritage, action, rpg]
 ---
 

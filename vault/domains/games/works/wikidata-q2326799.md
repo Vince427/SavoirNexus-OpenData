@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2326799
 title: "Test Drive 6"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2326799
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2a/Test_Drive_6.jpg"
 tags: [jeu, heritage, racing]
 ---
 

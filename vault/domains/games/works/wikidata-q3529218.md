@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3529218
 title: "Tintin au Tibet"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3529218
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Tintin_in_Tibet_PC_game.png"
 tags: [jeu, heritage, adventure]
 ---
 

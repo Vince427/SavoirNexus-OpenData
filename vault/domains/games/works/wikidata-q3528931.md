@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3528931
 title: "Time Crisis 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3528931
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Time_Crisis_3_Flyer.jpeg"
 tags: [jeu, heritage, shooter]
 ---
 

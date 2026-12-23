@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3783835
 title: "Masters of the Universe: He-Man - Defender of Grayskull"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3783835
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/He-Man_-_Defender_of_Grayskull_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

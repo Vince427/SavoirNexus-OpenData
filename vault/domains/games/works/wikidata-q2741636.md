@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2741636
 title: "Virtual League Baseball"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2741636
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d2/Virtual_League_Baseball.jpg"
 tags: [jeu, heritage, sports]
 ---
 

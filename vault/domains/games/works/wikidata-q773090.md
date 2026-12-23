@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q773090
 title: "Tobal n°1"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q773090
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/Tobal_No._1.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

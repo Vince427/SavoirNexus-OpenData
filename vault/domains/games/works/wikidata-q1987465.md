@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1987465
 title: "Les Experts : Miami"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1987465
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-24
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/CSI_Miami_box_cover.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

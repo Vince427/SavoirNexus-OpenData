@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q666842
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/ProgressQuest_Screenshot.png/500px-ProgressQuest_Screenshot.png"
 tags: [jeu, heritage]
 ---
 

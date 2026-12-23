@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1980593
 title: "Road Fighter"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1980593
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Road_Fighter_Flyer.png"
 tags: [jeu, heritage, racing]
 ---
 

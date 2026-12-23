@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1078509
 title: "Shonen Jump's One Piece: Grand Battle"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1078509
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/One_Piece_Grand_Battle.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

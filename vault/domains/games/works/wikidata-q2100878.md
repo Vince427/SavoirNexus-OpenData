@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2100878
 title: "Raiders of the Lost Ark"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2100878
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/Raiders_of_the_Lost_Ark_Coverart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

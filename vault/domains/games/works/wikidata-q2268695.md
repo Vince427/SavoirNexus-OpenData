@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2268695
 title: "Buffy contre les vampires : Chaos Bleeds"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2268695
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-27
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Buffy_the_Vampire_Slayer_-_Chaos_Bleeds_Coverart.png"
 tags: [jeu, heritage, fighting]
 ---
 

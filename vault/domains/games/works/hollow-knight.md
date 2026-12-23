@@ -175,7 +175,7 @@ observations:
 
 Metroidvania magistral en 2D explorant le royaume d'insectes déchu d'Hallownest.
 
-## Audit de conformite structurelle (Palier 1)
+## Audit de conformité structurelle (Palier 1)
 Les 6 critères structurels du Palier 1 sont tous validés et confirmés absents (6/6 Not Observed).
 
 ## Audit des indicateurs contextuels & Dark Patterns (Palier 2)

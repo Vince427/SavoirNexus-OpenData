@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q138130
 title: "Gungrave"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q138130
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/Gungrave_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

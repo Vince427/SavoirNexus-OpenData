@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q153423
 title: "The Incredible Hulk: Ultimate Destruction"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q153423
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/The_Incredible_Hulk_-_Ultimate_Destruction_%28game_box_art%29.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

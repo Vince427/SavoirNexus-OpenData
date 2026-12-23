@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2342898
 title: "Alisia Dragoon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2342898
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-03-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Alisia_Dragoon_PAL.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

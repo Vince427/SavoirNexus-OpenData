@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q276744
 title: "Tears to Tiara"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q276744
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/Tears_to_Tiara.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

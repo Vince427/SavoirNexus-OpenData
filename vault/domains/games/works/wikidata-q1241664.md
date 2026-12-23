@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1241664
 title: "Donkey Kong Country 3: Dixie Kong's Double Trouble!"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1241664
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Dkc3_snes_boxart.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1052174
 title: "Pac-Man 2: The New Adventures"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1052174
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Pac-Man_2_-_The_New_Adventures_Coverart.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

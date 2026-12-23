@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q2615980
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-11-10
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/V%27Ball_Arcade_Flyer.png"
 tags: [jeu, heritage]
 ---
 

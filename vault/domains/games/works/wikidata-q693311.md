@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q693311
 title: "Rez"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q693311
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-22
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/RezBoxArt.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q220102
 title: "Zoo Tycoon"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q220102
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Zoo_Tycoon_2001_cover.jpg"
 tags: [jeu, heritage, simulation]
 ---
 

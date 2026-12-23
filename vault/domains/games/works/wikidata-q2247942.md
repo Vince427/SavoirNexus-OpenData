@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2247942
 title: "Gaplus"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2247942
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3b/Gaplus.jpg"
 tags: [jeu, heritage, action]
 ---
 

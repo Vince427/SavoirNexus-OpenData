@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2426211
 title: "Brave Fencer Musashi"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2426211
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-07-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Brave_Fencer_Musashi.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

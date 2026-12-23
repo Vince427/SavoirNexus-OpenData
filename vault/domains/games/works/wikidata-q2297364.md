@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2297364
 title: "Teenage Mutant Hero Turtles: Turtles in Time"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2297364
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-03-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Teenage_Mutant_Ninja_Turtles-_Turtles_in_Time_%28flyer%29.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

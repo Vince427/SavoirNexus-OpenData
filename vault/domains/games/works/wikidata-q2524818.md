@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2524818
 title: "Castle of the Winds"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2524818
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Castle_of_the_Winds_II_Cover.jpg"
 tags: [jeu, heritage, roguelike]
 ---
 

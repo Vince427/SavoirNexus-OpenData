@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q546444
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-04-11
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/e8/Boomboomrocketlogo.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q546444:obs-coffre-aleatoire-01

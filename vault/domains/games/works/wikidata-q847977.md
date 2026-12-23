@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q847977
 title: "The Mysterious Murasame Castle"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q847977
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-04-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/Murasame_cover.PNG"
 tags: [jeu, heritage, action, adventure]
 ---
 

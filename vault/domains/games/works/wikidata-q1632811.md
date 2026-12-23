@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1632811
 title: "San Francisco Rush 2049"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1632811
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Rush2049box.jpg"
 tags: [jeu, heritage, racing]
 ---
 

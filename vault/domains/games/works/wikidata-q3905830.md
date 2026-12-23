@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3905830
 title: "Pitfall : L'Expédition perdue"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3905830
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/Pitfall_-_The_Lost_Expedition_Coverart.jpg"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

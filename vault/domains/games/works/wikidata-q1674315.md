@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1674315
 title: "Raid over Moscow"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1674315
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c8/Raid_over_moscow.jpg"
 tags: [jeu, heritage, action]
 ---
 

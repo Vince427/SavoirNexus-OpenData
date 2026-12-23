@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q739591
 title: "Shin Megami Tensei: Devil Summoner - Soul Hackers"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q739591
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/14/SoulHackersUS.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

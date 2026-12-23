@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q508004
 title: "Kick Off"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q508004
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/fr/b/b7/Kick_Off_Logo.png"
 tags: [jeu, heritage, sports]
 ---
 

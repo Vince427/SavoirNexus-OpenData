@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1427606
 title: "Soldier of Fortune"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1427606
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Soldier_of_Fortune_Coverart.png"
 tags: [jeu, heritage, shooter]
 ---
 

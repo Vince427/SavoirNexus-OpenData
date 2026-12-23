@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1470234
 title: "Frontier: Elite II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1470234
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Frontier_elite2_box.jpg"
 tags: [jeu, heritage, action, simulation]
 ---
 

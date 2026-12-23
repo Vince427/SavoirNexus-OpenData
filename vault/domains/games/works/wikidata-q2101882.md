@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2101882
 title: "Def Jam: Fight for NY"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2101882
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3a/Def_Jam_Fight_for_NY.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

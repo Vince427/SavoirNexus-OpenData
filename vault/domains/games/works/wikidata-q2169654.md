@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2169654
 title: "ActRaiser 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2169654
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-29
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/ActRaiser_2_box_art.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

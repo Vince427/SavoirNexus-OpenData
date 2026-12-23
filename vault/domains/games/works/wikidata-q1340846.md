@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1340846
 title: "Tempest"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1340846
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Tempest_arcade.png"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3434076
 title: "Road Rash 3 : Tour de force"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3434076
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-05-15
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/95/Road_Rash_3_coverart.png"
 tags: [jeu, heritage, racing]
 ---
 

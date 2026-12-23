@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3084347
 title: "Mega Man Xtreme 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3084347
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-07-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/MegaManXtreme2.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

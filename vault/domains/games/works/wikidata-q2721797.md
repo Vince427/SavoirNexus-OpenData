@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2721797
 title: "Double Dragon II: The Revenge"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2721797
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/DD2_Flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

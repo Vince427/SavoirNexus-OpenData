@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54307
 title: "Star Wars: Rogue Squadron II - Rogue Leader"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q54307
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Rogue_squadron_2_Box.jpg"
 tags: [jeu, heritage, action]
 ---
 

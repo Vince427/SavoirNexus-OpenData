@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2465338
 title: "Clock Tower II: The Struggle Within"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2465338
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-12
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/Clocktowerghostheadasi7ll1.jpg"
 tags: [jeu, heritage, adventure, horror, survival]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2504270
 title: "Sonic Jump"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2504270
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Sonic_Jump_iOS.PNG"
 tags: [jeu, heritage, platformer]
 ---
 

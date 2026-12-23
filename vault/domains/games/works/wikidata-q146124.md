@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q146124
 title: "Excitebike"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q146124
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Excitebike_cover.jpg"
 tags: [jeu, heritage, racing]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q949134
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-24
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/bb/Guitar_Hero_Warriors_of_Rock_Game_Cover.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q949134:obs-coffre-aleatoire-01

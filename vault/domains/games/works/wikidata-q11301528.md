@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q11301528
 title: "Ninja Kid"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q11301528
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-04-17
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/75/NinjaKidNES.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1989219
 title: "NBA Live 99"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1989219
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/NBA_Live_99.jpg"
 tags: [jeu, heritage, sports]
 ---
 

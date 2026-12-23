@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q634457
 title: "Underwurlde"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q634457
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/Underwurlde.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

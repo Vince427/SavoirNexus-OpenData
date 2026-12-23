@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4807951
 title: "Asphalt: Urban GT 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q4807951
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Asphalt_Urban_GT_2.jpg"
 tags: [jeu, heritage, racing]
 ---
 

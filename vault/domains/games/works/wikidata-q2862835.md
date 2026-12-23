@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2862835
 title: "Army Men: Air Attack"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2862835
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-13
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/Army_Men_Air_Attack_cover_art.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

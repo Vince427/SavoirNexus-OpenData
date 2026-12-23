@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q837581
 title: "Europa Universalis"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q837581
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/EuropaUniversalisBox.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

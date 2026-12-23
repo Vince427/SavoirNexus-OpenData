@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2400423
 title: "ISS Pro Evolution 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2400423
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-23
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/ISS_Pro_Evolution_2.jpg"
 tags: [jeu, heritage, sports]
 ---
 

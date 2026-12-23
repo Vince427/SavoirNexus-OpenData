@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q955755
 title: "Space Quest IV : Roger Wilco et les voyageurs du temps"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q955755
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-03-04
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/SierraOnLine-Box-SpaceQuest4.jpg/500px-SierraOnLine-Box-SpaceQuest4.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2816477
 title: "3D Baseball"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2816477
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/3D_Baseball_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

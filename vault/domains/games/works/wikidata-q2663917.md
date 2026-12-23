@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2663917
 title: "Europa Universalis: Crown of the North"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2663917
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0e/Crown-of-the-north-cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

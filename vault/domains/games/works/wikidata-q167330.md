@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q167330
 title: "Pirates des Caraïbes"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q167330
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Pirates_of_the_Caribbean_2003_game_cover.jpg"
 tags: [jeu, heritage, adventure, rpg]
 ---
 

@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1186739
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-29
+cover_url: https://upload.wikimedia.org/wikipedia/en/5/54/WWEAllStarsCoverArt.png
 tags: [jeu, audited, released, fighting]
 observations:
   - id: wikidata-q1186739:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q162562
 title: "Soul Blazer"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q162562
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-31
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/Soul_Blazer_box_art.jpg"
 tags: [jeu, heritage, action, rpg]
 ---
 

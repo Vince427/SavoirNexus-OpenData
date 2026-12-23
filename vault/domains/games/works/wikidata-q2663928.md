@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2663928
 title: "FreeStyle Street Basketball"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2663928
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/FreeStyle_Street_Basketball_Coverart.png"
 tags: [jeu, heritage, sports]
 ---
 

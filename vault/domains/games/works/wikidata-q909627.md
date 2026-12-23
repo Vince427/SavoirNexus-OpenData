@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q909627
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Solitaire_7.png"
 tags: [jeu, heritage]
 ---
 

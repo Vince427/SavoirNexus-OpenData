@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1639864
 title: "Disgaea: Hour of Darkness"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1639864
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d2/Disgaea_Hour_of_Darkness.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

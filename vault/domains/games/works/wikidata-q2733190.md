@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2733190
 title: "Donkey Kong Land 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2733190
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Donkey_Kong_Land_2_Coverart.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

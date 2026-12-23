@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q567244
 title: "Anno 1503"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q567244
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-04
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Anno_1503_cover.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

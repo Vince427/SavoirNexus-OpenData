@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q19658446
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-11-13
+cover_url: https://upload.wikimedia.org/wikipedia/en/f/f7/Township_App_Icon.jpg
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q19658446:obs-coffre-aleatoire-01

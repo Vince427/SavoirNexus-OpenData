@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2607689
 title: "Castlevania: Vampire's Kiss"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2607689
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-21
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Castlevania_Dracula_X_cover_art.png"
 tags: [jeu, heritage, action, adventure]
 ---
 

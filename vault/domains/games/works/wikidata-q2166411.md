@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2166411
 title: "No Man's Land"
@@ -11,7 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2166411
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-31
-cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3863620/header.jpg"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/59/No_Man%27s_Land_boxart.jpg"
 tags: [jeu, heritage, strategy]
 ---
 

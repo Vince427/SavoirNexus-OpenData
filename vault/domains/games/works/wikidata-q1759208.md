@@ -12,6 +12,7 @@ coverage_status: audited
 wikidata_id: Q1759208
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-26
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/4c/Guitar_Hero_World_Tour.jpg
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q1759208:obs-coffre-aleatoire-01

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2609711
 title: "Koudelka"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q2609711
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-16
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1e/Koudelka_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2573145
 title: "Woodruff et le Schnibble d'Azimuth"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2573145
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/The_Bizarre_Adventures_of_Woodruff_and_the_Schnibble.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

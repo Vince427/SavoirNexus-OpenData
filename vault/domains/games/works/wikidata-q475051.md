@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q475051
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Thedecathloncover.jpg"
 tags: [jeu, heritage]
 ---
 

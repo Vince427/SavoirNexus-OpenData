@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1062106
 title: "Tekken 3"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1062106
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-28
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7d/Tekken_3_flyer.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

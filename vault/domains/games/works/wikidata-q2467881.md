@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2467881
 title: "Mega Man X8"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2467881
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-07
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Mega_Man_X8_Coverart.png"
 tags: [jeu, heritage, action]
 ---
 

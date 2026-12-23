@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1920147
 title: "Probotector II: Return of the Evil Forces"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1920147
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-08
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/Super_contra.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

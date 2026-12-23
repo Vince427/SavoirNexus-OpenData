@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1201015
 title: "Klonoa: Door to Phantomile"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1201015
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-11
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Klonoa_playstation_front.jpg"
 tags: [jeu, heritage, platformer]
 ---
 

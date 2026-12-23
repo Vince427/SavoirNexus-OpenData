@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3521668
 title: "The Lost Vikings II"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3521668
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/Lost_Vikings_2_Boxshot.jpg"
 tags: [jeu, heritage, platformer, puzzle]
 ---
 

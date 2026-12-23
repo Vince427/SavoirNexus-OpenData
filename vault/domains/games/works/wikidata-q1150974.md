@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1150974
 title: "Neon Genesis Evangelion 2"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1150974
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-20
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Shinseiki_Evangelion_2_Evangelions_cover.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

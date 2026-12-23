@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3005567
 title: "Cruis'n World"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q3005567
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-25
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/Cruis%27n_World_Box_Art.jpg"
 tags: [jeu, heritage, racing]
 ---
 

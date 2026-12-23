@@ -9,6 +9,7 @@ coverage_status: heritage
 wikidata_id: Q1224616
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/Digger_video_game_cover.jpg"
 tags: [jeu, heritage]
 ---
 

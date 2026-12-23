@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1180916
 title: "Deadline"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1180916
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Deadline_box_art.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

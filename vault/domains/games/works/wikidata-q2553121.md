@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2553121
 title: "Castlevania: Legacy of Darkness"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2553121
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-30
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Castlevania_Legacy_of_Darkness.jpg"
 tags: [jeu, heritage, action, adventure, platformer]
 ---
 

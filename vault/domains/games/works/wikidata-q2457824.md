@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2457824
 title: "Ultima I"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2457824
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-06-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/Ultima_1_box.jpg"
 tags: [jeu, heritage, rpg]
 ---
 

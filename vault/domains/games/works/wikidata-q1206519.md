@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1206519
 title: "Katamari Damacy"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1206519
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/KatamariDamacybox.jpg"
 tags: [jeu, heritage, puzzle]
 ---
 

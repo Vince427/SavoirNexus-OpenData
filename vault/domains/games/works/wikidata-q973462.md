@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q973462
 title: "Alex Kidd BMX Trial"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q973462
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-11-15
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Alex_Kidd_series_logo.png/500px-Alex_Kidd_series_logo.png"
 tags: [jeu, heritage, racing]
 ---
 

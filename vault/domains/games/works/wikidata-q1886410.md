@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1886410
 title: "Viewtiful Joe"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1886410
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-26
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9a/VJbox.jpg"
 tags: [jeu, heritage, action, platformer]
 ---
 

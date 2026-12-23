@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1991333
 title: "International Superstar Soccer Pro 98"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q1991333
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-05-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/79/PlayStation_Cover_of_International_Superstar_Soccer_Pro_98_%28NTSC_USA_version%29.jpeg"
 tags: [jeu, heritage, sports]
 ---
 

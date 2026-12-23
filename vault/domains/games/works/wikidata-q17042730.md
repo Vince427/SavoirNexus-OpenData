@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q17042730
 title: "La Planète des singes"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q17042730
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/Planet_of_the_apes-game.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2659903
 title: "Jackal"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2659903
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-05-02
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Jackal_game_flyer.png"
 tags: [jeu, heritage, shooter]
 ---
 

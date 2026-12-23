@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1545458
 title: "Syndicate"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1545458
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/Syndicate_Coverart.png"
 tags: [jeu, heritage, shooter, strategy]
 ---
 

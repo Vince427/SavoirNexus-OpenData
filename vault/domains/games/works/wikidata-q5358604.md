@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5358604
 title: "Field Combat"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q5358604
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-07-09
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/FieldCombatFlyer.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

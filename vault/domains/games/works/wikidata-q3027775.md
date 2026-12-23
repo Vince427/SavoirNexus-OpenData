@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3027775
 title: "Digimon Battle Spirit"
@@ -10,6 +10,7 @@ coverage_status: heritage
 wikidata_id: Q3027775
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-06
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/Digimon_Battle_Spirit_Boxart03.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

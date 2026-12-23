@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q668757
 title: "Urban Champion"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q668757
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-11-14
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Urban_Champion_cover.jpg"
 tags: [jeu, heritage, fighting]
 ---
 

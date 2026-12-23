@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1029538
 title: "Batman: The Caped Crusader"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1029538
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Batman_Caped_Crusader.jpg"
 tags: [jeu, heritage, action, adventure]
 ---
 

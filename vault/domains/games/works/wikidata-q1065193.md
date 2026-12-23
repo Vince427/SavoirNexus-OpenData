@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1065193
 title: "Salamander 2"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q1065193
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-06-19
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Salamander_2_cover.png"
 tags: [jeu, heritage, shooter]
 ---
 
