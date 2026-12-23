@@ -8,7 +8,7 @@ genres: [horror, action, adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
-cover_url: /covers/alan-wake-2.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/ed/Alan_Wake_2_box_art.jpg
 first_release: 2023-10-27
 published_by: /domains/games/orgs/epic-games
 wikidata_id: Q108417001

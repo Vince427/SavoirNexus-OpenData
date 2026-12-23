@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 publication_status: released
 coverage_status: audited
-cover_url: /covers/the-blood-of-dawnwalker.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/a7062f3b59d491c2678e3fd7ce2672858e480641/header.jpg?t=1797865041
 first_release: "2026-09-03"
 published_by: /domains/games/orgs/bandai-namco-entertainment
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

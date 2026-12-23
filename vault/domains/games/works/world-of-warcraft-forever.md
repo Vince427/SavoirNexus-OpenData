@@ -9,7 +9,7 @@ game_modes: [multiplayer]
 monetization_model: subscription
 publication_status: released
 coverage_status: audited
-cover_url: /covers/world-of-warcraft-forever.svg
+cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/b/be/World_of_Warcraft_Forever_logo.webp/330px-World_of_Warcraft_Forever_logo.webp
 first_release: "2026-11-04"
 published_by: /domains/games/orgs/blizzard-entertainment
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

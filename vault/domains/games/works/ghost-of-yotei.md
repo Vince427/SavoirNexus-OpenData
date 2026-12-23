@@ -8,7 +8,7 @@ genres: [action, adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
-cover_url: /covers/ghost-of-yotei.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/18/Ghost_of_Y%C5%8Dtei_cover_art.png
 first_release: 2025-11-01
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q130360297

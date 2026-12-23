@@ -8,7 +8,7 @@ genres: [shooter, rpg, survival]
 game_modes: [multiplayer, pvp]
 monetization_model: premium-plus-mtx
 coverage_status: audited
-cover_url: /covers/escape-from-tarkov.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382
 first_release: 2017-07-28
 published_by: /domains/games/orgs/battlestate-games
 wikidata_id: Q23038939

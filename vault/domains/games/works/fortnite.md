@@ -7,7 +7,7 @@ platforms: [pc, playstation, xbox, nintendo-switch, ios, android]
 genres: [shooter, battle-royale, action]
 game_modes: [multiplayer, co-op, pvp]
 monetization_model: free-to-play
-cover_url: /covers/fortnite.svg
+cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fortnite_Social_Header.jpg/330px-Fortnite_Social_Header.jpg
 coverage_status: audited
 first_release: 2017-07-25
 published_by: /domains/games/orgs/epic-games

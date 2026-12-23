@@ -9,7 +9,7 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium
 publication_status: released
 coverage_status: audited
-cover_url: /covers/gears-of-war-e-day.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg?t=1794241534
 first_release: "2026-10-06"
 published_by: /domains/games/orgs/xbox-game-studios
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

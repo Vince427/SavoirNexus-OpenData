@@ -9,7 +9,7 @@ game_modes: [multiplayer]
 monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
-cover_url: /covers/arc-raiders.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673
 first_release: "2025-10-30"
 published_by: /domains/games/orgs/embark-studios
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

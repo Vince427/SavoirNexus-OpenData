@@ -9,7 +9,7 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
-cover_url: /covers/battlefield-6.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552
 first_release: "2025-10-10"
 published_by: /domains/games/orgs/electronic-arts
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

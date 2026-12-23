@@ -7,7 +7,7 @@ platforms: [pc, ios, android]
 genres: [rpg, action, mmo]
 game_modes: [single-player, multiplayer, co-op, pvp, mmo]
 monetization_model: free-to-play
-cover_url: /covers/diablo-immortal.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/c/c0/Diablo_Immortal_App_Logo.png
 coverage_status: audited
 first_release: 2022-06-02
 published_by: /domains/games/orgs/blizzard-entertainment

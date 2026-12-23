@@ -8,7 +8,7 @@ genres: [action, shooter]
 game_modes: [multiplayer, pvp]
 monetization_model: free-to-play
 coverage_status: audited
-cover_url: /covers/brawl-stars.svg
+cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/b/b2/Brawl_Stars_logo_2025.svg/330px-Brawl_Stars_logo_2025.svg.png
 first_release: 2018-12-12
 published_by: /domains/games/orgs/supercell
 wikidata_id: Q30330493

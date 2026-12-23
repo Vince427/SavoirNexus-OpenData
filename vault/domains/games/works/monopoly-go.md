@@ -8,7 +8,7 @@ genres: [board-game, casual]
 game_modes: [multiplayer]
 monetization_model: free-to-play
 coverage_status: audited
-cover_url: /covers/monopoly-go.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/e/ed/App_icon_of_Monopoly_Go%21%2C_Scopely%2C_2023.webp
 first_release: 2023-04-11
 published_by: /domains/games/orgs/scopely
 wikidata_id: Q124179369

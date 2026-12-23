@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
-cover_url: /covers/gossip-harbor-jeu-de-fusion.svg
+cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/06/08/1d0608da-4fb9-898d-80b0-a2f205938f5c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
 first_release: "2022-07-15"
 metadata_provenance: "Découverte store vérifiée (novembre 2026)"
 tags: [jeu, audited, released, free-to-play]

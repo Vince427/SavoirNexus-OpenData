@@ -8,7 +8,7 @@ genres: [strategy, card-game]
 game_modes: [multiplayer, pvp]
 monetization_model: free-to-play
 coverage_status: audited
-cover_url: /covers/clash-royale.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/b8/Clash_Royale_game_logo.png
 first_release: 2016-03-02
 published_by: /domains/games/orgs/supercell
 wikidata_id: Q22095476

@@ -9,7 +9,7 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
-cover_url: /covers/dune-awakening.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/c74fb3793fe59a5f11f71aeb3776c20875c8f1a5/header.jpg?t=1797868535
 first_release: "2025-06-10"
 published_by: /domains/games/orgs/funcom
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

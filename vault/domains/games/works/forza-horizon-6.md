@@ -9,7 +9,7 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium
 publication_status: released
 coverage_status: audited
-cover_url: /covers/forza-horizon-6.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308
 first_release: "2026-05-19"
 published_by: /domains/games/orgs/xbox-game-studios
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

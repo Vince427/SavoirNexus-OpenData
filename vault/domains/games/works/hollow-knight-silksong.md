@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 publication_status: released
 coverage_status: audited
-cover_url: /covers/hollow-knight-silksong.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238
 first_release: "2025-09-04"
 published_by: /domains/games/orgs/team-cherry
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

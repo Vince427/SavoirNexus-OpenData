@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 publication_status: released
 coverage_status: audited
-cover_url: /covers/control-resonant.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/dea88cff595dbbf2bf6eb2a306dca9b80c6871ee/header_alt_assets_0.jpg?t=1796909401
 first_release: "2026-09-24"
 published_by: /domains/games/orgs/remedy-entertainment
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

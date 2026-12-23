@@ -9,7 +9,7 @@ game_modes: [multiplayer]
 monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
-cover_url: /covers/marathon-2026.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696
 first_release: "2026-03-05"
 published_by: /domains/games/orgs/bungie
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

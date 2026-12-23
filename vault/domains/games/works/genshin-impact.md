@@ -9,7 +9,7 @@ game_modes: [single-player, co-op]
 monetization_model: free-to-play
 coverage_status: audited
 first_release: 2020-09-28
-cover_url: /covers/genshin-impact.svg
+cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/5/5d/Genshin_Impact_logo.svg/330px-Genshin_Impact_logo.svg.png
 published_by: /domains/games/orgs/hoyoverse
 wikidata_id: Q65059474
 metadata_provenance: "Wikidata (CC0)"

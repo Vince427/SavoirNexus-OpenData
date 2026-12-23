@@ -8,7 +8,7 @@ genres: [rpg, mmo]
 game_modes: [multiplayer, pvp, co-op]
 monetization_model: subscription
 coverage_status: audited
-cover_url: /covers/world-of-warcraft.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/6/65/World_of_Warcraft.png
 first_release: 2004-11-23
 published_by: /domains/games/orgs/blizzard-entertainment
 wikidata_id: Q131007

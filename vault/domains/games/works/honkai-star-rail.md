@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: free-to-play
 coverage_status: audited
 first_release: 2023-04-26
-cover_url: /covers/honkai-star-rail.svg
+cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/8/8e/Honkai_Star_Rail_logo.svg/330px-Honkai_Star_Rail_logo.svg.png
 published_by: /domains/games/orgs/hoyoverse
 wikidata_id: Q108896777
 metadata_provenance: "Wikidata (CC0)"

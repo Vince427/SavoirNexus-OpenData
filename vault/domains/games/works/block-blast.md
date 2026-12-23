@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
-cover_url: /covers/block-blast.svg
+cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/c4/50/26c450cf-41a3-3132-2097-cfb8f864140e/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg
 first_release: "2022-09-23"
 metadata_provenance: "Découverte store vérifiée (novembre 2026)"
 tags: [jeu, audited, released, free-to-play]

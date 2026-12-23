@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 publication_status: released
 coverage_status: audited
-cover_url: /covers/le-retour-de-detective-pikachu.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/46/Detective_Pikachu_Returns_Artwork.png
 first_release: "2023-10-06"
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q119833218

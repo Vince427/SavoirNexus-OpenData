@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: free-to-play
 coverage_status: audited
 first_release: 2024-07-04
-cover_url: /covers/zenless-zone-zero.svg
+cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/d/d2/Zenless_Zone_Zero_curved_box_logo.svg/330px-Zenless_Zone_Zero_curved_box_logo.svg.png
 published_by: /domains/games/orgs/hoyoverse
 wikidata_id: Q111983519
 metadata_provenance: "Wikidata (CC0)"

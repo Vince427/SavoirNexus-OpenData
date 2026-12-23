@@ -8,7 +8,7 @@ genres: [card-game, strategy]
 game_modes: [multiplayer, pvp]
 monetization_model: free-to-play
 coverage_status: audited
-cover_url: /covers/hearthstone.svg
+cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Hearthstone_2016_logo.png/330px-Hearthstone_2016_logo.png
 first_release: 2014-03-11
 published_by: /domains/games/orgs/blizzard-entertainment
 wikidata_id: Q8262784

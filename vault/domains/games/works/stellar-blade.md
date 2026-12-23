@@ -8,7 +8,7 @@ genres: [action, adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
-cover_url: /covers/stellar-blade.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/header.jpg?t=1776466244
 first_release: 2024-04-26
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q108481438

@@ -9,7 +9,7 @@ game_modes: [single-player]
 monetization_model: premium
 publication_status: released
 coverage_status: audited
-cover_url: /covers/mafia-the-old-country.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/d06980bb8f41737ca68da8eed40079347db09c84/header.jpg?t=1788898865
 first_release: "2025-08-08"
 published_by: /domains/games/orgs/2k
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

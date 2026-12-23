@@ -9,7 +9,7 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium
 publication_status: released
 coverage_status: audited
-cover_url: /covers/nintendo-world-championships-nes-edition.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/5/5a/NintendoWorldChamp_NES_CoverArt.jpg
 first_release: "2024-07-18"
 published_by: /domains/games/orgs/nintendo
 metadata_provenance: "Découverte store vérifiée (novembre 2026)"

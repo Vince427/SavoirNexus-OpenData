@@ -8,7 +8,7 @@ genres: [adventure, augmented-reality]
 game_modes: [multiplayer]
 monetization_model: free-to-play
 coverage_status: audited
-cover_url: /covers/pokemon-go.svg
+cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Pokemon_Go.svg/330px-Pokemon_Go.svg.png
 first_release: 2016-07-06
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q20966579

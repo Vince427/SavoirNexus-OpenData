@@ -8,7 +8,7 @@ genres: [strategy]
 game_modes: [multiplayer]
 monetization_model: free-to-play
 coverage_status: audited
-cover_url: /covers/clash-of-clans.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/5/59/Clash_of_Clans_Logo.png
 first_release: 2012-08-02
 published_by: /domains/games/orgs/supercell
 wikidata_id: Q13399098

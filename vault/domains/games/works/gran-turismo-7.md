@@ -8,7 +8,7 @@ genres: [racing, simulation]
 game_modes: [single-player, multiplayer, pvp]
 monetization_model: premium-plus-mtx
 coverage_status: audited
-cover_url: /covers/gran-turismo-7.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/1/14/Gran_Turismo_7_cover_art.jpg
 first_release: 2022-03-04
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q18345763

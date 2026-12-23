@@ -8,7 +8,7 @@ genres: [puzzle, casual]
 game_modes: [single-player]
 monetization_model: free-to-play
 coverage_status: audited
-cover_url: /covers/candy-crush-saga.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/b/bc/Candy_Crush_logo.png
 first_release: 2012-04-12
 published_by: /domains/games/orgs/activision
 wikidata_id: Q8768018

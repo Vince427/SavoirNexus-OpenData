@@ -9,7 +9,7 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
-cover_url: /covers/ea-sports-fc-26.svg
+cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg?t=1789751159
 first_release: "2025-09-26"
 published_by: /domains/games/orgs/electronic-arts
 metadata_provenance: "Vérification multi-sources (novembre 2026)"

@@ -8,7 +8,7 @@ genres: [action, adventure]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: audited
-cover_url: /covers/grand-theft-auto-6.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/46/Grand_Theft_Auto_VI.png
 first_release: 2026-11-19
 publication_status: released
 published_by: /domains/games/orgs/rockstar-games

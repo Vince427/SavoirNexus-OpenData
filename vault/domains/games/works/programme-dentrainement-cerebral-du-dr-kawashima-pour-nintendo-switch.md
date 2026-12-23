@@ -9,7 +9,7 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium
 publication_status: released
 coverage_status: audited
-cover_url: /covers/programme-dentrainement-cerebral-du-dr-kawashima-pour-nintendo-switch.svg
+cover_url: https://upload.wikimedia.org/wikipedia/en/4/4c/Dr_Kawashima%27s_Brain_Training_for_Nintendo_Switch_Cover_Art.jpg
 first_release: "2019-12-27"
 published_by: /domains/games/orgs/nintendo
 metadata_provenance: "Découverte store vérifiée (novembre 2026)"
