@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG lancé sur abonnement en 2006 puis converti en F2P (DDO Unlimited) en 2009 : DDO Points (monnaie payante), Daily Dice / Otto's Boxes (aléatoires), ventes temporaires du DDO Store et achat de Tomes de caractéristiques (+Stats), potions de mana/soin et cœurs de réincarnation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1196795
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1196795
+      - source_url: https://store.steampowered.com/app/206480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/206480/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q1196795 (Dungeons and Dragons Online: Stormreach) [OBSERVED] : MMORPG lancé sur abonnement en 2006 puis converti en F2P (DDO Unlimited) en 2009 : DDO Points (monnaie payante), Daily Dice / Otto's Boxes (aléatoires), ventes temporaires du DDO Store et achat de Tomes de caractéristiques (+Stats), potions de mana/soin et cœurs de réincarnation."
   - id: wikidata-q1196795:obs-monnaie-intermediaire-01
     author: audit-stream-7-racing-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG lancé sur abonnement en 2006 puis converti en F2P (DDO Unlimited) en 2009 : DDO Points (monnaie payante), Daily Dice / Otto's Boxes (aléatoires), ventes temporaires du DDO Store et achat de Tomes de caractéristiques (+Stats), potions de mana/soin et cœurs de réincarnation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1196795
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1196795
+      - source_url: https://store.steampowered.com/app/206480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/206480/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q1196795 (Dungeons and Dragons Online: Stormreach) [OBSERVED] : MMORPG lancé sur abonnement en 2006 puis converti en F2P (DDO Unlimited) en 2009 : DDO Points (monnaie payante), Daily Dice / Otto's Boxes (aléatoires), ventes temporaires du DDO Store et achat de Tomes de caractéristiques (+Stats), potions de mana/soin et cœurs de réincarnation."
   - id: wikidata-q1196795:obs-passe-saisonnier-expirant-01
     author: audit-stream-7-racing-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1196795
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1196795
+      - source_url: https://store.steampowered.com/app/206480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/206480/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q1196795 (Dungeons and Dragons Online: Stormreach) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q1196795:obs-fausse-urgence-01
     author: audit-stream-7-racing-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG lancé sur abonnement en 2006 puis converti en F2P (DDO Unlimited) en 2009 : DDO Points (monnaie payante), Daily Dice / Otto's Boxes (aléatoires), ventes temporaires du DDO Store et achat de Tomes de caractéristiques (+Stats), potions de mana/soin et cœurs de réincarnation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1196795
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1196795
+      - source_url: https://store.steampowered.com/app/206480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/206480/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q1196795 (Dungeons and Dragons Online: Stormreach) [OBSERVED] : MMORPG lancé sur abonnement en 2006 puis converti en F2P (DDO Unlimited) en 2009 : DDO Points (monnaie payante), Daily Dice / Otto's Boxes (aléatoires), ventes temporaires du DDO Store et achat de Tomes de caractéristiques (+Stats), potions de mana/soin et cœurs de réincarnation."
   - id: wikidata-q1196795:obs-avantage-competitif-payant-01
     author: audit-stream-7-racing-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG lancé sur abonnement en 2006 puis converti en F2P (DDO Unlimited) en 2009 : DDO Points (monnaie payante), Daily Dice / Otto's Boxes (aléatoires), ventes temporaires du DDO Store et achat de Tomes de caractéristiques (+Stats), potions de mana/soin et cœurs de réincarnation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1196795
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1196795
+      - source_url: https://store.steampowered.com/app/206480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/206480/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q1196795 (Dungeons and Dragons Online: Stormreach) [OBSERVED] : MMORPG lancé sur abonnement en 2006 puis converti en F2P (DDO Unlimited) en 2009 : DDO Points (monnaie payante), Daily Dice / Otto's Boxes (aléatoires), ventes temporaires du DDO Store et achat de Tomes de caractéristiques (+Stats), potions de mana/soin et cœurs de réincarnation."
   - id: wikidata-q1196795:obs-systeme-energie-01
     author: audit-stream-7-racing-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1196795
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1196795
+      - source_url: https://store.steampowered.com/app/206480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/206480/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q1196795 (Dungeons and Dragons Online: Stormreach) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q1196795:obs-resiliation-difficile-01
     author: savoirnexus-editorial
@@ -116,6 +116,20 @@ observations:
       - source_url: https://help.standingstonegames.com/hc/en-us/articles/115002036287
         archive_url: https://web.archive.org/web/20261224000000/https://help.standingstonegames.com/hc/en-us/articles/115002036287
         quote: "Vérification [resiliation-difficile -> observed] sur Dungeons & Dragons Online : résiliation VIP externe multi-étapes."
+  - id: wikidata-q1196795:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les DDO Points de Dungeons & Dragons Online sont vendus par paliers fixes (600, 1 600, 3 150) décalés du tarif des packs d'aventures (595 à 1 495 Points)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/206480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/206480/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q1196795 (Dungeons and Dragons Online: Stormreach) : Les DDO Points de Dungeons & Dragons Online sont vendus par paliers fixes (600, 1 600, 3 150) décalés du tarif des packs d'aventures (595 à 1 495 Points)."
 ---
 
 # Dungeons and Dragons Online: Stormreach

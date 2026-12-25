@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Version F2P de FIFA (2010) avec boutique d'objets, packs aléatoires, contrats/récupération de blessures et fatigue."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q580220
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q580220
+      - source_url: http://fifa-online.easports.com
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa-online.easports.com
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q580220 (FIFA Online) [OBSERVED] : Version F2P de FIFA (2010) avec boutique d'objets, packs aléatoires, contrats/récupération de blessures et fatigue."
   - id: wikidata-q580220:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Version F2P de FIFA (2010) avec boutique d'objets, packs aléatoires, contrats/récupération de blessures et fatigue."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q580220
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q580220
+      - source_url: http://fifa-online.easports.com
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa-online.easports.com
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q580220 (FIFA Online) [OBSERVED] : Version F2P de FIFA (2010) avec boutique d'objets, packs aléatoires, contrats/récupération de blessures et fatigue."
   - id: wikidata-q580220:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q580220
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q580220
+      - source_url: http://fifa-online.easports.com
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa-online.easports.com
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q580220 (FIFA Online) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q580220:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q580220
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q580220
+      - source_url: http://fifa-online.easports.com
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa-online.easports.com
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q580220 (FIFA Online) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q580220:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Version F2P de FIFA (2010) avec boutique d'objets, packs aléatoires, contrats/récupération de blessures et fatigue."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q580220
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q580220
+      - source_url: http://fifa-online.easports.com
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa-online.easports.com
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q580220 (FIFA Online) [OBSERVED] : Version F2P de FIFA (2010) avec boutique d'objets, packs aléatoires, contrats/récupération de blessures et fatigue."
   - id: wikidata-q580220:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Version F2P de FIFA (2010) avec boutique d'objets, packs aléatoires, contrats/récupération de blessures et fatigue."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q580220
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q580220
+      - source_url: http://fifa-online.easports.com
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa-online.easports.com
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q580220 (FIFA Online) [OBSERVED] : Version F2P de FIFA (2010) avec boutique d'objets, packs aléatoires, contrats/récupération de blessures et fatigue."
 ---
 

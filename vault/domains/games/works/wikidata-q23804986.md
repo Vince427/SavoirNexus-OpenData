@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Loot Crates à clés payantes et paquets de cartes aléatoires durant l'exploitation du jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23804986
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q23804986
+      - source_url: https://www.epicgames.com/paragon/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/paragon/
         quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q23804986 : Loot Crates et Card Packs aléatoires commercialisés dans Paragon."
   - id: wikidata-q23804986:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Achat de Paragon Coins en argent réel dans la boutique du MOBA."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23804986
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q23804986
+      - source_url: https://www.epicgames.com/paragon/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/paragon/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q23804986 : devise Paragon Coins requise pour clés, skins et boosts."
   - id: wikidata-q23804986:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Système de Maîtrise permanent par héros sans passe saisonnier expirant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23804986
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q23804986
+      - source_url: https://www.epicgames.com/paragon/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/paragon/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q23804986 : défis de maîtrise permanents."
   - id: wikidata-q23804986:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Pas d'urgence commerciale artificielle dominante par rapport au cœur du modèle MOBA."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23804986
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q23804986
+      - source_url: https://www.epicgames.com/paragon/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/paragon/
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q23804986 : catalogue boutique stable durant l'exploitation."
   - id: wikidata-q23804986:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Boosts de réputation et accélération d'obtention des cartes de statistiques/Maîtrise ayant suscité des critiques d'équilibrage PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23804986
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q23804986
+      - source_url: https://www.epicgames.com/paragon/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/paragon/
         quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q23804986 : cartes de deck de statistiques et boosts liés aux achats."
   - id: wikidata-q23804986:obs-systeme-energie-01
     criterion: systeme-energie
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Matchs en ligne sans jauge d'énergie."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23804986
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q23804986
+      - source_url: https://www.epicgames.com/paragon/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/paragon/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q23804986 : aucune limite d'endurance par partie."
 ---
 

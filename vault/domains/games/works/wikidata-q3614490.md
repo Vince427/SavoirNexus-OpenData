@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/239200/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/239200/
         quote: "Audit structurel [systeme-energie] sur wikidata-q3614490 (Amnesia: A Machine for Pigs) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q3614490:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/239200/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/239200/
+        quote: "Vérification thématique [horreur -> observed] sur wikidata-q3614490 (Amnesia: A Machine for Pigs) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
 ---
 
 # Amnesia: A Machine for Pigs

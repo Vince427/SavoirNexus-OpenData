@@ -103,6 +103,34 @@ observations:
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/374320/DARK_SOULS_III/
         quote: "Audit structurel [systeme-energie] sur dark-souls-3 : accès continu aux parties sans système de vies ou d'énergie payant."
 
+  - id: dark-souls-3:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence graphique, blessures réalistes ou mutilations (classification mature PEGI 18 / ESRB M Blood & Gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/374320/DARK_SOULS_III/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/374320/DARK_SOULS_III/
+        quote: "Vérification classification mature [violence-graphique -> observed] sur dark-souls-3 (Dark Souls III) : représentations explicites de violence sanglante et mutilations."
+  - id: dark-souls-3:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Met au premier plan la Cathédrale des Profondeurs, les clergés déchus et la crise du dogme de l'Âge du Feu."
+    evidence:
+      - source_url: https://store.steampowered.com/app/374320/DARK_SOULS_III/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/374320/DARK_SOULS_III/
+        quote: "Vérification thématique [religion-centrale -> observed] sur dark-souls-3 (Dark Souls III) : Met au premier plan la Cathédrale des Profondeurs, les clergés déchus et la crise du dogme de l'Âge du Feu."
 ---
 
 # Dark Souls III

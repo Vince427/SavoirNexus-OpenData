@@ -101,6 +101,48 @@ observations:
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/
         quote: "Audit structurel [systeme-energie] sur disco-elysium : accès continu aux parties sans système de vies ou d'énergie payant."
 
+  - id: disco-elysium:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aborde de façon récurrente et explicite les idées suicidaires, l'autodestruction et les gestes suicidaires du protagoniste dans ses dialogues."
+    evidence:
+      - source_url: https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/
+        quote: "Vérification thématique [suicide -> observed] sur disco-elysium (Disco Elysium - The Final Cut) : Aborde de façon récurrente et explicite les idées suicidaires, l'autodestruction et les gestes suicidaires du protagoniste dans ses dialogues."
+  - id: disco-elysium:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Traite explicitement du racisme idéologique (théories raciales, suprémacisme), du fascisme et des discriminations sociales systémiques."
+    evidence:
+      - source_url: https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/
+        quote: "Vérification thématique [discrimination -> observed] sur disco-elysium (Disco Elysium - The Final Cut) : Traite explicitement du racisme idéologique (théories raciales, suprémacisme), du fascisme et des discriminations sociales systémiques."
+  - id: disco-elysium:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place explicitement quatre idéologies politiques (communisme, fascisme, moralisme, ultralibéralisme) au centre de son système de jeu et de son récit."
+    evidence:
+      - source_url: https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/
+        quote: "Vérification thématique [politique-centrale -> observed] sur disco-elysium (Disco Elysium - The Final Cut) : Place explicitement quatre idéologies politiques (communisme, fascisme, moralisme, ultralibéralisme) au centre de son système de jeu et de son récit."
 ---
 
 # Disco Elysium - The Final Cut

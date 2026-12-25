@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Propose des tirages et packs mystères de cartes NFT/Essence générant des récompenses aléatoires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98097285
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q98097285
+      - source_url: https://www.sorare.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.sorare.com/
         quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q98097285 : packs mystères et tirages aléatoires de cartes sportives."
   - id: wikidata-q98097285:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Économie adossée aux jetons ETH et crédits internes pour les enchères, achats de cartes et tournois."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98097285
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q98097285
+      - source_url: https://www.sorare.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.sorare.com/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q98097285 : transactions sur place de marché via portefeuille ETH et crédits."
   - id: wikidata-q98097285:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Aucun passe de combat payant par palier."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98097285
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q98097285
+      - source_url: https://www.sorare.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.sorare.com/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q98097285 : pas de passe de combat payant."
   - id: wikidata-q98097285:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Enchères chronométrées et raretés NFT contingentées créant une pression temporelle d'acquisition avant verrouillage des journées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98097285
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q98097285
+      - source_url: https://www.sorare.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.sorare.com/
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q98097285 : ventes aux enchères à minuterie et tirages NFT limités."
   - id: wikidata-q98097285:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "L'achat de cartes de rareté élevée et de joueurs vedettes confère des bonus directs de score et l'accès aux divisions payantes."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98097285
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q98097285
+      - source_url: https://www.sorare.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.sorare.com/
         quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q98097285 : multiplicateurs et ligues indexés sur la rareté achetée."
   - id: wikidata-q98097285:obs-systeme-energie-01
     criterion: systeme-energie
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Aucune jauge d'énergie ne limite l'inscription aux Game Weeks."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98097285
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q98097285
+      - source_url: https://www.sorare.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.sorare.com/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q98097285 : pas de compteur d'endurance de session."
 ---
 

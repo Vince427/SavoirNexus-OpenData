@@ -118,6 +118,20 @@ observations:
       - source_url: https://store.steampowered.com/app/2943650/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2943650/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur fragpunk (FragPunk) : présence attestée de NEAC Protect sur la version PC."
+  - id: fragpunk:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les FragPunk Coins sont vendus par paliers fixes incommensurables avec le prix unitaire des skins d'armes et du passe saisonnier."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2943650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2943650/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur fragpunk (FragPunk) : Les FragPunk Coins sont vendus par paliers fixes incommensurables avec le prix unitaire des skins d'armes et du passe saisonnier."
 ---
 
 # FragPunk

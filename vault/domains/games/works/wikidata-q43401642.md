@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401642
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q43401642
+      - source_url: https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.homescapes
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q43401642 (Homescapes) [OBSERVED] : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
   - id: wikidata-q43401642:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401642
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q43401642
+      - source_url: https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.homescapes
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q43401642 (Homescapes) [OBSERVED] : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
   - id: wikidata-q43401642:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401642
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q43401642
+      - source_url: https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.homescapes
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q43401642 (Homescapes) [OBSERVED] : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
   - id: wikidata-q43401642:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401642
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q43401642
+      - source_url: https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.homescapes
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q43401642 (Homescapes) [OBSERVED] : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
   - id: wikidata-q43401642:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401642
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q43401642
+      - source_url: https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.homescapes
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q43401642 (Homescapes) [OBSERVED] : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
   - id: wikidata-q43401642:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401642
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q43401642
+      - source_url: https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.homescapes
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q43401642 (Homescapes) [OBSERVED] : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
   - id: wikidata-q43401642:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
@@ -142,6 +142,62 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Homescapes
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Homescapes
         quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur wikidata-q43401642 : Les offres promotionnelles en jeu affichent des remises barrées récurrentes sur des lots de pièces et boosters sans prix standard préalable."
+  - id: wikidata-q43401642:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Pièces d'Homescapes sont vendues en paliers fixes (1 000 à 80 000) décalés du coût des 5 coups supplémentaires (900 Pièces), laissant un reliquat."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q43401642 (Homescapes) : Les Pièces d'Homescapes sont vendues en paliers fixes (1 000 à 80 000) décalés du coût des 5 coups supplémentaires (900 Pièces), laissant un reliquat."
+  - id: wikidata-q43401642:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dans Homescapes, le bouton d'achat de 5 coups supplémentaires en Pièces apparaît instantanément dans la zone de jeu lors d'un échec sans confirmation secondaire."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wikidata-q43401642 (Homescapes) : Dans Homescapes, le bouton d'achat de 5 coups supplémentaires en Pièces apparaît instantanément dans la zone de jeu lors d'un échec sans confirmation secondaire."
+  - id: wikidata-q43401642:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dans Homescapes, le majordome Austin apparaît attristé en avertissant que refuser de payer fera perdre la série et les boosters, avec un fort contraste visuel au détriment du bouton « Abandonner »."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur wikidata-q43401642 (Homescapes) : Dans Homescapes, le majordome Austin apparaît attristé en avertissant que refuser de payer fera perdre la série et les boosters, avec un fort contraste visuel au détriment du bouton « Abandonner »."
+  - id: wikidata-q43401642:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Playrix module dynamiquement le contenu et le prix des offres de pièces et boosters dans Homescapes selon l'historique d'achats et les périodes de stagnation."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.homescapes
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur wikidata-q43401642 (Homescapes) : Playrix module dynamiquement le contenu et le prix des offres de pièces et boosters dans Homescapes selon l'historique d'achats et les périodes de stagnation."
 ---
 
 # Homescapes

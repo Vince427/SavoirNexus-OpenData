@@ -127,6 +127,62 @@ observations:
       - source_url: https://www.ea.com/games/battlefield/battlefield-6
         archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/battlefield/battlefield-6
         quote: "Audit Palier 2 [paquet-force -> observed] sur battlefield-6 : Les Battlefield Coins (BFC) sont commercialisés par paliers forfaitaires décalés des prix des packs cosmétiques et sauts de paliers, imposan"
+  - id: battlefield-6:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Battlefield 6 repose sur des packs cosmétiques déterministes sans tirages aléatoires payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2807960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2807960/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur battlefield-6 (Battlefield 6) : La boutique de Battlefield 6 repose sur des packs cosmétiques déterministes sans tirages aléatoires payants."
+  - id: battlefield-6:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les lots cosmétiques de Battlefield 6 recourent à des prix barrés d'ancrage affichés dès leur lancement en boutique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2807960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2807960/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur battlefield-6 (Battlefield 6) : Les lots cosmétiques de Battlefield 6 recourent à des prix barrés d'ancrage affichés dès leur lancement en boutique."
+  - id: battlefield-6:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Battlefield 6 place des opérations militaires modernes interarmes au premier plan."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2807960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2807960/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur battlefield-6 (Battlefield 6) : Battlefield 6 place des opérations militaires modernes interarmes au premier plan."
+  - id: battlefield-6:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Classé PEGI 18 / ESRB M : combats armés réalistes avec effets de sang et éliminations létales."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2807960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2807960/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur battlefield-6 (Battlefield 6) : Classé PEGI 18 / ESRB M : combats armés réalistes avec effets de sang et éliminations létales."
 ---
 
 # Battlefield 6

@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Aucun coffre aléatoire payant ni tirage gacha intégré au jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16679760
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q16679760
+      - source_url: https://store.steampowered.com/app/265810/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/265810/
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q16679760 : absence de mécanique de hasard payant à l'ouverture."
   - id: wikidata-q16679760:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Vente de packs de *Mana* et de *Karma* en achats intégrés pour débloquer éléments, outils, campagnes et sauts de missions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16679760
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q16679760
+      - source_url: https://store.steampowered.com/app/265810/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/265810/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q16679760 : devises virtuelles Mana et Karma achetables contre argent réel."
   - id: wikidata-q16679760:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Aucun passe saisonnier payant à paliers expirant à échéance."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16679760
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q16679760
+      - source_url: https://store.steampowered.com/app/265810/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/265810/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q16679760 : absence de passe de combat périodique à perte sèche."
   - id: wikidata-q16679760:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Aucune boutique rotative ni compte à rebours promotionnel artificiel en jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16679760
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q16679760
+      - source_url: https://store.steampowered.com/app/265810/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/265810/
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q16679760 : absence d'offres éphémères à minuterie trompeuse."
   - id: wikidata-q16679760:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Aucun bonus de statistiques ni avantage compétitif payant vendu en supplément."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16679760
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q16679760
+      - source_url: https://store.steampowered.com/app/265810/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/265810/
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q16679760 : équité complète de gameplay sans puissance achetable."
   - id: wikidata-q16679760:obs-systeme-energie-01
     criterion: systeme-energie
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "La friction repose sur le coût en Mana/Karma des éléments et campagnes plutôt que sur une barre d'énergie limitant l'accès au jeu libre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16679760
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q16679760
+      - source_url: https://store.steampowered.com/app/265810/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/265810/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q16679760 : accès continu au mode libre sans jauge d'endurance par action."
 ---
 

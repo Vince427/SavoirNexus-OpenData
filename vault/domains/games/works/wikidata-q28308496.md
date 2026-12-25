@@ -101,6 +101,62 @@ observations:
       - source_url: https://store.steampowered.com/app/555220/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/555220/
         quote: "Audit structurel [systeme-energie] sur wikidata-q28308496 (Detention) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q28308496:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/555220/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/555220/
+        quote: "Vérification thématique [horreur -> observed] sur wikidata-q28308496 (Detention) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
+  - id: wikidata-q28308496:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint explicitement le suicide et le traumatisme psychologique sous la Terreur blanche taïwanaise."
+    evidence:
+      - source_url: https://store.steampowered.com/app/555220/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/555220/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q28308496 (Detention) : Dépeint explicitement le suicide et le traumatisme psychologique sous la Terreur blanche taïwanaise."
+  - id: wikidata-q28308496:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint la persécution politique, la censure et la répression des minorités dissidentes durant la Terreur blanche à Taïwan."
+    evidence:
+      - source_url: https://store.steampowered.com/app/555220/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/555220/
+        quote: "Vérification thématique [discrimination -> observed] sur wikidata-q28308496 (Detention) : Dépeint la persécution politique, la censure et la répression des minorités dissidentes durant la Terreur blanche à Taïwan."
+  - id: wikidata-q28308496:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Ancre son récit dans la loi martiale, la censure idéologique et la délation politique de la Terreur blanche à Taïwan."
+    evidence:
+      - source_url: https://store.steampowered.com/app/555220/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/555220/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q28308496 (Detention) : Ancre son récit dans la loi martiale, la censure idéologique et la délation politique de la Terreur blanche à Taïwan."
 ---
 
 # Detention

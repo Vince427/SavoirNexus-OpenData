@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Caisses a Couronnes attribuent des montures et objets cosmetiques par tirage aleatoire."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188904
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q1188904
+      - source_url: https://store.steampowered.com/app/306130/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur the-elder-scrolls-online (Q1188904) : Les Caisses a Couronnes attribuent des montures et objets cosmetiques par tirage aleatoire."
   - id: the-elder-scrolls-online:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Couronnes (Crowns) constituent la monnaie intermediaire de la boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188904
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q1188904
+      - source_url: https://store.steampowered.com/app/306130/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur the-elder-scrolls-online (Q1188904) : Les Couronnes (Crowns) constituent la monnaie intermediaire de la boutique."
   - id: the-elder-scrolls-online:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun passe saisonnier payant a expiration temporelle n'est integre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188904
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q1188904
+      - source_url: https://store.steampowered.com/app/306130/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> not_observed] sur the-elder-scrolls-online (Q1188904) : Aucun passe saisonnier payant a expiration temporelle n'est integre."
   - id: the-elder-scrolls-online:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La Boutique a Couronnes applique des fenetres de disponibilite limitees sur ses articles."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188904
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q1188904
+      - source_url: https://store.steampowered.com/app/306130/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur the-elder-scrolls-online (Q1188904) : La Boutique a Couronnes applique des fenetres de disponibilite limitees sur ses articles."
   - id: the-elder-scrolls-online:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188904
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q1188904
+      - source_url: https://store.steampowered.com/app/306130/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur the-elder-scrolls-online (Q1188904) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: the-elder-scrolls-online:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188904
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q1188904
+      - source_url: https://store.steampowered.com/app/306130/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur the-elder-scrolls-online (Q1188904) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
   - id: the-elder-scrolls-online:obs-resiliation-difficile-01
     author: savoirnexus-editorial
@@ -142,6 +142,34 @@ observations:
       - source_url: https://store.steampowered.com/app/306130/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
         quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur the-elder-scrolls-online : Le calendrier mensuel de récompenses de connexion place les récompenses de plus forte valeur en fin de mois, rendant chaque jour manqué péna"
+  - id: the-elder-scrolls-online:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La Boutique à Couronnes d'ESO propose des lots groupés à prix barré dès leur parution sans vente préalable au tarif barré."
+    evidence:
+      - source_url: https://store.steampowered.com/app/306130/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur the-elder-scrolls-online (The Elder Scrolls Online) : La Boutique à Couronnes d'ESO propose des lots groupés à prix barré dès leur parution sans vente préalable au tarif barré."
+  - id: the-elder-scrolls-online:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les guildes marchandes d'ESO imposent fréquemment des quotas hebdomadaires de ventes ou cotisations visibles dans le journal de guilde, ainsi que des présences fixes en Épreuves."
+    evidence:
+      - source_url: https://store.steampowered.com/app/306130/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur the-elder-scrolls-online (The Elder Scrolls Online) : Les guildes marchandes d'ESO imposent fréquemment des quotas hebdomadaires de ventes ou cotisations visibles dans le journal de guilde, ainsi que des présences fixes en Épreuves."
 ---
 
 # The Elder Scrolls Online

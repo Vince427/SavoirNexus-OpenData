@@ -114,6 +114,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1245620/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1245620/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur elden-ring (Elden Ring) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: elden-ring:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1245620/ELDEN_RING/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1245620/ELDEN_RING/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur elden-ring (Elden Ring) : violence graphique et gore explicites déclarés."
+  - id: elden-ring:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Construit toute sa mythologie politique autour du dogme de l'Ordre d'Or, des Deux Doigts, de l'hérésie et du renversement des dieux extérieurs."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1245620/ELDEN_RING/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1245620/ELDEN_RING/
+        quote: "Vérification thématique [religion-centrale -> observed] sur elden-ring (Elden Ring) : Construit toute sa mythologie politique autour du dogme de l'Ordre d'Or, des Deux Doigts, de l'hérésie et du renversement des dieux extérieurs."
 ---
 
 # Elden Ring

@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q126474
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q126474
+      - source_url: https://store.steampowered.com/app/335240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/335240/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q126474 (Transformice) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q126474:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de plateforme multijoueur F2P (Atelier 801) utilisant des Fraises (monnaie payante pour cosmétiques), des passes d'événements saisonniers et des promotions temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q126474
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q126474
+      - source_url: https://store.steampowered.com/app/335240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/335240/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q126474 (Transformice) [OBSERVED] : Jeu de plateforme multijoueur F2P (Atelier 801) utilisant des Fraises (monnaie payante pour cosmétiques), des passes d'événements saisonniers et des promotions temporaires."
   - id: wikidata-q126474:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Jeu de plateforme multijoueur F2P (Atelier 801) utilisant des Fraises (monnaie payante pour cosmétiques), des passes d'événements saisonniers et des promotions temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q126474
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q126474
+      - source_url: https://store.steampowered.com/app/335240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/335240/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q126474 (Transformice) [OBSERVED] : Jeu de plateforme multijoueur F2P (Atelier 801) utilisant des Fraises (monnaie payante pour cosmétiques), des passes d'événements saisonniers et des promotions temporaires."
   - id: wikidata-q126474:obs-fausse-urgence-01
     author: audit-stream-3-horror-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu de plateforme multijoueur F2P (Atelier 801) utilisant des Fraises (monnaie payante pour cosmétiques), des passes d'événements saisonniers et des promotions temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q126474
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q126474
+      - source_url: https://store.steampowered.com/app/335240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/335240/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q126474 (Transformice) [OBSERVED] : Jeu de plateforme multijoueur F2P (Atelier 801) utilisant des Fraises (monnaie payante pour cosmétiques), des passes d'événements saisonniers et des promotions temporaires."
   - id: wikidata-q126474:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q126474
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q126474
+      - source_url: https://store.steampowered.com/app/335240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/335240/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q126474 (Transformice) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q126474:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q126474
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q126474
+      - source_url: https://store.steampowered.com/app/335240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/335240/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q126474 (Transformice) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

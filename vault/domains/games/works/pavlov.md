@@ -117,6 +117,34 @@ observations:
       - source_url: https://store.steampowered.com/app/555160/
         archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/555160/
         quote: "Relevé technique [anti-triche-noyau -> observed] sur pavlov : présence confirmée du pilote anti-triche Easy Anti-Cheat sur PCVR."
+  - id: pavlov:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/555160/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/555160/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur pavlov (Pavlov) : violence graphique et gore explicites déclarés."
+  - id: pavlov:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/555160/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/555160/
+        quote: "Vérification thématique [guerre -> observed] sur pavlov (Pavlov) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
 ---
 
 # Pavlov

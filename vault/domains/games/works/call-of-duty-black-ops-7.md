@@ -146,6 +146,76 @@ observations:
       - source_url: https://store.steampowered.com/app/3606480/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3606480/
         quote: "Audit Palier 2 [paquet-force -> observed] sur call-of-duty-black-ops-7 : Les Points COD (CP) demeurent commercialisés par lots forfaitaires décalés du prix de nombreux packs d'opérateurs (1 400 à 3 000 CP), entret"
+  - id: call-of-duty-black-ops-7:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les achats de la boutique de Call of Duty: Black Ops 7 portent exclusivement sur des lots déterministes sans tirage aléatoire payant."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3606480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3606480/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur call-of-duty-black-ops-7 (Call of Duty: Black Ops 7) : Les achats de la boutique de Call of Duty: Black Ops 7 portent exclusivement sur des lots déterministes sans tirage aléatoire payant."
+  - id: call-of-duty-black-ops-7:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique met en avant des packs promotionnels à valorisation théorique gonflée en Points CP dès leur parution."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3606480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3606480/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur call-of-duty-black-ops-7 (Call of Duty: Black Ops 7) : La boutique met en avant des packs promotionnels à valorisation théorique gonflée en Points CP dès leur parution."
+  - id: call-of-duty-black-ops-7:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les menus du Passe de combat et de l'armurerie intègrent des raccourcis directs de dépense en Points CP adjacents aux commandes de jeu ordinaires."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3606480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3606480/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur call-of-duty-black-ops-7 (Call of Duty: Black Ops 7) : Les menus du Passe de combat et de l'armurerie intègrent des raccourcis directs de dépense en Points CP adjacents aux commandes de jeu ordinaires."
+  - id: call-of-duty-black-ops-7:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Conflit militaire armé et opérations de combat tactique au cœur de l'œuvre."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3606480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3606480/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur call-of-duty-black-ops-7 (Call of Duty: Black Ops 7) : Conflit militaire armé et opérations de combat tactique au cœur de l'œuvre."
+  - id: call-of-duty-black-ops-7:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Classé PEGI 18 / ESRB M : combats armés réalistes accompagnés d'effets de sang et d'exécutions létales."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3606480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3606480/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur call-of-duty-black-ops-7 (Call of Duty: Black Ops 7) : Classé PEGI 18 / ESRB M : combats armés réalistes accompagnés d'effets de sang et d'exécutions létales."
 ---
 
 # Call of Duty: Black Ops 7

@@ -9,99 +9,14 @@ genres: [sports]
 game_modes: [single-player, multiplayer]
 genres_source: ["association football video game"]
 monetization_model: premium
-coverage_status: audited
+coverage_status: cataloged
 wikidata_id: Q1138744
 published_by: /domains/games/orgs/electronic-arts
 developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/35/2006_FIFA_World_Cup.jpg
-tags: [jeu, audited, sports]
-observations:
-  - id: wikidata-q1138744:obs-coffre-aleatoire-01
-    author: audit-stream-3-horror-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/coffre-aleatoire
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Modele complet a achat unique sans aucune mecanique de coffre aleatoire ni tirage de recompense payant."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1138744
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1138744
-        quote: "Audit structurel [coffre-aleatoire] sur wikidata-q1138744 (Coupe du monde FIFA 2006) : jeu commercial sans caisses de butin payantes."
-  - id: wikidata-q1138744:obs-monnaie-intermediaire-01
-    author: audit-stream-3-horror-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/monnaie-intermediaire
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Economie de jeu fermee sans boutique de devises virtuelles ou conversion monetaire en argent reel."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1138744
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1138744
-        quote: "Audit structurel [monnaie-intermediaire] sur wikidata-q1138744 (Coupe du monde FIFA 2006) : absence de monnaie virtuelle intermediaire payante."
-  - id: wikidata-q1138744:obs-passe-saisonnier-expirant-01
-    author: audit-stream-3-horror-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/passe-saisonnier-expirant
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Contenu integralement accessible et perenne sans passe de combat saisonnier ni expiration de recompenses."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1138744
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1138744
-        quote: "Audit structurel [passe-saisonnier-expirant] sur wikidata-q1138744 (Coupe du monde FIFA 2006) : experience complete perenne sans passe saisonnier a decompte."
-  - id: wikidata-q1138744:obs-fausse-urgence-01
-    author: audit-stream-3-horror-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/fausse-urgence
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Absence de boutique d'objets rotative avec minuteurs ou d'offres ephemeres induisant une fausse urgence."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1138744
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1138744
-        quote: "Audit structurel [fausse-urgence] sur wikidata-q1138744 (Coupe du monde FIFA 2006) : absence de rotation artificielle et de marketing de FOMO."
-  - id: wikidata-q1138744:obs-avantage-competitif-payant-01
-    author: audit-stream-3-horror-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/avantage-competitif-payant
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Progression et competences fondees exclusivement sur l'avancement en jeu sans bonus pay-to-win."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1138744
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1138744
-        quote: "Audit structurel [avantage-competitif-payant] sur wikidata-q1138744 (Coupe du monde FIFA 2006) : puissance et maitrise fondees purement sur le jeu."
-  - id: wikidata-q1138744:obs-systeme-energie-01
-    author: audit-stream-3-horror-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/systeme-energie
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Parties libres sans jauge d'endurance ni limitation du temps de jeu par minuteries de recharge."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1138744
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1138744
-        quote: "Audit structurel [systeme-energie] sur wikidata-q1138744 (Coupe du monde FIFA 2006) : sessions sans contrainte de compteur d'energie."
+tags: [jeu, cataloged, sports]
 ---
 
 # Coupe du monde FIFA 2006

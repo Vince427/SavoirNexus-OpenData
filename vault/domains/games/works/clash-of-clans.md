@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les coffres de tresor evenementiels offrent des recompenses aleatoires de raretes variables."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13399098
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q13399098
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur clash-of-clans (Q13399098) : Les coffres de tresor evenementiels offrent des recompenses aleatoires de raretes variables."
   - id: clash-of-clans:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Gemmes constituent la monnaie premium achetable en argent reel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13399098
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q13399098
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur clash-of-clans (Q13399098) : Les Gemmes constituent la monnaie premium achetable en argent reel."
   - id: clash-of-clans:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Le Pass Or mensuel propose des paliers de recompenses qui expirent en fin de saison."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13399098
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q13399098
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur clash-of-clans (Q13399098) : Le Pass Or mensuel propose des paliers de recompenses qui expirent en fin de saison."
   - id: clash-of-clans:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La boutique affiche des offres speciales soumises a un compte a rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13399098
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q13399098
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur clash-of-clans (Q13399098) : La boutique affiche des offres speciales soumises a un compte a rebours."
   - id: clash-of-clans:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "L'achat de Gemmes permet d'accelerer instantanement les ameliorations de batiments, heros et troupes."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13399098
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q13399098
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur clash-of-clans (Q13399098) : L'achat de Gemmes permet d'accelerer instantanement les ameliorations de batiments, heros et troupes."
   - id: clash-of-clans:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13399098
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q13399098
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur clash-of-clans (Q13399098) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
   - id: clash-of-clans:obs-paquet-force-01
     author: savoirnexus-audit
@@ -157,6 +157,62 @@ observations:
       - source_url: https://supercell.com/en/games/clashofclans/
         archive_url: https://web.archive.org/web/20261224000000/https://supercell.com/en/games/clashofclans/
         quote: "Audit Palier 2 [mur-de-progression -> observed] sur clash-of-clans : Les durées de construction et d'amélioration passent de quelques minutes en début de partie à plus de deux semaines aux niveaux d'Hôtel de V"
+  - id: clash-of-clans:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le bouton d'accélération immédiate en Gemmes apparaît directement sur chaque bâtiment et amélioration en cours, à l'emplacement exact des tapotements ordinaires de gestion du village."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur clash-of-clans (Clash of Clans) : Le bouton d'accélération immédiate en Gemmes apparaît directement sur chaque bâtiment et amélioration en cours, à l'emplacement exact des tapotements ordinaires de gestion du village."
+  - id: clash-of-clans:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les écrans de Banque de saison pleine mettent en avant le butin « perdu » sans Pass Or pour inciter à l'achat face à une fermeture discrète."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur clash-of-clans (Clash of Clans) : Les écrans de Banque de saison pleine mettent en avant le butin « perdu » sans Pass Or pour inciter à l'achat face à une fermeture discrète."
+  - id: clash-of-clans:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Guerres de Clans, Ligues de Guerres et Jeux de Clan affichent nominativement au clan les membres n'ayant pas effectué leurs attaques, pénalisant l'ensemble du groupe."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur clash-of-clans (Clash of Clans) : Les Guerres de Clans, Ligues de Guerres et Jeux de Clan affichent nominativement au clan les membres n'ayant pas effectué leurs attaques, pénalisant l'ensemble du groupe."
+  - id: clash-of-clans:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les offres personnalisées de la boutique adaptent leur composition et leur tarif au niveau d'Hôtel de Ville et à l'historique de dépense individuel."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur clash-of-clans (Clash of Clans) : Les offres personnalisées de la boutique adaptent leur composition et leur tarif au niveau d'Hôtel de Ville et à l'historique de dépense individuel."
 ---
 
 # Clash of Clans

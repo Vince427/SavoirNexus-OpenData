@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/298110/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/298110/
         quote: "Audit structurel [systeme-energie] sur wikidata-q15992359 (Far Cry 4) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q15992359:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place le joueur au cœur d'une guerre civile politique à Kyrat entre un dictateur et deux visions idéologiques rivales de la rébellion."
+    evidence:
+      - source_url: https://store.steampowered.com/app/298110/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/298110/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q15992359 (Far Cry 4) : Place le joueur au cœur d'une guerre civile politique à Kyrat entre un dictateur et deux visions idéologiques rivales de la rébellion."
 ---
 
 # Far Cry 4

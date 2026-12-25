@@ -114,7 +114,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
         quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> not_observed] sur star-wars-battlefront-2 : Aucun passe de combat saisonnier payant ou expirant."
-
+  - id: star-wars-battlefront-2:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Cristaux sont vendus par paliers fixes (500, 1 000, 2 100, 4 400) décalés du prix des apparences légendaires (1 000 à 2 000 Cristaux) et lots."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur star-wars-battlefront-2 (Star Wars Battlefront II) : Les Cristaux sont vendus par paliers fixes (500, 1 000, 2 100, 4 400) décalés du prix des apparences légendaires (1 000 à 2 000 Cristaux) et lots."
+  - id: star-wars-battlefront-2:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Depuis la refonte d'avril 2018, les Cristaux de Star Wars Battlefront II n'achètent que des apparences cosmétiques déterministes sans caisses aléatoires payantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur star-wars-battlefront-2 (Star Wars Battlefront II) : Depuis la refonte d'avril 2018, les Cristaux de Star Wars Battlefront II n'achètent que des apparences cosmétiques déterministes sans caisses aléatoires payantes."
 ---
 
 # Star Wars Battlefront II

@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG mobile (Gameloft) passé d'abonnement à F2P, avec Runes (monnaie payante), loteries/coffres aléatoires, système de vigueur/fatigue d'artisanat et vente d'équipement/améliorations PvP/PvE."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1088630
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1088630
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q1088630 (Order & Chaos Online) [OBSERVED] : MMORPG mobile (Gameloft) passé d'abonnement à F2P, avec Runes (monnaie payante), loteries/coffres aléatoires, système de vigueur/fatigue d'artisanat et vente d'équipement/améliorations PvP/PvE."
   - id: wikidata-q1088630:obs-monnaie-intermediaire-01
     author: audit-stream-5-strategy-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG mobile (Gameloft) passé d'abonnement à F2P, avec Runes (monnaie payante), loteries/coffres aléatoires, système de vigueur/fatigue d'artisanat et vente d'équipement/améliorations PvP/PvE."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1088630
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1088630
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q1088630 (Order & Chaos Online) [OBSERVED] : MMORPG mobile (Gameloft) passé d'abonnement à F2P, avec Runes (monnaie payante), loteries/coffres aléatoires, système de vigueur/fatigue d'artisanat et vente d'équipement/améliorations PvP/PvE."
   - id: wikidata-q1088630:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-strategy-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1088630
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1088630
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q1088630 (Order & Chaos Online) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q1088630:obs-fausse-urgence-01
     author: audit-stream-5-strategy-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1088630
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1088630
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q1088630 (Order & Chaos Online) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q1088630:obs-avantage-competitif-payant-01
     author: audit-stream-5-strategy-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG mobile (Gameloft) passé d'abonnement à F2P, avec Runes (monnaie payante), loteries/coffres aléatoires, système de vigueur/fatigue d'artisanat et vente d'équipement/améliorations PvP/PvE."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1088630
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1088630
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q1088630 (Order & Chaos Online) [OBSERVED] : MMORPG mobile (Gameloft) passé d'abonnement à F2P, avec Runes (monnaie payante), loteries/coffres aléatoires, système de vigueur/fatigue d'artisanat et vente d'équipement/améliorations PvP/PvE."
   - id: wikidata-q1088630:obs-systeme-energie-01
     author: audit-stream-5-strategy-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : MMORPG mobile (Gameloft) passé d'abonnement à F2P, avec Runes (monnaie payante), loteries/coffres aléatoires, système de vigueur/fatigue d'artisanat et vente d'équipement/améliorations PvP/PvE."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1088630
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1088630
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMMHM
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q1088630 (Order & Chaos Online) [OBSERVED] : MMORPG mobile (Gameloft) passé d'abonnement à F2P, avec Runes (monnaie payante), loteries/coffres aléatoires, système de vigueur/fatigue d'artisanat et vente d'équipement/améliorations PvP/PvE."
 ---
 

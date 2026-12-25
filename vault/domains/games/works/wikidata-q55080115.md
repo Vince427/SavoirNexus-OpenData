@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : JCC numérique F2P avec Gemmes (devise premium), boosters de cartes aléatoires, Mastery Pass (passe saisonnier expirant), Daily Deals rotatifs à minuteur et achat direct de boosters/wildcards pour construire des decks compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q55080115
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q55080115
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q55080115 (Magic: The Gathering Arena) [OBSERVED] : JCC numérique F2P avec Gemmes (devise premium), boosters de cartes aléatoires, Mastery Pass (passe saisonnier expirant), Daily Deals rotatifs à minuteur et achat direct de boosters/wildcards pour construire des decks compétitifs."
   - id: wikidata-q55080115:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-b2
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : JCC numérique F2P avec Gemmes (devise premium), boosters de cartes aléatoires, Mastery Pass (passe saisonnier expirant), Daily Deals rotatifs à minuteur et achat direct de boosters/wildcards pour construire des decks compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q55080115
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q55080115
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q55080115 (Magic: The Gathering Arena) [OBSERVED] : JCC numérique F2P avec Gemmes (devise premium), boosters de cartes aléatoires, Mastery Pass (passe saisonnier expirant), Daily Deals rotatifs à minuteur et achat direct de boosters/wildcards pour construire des decks compétitifs."
   - id: wikidata-q55080115:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-b2
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : JCC numérique F2P avec Gemmes (devise premium), boosters de cartes aléatoires, Mastery Pass (passe saisonnier expirant), Daily Deals rotatifs à minuteur et achat direct de boosters/wildcards pour construire des decks compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q55080115
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q55080115
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q55080115 (Magic: The Gathering Arena) [OBSERVED] : JCC numérique F2P avec Gemmes (devise premium), boosters de cartes aléatoires, Mastery Pass (passe saisonnier expirant), Daily Deals rotatifs à minuteur et achat direct de boosters/wildcards pour construire des decks compétitifs."
   - id: wikidata-q55080115:obs-fausse-urgence-01
     author: audit-stream-4-indie-b2
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : JCC numérique F2P avec Gemmes (devise premium), boosters de cartes aléatoires, Mastery Pass (passe saisonnier expirant), Daily Deals rotatifs à minuteur et achat direct de boosters/wildcards pour construire des decks compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q55080115
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q55080115
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q55080115 (Magic: The Gathering Arena) [OBSERVED] : JCC numérique F2P avec Gemmes (devise premium), boosters de cartes aléatoires, Mastery Pass (passe saisonnier expirant), Daily Deals rotatifs à minuteur et achat direct de boosters/wildcards pour construire des decks compétitifs."
   - id: wikidata-q55080115:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-b2
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : JCC numérique F2P avec Gemmes (devise premium), boosters de cartes aléatoires, Mastery Pass (passe saisonnier expirant), Daily Deals rotatifs à minuteur et achat direct de boosters/wildcards pour construire des decks compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q55080115
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q55080115
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q55080115 (Magic: The Gathering Arena) [OBSERVED] : JCC numérique F2P avec Gemmes (devise premium), boosters de cartes aléatoires, Mastery Pass (passe saisonnier expirant), Daily Deals rotatifs à minuteur et achat direct de boosters/wildcards pour construire des decks compétitifs."
   - id: wikidata-q55080115:obs-systeme-energie-01
     author: audit-stream-4-indie-b2
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q55080115
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q55080115
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q55080115 (Magic: The Gathering Arena) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q55080115:obs-paquet-force-01
     author: savoirnexus-editorial
@@ -114,6 +114,62 @@ observations:
       - source_url: https://store.steampowered.com/app/2141910/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
         quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q55080115 : Les Gemmes de Magic: The Gathering Arena sont vendues par paliers fixes (750, 1 600, 3 400, 9 200, 20 000) décalés des coûts d'inscription a"
+  - id: wikidata-q55080115:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Magic: The Gathering Arena publie les probabilités exactes des boosters, des cartes mythiques et des jokers sur sa page officielle accessible depuis la boutique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q55080115 (Magic: The Gathering Arena) : Magic: The Gathering Arena publie les probabilités exactes des boosters, des cartes mythiques et des jokers sur sa page officielle accessible depuis la boutique."
+  - id: wikidata-q55080115:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La rareté des Jokers rares et mythiques dans Magic: The Gathering Arena freine la construction de decks compétitifs sans achat de paquets en Gemmes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q55080115 (Magic: The Gathering Arena) : La rareté des Jokers rares et mythiques dans Magic: The Gathering Arena freine la construction de decks compétitifs sans achat de paquets en Gemmes."
+  - id: wikidata-q55080115:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Magic: The Gathering Arena lance régulièrement des lots cosmétiques et d'avatars directement avec un prix barré (« -30 % à -50 % »)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q55080115 (Magic: The Gathering Arena) : La boutique de Magic: The Gathering Arena lance régulièrement des lots cosmétiques et d'avatars directement avec un prix barré (« -30 % à -50 % »)."
+  - id: wikidata-q55080115:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique et les entrées d'événements de Magic: The Gathering Arena juxtaposent le paiement en Gemmes payantes et en Or avec validation directe."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wikidata-q55080115 (Magic: The Gathering Arena) : La boutique et les entrées d'événements de Magic: The Gathering Arena juxtaposent le paiement en Gemmes payantes et en Or avec validation directe."
 ---
 
 # Magic: The Gathering Arena

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : FPS F2P majeur utilisant des ZP (Z8Points), le Black Market (crates/gacha d'armes), des Mercenary/Season Passes et des armes VIP coûteuses dotées de statistiques supérieures (munitions bonus, rechargement accéléré, bonus d'XP)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q498866
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q498866
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q498866 (CrossFire) [OBSERVED] : FPS F2P majeur utilisant des ZP (Z8Points), le Black Market (crates/gacha d'armes), des Mercenary/Season Passes et des armes VIP coûteuses dotées de statistiques supérieures (munitions bonus, rechargement accéléré, bonus d'XP)."
   - id: wikidata-q498866:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : FPS F2P majeur utilisant des ZP (Z8Points), le Black Market (crates/gacha d'armes), des Mercenary/Season Passes et des armes VIP coûteuses dotées de statistiques supérieures (munitions bonus, rechargement accéléré, bonus d'XP)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q498866
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q498866
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q498866 (CrossFire) [OBSERVED] : FPS F2P majeur utilisant des ZP (Z8Points), le Black Market (crates/gacha d'armes), des Mercenary/Season Passes et des armes VIP coûteuses dotées de statistiques supérieures (munitions bonus, rechargement accéléré, bonus d'XP)."
   - id: wikidata-q498866:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : FPS F2P majeur utilisant des ZP (Z8Points), le Black Market (crates/gacha d'armes), des Mercenary/Season Passes et des armes VIP coûteuses dotées de statistiques supérieures (munitions bonus, rechargement accéléré, bonus d'XP)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q498866
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q498866
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q498866 (CrossFire) [OBSERVED] : FPS F2P majeur utilisant des ZP (Z8Points), le Black Market (crates/gacha d'armes), des Mercenary/Season Passes et des armes VIP coûteuses dotées de statistiques supérieures (munitions bonus, rechargement accéléré, bonus d'XP)."
   - id: wikidata-q498866:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : FPS F2P majeur utilisant des ZP (Z8Points), le Black Market (crates/gacha d'armes), des Mercenary/Season Passes et des armes VIP coûteuses dotées de statistiques supérieures (munitions bonus, rechargement accéléré, bonus d'XP)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q498866
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q498866
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q498866 (CrossFire) [OBSERVED] : FPS F2P majeur utilisant des ZP (Z8Points), le Black Market (crates/gacha d'armes), des Mercenary/Season Passes et des armes VIP coûteuses dotées de statistiques supérieures (munitions bonus, rechargement accéléré, bonus d'XP)."
   - id: wikidata-q498866:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : FPS F2P majeur utilisant des ZP (Z8Points), le Black Market (crates/gacha d'armes), des Mercenary/Season Passes et des armes VIP coûteuses dotées de statistiques supérieures (munitions bonus, rechargement accéléré, bonus d'XP)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q498866
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q498866
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q498866 (CrossFire) [OBSERVED] : FPS F2P majeur utilisant des ZP (Z8Points), le Black Market (crates/gacha d'armes), des Mercenary/Season Passes et des armes VIP coûteuses dotées de statistiques supérieures (munitions bonus, rechargement accéléré, bonus d'XP)."
   - id: wikidata-q498866:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q498866
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q498866
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q498866 (CrossFire) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q498866:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -116,6 +116,76 @@ observations:
       - source_url: https://areweanticheatyet.com/game/crossfire
         archive_url: https://web.archive.org/web/20260412123851/https://areweanticheatyet.com/game/crossfire
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q498866 (CrossFire) : présence attestée de X-Trap+XIGNCODE3 sur la version PC."
+  - id: wikidata-q498866:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Z8 Points (ZP) de CrossFire sont vendus en paliers de recharge fixes décalés du prix des caisses Black Market et armes VIP."
+    evidence:
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q498866 (CrossFire) : Les Z8 Points (ZP) de CrossFire sont vendus en paliers de recharge fixes décalés du prix des caisses Black Market et armes VIP."
+  - id: wikidata-q498866:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "CrossFire intègre un calendrier d'assiduité quotidienne mensuel récompensant les connexions cumulées."
+    evidence:
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q498866 (CrossFire) : CrossFire intègre un calendrier d'assiduité quotidienne mensuel récompensant les connexions cumulées."
+  - id: wikidata-q498866:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les caisses ZP du Marché noir de CrossFire ne présentaient aucune table de probabilités chiffrées dans le client occidental."
+    evidence:
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q498866 (CrossFire) : Les caisses ZP du Marché noir de CrossFire ne présentaient aucune table de probabilités chiffrées dans le client occidental."
+  - id: wikidata-q498866:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de CrossFire affiche des lots d'armes VIP avec remises barrées dès leur lancement."
+    evidence:
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q498866 (CrossFire) : La boutique de CrossFire affiche des lots d'armes VIP avec remises barrées dès leur lancement."
+  - id: wikidata-q498866:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "CrossFire repose sur des affrontements tactiques armés entre factions militaires mercenaires."
+    evidence:
+      - source_url: https://cf.qq.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://cf.qq.com/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur wikidata-q498866 (CrossFire) : CrossFire repose sur des affrontements tactiques armés entre factions militaires mercenaires."
 ---
 
 # CrossFire

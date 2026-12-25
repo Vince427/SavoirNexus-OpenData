@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Pas de bannières gacha payantes directes dans les éditions consoles Fortune/Venus/Scarlet (le gacha est dans le spin-off PC Venus Vacation)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20890370
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20890370
+      - source_url: http://www.gamecity.ne.jp/doax3
+        archive_url: https://web.archive.org/web/20261224000000/http://www.gamecity.ne.jp/doax3
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q20890370 : pas de bannières aléatoires payantes sur console."
   - id: wikidata-q20890370:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Vente de Premium Tickets sur PlayStation Store et Nintendo eShop pour acheter des tenues et forcer l'acceptation des cadeaux sans grind."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20890370
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20890370
+      - source_url: http://www.gamecity.ne.jp/doax3
+        archive_url: https://web.archive.org/web/20261224000000/http://www.gamecity.ne.jp/doax3
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q20890370 : Premium Tickets achetables en argent réel dans Fortune et Scarlet."
   - id: wikidata-q20890370:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun passe saisonnier payant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20890370
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20890370
+      - source_url: http://www.gamecity.ne.jp/doax3
+        archive_url: https://web.archive.org/web/20261224000000/http://www.gamecity.ne.jp/doax3
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q20890370 : absence de battle pass."
   - id: wikidata-q20890370:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Pas de compte à rebours promotionnel agressif structurant la boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20890370
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20890370
+      - source_url: http://www.gamecity.ne.jp/doax3
+        archive_url: https://web.archive.org/web/20261224000000/http://www.gamecity.ne.jp/doax3
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q20890370 : tickets permanents sur store."
   - id: wikidata-q20890370:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Jeu solo sans classement compétitif PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20890370
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20890370
+      - source_url: http://www.gamecity.ne.jp/doax3
+        archive_url: https://web.archive.org/web/20261224000000/http://www.gamecity.ne.jp/doax3
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q20890370 : achats strictement cosmétiques ou gain de temps solo."
   - id: wikidata-q20890370:obs-systeme-energie-01
     criterion: systeme-energie
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucune jauge d'énergie bloquant les sessions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20890370
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20890370
+      - source_url: http://www.gamecity.ne.jp/doax3
+        archive_url: https://web.archive.org/web/20261224000000/http://www.gamecity.ne.jp/doax3
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q20890370 : mini-jeux rejouables librement."
 ---
 

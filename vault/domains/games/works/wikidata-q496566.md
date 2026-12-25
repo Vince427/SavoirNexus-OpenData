@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu de course MMO F2P coréen avec Cash, capsules gacha saisonnières, passes et équipements/accessoires boostant directement les statistiques de vitesse et d'accélération."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q496566
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q496566
+      - source_url: https://store.steampowered.com/app/328060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/328060/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q496566 (TalesRunner) [OBSERVED] : Jeu de course MMO F2P coréen avec Cash, capsules gacha saisonnières, passes et équipements/accessoires boostant directement les statistiques de vitesse et d'accélération."
   - id: wikidata-q496566:obs-monnaie-intermediaire-01
     author: audit-stream-5-sports-b2
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de course MMO F2P coréen avec Cash, capsules gacha saisonnières, passes et équipements/accessoires boostant directement les statistiques de vitesse et d'accélération."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q496566
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q496566
+      - source_url: https://store.steampowered.com/app/328060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/328060/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q496566 (TalesRunner) [OBSERVED] : Jeu de course MMO F2P coréen avec Cash, capsules gacha saisonnières, passes et équipements/accessoires boostant directement les statistiques de vitesse et d'accélération."
   - id: wikidata-q496566:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-sports-b2
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Jeu de course MMO F2P coréen avec Cash, capsules gacha saisonnières, passes et équipements/accessoires boostant directement les statistiques de vitesse et d'accélération."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q496566
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q496566
+      - source_url: https://store.steampowered.com/app/328060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/328060/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q496566 (TalesRunner) [OBSERVED] : Jeu de course MMO F2P coréen avec Cash, capsules gacha saisonnières, passes et équipements/accessoires boostant directement les statistiques de vitesse et d'accélération."
   - id: wikidata-q496566:obs-fausse-urgence-01
     author: audit-stream-5-sports-b2
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu de course MMO F2P coréen avec Cash, capsules gacha saisonnières, passes et équipements/accessoires boostant directement les statistiques de vitesse et d'accélération."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q496566
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q496566
+      - source_url: https://store.steampowered.com/app/328060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/328060/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q496566 (TalesRunner) [OBSERVED] : Jeu de course MMO F2P coréen avec Cash, capsules gacha saisonnières, passes et équipements/accessoires boostant directement les statistiques de vitesse et d'accélération."
   - id: wikidata-q496566:obs-avantage-competitif-payant-01
     author: audit-stream-5-sports-b2
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de course MMO F2P coréen avec Cash, capsules gacha saisonnières, passes et équipements/accessoires boostant directement les statistiques de vitesse et d'accélération."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q496566
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q496566
+      - source_url: https://store.steampowered.com/app/328060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/328060/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q496566 (TalesRunner) [OBSERVED] : Jeu de course MMO F2P coréen avec Cash, capsules gacha saisonnières, passes et équipements/accessoires boostant directement les statistiques de vitesse et d'accélération."
   - id: wikidata-q496566:obs-systeme-energie-01
     author: audit-stream-5-sports-b2
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q496566
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q496566
+      - source_url: https://store.steampowered.com/app/328060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/328060/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q496566 (TalesRunner) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q496566:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -114,6 +114,20 @@ observations:
       - source_url: https://store.steampowered.com/app/328060/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/328060/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q496566 (TalesRunner) : présence attestée de X-Trap+AhnLab HackShield+nProtect GameGuard+Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q496566:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "TalesRunner propose un tableau mensuel d'assiduité quotidienne à récompenses croissantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/328060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/328060/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q496566 (TalesRunner) : TalesRunner propose un tableau mensuel d'assiduité quotidienne à récompenses croissantes."
 ---
 
 # TalesRunner

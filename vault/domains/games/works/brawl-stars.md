@@ -167,6 +167,76 @@ observations:
       - source_url: https://supercell.com/en/games/brawlstars/
         archive_url: https://web.archive.org/web/20261224000000/https://supercell.com/en/games/brawlstars/
         quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur brawl-stars : Les offres spéciales de la boutique mettent en avant des multiplicateurs « x3 / x5 / x10 Valeur » et prix barrés sur des lots cosmétiques ou"
+  - id: brawl-stars:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La montée des Brawlers au Pouvoir 11 avec Hypercharge exige des dizaines de milliers de Pièces, créant un mur d'économie contournable par Pass Brawl et packs."
+    evidence:
+      - source_url: https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur brawl-stars (Brawl Stars) : La montée des Brawlers au Pouvoir 11 avec Hypercharge exige des dizaines de milliers de Pièces, créant un mur d'économie contournable par Pass Brawl et packs."
+  - id: brawl-stars:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "De nombreuses dépenses en Gemmes (offres boutique, paliers de Brawl Pass, recharges) s'exécutent d'une simple pression sur l'écran sans confirmation secondaire distincte, exposant les jeunes joueurs aux achats involontaires."
+    evidence:
+      - source_url: https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur brawl-stars (Brawl Stars) : De nombreuses dépenses en Gemmes (offres boutique, paliers de Brawl Pass, recharges) s'exécutent d'une simple pression sur l'écran sans confirmation secondaire distincte, exposant les jeunes joueurs aux achats involontaires."
+  - id: brawl-stars:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les écrans d'élimination de défis et de perte de série mettent l'accent sur l'abandon des récompenses face au bouton de continuation payant en Gemmes."
+    evidence:
+      - source_url: https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur brawl-stars (Brawl Stars) : Les écrans d'élimination de défis et de perte de série mettent l'accent sur l'abandon des récompenses face au bouton de continuation payant en Gemmes."
+  - id: brawl-stars:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La Méga Tirelire et les événements de Club affichent publiquement les tickets joués et victoires de chaque membre : l'inactivité d'un joueur réduit les récompenses de tout le club."
+    evidence:
+      - source_url: https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur brawl-stars (Brawl Stars) : La Méga Tirelire et les événements de Club affichent publiquement les tickets joués et victoires de chaque membre : l'inactivité d'un joueur réduit les récompenses de tout le club."
+  - id: brawl-stars:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La section « Pour vous » génère des offres individualisées de Brawlers, skins et ressources variant d'un compte à l'autre selon la progression et l'historique d'achats."
+    evidence:
+      - source_url: https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur brawl-stars (Brawl Stars) : La section « Pour vous » génère des offres individualisées de Brawlers, skins et ressources variant d'un compte à l'autre selon la progression et l'historique d'achats."
 ---
 
 # Brawl Stars

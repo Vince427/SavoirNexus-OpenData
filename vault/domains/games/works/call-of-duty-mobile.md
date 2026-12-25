@@ -145,6 +145,76 @@ observations:
       - source_url: https://www.callofduty.com/mobile
         archive_url: https://web.archive.org/web/20261224000000/https://www.callofduty.com/mobile
         quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur call-of-duty-mobile : La boutique affiche des prix barrés et pourcentages de remise dès la mise en vente de packs d'équipement inédits jamais commercialisés au pr"
+  - id: call-of-duty-mobile:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les tirages Lucky Draw en un tapotement et l'empilement de fenêtres promotionnelles à l'ouverture favorisent les dépenses accidentelles en Points CP."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
+        archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur call-of-duty-mobile (Call of Duty: Mobile) : Les tirages Lucky Draw en un tapotement et l'empilement de fenêtres promotionnelles à l'ouverture favorisent les dépenses accidentelles en Points CP."
+  - id: call-of-duty-mobile:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les écrans de sortie de tirages limités mettent en avant les remises ou bonus abandonnés avec un fort contraste visuel au profit de l'achat."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
+        archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur call-of-duty-mobile (Call of Duty: Mobile) : Les écrans de sortie de tirages limités mettent en avant les remises ou bonus abandonnés avec un fort contraste visuel au profit de l'achat."
+  - id: call-of-duty-mobile:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Guerres de Clans de Call of Duty: Mobile tracent nominativement les points de capture hebdomadaires de chaque membre, sanctionnant l'inactivité sur le classement du clan."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
+        archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur call-of-duty-mobile (Call of Duty: Mobile) : Les Guerres de Clans de Call of Duty: Mobile tracent nominativement les points de capture hebdomadaires de chaque membre, sanctionnant l'inactivité sur le classement du clan."
+  - id: call-of-duty-mobile:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La section « Pour vous » de Call of Duty: Mobile personnalise les tirages Lucky Draw et offres de CP disponibles selon le profil de chaque compte."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
+        archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur call-of-duty-mobile (Call of Duty: Mobile) : La section « Pour vous » de Call of Duty: Mobile personnalise les tirages Lucky Draw et offres de CP disponibles selon le profil de chaque compte."
+  - id: call-of-duty-mobile:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Combats militaires armés contemporains, séries d'éliminations aériennes et affrontements tactiques."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
+        archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
+        quote: "Audit Palier 2-3 [guerre -> observed] sur call-of-duty-mobile (Call of Duty: Mobile) : Combats militaires armés contemporains, séries d'éliminations aériennes et affrontements tactiques."
 ---
 
 # Call of Duty: Mobile

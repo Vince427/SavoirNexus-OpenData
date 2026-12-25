@@ -18,89 +18,89 @@ cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3
 tags: [jeu, audited, released, platformer]
 observations:
   - id: wikidata-q15710823:obs-coffre-aleatoire-01
-    criterion: coffre-aleatoire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/coffre-aleatoire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Jeu de plateforme-aventure solo sans coffre aléatoire payant."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Shantae and the Pirate's Curse."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15710823
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15710823
-        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q15710823 : absence de loterie ou mécanique gacha."
+      - source_url: https://store.steampowered.com/app/345820/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/345820/
+        quote: "Vérification Steam Storefront API (AppID 345820) [coffre-aleatoire -> not_observed] sur wikidata-q15710823 (Shantae and the Pirate's Curse) : modèle d'achat direct sans achats intégrés (catégorie 35 absente), aucun tirage payant aléatoire."
   - id: wikidata-q15710823:obs-monnaie-intermediaire-01
-    criterion: monnaie-intermediaire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/monnaie-intermediaire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Aucune devise virtuelle vendue contre argent réel."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Shantae and the Pirate's Curse."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15710823
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15710823
-        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q15710823 : achat unique complet sans boutique intégrée."
+      - source_url: https://store.steampowered.com/app/345820/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/345820/
+        quote: "Vérification Steam Storefront API (AppID 345820) [monnaie-intermediaire -> not_observed] sur wikidata-q15710823 (Shantae and the Pirate's Curse) : absence de devise virtuelle payante en paquets."
   - id: wikidata-q15710823:obs-passe-saisonnier-expirant-01
-    criterion: passe-saisonnier-expirant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/passe-saisonnier-expirant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Aucun passe saisonnier payant."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Shantae and the Pirate's Curse."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15710823
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15710823
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q15710823 : titre complet sans passe à paliers."
+      - source_url: https://store.steampowered.com/app/345820/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/345820/
+        quote: "Vérification Steam Storefront API (AppID 345820) [passe-saisonnier-expirant -> not_observed] sur wikidata-q15710823 (Shantae and the Pirate's Curse) : aucun battle pass expirant payant."
   - id: wikidata-q15710823:obs-fausse-urgence-01
-    criterion: fausse-urgence
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Aucune offre promotionnelle à compte à rebours en jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Shantae and the Pirate's Curse."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15710823
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15710823
-        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q15710823 : absence de boutique éphémère."
+      - source_url: https://store.steampowered.com/app/345820/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/345820/
+        quote: "Vérification Steam Storefront API (AppID 345820) [fausse-urgence -> not_observed] sur wikidata-q15710823 (Shantae and the Pirate's Curse) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wikidata-q15710823:obs-avantage-competitif-payant-01
-    criterion: avantage-competitif-payant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/avantage-competitif-payant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Jeu purement solo sans mode compétitif ni achat d'équipement."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Shantae and the Pirate's Curse."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15710823
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15710823
-        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q15710823 : campagne solo sans microtransaction."
+      - source_url: https://store.steampowered.com/app/345820/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/345820/
+        quote: "Vérification Steam Storefront API (AppID 345820) [avantage-competitif-payant -> not_observed] sur wikidata-q15710823 (Shantae and the Pirate's Curse) : équité de progression sans avantage pay-to-win."
   - id: wikidata-q15710823:obs-systeme-energie-01
-    criterion: systeme-energie
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Exploration continue sans jauge d'énergie ni attente."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Shantae and the Pirate's Curse."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15710823
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15710823
-        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q15710823 : accès illimité sans contrainte temporelle."
+      - source_url: https://store.steampowered.com/app/345820/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/345820/
+        quote: "Vérification Steam Storefront API (AppID 345820) [systeme-energie -> not_observed] sur wikidata-q15710823 (Shantae and the Pirate's Curse) : temps de jeu illimité sans jauge d'endurance."
 ---
 
 # Shantae and the Pirate's Curse

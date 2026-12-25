@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : STR F2P avec Empire Points (devise premium), coffres au trésor aléatoires d'équipement et conseillers/équipements premium octroyant des bonus statistiques."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34920
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34920
+      - source_url: https://store.steampowered.com/app/105430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/105430/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q34920 (Age of Empires Online) [OBSERVED] : STR F2P avec Empire Points (devise premium), coffres au trésor aléatoires d'équipement et conseillers/équipements premium octroyant des bonus statistiques."
   - id: wikidata-q34920:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : STR F2P avec Empire Points (devise premium), coffres au trésor aléatoires d'équipement et conseillers/équipements premium octroyant des bonus statistiques."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34920
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34920
+      - source_url: https://store.steampowered.com/app/105430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/105430/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q34920 (Age of Empires Online) [OBSERVED] : STR F2P avec Empire Points (devise premium), coffres au trésor aléatoires d'équipement et conseillers/équipements premium octroyant des bonus statistiques."
   - id: wikidata-q34920:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34920
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34920
+      - source_url: https://store.steampowered.com/app/105430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/105430/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q34920 (Age of Empires Online) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q34920:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34920
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34920
+      - source_url: https://store.steampowered.com/app/105430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/105430/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q34920 (Age of Empires Online) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q34920:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : STR F2P avec Empire Points (devise premium), coffres au trésor aléatoires d'équipement et conseillers/équipements premium octroyant des bonus statistiques."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34920
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34920
+      - source_url: https://store.steampowered.com/app/105430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/105430/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q34920 (Age of Empires Online) [OBSERVED] : STR F2P avec Empire Points (devise premium), coffres au trésor aléatoires d'équipement et conseillers/équipements premium octroyant des bonus statistiques."
   - id: wikidata-q34920:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34920
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34920
+      - source_url: https://store.steampowered.com/app/105430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/105430/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q34920 (Age of Empires Online) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

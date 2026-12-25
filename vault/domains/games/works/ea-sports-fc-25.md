@@ -128,6 +128,76 @@ observations:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "Relevé UE [probabilites-opaques -> observed] sur ea-sports-fc-25 : taux des packs Ultimate Team limités à des catégories agrégées (< 1 %) sans détail par joueur."
+  - id: ea-sports-fc-25:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Points FC sont vendus par paliers fixes (100 à 12 000) ne correspondant pas exactement aux tarifs des packs promotionnels Ultimate Team (ex. 750, 1 500 ou 3 000 Points)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur ea-sports-fc-25 (EA SPORTS FC 25) : Les Points FC sont vendus par paliers fixes (100 à 12 000) ne correspondant pas exactement aux tarifs des packs promotionnels Ultimate Team (ex. 750, 1 500 ou 3 000 Points)."
+  - id: ea-sports-fc-25:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'escalade rapide des notes de cartes promotionnelles en Ultimate Team crée un mur de compétitivité contournable par l'achat de Points FC."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur ea-sports-fc-25 (EA SPORTS FC 25) : L'escalade rapide des notes de cartes promotionnelles en Ultimate Team crée un mur de compétitivité contournable par l'achat de Points FC."
+  - id: ea-sports-fc-25:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dans la boutique Ultimate Team d'EA SPORTS FC 25, l'option Points FC reste positionnée à côté des Crédits gratuits avec validation directe par touche standard de manette."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur ea-sports-fc-25 (EA SPORTS FC 25) : Dans la boutique Ultimate Team d'EA SPORTS FC 25, l'option Points FC reste positionnée à côté des Crédits gratuits avec validation directe par touche standard de manette."
+  - id: ea-sports-fc-25:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le mode Clubs et la comparaison permanente des effectifs Ultimate Team entre amis alimentent la pression de mise à niveau."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur ea-sports-fc-25 (EA SPORTS FC 25) : Le mode Clubs et la comparaison permanente des effectifs Ultimate Team entre amis alimentent la pression de mise à niveau."
+  - id: ea-sports-fc-25:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique Ultimate Team d'EA SPORTS FC 25 intègre un onglet « Pour vous » présentant des packs personnalisés variant d'un compte à l'autre."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur ea-sports-fc-25 (EA SPORTS FC 25) : La boutique Ultimate Team d'EA SPORTS FC 25 intègre un onglet « Pour vous » présentant des packs personnalisés variant d'un compte à l'autre."
 ---
 
 # EA SPORTS FC 25

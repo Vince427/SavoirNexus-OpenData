@@ -102,6 +102,34 @@ observations:
       - source_url: https://store.steampowered.com/app/311340/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/311340/
         quote: "Audit structurel [systeme-energie] sur wikidata-q11879017 (Metal Gear Solid V: Ground Zeroes) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q11879017:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/311340/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/311340/
+        quote: "Vérification thématique [guerre -> observed] sur wikidata-q11879017 (Metal Gear Solid V: Ground Zeroes) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
+  - id: wikidata-q11879017:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aborde explicitement la géopolitique sécuritaire, les prisons secrètes et les opérations clandestines d'État."
+    evidence:
+      - source_url: https://store.steampowered.com/app/311340/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/311340/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q11879017 (Metal Gear Solid V: Ground Zeroes) : Aborde explicitement la géopolitique sécuritaire, les prisons secrètes et les opérations clandestines d'État."
 ---
 
 # Metal Gear Solid V: Ground Zeroes

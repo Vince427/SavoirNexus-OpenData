@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Aucun coffre aléatoire payant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401465
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q43401465
+      - source_url: https://www.apex-designs.net/payback2.html
+        archive_url: https://web.archive.org/web/20261224000000/https://www.apex-designs.net/payback2.html
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q43401465 : pas de loot box gacha payante."
   - id: wikidata-q43401465:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Propose des achats intégrés de packs de pièces (Coins) vendus contre argent réel sur mobile."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401465
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q43401465
+      - source_url: https://www.apex-designs.net/payback2.html
+        archive_url: https://web.archive.org/web/20261224000000/https://www.apex-designs.net/payback2.html
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q43401465 : lots de pièces Coins en achats intégrés."
   - id: wikidata-q43401465:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Aucun passe saisonnier payant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401465
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q43401465
+      - source_url: https://www.apex-designs.net/payback2.html
+        archive_url: https://web.archive.org/web/20261224000000/https://www.apex-designs.net/payback2.html
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q43401465 : absence de battle pass saisonnier."
   - id: wikidata-q43401465:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Aucune boutique rotative sous minuterie d'urgence."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401465
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q43401465
+      - source_url: https://www.apex-designs.net/payback2.html
+        archive_url: https://web.archive.org/web/20261224000000/https://www.apex-designs.net/payback2.html
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q43401465 : boutique d'options fixe sans compte à rebours."
   - id: wikidata-q43401465:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Sandbox d'action sans mode classé e-sport pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401465
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q43401465
+      - source_url: https://www.apex-designs.net/payback2.html
+        archive_url: https://web.archive.org/web/20261224000000/https://www.apex-designs.net/payback2.html
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q43401465 : pas de ligue compétitive payante."
   - id: wikidata-q43401465:obs-systeme-energie-01
     criterion: systeme-energie
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Aucune jauge d'énergie ne bloque l'accès aux parties."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q43401465
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q43401465
+      - source_url: https://www.apex-designs.net/payback2.html
+        archive_url: https://web.archive.org/web/20261224000000/https://www.apex-designs.net/payback2.html
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q43401465 : parties libres sans jauge d'endurance."
   - id: wikidata-q43401465:obs-publicite-intrusive-01
     author: savoirnexus-editorial

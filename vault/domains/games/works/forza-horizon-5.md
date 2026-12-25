@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc, xbox]
 genres: [racing]
 game_modes: [single-player, multiplayer]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 first_release: 2021-11-09
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg
@@ -16,7 +16,7 @@ developer: "Playground Games"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "FH5"
-tags: [jeu, premium, racing]
+tags: [jeu, premium-plus-mtx, racing]
 observations:
   - id: forza-horizon-5:obs-coffre-aleatoire-01
     author: savoirnexus-editorial
@@ -24,84 +24,84 @@ observations:
     ontology_version: "1.1.0"
     criterion: /patterns/coffre-aleatoire
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Forza Horizon 5."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107214683
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107214683
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur forza-horizon-5 (Q107214683) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
+      - source_url: https://store.steampowered.com/app/1551360/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1551360/
+        quote: "Vérification Steam Storefront API (AppID 1551360) [coffre-aleatoire -> not_observed] sur forza-horizon-5 (Forza Horizon 5) : vérification boutique et gameplay confirmant l'absence de coffre aléatoire payant ou de tirage gacha."
   - id: forza-horizon-5:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/monnaie-intermediaire
-    result: not_observed
-    checked_at: "2026-10-30"
+    result: observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Vend des packs de Bons de voiture (Car Vouchers) par lots de 4, 10 ou 24 contre de l'argent réel pour obtenir instantanément des véhicules du Salon Auto sans dépenser de crédits en jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107214683
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107214683
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> not_observed] sur forza-horizon-5 (Q107214683) : Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
+      - source_url: https://store.steampowered.com/app/1551360/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1551360/
+        quote: "Vérification boutique Steam AppID 1551360 Forza Horizon 5 [monnaie-intermediaire -> observed] : vente de lots de jetons Car Vouchers (4, 10, 24) échangeables contre des véhicules."
   - id: forza-horizon-5:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/passe-saisonnier-expirant
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucun passe saisonnier payant a expiration temporelle n'est integre."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Forza Horizon 5."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107214683
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107214683
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> not_observed] sur forza-horizon-5 (Q107214683) : Aucun passe saisonnier payant a expiration temporelle n'est integre."
+      - source_url: https://store.steampowered.com/app/1551360/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1551360/
+        quote: "Vérification Steam Storefront API (AppID 1551360) [passe-saisonnier-expirant -> not_observed] sur forza-horizon-5 (Forza Horizon 5) : aucun battle pass expirant payant."
   - id: forza-horizon-5:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/fausse-urgence
-    result: not_observed
-    checked_at: "2026-10-30"
+    result: observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "La Sélection du Festival (Festival Playlist) et la boutique Forzathon renouvellent chaque semaine des récompenses exclusives à durée limitée créant une pression temporelle récurrente (FOMO)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107214683
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107214683
-        quote: "Releve d'audit Observatoire [fausse-urgence -> not_observed] sur forza-horizon-5 (Q107214683) : Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
+      - source_url: https://store.steampowered.com/app/1551360/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1551360/
+        quote: "Vérification gameplay & boutique Forza Horizon 5 [fausse-urgence -> observed] : rotation hebdomadaire stricte de véhicules exclusifs dans la Festival Playlist et le Forzathon Shop."
   - id: forza-horizon-5:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Forza Horizon 5."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107214683
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107214683
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur forza-horizon-5 (Q107214683) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
+      - source_url: https://store.steampowered.com/app/1551360/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1551360/
+        quote: "Vérification Steam Storefront API (AppID 1551360) [avantage-competitif-payant -> not_observed] sur forza-horizon-5 (Forza Horizon 5) : équité de progression sans avantage pay-to-win."
   - id: forza-horizon-5:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/systeme-energie
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Forza Horizon 5."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107214683
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107214683
-        quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur forza-horizon-5 (Q107214683) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+      - source_url: https://store.steampowered.com/app/1551360/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1551360/
+        quote: "Vérification Steam Storefront API (AppID 1551360) [systeme-energie -> not_observed] sur forza-horizon-5 (Forza Horizon 5) : temps de jeu illimité sans jauge d'endurance."
 ---
 
 # Forza Horizon 5

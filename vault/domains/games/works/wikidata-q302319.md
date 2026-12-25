@@ -101,6 +101,34 @@ observations:
       - source_url: https://store.steampowered.com/app/73170/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/73170/
         quote: "Audit structurel [systeme-energie] sur wikidata-q302319 (Darkest Hour: A Hearts of Iron Game) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q302319:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/73170/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/73170/
+        quote: "Vérification thématique [guerre -> observed] sur wikidata-q302319 (Darkest Hour: A Hearts of Iron Game) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
+  - id: wikidata-q302319:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Grande stratégie géopolitique dédiée aux régimes politiques et conflits idéologiques des deux guerres mondiales."
+    evidence:
+      - source_url: https://store.steampowered.com/app/73170/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/73170/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q302319 (Darkest Hour: A Hearts of Iron Game) : Grande stratégie géopolitique dédiée aux régimes politiques et conflits idéologiques des deux guerres mondiales."
 ---
 
 # Darkest Hour: A Hearts of Iron Game

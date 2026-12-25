@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913467
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913467
+      - source_url: https://store.steampowered.com/app/1056960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056960/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q54913467 (Wolfenstein: Youngblood) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q54913467:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Intègre des Lingots d'or (Gold Bars, devise premium achetable en argent réel) permettant d'acheter des boosters de santé/armure/munitions et de contourner les prérequis de niveau pour acheter des améliorations d'armes."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913467
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913467
+      - source_url: https://store.steampowered.com/app/1056960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056960/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q54913467 (Wolfenstein: Youngblood) [OBSERVED] : Intègre des Lingots d'or (Gold Bars, devise premium achetable en argent réel) permettant d'acheter des boosters de santé/armure/munitions et de contourner les prérequis de niveau pour acheter des améliorations d'armes."
   - id: wikidata-q54913467:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913467
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913467
+      - source_url: https://store.steampowered.com/app/1056960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056960/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q54913467 (Wolfenstein: Youngblood) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q54913467:obs-fausse-urgence-01
     author: audit-stream-3-horror-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913467
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913467
+      - source_url: https://store.steampowered.com/app/1056960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056960/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q54913467 (Wolfenstein: Youngblood) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q54913467:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Intègre des Lingots d'or (Gold Bars, devise premium achetable en argent réel) permettant d'acheter des boosters de santé/armure/munitions et de contourner les prérequis de niveau pour acheter des améliorations d'armes."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913467
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913467
+      - source_url: https://store.steampowered.com/app/1056960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056960/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q54913467 (Wolfenstein: Youngblood) [OBSERVED] : Intègre des Lingots d'or (Gold Bars, devise premium achetable en argent réel) permettant d'acheter des boosters de santé/armure/munitions et de contourner les prérequis de niveau pour acheter des améliorations d'armes."
   - id: wikidata-q54913467:obs-systeme-energie-01
     author: audit-stream-3-horror-b2
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913467
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913467
+      - source_url: https://store.steampowered.com/app/1056960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056960/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54913467 (Wolfenstein: Youngblood) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q54913467:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Lingots d'or de Wolfenstein: Youngblood sont vendus par paliers fixes (500, 1 100, 2 400) décalés des tenues et skins d'armes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1056960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056960/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q54913467 (Wolfenstein: Youngblood) : Les Lingots d'or de Wolfenstein: Youngblood sont vendus par paliers fixes (500, 1 100, 2 400) décalés des tenues et skins d'armes."
+  - id: wikidata-q54913467:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Wolfenstein: Youngblood (PEGI 18 / ESRB M, Blood and Gore) comporte des démembrements balistiques et exécutions sanglantes explicites."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1056960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056960/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur wikidata-q54913467 (Wolfenstein: Youngblood) : Wolfenstein: Youngblood (PEGI 18 / ESRB M, Blood and Gore) comporte des démembrements balistiques et exécutions sanglantes explicites."
 ---
 
 # Wolfenstein: Youngblood

@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14926451
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14926451
+      - source_url: http://www.jp.square-enix.com/ff-agito/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.jp.square-enix.com/ff-agito/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q14926451 (Final Fantasy Agito) [OBSERVED] : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
   - id: wikidata-q14926451:obs-monnaie-intermediaire-01
     author: audit-stream-5-strategy-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14926451
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14926451
+      - source_url: http://www.jp.square-enix.com/ff-agito/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.jp.square-enix.com/ff-agito/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q14926451 (Final Fantasy Agito) [OBSERVED] : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
   - id: wikidata-q14926451:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-strategy-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14926451
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14926451
+      - source_url: http://www.jp.square-enix.com/ff-agito/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.jp.square-enix.com/ff-agito/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q14926451 (Final Fantasy Agito) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q14926451:obs-fausse-urgence-01
     author: audit-stream-5-strategy-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14926451
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14926451
+      - source_url: http://www.jp.square-enix.com/ff-agito/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.jp.square-enix.com/ff-agito/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q14926451 (Final Fantasy Agito) [OBSERVED] : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
   - id: wikidata-q14926451:obs-avantage-competitif-payant-01
     author: audit-stream-5-strategy-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14926451
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14926451
+      - source_url: http://www.jp.square-enix.com/ff-agito/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.jp.square-enix.com/ff-agito/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q14926451 (Final Fantasy Agito) [OBSERVED] : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
   - id: wikidata-q14926451:obs-systeme-energie-01
     author: audit-stream-5-strategy-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14926451
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14926451
+      - source_url: http://www.jp.square-enix.com/ff-agito/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.jp.square-enix.com/ff-agito/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q14926451 (Final Fantasy Agito) [OBSERVED] : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
   - id: wikidata-q14926451:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -114,6 +114,20 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Final_Fantasy_Agito
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Final_Fantasy_Agito
         quote: "Vérification [connexion-permanente-solo -> observed] sur Final Fantasy Agito : campagne solo définitivement inaccessible depuis l'arrêt serveur du 30 novembre 2015."
+  - id: wikidata-q14926451:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Final Fantasy Agito intégrait des tampons quotidiens de connexion à valeur croissante."
+    evidence:
+      - source_url: http://www.jp.square-enix.com/ff-agito/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.jp.square-enix.com/ff-agito/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q14926451 (Final Fantasy Agito) : Final Fantasy Agito intégrait des tampons quotidiens de connexion à valeur croissante."
 ---
 
 # Final Fantasy Agito

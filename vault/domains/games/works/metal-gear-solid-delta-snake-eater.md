@@ -104,6 +104,34 @@ observations:
       - source_url: https://store.steampowered.com/app/2417610/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2417610/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur metal-gear-solid-delta-snake-eater : équilibrage sans avantage payant."
+  - id: metal-gear-solid-delta-snake-eater:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2417610/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2417610/
+        quote: "Vérification thématique [guerre -> observed] sur metal-gear-solid-delta-snake-eater (Metal Gear Solid Δ: Snake Eater) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
+  - id: metal-gear-solid-delta-snake-eater:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Traite frontalement des tensions idéologiques de la Guerre froide, du loyalisme d'État et de la manipulation politique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2417610/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2417610/
+        quote: "Vérification thématique [politique-centrale -> observed] sur metal-gear-solid-delta-snake-eater (Metal Gear Solid Δ: Snake Eater) : Traite frontalement des tensions idéologiques de la Guerre froide, du loyalisme d'État et de la manipulation politique."
 ---
 
 # Metal Gear Solid Δ: Snake Eater

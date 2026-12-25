@@ -132,6 +132,20 @@ observations:
       - source_url: https://store.steampowered.com/app/2139460/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2139460/
         quote: "Audit Palier 2 [paquet-force -> observed] sur once-human : Les Crystgin sont vendus par paquets forfaitaires (60, 300, 980, 1 980, 3 280, 6 480) décalés des prix des ensembles cosmétiques (1 280 ou 2"
+  - id: once-human:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Calendriers de connexion quotidienne sur 7 à 14 jours à valeur croissante liés aux scénarios et événements saisonniers."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2139460/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2139460/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur once-human (Once Human) : Calendriers de connexion quotidienne sur 7 à 14 jours à valeur croissante liés aux scénarios et événements saisonniers."
 ---
 
 # Once Human

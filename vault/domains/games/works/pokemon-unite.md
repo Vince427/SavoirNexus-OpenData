@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La machine Prix Eos et les boites associees reposent sur des tirages probabilistes."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96622951
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96622951
+      - source_url: https://unite.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur pokemon-unite (Q96622951) : La machine Prix Eos et les boites associees reposent sur des tirages probabilistes."
   - id: pokemon-unite:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Gemmes Eos constituent la monnaie premium achetable en argent reel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96622951
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96622951
+      - source_url: https://unite.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur pokemon-unite (Q96622951) : Les Gemmes Eos constituent la monnaie premium achetable en argent reel."
   - id: pokemon-unite:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Le Pass de combat saisonnier comporte des paliers qui expirent en fin de saison."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96622951
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96622951
+      - source_url: https://unite.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur pokemon-unite (Q96622951) : Le Pass de combat saisonnier comporte des paliers qui expirent en fin de saison."
   - id: pokemon-unite:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La boutique affiche des offres et costumes soumis a un compte a rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96622951
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96622951
+      - source_url: https://unite.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur pokemon-unite (Q96622951) : La boutique affiche des offres et costumes soumis a un compte a rebours."
   - id: pokemon-unite:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Gemmes Eos permettent de debloquer immediatement les nouveaux permis Unite et d'ameliorer les objets tenus."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96622951
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96622951
+      - source_url: https://unite.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur pokemon-unite (Q96622951) : Les Gemmes Eos permettent de debloquer immediatement les nouveaux permis Unite et d'ameliorer les objets tenus."
   - id: pokemon-unite:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Le reservoir d'energie Eos hebdomadaire est plafonne et peut etre recharge contre des Gemmes."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96622951
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96622951
+      - source_url: https://unite.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
         quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur pokemon-unite (Q96622951) : Le reservoir d'energie Eos hebdomadaire est plafonne et peut etre recharge contre des Gemmes."
   - id: pokemon-unite:obs-paquet-force-01
     author: savoirnexus-editorial
@@ -128,6 +128,34 @@ observations:
       - source_url: https://unite.pokemon.com/
         archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
         quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur pokemon-unite : Multiplie les calendriers de connexion sur 7 et 14 jours à valeur croissante encourageant une ouverture quotidienne du jeu."
+  - id: pokemon-unite:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'amélioration des objets tenus jusqu'au niveau 30 exige des milliers d'Amplificateurs d'objet dont le farm lent est contournable via Gemmes Aeos."
+    evidence:
+      - source_url: https://unite.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur pokemon-unite (Pokémon UNITE) : L'amélioration des objets tenus jusqu'au niveau 30 exige des milliers d'Amplificateurs d'objet dont le farm lent est contournable via Gemmes Aeos."
+  - id: pokemon-unite:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique affiche régulièrement des lots de tenues Holowear et permis lancés directement avec un prix barré de référence."
+    evidence:
+      - source_url: https://unite.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur pokemon-unite (Pokémon UNITE) : La boutique affiche régulièrement des lots de tenues Holowear et permis lancés directement avec un prix barré de référence."
 ---
 
 # Pokémon UNITE

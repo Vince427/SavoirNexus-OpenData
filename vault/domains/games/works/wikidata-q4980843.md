@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4980843
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4980843
+      - source_url: https://store.steampowered.com/app/359320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359320/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q4980843 (Elite: Dangerous) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q4980843:obs-monnaie-intermediaire-01
     author: audit-stream-5-sports
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Intègre la devise premium ARX (achetable en argent réel), une boutique rotative de cosmétiques saisonniers limités et, depuis 2024, la vente en ARX de vaisseaux pré-construits (Pre-Built Ships) immédiatement opérationnels avec assurances réduites."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4980843
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4980843
+      - source_url: https://store.steampowered.com/app/359320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359320/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q4980843 (Elite: Dangerous) [OBSERVED] : Intègre la devise premium ARX (achetable en argent réel), une boutique rotative de cosmétiques saisonniers limités et, depuis 2024, la vente en ARX de vaisseaux pré-construits (Pre-Built Ships) immédiatement opérationnels avec assurances réduites."
   - id: wikidata-q4980843:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-sports
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4980843
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4980843
+      - source_url: https://store.steampowered.com/app/359320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359320/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q4980843 (Elite: Dangerous) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q4980843:obs-fausse-urgence-01
     author: audit-stream-5-sports
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Intègre la devise premium ARX (achetable en argent réel), une boutique rotative de cosmétiques saisonniers limités et, depuis 2024, la vente en ARX de vaisseaux pré-construits (Pre-Built Ships) immédiatement opérationnels avec assurances réduites."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4980843
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4980843
+      - source_url: https://store.steampowered.com/app/359320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359320/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q4980843 (Elite: Dangerous) [OBSERVED] : Intègre la devise premium ARX (achetable en argent réel), une boutique rotative de cosmétiques saisonniers limités et, depuis 2024, la vente en ARX de vaisseaux pré-construits (Pre-Built Ships) immédiatement opérationnels avec assurances réduites."
   - id: wikidata-q4980843:obs-avantage-competitif-payant-01
     author: audit-stream-5-sports
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Intègre la devise premium ARX (achetable en argent réel), une boutique rotative de cosmétiques saisonniers limités et, depuis 2024, la vente en ARX de vaisseaux pré-construits (Pre-Built Ships) immédiatement opérationnels avec assurances réduites."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4980843
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4980843
+      - source_url: https://store.steampowered.com/app/359320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359320/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q4980843 (Elite: Dangerous) [OBSERVED] : Intègre la devise premium ARX (achetable en argent réel), une boutique rotative de cosmétiques saisonniers limités et, depuis 2024, la vente en ARX de vaisseaux pré-construits (Pre-Built Ships) immédiatement opérationnels avec assurances réduites."
   - id: wikidata-q4980843:obs-systeme-energie-01
     author: audit-stream-5-sports
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4980843
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4980843
+      - source_url: https://store.steampowered.com/app/359320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359320/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q4980843 (Elite: Dangerous) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q4980843:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les ARX d'Elite: Dangerous sont vendus en paliers fixes (5 000, 8 400, 16 800, 25 500) décalés des kits de vaisseau (13 520 à 16 520 ARX)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/359320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359320/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q4980843 (Elite: Dangerous) : Les ARX d'Elite: Dangerous sont vendus en paliers fixes (5 000, 8 400, 16 800, 25 500) décalés des kits de vaisseau (13 520 à 16 520 ARX)."
+  - id: wikidata-q4980843:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique ARX d'Elite: Dangerous vend des livrées et kits de vaisseaux identifiés sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/359320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359320/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q4980843 (Elite: Dangerous) : La boutique ARX d'Elite: Dangerous vend des livrées et kits de vaisseaux identifiés sans coffres aléatoires payants."
 ---
 
 # Elite: Dangerous

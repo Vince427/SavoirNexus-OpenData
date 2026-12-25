@@ -132,6 +132,34 @@ observations:
       - source_url: https://store.steampowered.com/app/3061570/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3061570/
         quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur persona-5-the-phantom-x : Combine un calendrier de connexion quotidienne progressif et un pass mensuel à réclamation journalière dont les récompenses non collectées c"
+  - id: persona-5-the-phantom-x:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Métajoyaux payants de Persona 5: The Phantom X sont vendus par paliers fixes (60 à 6 480) décalés du coût d'un tirage multiple (1 500), imposant un surplus."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3061570/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3061570/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur persona-5-the-phantom-x (Persona 5: The Phantom X) : Les Métajoyaux payants de Persona 5: The Phantom X sont vendus par paliers fixes (60 à 6 480) décalés du coût d'un tirage multiple (1 500), imposant un surplus."
+  - id: persona-5-the-phantom-x:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les contrats de Persona 5: The Phantom X publient en jeu les taux chiffrés détaillés (0,8 % 5★) et les règles exactes de garantie à 80 tirages."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3061570/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3061570/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur persona-5-the-phantom-x (Persona 5: The Phantom X) : Les contrats de Persona 5: The Phantom X publient en jeu les taux chiffrés détaillés (0,8 % 5★) et les règles exactes de garantie à 80 tirages."
 ---
 
 # Persona 5: The Phantom X

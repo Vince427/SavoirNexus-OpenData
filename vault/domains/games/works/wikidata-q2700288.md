@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMO bullet-hell F2P avec monnaie premium (Realm Gold), Mystery Boxes aléatoires à rotation temporaire, Battle Pass saisonnier, et améliorations payantes de familiers (Pet Yard) / équipement / clés de donjons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2700288
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2700288
+      - source_url: https://store.steampowered.com/app/200210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/200210/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2700288 (Realm of the Mad God) [OBSERVED] : MMO bullet-hell F2P avec monnaie premium (Realm Gold), Mystery Boxes aléatoires à rotation temporaire, Battle Pass saisonnier, et améliorations payantes de familiers (Pet Yard) / équipement / clés de donjons."
   - id: wikidata-q2700288:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO bullet-hell F2P avec monnaie premium (Realm Gold), Mystery Boxes aléatoires à rotation temporaire, Battle Pass saisonnier, et améliorations payantes de familiers (Pet Yard) / équipement / clés de donjons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2700288
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2700288
+      - source_url: https://store.steampowered.com/app/200210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/200210/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2700288 (Realm of the Mad God) [OBSERVED] : MMO bullet-hell F2P avec monnaie premium (Realm Gold), Mystery Boxes aléatoires à rotation temporaire, Battle Pass saisonnier, et améliorations payantes de familiers (Pet Yard) / équipement / clés de donjons."
   - id: wikidata-q2700288:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMO bullet-hell F2P avec monnaie premium (Realm Gold), Mystery Boxes aléatoires à rotation temporaire, Battle Pass saisonnier, et améliorations payantes de familiers (Pet Yard) / équipement / clés de donjons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2700288
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2700288
+      - source_url: https://store.steampowered.com/app/200210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/200210/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2700288 (Realm of the Mad God) [OBSERVED] : MMO bullet-hell F2P avec monnaie premium (Realm Gold), Mystery Boxes aléatoires à rotation temporaire, Battle Pass saisonnier, et améliorations payantes de familiers (Pet Yard) / équipement / clés de donjons."
   - id: wikidata-q2700288:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMO bullet-hell F2P avec monnaie premium (Realm Gold), Mystery Boxes aléatoires à rotation temporaire, Battle Pass saisonnier, et améliorations payantes de familiers (Pet Yard) / équipement / clés de donjons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2700288
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2700288
+      - source_url: https://store.steampowered.com/app/200210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/200210/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2700288 (Realm of the Mad God) [OBSERVED] : MMO bullet-hell F2P avec monnaie premium (Realm Gold), Mystery Boxes aléatoires à rotation temporaire, Battle Pass saisonnier, et améliorations payantes de familiers (Pet Yard) / équipement / clés de donjons."
   - id: wikidata-q2700288:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO bullet-hell F2P avec monnaie premium (Realm Gold), Mystery Boxes aléatoires à rotation temporaire, Battle Pass saisonnier, et améliorations payantes de familiers (Pet Yard) / équipement / clés de donjons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2700288
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2700288
+      - source_url: https://store.steampowered.com/app/200210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/200210/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2700288 (Realm of the Mad God) [OBSERVED] : MMO bullet-hell F2P avec monnaie premium (Realm Gold), Mystery Boxes aléatoires à rotation temporaire, Battle Pass saisonnier, et améliorations payantes de familiers (Pet Yard) / équipement / clés de donjons."
   - id: wikidata-q2700288:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -97,9 +97,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2700288
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2700288
+      - source_url: https://store.steampowered.com/app/200210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/200210/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2700288 (Realm of the Mad God) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q2700288:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Realm of the Mad God impose un calendrier mensuel de connexion quotidienne où les récompenses majeures de fin de mois sont perdues si trop de jours sont manqués."
+    evidence:
+      - source_url: https://store.steampowered.com/app/200210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/200210/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q2700288 (Realm of the Mad God) : Realm of the Mad God impose un calendrier mensuel de connexion quotidienne où les récompenses majeures de fin de mois sont perdues si trop de jours sont manqués."
+  - id: wikidata-q2700288:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Mystery Boxes payantes de Realm of the Mad God n'affichent aucune grille chiffrée des probabilités avant le tirage."
+    evidence:
+      - source_url: https://store.steampowered.com/app/200210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/200210/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q2700288 (Realm of the Mad God) : Les Mystery Boxes payantes de Realm of the Mad God n'affichent aucune grille chiffrée des probabilités avant le tirage."
 ---
 
 # Realm of the Mad God

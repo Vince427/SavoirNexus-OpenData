@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG F2P de Perfect World avec monnaie premium (Jaden), billets de loterie/boîtes aléatoires dans le Marketplace et objets d'amélioration d'équipement PvP/PvE (raffinage, charmes)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2497820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2497820
+      - source_url: http://jd.perfectworld.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://jd.perfectworld.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2497820 (Jade Dynasty) [OBSERVED] : MMORPG F2P de Perfect World avec monnaie premium (Jaden), billets de loterie/boîtes aléatoires dans le Marketplace et objets d'amélioration d'équipement PvP/PvE (raffinage, charmes)."
   - id: wikidata-q2497820:obs-monnaie-intermediaire-01
     author: audit-stream-9-tactics-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG F2P de Perfect World avec monnaie premium (Jaden), billets de loterie/boîtes aléatoires dans le Marketplace et objets d'amélioration d'équipement PvP/PvE (raffinage, charmes)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2497820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2497820
+      - source_url: http://jd.perfectworld.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://jd.perfectworld.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2497820 (Jade Dynasty) [OBSERVED] : MMORPG F2P de Perfect World avec monnaie premium (Jaden), billets de loterie/boîtes aléatoires dans le Marketplace et objets d'amélioration d'équipement PvP/PvE (raffinage, charmes)."
   - id: wikidata-q2497820:obs-passe-saisonnier-expirant-01
     author: audit-stream-9-tactics-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2497820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2497820
+      - source_url: http://jd.perfectworld.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://jd.perfectworld.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2497820 (Jade Dynasty) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q2497820:obs-fausse-urgence-01
     author: audit-stream-9-tactics-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2497820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2497820
+      - source_url: http://jd.perfectworld.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://jd.perfectworld.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2497820 (Jade Dynasty) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q2497820:obs-avantage-competitif-payant-01
     author: audit-stream-9-tactics-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG F2P de Perfect World avec monnaie premium (Jaden), billets de loterie/boîtes aléatoires dans le Marketplace et objets d'amélioration d'équipement PvP/PvE (raffinage, charmes)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2497820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2497820
+      - source_url: http://jd.perfectworld.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://jd.perfectworld.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2497820 (Jade Dynasty) [OBSERVED] : MMORPG F2P de Perfect World avec monnaie premium (Jaden), billets de loterie/boîtes aléatoires dans le Marketplace et objets d'amélioration d'équipement PvP/PvE (raffinage, charmes)."
   - id: wikidata-q2497820:obs-systeme-energie-01
     author: audit-stream-9-tactics-fin
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2497820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2497820
+      - source_url: http://jd.perfectworld.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://jd.perfectworld.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2497820 (Jade Dynasty) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q2497820:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Jade Dynasty intègre un calendrier mensuel d'assiduité quotidienne à paliers croissants."
+    evidence:
+      - source_url: http://jd.perfectworld.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://jd.perfectworld.com/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q2497820 (Jade Dynasty) : Jade Dynasty intègre un calendrier mensuel d'assiduité quotidienne à paliers croissants."
 ---
 
 # Jade Dynasty

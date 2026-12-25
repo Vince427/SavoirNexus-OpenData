@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : RPG gacha F2P (Cygames) avec Mobacoins / Cristaux, bannières gacha temporaires FOMO (Flash/Premium Gala), jauge d'énergie (AP/EP) rechargeable et armes/invocations gacha déterminant la puissance en raids compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16267783
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16267783
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q16267783 (Granblue Fantasy) [OBSERVED] : RPG gacha F2P (Cygames) avec Mobacoins / Cristaux, bannières gacha temporaires FOMO (Flash/Premium Gala), jauge d'énergie (AP/EP) rechargeable et armes/invocations gacha déterminant la puissance en raids compétitifs."
   - id: wikidata-q16267783:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : RPG gacha F2P (Cygames) avec Mobacoins / Cristaux, bannières gacha temporaires FOMO (Flash/Premium Gala), jauge d'énergie (AP/EP) rechargeable et armes/invocations gacha déterminant la puissance en raids compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16267783
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16267783
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q16267783 (Granblue Fantasy) [OBSERVED] : RPG gacha F2P (Cygames) avec Mobacoins / Cristaux, bannières gacha temporaires FOMO (Flash/Premium Gala), jauge d'énergie (AP/EP) rechargeable et armes/invocations gacha déterminant la puissance en raids compétitifs."
   - id: wikidata-q16267783:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16267783
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16267783
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q16267783 (Granblue Fantasy) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q16267783:obs-fausse-urgence-01
     author: audit-stream-1-action-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : RPG gacha F2P (Cygames) avec Mobacoins / Cristaux, bannières gacha temporaires FOMO (Flash/Premium Gala), jauge d'énergie (AP/EP) rechargeable et armes/invocations gacha déterminant la puissance en raids compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16267783
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16267783
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q16267783 (Granblue Fantasy) [OBSERVED] : RPG gacha F2P (Cygames) avec Mobacoins / Cristaux, bannières gacha temporaires FOMO (Flash/Premium Gala), jauge d'énergie (AP/EP) rechargeable et armes/invocations gacha déterminant la puissance en raids compétitifs."
   - id: wikidata-q16267783:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : RPG gacha F2P (Cygames) avec Mobacoins / Cristaux, bannières gacha temporaires FOMO (Flash/Premium Gala), jauge d'énergie (AP/EP) rechargeable et armes/invocations gacha déterminant la puissance en raids compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16267783
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16267783
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q16267783 (Granblue Fantasy) [OBSERVED] : RPG gacha F2P (Cygames) avec Mobacoins / Cristaux, bannières gacha temporaires FOMO (Flash/Premium Gala), jauge d'énergie (AP/EP) rechargeable et armes/invocations gacha déterminant la puissance en raids compétitifs."
   - id: wikidata-q16267783:obs-systeme-energie-01
     author: audit-stream-1-action-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : RPG gacha F2P (Cygames) avec Mobacoins / Cristaux, bannières gacha temporaires FOMO (Flash/Premium Gala), jauge d'énergie (AP/EP) rechargeable et armes/invocations gacha déterminant la puissance en raids compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16267783
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16267783
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q16267783 (Granblue Fantasy) [OBSERVED] : RPG gacha F2P (Cygames) avec Mobacoins / Cristaux, bannières gacha temporaires FOMO (Flash/Premium Gala), jauge d'énergie (AP/EP) rechargeable et armes/invocations gacha déterminant la puissance en raids compétitifs."
   - id: wikidata-q16267783:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -114,6 +114,76 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Granblue_Fantasy
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Granblue_Fantasy
         quote: "Vérification [connexion-permanente-solo -> observed] sur Granblue Fantasy : JRPG solo exclusivement hébergé et exécuté en ligne sur les serveurs Cygames."
+  - id: wikidata-q16267783:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Mobacoins / Granblue Coins sont vendus en paliers forfaitaires fixes décalés des tirages x10 (3 000 Coins) et tenues."
+    evidence:
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q16267783 (Granblue Fantasy) : Les Mobacoins / Granblue Coins sont vendus en paliers forfaitaires fixes décalés des tirages x10 (3 000 Coins) et tenues."
+  - id: wikidata-q16267783:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Granblue Fantasy applique un tampon de connexion quotidienne croissant sur 15 jours récompensant la connexion régulière."
+    evidence:
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q16267783 (Granblue Fantasy) : Granblue Fantasy applique un tampon de connexion quotidienne croissant sur 15 jours récompensant la connexion régulière."
+  - id: wikidata-q16267783:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Granblue Fantasy publie avant chaque tirage la grille exhaustive des probabilités individuelles de chaque arme/invocation (3 % ou 6 % SSR) et la garantie Spark à 300 tirages."
+    evidence:
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q16267783 (Granblue Fantasy) : Granblue Fantasy publie avant chaque tirage la grille exhaustive des probabilités individuelles de chaque arme/invocation (3 % ou 6 % SSR) et la garantie Spark à 300 tirages."
+  - id: wikidata-q16267783:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La construction des grilles d'armes et classes de fin de jeu dans Granblue Fantasy impose un farm massif accélérable par tirages et packs payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q16267783 (Granblue Fantasy) : La construction des grilles d'armes et classes de fin de jeu dans Granblue Fantasy impose un farm massif accélérable par tirages et packs payants."
+  - id: wikidata-q16267783:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les événements Unite and Fight (Guild War) de Granblue Fantasy affichent publiquement les honneurs quotidiens de chaque membre, instaurant des quotas intensifs de farm collectif."
+    evidence:
+      - source_url: https://store.steampowered.com/app/767320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/767320/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q16267783 (Granblue Fantasy) : Les événements Unite and Fight (Guild War) de Granblue Fantasy affichent publiquement les honneurs quotidiens de chaque membre, instaurant des quotas intensifs de farm collectif."
 ---
 
 # Granblue Fantasy

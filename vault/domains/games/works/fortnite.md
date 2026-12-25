@@ -215,6 +215,48 @@ observations:
       - source_url: https://www.epicgames.com/help/en-US/c-Category_BillingSupport/c-FortniteCrew/how-to-cancel-my-fortnite-crew-subscription-a000084752
         archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/help/en-US/c-Category_BillingSupport/c-FortniteCrew/how-to-cancel-my-fortnite-crew-subscription-a000084752
         quote: "Vérification [resiliation-difficile -> observed] sur fortnite : souscription in-game immédiate au Club de Fortnite contre résiliation déportée vers les portails de compte externes."
+  - id: fortnite:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs de la boutique d'objets Fortnite affichent dès le premier jour un prix barré élevé (somme théorique des éléments) face au prix du lot pour créer un effet d'ancrage."
+    evidence:
+      - source_url: https://www.fortnite.com/
+        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur fortnite (Fortnite) : Les packs de la boutique d'objets Fortnite affichent dès le premier jour un prix barré élevé (somme théorique des éléments) face au prix du lot pour créer un effet d'ancrage."
+  - id: fortnite:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La visibilité permanente des skins en salon social génère une pression sociale documentée chez les mineurs (stigmatisation du « skin par défaut »), renforcée par les campagnes de parrainage Rétablissement d'un ami."
+    evidence:
+      - source_url: https://www.fortnite.com/
+        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur fortnite (Fortnite) : La visibilité permanente des skins en salon social génère une pression sociale documentée chez les mineurs (stigmatisation du « skin par défaut »), renforcée par les campagnes de parrainage Rétablissement d'un ami."
+  - id: fortnite:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique et l'interface déploient des sections personnalisées et recommandations ciblées adaptées au profil d'utilisation de chaque joueur."
+    evidence:
+      - source_url: https://www.fortnite.com/
+        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur fortnite (Fortnite) : La boutique et l'interface déploient des sections personnalisées et recommandations ciblées adaptées au profil d'utilisation de chaque joueur."
 ---
 
 # Fortnite

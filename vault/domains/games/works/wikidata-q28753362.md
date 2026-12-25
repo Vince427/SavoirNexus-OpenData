@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28753362
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28753362
+      - source_url: https://store.steampowered.com/app/440900/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440900/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q28753362 (Conan Exiles) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q28753362:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Ajout depuis la mise à jour *Age of Sorcery* des Crom Coins (monnaie premium), d'un Battle Pass saisonnier expirant et de la boutique rotative à minuteur (Black Lotus Bazaar)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28753362
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28753362
+      - source_url: https://store.steampowered.com/app/440900/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440900/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q28753362 (Conan Exiles) [OBSERVED] : Ajout depuis la mise à jour *Age of Sorcery* des Crom Coins (monnaie premium), d'un Battle Pass saisonnier expirant et de la boutique rotative à minuteur (Black Lotus Bazaar)."
   - id: wikidata-q28753362:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Ajout depuis la mise à jour *Age of Sorcery* des Crom Coins (monnaie premium), d'un Battle Pass saisonnier expirant et de la boutique rotative à minuteur (Black Lotus Bazaar)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28753362
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28753362
+      - source_url: https://store.steampowered.com/app/440900/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440900/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q28753362 (Conan Exiles) [OBSERVED] : Ajout depuis la mise à jour *Age of Sorcery* des Crom Coins (monnaie premium), d'un Battle Pass saisonnier expirant et de la boutique rotative à minuteur (Black Lotus Bazaar)."
   - id: wikidata-q28753362:obs-fausse-urgence-01
     author: audit-stream-4-indie-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Ajout depuis la mise à jour *Age of Sorcery* des Crom Coins (monnaie premium), d'un Battle Pass saisonnier expirant et de la boutique rotative à minuteur (Black Lotus Bazaar)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28753362
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28753362
+      - source_url: https://store.steampowered.com/app/440900/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440900/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q28753362 (Conan Exiles) [OBSERVED] : Ajout depuis la mise à jour *Age of Sorcery* des Crom Coins (monnaie premium), d'un Battle Pass saisonnier expirant et de la boutique rotative à minuteur (Black Lotus Bazaar)."
   - id: wikidata-q28753362:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28753362
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28753362
+      - source_url: https://store.steampowered.com/app/440900/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440900/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q28753362 (Conan Exiles) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele a achat (premium))."
   - id: wikidata-q28753362:obs-systeme-energie-01
     author: audit-stream-4-indie-b2
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28753362
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28753362
+      - source_url: https://store.steampowered.com/app/440900/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440900/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q28753362 (Conan Exiles) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q28753362:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -116,6 +116,48 @@ observations:
       - source_url: https://store.steampowered.com/app/440900/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440900/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q28753362 (Conan Exiles) : présence attestée de BattlEye sur la version PC."
+  - id: wikidata-q28753362:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Pièces Crom de Conan Exiles sont vendues par paliers fixes (1 200, 2 640, 5 040) décalés des articles du Bazar (760 à 1 950 Pièces Crom)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/440900/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440900/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q28753362 (Conan Exiles) : Les Pièces Crom de Conan Exiles sont vendues par paliers fixes (1 200, 2 640, 5 040) décalés des articles du Bazar (760 à 1 950 Pièces Crom)."
+  - id: wikidata-q28753362:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le Bazar de Conan Exiles commercialise des ensembles de construction et tenues identifiés sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/440900/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440900/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q28753362 (Conan Exiles) : Le Bazar de Conan Exiles commercialise des ensembles de construction et tenues identifiés sans coffres aléatoires payants."
+  - id: wikidata-q28753362:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Conan Exiles (PEGI 18 / ESRB M, Blood and Gore) comporte des démembrements, décapitations et sacrifices sanglants explicites."
+    evidence:
+      - source_url: https://store.steampowered.com/app/440900/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440900/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur wikidata-q28753362 (Conan Exiles) : Conan Exiles (PEGI 18 / ESRB M, Blood and Gore) comporte des démembrements, décapitations et sacrifices sanglants explicites."
 ---
 
 # Conan Exiles

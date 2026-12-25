@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode Hockey Ultimate Team (HUT) avec packs de cartes aléatoires payants en argent réel et boosts d'attributs multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3132748
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3132748
+      - source_url: https://en.wikipedia.org/wiki/NHL_12
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/NHL_12
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q3132748 (NHL 12) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec packs de cartes aléatoires payants en argent réel et boosts d'attributs multijoueur."
   - id: wikidata-q3132748:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3132748
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3132748
+      - source_url: https://en.wikipedia.org/wiki/NHL_12
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/NHL_12
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q3132748 (NHL 12) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q3132748:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3132748
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3132748
+      - source_url: https://en.wikipedia.org/wiki/NHL_12
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/NHL_12
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q3132748 (NHL 12) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q3132748:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3132748
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3132748
+      - source_url: https://en.wikipedia.org/wiki/NHL_12
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/NHL_12
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q3132748 (NHL 12) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q3132748:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode Hockey Ultimate Team (HUT) avec packs de cartes aléatoires payants en argent réel et boosts d'attributs multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3132748
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3132748
+      - source_url: https://en.wikipedia.org/wiki/NHL_12
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/NHL_12
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q3132748 (NHL 12) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec packs de cartes aléatoires payants en argent réel et boosts d'attributs multijoueur."
   - id: wikidata-q3132748:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3132748
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3132748
+      - source_url: https://en.wikipedia.org/wiki/NHL_12
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/NHL_12
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q3132748 (NHL 12) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
 ---
 

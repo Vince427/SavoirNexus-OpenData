@@ -115,6 +115,20 @@ observations:
       - source_url: https://store.steampowered.com/app/438740/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/438740/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q21421256 (Friday the 13th, le jeu) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q21421256:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/438740/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/438740/
+        quote: "Vérification thématique [horreur -> observed] sur wikidata-q21421256 (Friday the 13th, le jeu) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
 ---
 
 # Friday the 13th, le jeu

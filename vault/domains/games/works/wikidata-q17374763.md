@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu mobile F2P (Sega) avec Anneaux rouges (Red Star Rings, monnaie premium), jauge d'énergie limitant les parties, roue aléatoire de Chao et boosters de score payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17374763
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17374763
+      - source_url: https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q17374763 (Sonic Jump Fever) [OBSERVED] : Jeu mobile F2P (Sega) avec Anneaux rouges (Red Star Rings, monnaie premium), jauge d'énergie limitant les parties, roue aléatoire de Chao et boosters de score payants."
   - id: wikidata-q17374763:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu mobile F2P (Sega) avec Anneaux rouges (Red Star Rings, monnaie premium), jauge d'énergie limitant les parties, roue aléatoire de Chao et boosters de score payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17374763
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17374763
+      - source_url: https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q17374763 (Sonic Jump Fever) [OBSERVED] : Jeu mobile F2P (Sega) avec Anneaux rouges (Red Star Rings, monnaie premium), jauge d'énergie limitant les parties, roue aléatoire de Chao et boosters de score payants."
   - id: wikidata-q17374763:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17374763
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17374763
+      - source_url: https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q17374763 (Sonic Jump Fever) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q17374763:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17374763
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17374763
+      - source_url: https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q17374763 (Sonic Jump Fever) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q17374763:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu mobile F2P (Sega) avec Anneaux rouges (Red Star Rings, monnaie premium), jauge d'énergie limitant les parties, roue aléatoire de Chao et boosters de score payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17374763
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17374763
+      - source_url: https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q17374763 (Sonic Jump Fever) [OBSERVED] : Jeu mobile F2P (Sega) avec Anneaux rouges (Red Star Rings, monnaie premium), jauge d'énergie limitant les parties, roue aléatoire de Chao et boosters de score payants."
   - id: wikidata-q17374763:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -98,9 +98,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu mobile F2P (Sega) avec Anneaux rouges (Red Star Rings, monnaie premium), jauge d'énergie limitant les parties, roue aléatoire de Chao et boosters de score payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17374763
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17374763
+      - source_url: https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q17374763 (Sonic Jump Fever) [OBSERVED] : Jeu mobile F2P (Sega) avec Anneaux rouges (Red Star Rings, monnaie premium), jauge d'énergie limitant les parties, roue aléatoire de Chao et boosters de score payants."
+  - id: wikidata-q17374763:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Sonic Jump Fever diffusait des publicités plein écran forcées entre les parties, avec option payante pour les retirer."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sega.sonicjumpfever
+        quote: "Audit Palier 2-3 [publicite-intrusive -> observed] sur wikidata-q17374763 (Sonic Jump Fever) : Sonic Jump Fever diffusait des publicités plein écran forcées entre les parties, avec option payante pour les retirer."
 ---
 
 # Sonic Jump Fever

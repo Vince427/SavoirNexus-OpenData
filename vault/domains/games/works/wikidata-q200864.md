@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/15100/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/15100/
         quote: "Audit structurel [systeme-energie] sur wikidata-q200864 (Assassin's Creed) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q200864:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Situe son conflit philosophique au cœur de la Troisième Croisade à Jérusalem, Damas et Acre entre Templiers et Assassins."
+    evidence:
+      - source_url: https://store.steampowered.com/app/15100/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/15100/
+        quote: "Vérification thématique [religion-centrale -> observed] sur wikidata-q200864 (Assassin's Creed) : Situe son conflit philosophique au cœur de la Troisième Croisade à Jérusalem, Damas et Acre entre Templiers et Assassins."
 ---
 
 # Assassin's Creed

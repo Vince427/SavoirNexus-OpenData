@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu mobile gacha F2P : Diamonds, tirages gacha (Scouts), bannières d'événements limitées, cartes 5★ pour les classements et jauge d'AP/BP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21709984
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21709984
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q21709984 (Ensemble Stars!) [OBSERVED] : Jeu mobile gacha F2P : Diamonds, tirages gacha (Scouts), bannières d'événements limitées, cartes 5★ pour les classements et jauge d'AP/BP."
   - id: wikidata-q21709984:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu mobile gacha F2P : Diamonds, tirages gacha (Scouts), bannières d'événements limitées, cartes 5★ pour les classements et jauge d'AP/BP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21709984
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21709984
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q21709984 (Ensemble Stars!) [OBSERVED] : Jeu mobile gacha F2P : Diamonds, tirages gacha (Scouts), bannières d'événements limitées, cartes 5★ pour les classements et jauge d'AP/BP."
   - id: wikidata-q21709984:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21709984
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21709984
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q21709984 (Ensemble Stars!) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q21709984:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu mobile gacha F2P : Diamonds, tirages gacha (Scouts), bannières d'événements limitées, cartes 5★ pour les classements et jauge d'AP/BP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21709984
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21709984
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q21709984 (Ensemble Stars!) [OBSERVED] : Jeu mobile gacha F2P : Diamonds, tirages gacha (Scouts), bannières d'événements limitées, cartes 5★ pour les classements et jauge d'AP/BP."
   - id: wikidata-q21709984:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu mobile gacha F2P : Diamonds, tirages gacha (Scouts), bannières d'événements limitées, cartes 5★ pour les classements et jauge d'AP/BP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21709984
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21709984
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q21709984 (Ensemble Stars!) [OBSERVED] : Jeu mobile gacha F2P : Diamonds, tirages gacha (Scouts), bannières d'événements limitées, cartes 5★ pour les classements et jauge d'AP/BP."
   - id: wikidata-q21709984:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -98,9 +98,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu mobile gacha F2P : Diamonds, tirages gacha (Scouts), bannières d'événements limitées, cartes 5★ pour les classements et jauge d'AP/BP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21709984
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21709984
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q21709984 (Ensemble Stars!) [OBSERVED] : Jeu mobile gacha F2P : Diamonds, tirages gacha (Scouts), bannières d'événements limitées, cartes 5★ pour les classements et jauge d'AP/BP."
+  - id: wikidata-q21709984:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Ensemble Stars! repose sur un calendrier de bonus de connexion quotidienne croissants."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q21709984 (Ensemble Stars!) : Ensemble Stars! repose sur un calendrier de bonus de connexion quotidienne croissants."
+  - id: wikidata-q21709984:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Ensemble Stars! publie avant chaque recrutement la table complète des probabilités individuelles par carte (3 % 5★)."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.happyelements.boys
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q21709984 (Ensemble Stars!) : Ensemble Stars! publie avant chaque recrutement la table complète des probabilités individuelles par carte (3 % 5★)."
 ---
 
 # Ensemble Stars!

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Virtual Currency (VC) achetable en argent réel, packs de cartes aléatoires MyTEAM, packs temporaires et progression payante des attributs MyPLAYER en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20049240
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20049240
+      - source_url: https://store.steampowered.com/app/370240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/370240/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q20049240 (NBA 2K16) [OBSERVED] : Virtual Currency (VC) achetable en argent réel, packs de cartes aléatoires MyTEAM, packs temporaires et progression payante des attributs MyPLAYER en ligne."
   - id: wikidata-q20049240:obs-monnaie-intermediaire-01
     author: audit-stream-5-sports
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Virtual Currency (VC) achetable en argent réel, packs de cartes aléatoires MyTEAM, packs temporaires et progression payante des attributs MyPLAYER en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20049240
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20049240
+      - source_url: https://store.steampowered.com/app/370240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/370240/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q20049240 (NBA 2K16) [OBSERVED] : Virtual Currency (VC) achetable en argent réel, packs de cartes aléatoires MyTEAM, packs temporaires et progression payante des attributs MyPLAYER en ligne."
   - id: wikidata-q20049240:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-sports
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20049240
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20049240
+      - source_url: https://store.steampowered.com/app/370240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/370240/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q20049240 (NBA 2K16) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q20049240:obs-fausse-urgence-01
     author: audit-stream-5-sports
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Virtual Currency (VC) achetable en argent réel, packs de cartes aléatoires MyTEAM, packs temporaires et progression payante des attributs MyPLAYER en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20049240
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20049240
+      - source_url: https://store.steampowered.com/app/370240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/370240/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q20049240 (NBA 2K16) [OBSERVED] : Virtual Currency (VC) achetable en argent réel, packs de cartes aléatoires MyTEAM, packs temporaires et progression payante des attributs MyPLAYER en ligne."
   - id: wikidata-q20049240:obs-avantage-competitif-payant-01
     author: audit-stream-5-sports
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Virtual Currency (VC) achetable en argent réel, packs de cartes aléatoires MyTEAM, packs temporaires et progression payante des attributs MyPLAYER en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20049240
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20049240
+      - source_url: https://store.steampowered.com/app/370240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/370240/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q20049240 (NBA 2K16) [OBSERVED] : Virtual Currency (VC) achetable en argent réel, packs de cartes aléatoires MyTEAM, packs temporaires et progression payante des attributs MyPLAYER en ligne."
   - id: wikidata-q20049240:obs-systeme-energie-01
     author: audit-stream-5-sports
@@ -99,9 +99,51 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20049240
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20049240
+      - source_url: https://store.steampowered.com/app/370240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/370240/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20049240 (NBA 2K16) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q20049240:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les VC de NBA 2K16 sont commercialisés par lots fixes décalés des dépenses unitaires en boutique MyCAREER et MyTEAM."
+    evidence:
+      - source_url: https://store.steampowered.com/app/370240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/370240/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q20049240 (NBA 2K16) : Les VC de NBA 2K16 sont commercialisés par lots fixes décalés des dépenses unitaires en boutique MyCAREER et MyTEAM."
+  - id: wikidata-q20049240:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "NBA 2K16 vendait des packs MyTEAM aléatoires dépourvus de toute grille de taux d'obtention."
+    evidence:
+      - source_url: https://store.steampowered.com/app/370240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/370240/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q20049240 (NBA 2K16) : NBA 2K16 vendait des packs MyTEAM aléatoires dépourvus de toute grille de taux d'obtention."
+  - id: wikidata-q20049240:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La montée en note globale dans MyCAREER de NBA 2K16 repose sur un farm prolongé de VC contournable par achats intégrés."
+    evidence:
+      - source_url: https://store.steampowered.com/app/370240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/370240/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q20049240 (NBA 2K16) : La montée en note globale dans MyCAREER de NBA 2K16 repose sur un farm prolongé de VC contournable par achats intégrés."
 ---
 
 # NBA 2K16

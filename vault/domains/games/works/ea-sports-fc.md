@@ -151,7 +151,62 @@ observations:
       - source_url: https://www.ea.com/games/ea-sports-fc/news/fc-pack-probabilities
         archive_url: https://web.archive.org/web/20260909091236/https://www.ea.com/games/ea-sports-fc/news/fc-pack-probabilities
         quote: "Audit Palier 2 [probabilites-opaques -> observed] sur ea-sports-fc : probabilités des packs Ultimate Team agrégées par paliers de note (< 1 %) sans pondération individuelle."
-
+  - id: ea-sports-fc:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La construction d'une équipe compétitive en Ultimate Team face à la courbe de puissance hebdomadaire incite fortement à contourner le farm de crédits par des Points FC."
+    evidence:
+      - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
+        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur ea-sports-fc (EA Sports FC (anciennement FIFA)) : La construction d'une équipe compétitive en Ultimate Team face à la courbe de puissance hebdomadaire incite fortement à contourner le farm de crédits par des Points FC."
+  - id: ea-sports-fc:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique Ultimate Team place la sélection par défaut sur le paiement en Points FC (monnaie payante) juste à côté des Crédits de jeu, favorisant les dépenses involontaires en un appui de manette."
+    evidence:
+      - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
+        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur ea-sports-fc (EA Sports FC (anciennement FIFA)) : La boutique Ultimate Team place la sélection par défaut sur le paiement en Points FC (monnaie payante) juste à côté des Crédits de jeu, favorisant les dépenses involontaires en un appui de manette."
+  - id: ea-sports-fc:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le mode Clubs et les classements d'amis Ultimate Team exposent en permanence les performances et la valeur des effectifs entre amis."
+    evidence:
+      - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
+        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur ea-sports-fc (EA Sports FC (anciennement FIFA)) : Le mode Clubs et les classements d'amis Ultimate Team exposent en permanence les performances et la valeur des effectifs entre amis."
+  - id: ea-sports-fc:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La section « Pour vous » de la boutique Ultimate Team propose des packs ciblés et offres segmentées variant selon le profil et l'activité de chaque compte."
+    evidence:
+      - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
+        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur ea-sports-fc (EA Sports FC (anciennement FIFA)) : La section « Pour vous » de la boutique Ultimate Team propose des packs ciblés et offres segmentées variant selon le profil et l'activité de chaque compte."
 ---
 
 # EA Sports FC (anciennement FIFA)

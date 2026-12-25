@@ -18,89 +18,89 @@ cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q76122450:obs-coffre-aleatoire-01
-    criterion: coffre-aleatoire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/coffre-aleatoire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2017-2019-batch-audit.md
-    statement: "Jeu d'arcade musicale solo sans coffres aléatoires."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Sayonara Wild Hearts."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q76122450
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q76122450
-        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q76122450 : expérience arcade musicale sans tirage payant."
+      - source_url: https://store.steampowered.com/app/1122720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1122720/
+        quote: "Vérification Steam Storefront API (AppID 1122720) [coffre-aleatoire -> not_observed] sur wikidata-q76122450 (Sayonara Wild Hearts) : modèle d'achat direct sans achats intégrés (catégorie 35 absente), aucun tirage payant aléatoire."
   - id: wikidata-q76122450:obs-monnaie-intermediaire-01
-    criterion: monnaie-intermediaire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/monnaie-intermediaire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2017-2019-batch-audit.md
-    statement: "Aucune monnaie virtuelle vendue en jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Sayonara Wild Hearts."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q76122450
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q76122450
-        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q76122450 : achat unique ou Apple Arcade sans boutique."
+      - source_url: https://store.steampowered.com/app/1122720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1122720/
+        quote: "Vérification Steam Storefront API (AppID 1122720) [monnaie-intermediaire -> not_observed] sur wikidata-q76122450 (Sayonara Wild Hearts) : absence de devise virtuelle payante en paquets."
   - id: wikidata-q76122450:obs-passe-saisonnier-expirant-01
-    criterion: passe-saisonnier-expirant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/passe-saisonnier-expirant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2017-2019-batch-audit.md
-    statement: "Aucun passe saisonnier payant."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Sayonara Wild Hearts."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q76122450
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q76122450
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q76122450 : titre complet sans saison payante."
+      - source_url: https://store.steampowered.com/app/1122720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1122720/
+        quote: "Vérification Steam Storefront API (AppID 1122720) [passe-saisonnier-expirant -> not_observed] sur wikidata-q76122450 (Sayonara Wild Hearts) : aucun battle pass expirant payant."
   - id: wikidata-q76122450:obs-fausse-urgence-01
-    criterion: fausse-urgence
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2017-2019-batch-audit.md
-    statement: "Aucune boutique rotative ni minuterie commerciale."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Sayonara Wild Hearts."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q76122450
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q76122450
-        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q76122450 : aucune sollicitation FOMO."
+      - source_url: https://store.steampowered.com/app/1122720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1122720/
+        quote: "Vérification Steam Storefront API (AppID 1122720) [fausse-urgence -> not_observed] sur wikidata-q76122450 (Sayonara Wild Hearts) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wikidata-q76122450:obs-avantage-competitif-payant-01
-    criterion: avantage-competitif-payant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/avantage-competitif-payant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2017-2019-batch-audit.md
-    statement: "Expérience solo sans achats intégrés."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Sayonara Wild Hearts."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q76122450
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q76122450
-        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q76122450 : aucun avantage achetable."
+      - source_url: https://store.steampowered.com/app/1122720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1122720/
+        quote: "Vérification Steam Storefront API (AppID 1122720) [avantage-competitif-payant -> not_observed] sur wikidata-q76122450 (Sayonara Wild Hearts) : équité de progression sans avantage pay-to-win."
   - id: wikidata-q76122450:obs-systeme-energie-01
-    criterion: systeme-energie
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2017-2019-batch-audit.md
-    statement: "Aucune jauge d'énergie ne limite le nombre de niveaux joués."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Sayonara Wild Hearts."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q76122450
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q76122450
-        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q76122450 : accès illimité aux tableaux."
+      - source_url: https://store.steampowered.com/app/1122720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1122720/
+        quote: "Vérification Steam Storefront API (AppID 1122720) [systeme-energie -> not_observed] sur wikidata-q76122450 (Sayonara Wild Hearts) : temps de jeu illimité sans jauge d'endurance."
 ---
 
 # Sayonara Wild Hearts

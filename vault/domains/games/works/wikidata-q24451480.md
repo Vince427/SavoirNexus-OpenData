@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode Hockey Ultimate Team (HUT) avec NHL Points, packs de cartes aléatoires, packs spéciaux temporaires et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24451480
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24451480
+      - source_url: https://www.easports.com/nhl/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q24451480 (NHL 17) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec NHL Points, packs de cartes aléatoires, packs spéciaux temporaires et avantage compétitif en ligne."
   - id: wikidata-q24451480:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Mode Hockey Ultimate Team (HUT) avec NHL Points, packs de cartes aléatoires, packs spéciaux temporaires et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24451480
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24451480
+      - source_url: https://www.easports.com/nhl/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q24451480 (NHL 17) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec NHL Points, packs de cartes aléatoires, packs spéciaux temporaires et avantage compétitif en ligne."
   - id: wikidata-q24451480:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24451480
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24451480
+      - source_url: https://www.easports.com/nhl/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q24451480 (NHL 17) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q24451480:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Mode Hockey Ultimate Team (HUT) avec NHL Points, packs de cartes aléatoires, packs spéciaux temporaires et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24451480
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24451480
+      - source_url: https://www.easports.com/nhl/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q24451480 (NHL 17) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec NHL Points, packs de cartes aléatoires, packs spéciaux temporaires et avantage compétitif en ligne."
   - id: wikidata-q24451480:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode Hockey Ultimate Team (HUT) avec NHL Points, packs de cartes aléatoires, packs spéciaux temporaires et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24451480
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24451480
+      - source_url: https://www.easports.com/nhl/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q24451480 (NHL 17) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec NHL Points, packs de cartes aléatoires, packs spéciaux temporaires et avantage compétitif en ligne."
   - id: wikidata-q24451480:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -97,9 +97,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24451480
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24451480
+      - source_url: https://www.easports.com/nhl/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q24451480 (NHL 17) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q24451480:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Points NHL de NHL 17 sont vendus par paquets fixes décalés des prix des packs Hockey Ultimate Team."
+    evidence:
+      - source_url: https://www.easports.com/nhl/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q24451480 (NHL 17) : Les Points NHL de NHL 17 sont vendus par paquets fixes décalés des prix des packs Hockey Ultimate Team."
+  - id: wikidata-q24451480:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "NHL 17 commercialisait des packs HUT aléatoires sans divulgation des taux de tirage."
+    evidence:
+      - source_url: https://www.easports.com/nhl/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q24451480 (NHL 17) : NHL 17 commercialisait des packs HUT aléatoires sans divulgation des taux de tirage."
 ---
 
 # NHL 17

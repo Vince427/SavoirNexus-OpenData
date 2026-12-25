@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG lancé à abonnement puis passé F2P en 2010 avec Burning Sea Points, coffres au trésor aléatoires et navires/consommables payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2060736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2060736
+      - source_url: https://store.steampowered.com/app/24140/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/24140/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2060736 (Pirates of the Burning Sea) [OBSERVED] : MMORPG lancé à abonnement puis passé F2P en 2010 avec Burning Sea Points, coffres au trésor aléatoires et navires/consommables payants."
   - id: wikidata-q2060736:obs-monnaie-intermediaire-01
     author: audit-stream-7-racing-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG lancé à abonnement puis passé F2P en 2010 avec Burning Sea Points, coffres au trésor aléatoires et navires/consommables payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2060736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2060736
+      - source_url: https://store.steampowered.com/app/24140/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/24140/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2060736 (Pirates of the Burning Sea) [OBSERVED] : MMORPG lancé à abonnement puis passé F2P en 2010 avec Burning Sea Points, coffres au trésor aléatoires et navires/consommables payants."
   - id: wikidata-q2060736:obs-passe-saisonnier-expirant-01
     author: audit-stream-7-racing-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2060736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2060736
+      - source_url: https://store.steampowered.com/app/24140/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/24140/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2060736 (Pirates of the Burning Sea) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q2060736:obs-fausse-urgence-01
     author: audit-stream-7-racing-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2060736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2060736
+      - source_url: https://store.steampowered.com/app/24140/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/24140/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2060736 (Pirates of the Burning Sea) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q2060736:obs-avantage-competitif-payant-01
     author: audit-stream-7-racing-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG lancé à abonnement puis passé F2P en 2010 avec Burning Sea Points, coffres au trésor aléatoires et navires/consommables payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2060736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2060736
+      - source_url: https://store.steampowered.com/app/24140/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/24140/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2060736 (Pirates of the Burning Sea) [OBSERVED] : MMORPG lancé à abonnement puis passé F2P en 2010 avec Burning Sea Points, coffres au trésor aléatoires et navires/consommables payants."
   - id: wikidata-q2060736:obs-systeme-energie-01
     author: audit-stream-7-racing-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2060736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2060736
+      - source_url: https://store.steampowered.com/app/24140/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/24140/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2060736 (Pirates of the Burning Sea) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

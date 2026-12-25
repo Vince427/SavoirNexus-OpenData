@@ -145,6 +145,48 @@ observations:
       - source_url: https://store.steampowered.com/app/1976440/
         archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1976440/
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur counterside : affichage des taux d'invocation."
+  - id: counterside:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'évolution des unités au niveau 110 (Fusion Cores) et l'optimisation des équipements Maze créent un mur de ressources contournable par packs boutique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1976440/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1976440/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur counterside (Counterside) : L'évolution des unités au niveau 110 (Fusion Cores) et l'optimisation des équipements Maze créent un mur de ressources contournable par packs boutique."
+  - id: counterside:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs boutique affichent dès leur parution des étiquettes de réduction (« -50 % / x3 Valeur ») sans prix de référence pratiqué."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1976440/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1976440/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur counterside (Counterside) : Les packs boutique affichent dès leur parution des étiquettes de réduction (« -50 % / x3 Valeur ») sans prix de référence pratiqué."
+  - id: counterside:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le Consortium affiche nominativement la présence quotidienne et la participation aux combats coopératifs dont dépendent les récompenses collectives."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1976440/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1976440/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur counterside (Counterside) : Le Consortium affiche nominativement la présence quotidienne et la participation aux combats coopératifs dont dépendent les récompenses collectives."
 ---
 
 # Counterside

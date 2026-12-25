@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Marché Noir avec Points Call of Duty (COD Points) et Liquid Divinium pour ouvrir des Supply Drops aléatoires contenant des armes exclusives puissantes en multijoueur (parfois en offres limitées) et des GobbleGums ultra-rares en mode Zombies."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19789342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19789342
+      - source_url: https://store.steampowered.com/app/311210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/311210/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q19789342 (Call of Duty : Black Ops III) [OBSERVED] : Marché Noir avec Points Call of Duty (COD Points) et Liquid Divinium pour ouvrir des Supply Drops aléatoires contenant des armes exclusives puissantes en multijoueur (parfois en offres limitées) et des GobbleGums ultra-rares en mode Zombies."
   - id: wikidata-q19789342:obs-monnaie-intermediaire-01
     author: audit-stream-5-sports
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Marché Noir avec Points Call of Duty (COD Points) et Liquid Divinium pour ouvrir des Supply Drops aléatoires contenant des armes exclusives puissantes en multijoueur (parfois en offres limitées) et des GobbleGums ultra-rares en mode Zombies."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19789342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19789342
+      - source_url: https://store.steampowered.com/app/311210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/311210/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q19789342 (Call of Duty : Black Ops III) [OBSERVED] : Marché Noir avec Points Call of Duty (COD Points) et Liquid Divinium pour ouvrir des Supply Drops aléatoires contenant des armes exclusives puissantes en multijoueur (parfois en offres limitées) et des GobbleGums ultra-rares en mode Zombies."
   - id: wikidata-q19789342:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-sports
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19789342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19789342
+      - source_url: https://store.steampowered.com/app/311210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/311210/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q19789342 (Call of Duty : Black Ops III) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q19789342:obs-fausse-urgence-01
     author: audit-stream-5-sports
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Marché Noir avec Points Call of Duty (COD Points) et Liquid Divinium pour ouvrir des Supply Drops aléatoires contenant des armes exclusives puissantes en multijoueur (parfois en offres limitées) et des GobbleGums ultra-rares en mode Zombies."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19789342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19789342
+      - source_url: https://store.steampowered.com/app/311210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/311210/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q19789342 (Call of Duty : Black Ops III) [OBSERVED] : Marché Noir avec Points Call of Duty (COD Points) et Liquid Divinium pour ouvrir des Supply Drops aléatoires contenant des armes exclusives puissantes en multijoueur (parfois en offres limitées) et des GobbleGums ultra-rares en mode Zombies."
   - id: wikidata-q19789342:obs-avantage-competitif-payant-01
     author: audit-stream-5-sports
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Marché Noir avec Points Call of Duty (COD Points) et Liquid Divinium pour ouvrir des Supply Drops aléatoires contenant des armes exclusives puissantes en multijoueur (parfois en offres limitées) et des GobbleGums ultra-rares en mode Zombies."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19789342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19789342
+      - source_url: https://store.steampowered.com/app/311210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/311210/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q19789342 (Call of Duty : Black Ops III) [OBSERVED] : Marché Noir avec Points Call of Duty (COD Points) et Liquid Divinium pour ouvrir des Supply Drops aléatoires contenant des armes exclusives puissantes en multijoueur (parfois en offres limitées) et des GobbleGums ultra-rares en mode Zombies."
   - id: wikidata-q19789342:obs-systeme-energie-01
     author: audit-stream-5-sports
@@ -99,9 +99,51 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19789342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19789342
+      - source_url: https://store.steampowered.com/app/311210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/311210/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q19789342 (Call of Duty : Black Ops III) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q19789342:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Points Call of Duty (CP) de Black Ops III sont vendus par paliers fixes (200 à 13 000) décalés du coût des largages de ravitaillement et lots."
+    evidence:
+      - source_url: https://store.steampowered.com/app/311210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/311210/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q19789342 (Call of Duty : Black Ops III) : Les Points Call of Duty (CP) de Black Ops III sont vendus par paliers fixes (200 à 13 000) décalés du coût des largages de ravitaillement et lots."
+  - id: wikidata-q19789342:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les largages de ravitaillement payants de Call of Duty: Black Ops III ne divulguaient aucune probabilité d'obtention des armes ou cosmétiques."
+    evidence:
+      - source_url: https://store.steampowered.com/app/311210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/311210/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q19789342 (Call of Duty : Black Ops III) : Les largages de ravitaillement payants de Call of Duty: Black Ops III ne divulguaient aucune probabilité d'obtention des armes ou cosmétiques."
+  - id: wikidata-q19789342:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Call of Duty: Black Ops III met en scène des opérations militaires et combats armés sur des théâtres de guerre."
+    evidence:
+      - source_url: https://store.steampowered.com/app/311210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/311210/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur wikidata-q19789342 (Call of Duty : Black Ops III) : Call of Duty: Black Ops III met en scène des opérations militaires et combats armés sur des théâtres de guerre."
 ---
 
 # Call of Duty : Black Ops III

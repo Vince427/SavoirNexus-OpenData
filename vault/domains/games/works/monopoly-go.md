@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les paquets d'autocollants et coffres distribuent des recompenses selon un tirage aleatoire."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q124179369
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q124179369
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur monopoly-go (Q124179369) : Les paquets d'autocollants et coffres distribuent des recompenses selon un tirage aleatoire."
   - id: monopoly-go:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les lancers de des et billets sont vendus sous forme de packs en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q124179369
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q124179369
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur monopoly-go (Q124179369) : Les lancers de des et billets sont vendus sous forme de packs en boutique."
   - id: monopoly-go:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les tournois et jalons d'evenements expirent apres quelques jours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q124179369
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q124179369
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur monopoly-go (Q124179369) : Les tournois et jalons d'evenements expirent apres quelques jours."
   - id: monopoly-go:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Des fenetres promotionnelles avec compte a rebours apparaissent regulierement a l'ecran."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q124179369
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q124179369
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur monopoly-go (Q124179369) : Des fenetres promotionnelles avec compte a rebours apparaissent regulierement a l'ecran."
   - id: monopoly-go:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "L'achat de des procure un avantage direct dans le classement des tournois entre joueurs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q124179369
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q124179369
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur monopoly-go (Q124179369) : L'achat de des procure un avantage direct dans le classement des tournois entre joueurs."
   - id: monopoly-go:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La jauge de lancers de des est plafonnee et limite la duree des sessions sans paiement."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q124179369
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q124179369
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
         quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur monopoly-go (Q124179369) : La jauge de lancers de des est plafonnee et limite la duree des sessions sans paiement."
   - id: monopoly-go:obs-tarification-dynamique-01
     criterion: tarification-dynamique
@@ -110,8 +110,8 @@ observations:
     audit_trail: docs/audits/2026-11-cataloged-and-eu-criteria-audit.md
     statement: "Ajuste dynamiquement le prix et la composition des offres de dés et d'autocollants d'un compte à l'autre via le moteur de profilage comportemental Playgami selon l'historique de dépense."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q124179369
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q124179369
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
         quote: "Relevé UE [tarification-dynamique -> observed] sur monopoly-go : offres et paliers de prix de lots personnalisés algorithmiquement selon la valeur estimée du joueur."
   - id: monopoly-go:obs-recompense-quotidienne-01
     author: savoirnexus-audit
@@ -183,6 +183,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Monopoly_Go!
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Monopoly_Go!
         quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur monopoly-go : Les offres pop-up de la boutique affichent des prix barrés et mentions de bonus permanents sur des packs de dés qui ne sont pas vendus au ta"
+  - id: monopoly-go:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Des fenêtres promotionnelles d'achat plein écran surgissent soudainement au-dessus du bouton central « Lancer » pendant des tapotements rapides répétés."
+    evidence:
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur monopoly-go (Monopoly GO!) : Des fenêtres promotionnelles d'achat plein écran surgissent soudainement au-dessus du bouton central « Lancer » pendant des tapotements rapides répétés."
+  - id: monopoly-go:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les boîtes de dialogue de rejet d'offres limitées soulignent la perte définitive de la récompense proposée et minimisent visuellement le bouton de fermeture."
+    evidence:
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur monopoly-go (Monopoly GO!) : Les boîtes de dialogue de rejet d'offres limitées soulignent la perte définitive de la récompense proposée et minimisent visuellement le bouton de fermeture."
+  - id: monopoly-go:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les mécaniques de Fermeture et Braquage ciblent directement les amis, et les Événements Partenaires bloquent les récompenses des coéquipiers lorsqu'un partenaire est inactif."
+    evidence:
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur monopoly-go (Monopoly GO!) : Les mécaniques de Fermeture et Braquage ciblent directement les amis, et les Événements Partenaires bloquent les récompenses des coéquipiers lorsqu'un partenaire est inactif."
 ---
 
 # Monopoly GO!

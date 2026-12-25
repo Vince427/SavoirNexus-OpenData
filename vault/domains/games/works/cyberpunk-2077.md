@@ -101,6 +101,62 @@ observations:
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1091500/Cyberpunk_2077/
         quote: "Audit structurel [systeme-energie] sur cyberpunk-2077 : accès continu aux parties sans système de vies ou d'énergie payant."
 
+  - id: cyberpunk-2077:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur cyberpunk-2077 (Cyberpunk 2077) : violence graphique et gore explicites déclarés."
+  - id: cyberpunk-2077:obs-sexualite-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/sexualite
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Comporte des scènes explicites de nudité ou de contenu sexuel adulte (descripteur de contenu Steam [1] : Nudité / Contenu sexuel)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+        quote: "Vérification Steam content_descriptors [ids=[1] Nudity/Sexual Content] sur cyberpunk-2077 (Cyberpunk 2077) : présence déclarée de nudité ou de scènes sexuelles explicites."
+  - id: cyberpunk-2077:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Inclut explicitement le suicide d'un personnage central (Evelyn Parker) ainsi qu'une fin jouable dédiée au suicide du protagoniste."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+        quote: "Vérification thématique [suicide -> observed] sur cyberpunk-2077 (Cyberpunk 2077) : Inclut explicitement le suicide d'un personnage central (Evelyn Parker) ainsi qu'une fin jouable dédiée au suicide du protagoniste."
+  - id: cyberpunk-2077:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Explore la gouvernance corporatocratique, la corruption électorale et l'hyper-capitalisme dérégulé à Night City."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+        quote: "Vérification thématique [politique-centrale -> observed] sur cyberpunk-2077 (Cyberpunk 2077) : Explore la gouvernance corporatocratique, la corruption électorale et l'hyper-capitalisme dérégulé à Night City."
 ---
 
 # Cyberpunk 2077

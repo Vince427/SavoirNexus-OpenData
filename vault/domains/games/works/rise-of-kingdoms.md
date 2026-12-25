@@ -145,6 +145,90 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Rise_of_Kingdoms
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Rise_of_Kingdoms
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur rise-of-kingdoms : affichage des taux dans l'interface."
+  - id: rise-of-kingdoms:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les délais de construction et de recherche T5 passent de quelques minutes à plus de 100 jours par technologie aux niveaux d'Hôtel de Ville 22–25, contournables via accélérateurs et Gemmes payants."
+    evidence:
+      - source_url: https://apps.apple.com/app/id1354260888
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id1354260888
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur rise-of-kingdoms (Rise of Kingdoms) : Les délais de construction et de recherche T5 passent de quelques minutes à plus de 100 jours par technologie aux niveaux d'Hôtel de Ville 22–25, contournables via accélérateurs et Gemmes payants."
+  - id: rise-of-kingdoms:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les offres de progression affichent en continu des badges « +1 000 % à +2 000 % Valeur » et prix barrés fictifs."
+    evidence:
+      - source_url: https://apps.apple.com/app/id1354260888
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id1354260888
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur rise-of-kingdoms (Rise of Kingdoms) : Les offres de progression affichent en continu des badges « +1 000 % à +2 000 % Valeur » et prix barrés fictifs."
+  - id: rise-of-kingdoms:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les boutons d'accélération et de soin immédiats en Gemmes remplacent les boutons gratuits dans Rise of Kingdoms dès l'épuisement d'une ressource, favorisant les dépenses involontaires."
+    evidence:
+      - source_url: https://apps.apple.com/app/id1354260888
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id1354260888
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur rise-of-kingdoms (Rise of Kingdoms) : Les boutons d'accélération et de soin immédiats en Gemmes remplacent les boutons gratuits dans Rise of Kingdoms dès l'épuisement d'une ressource, favorisant les dépenses involontaires."
+  - id: rise-of-kingdoms:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les alertes d'expiration de bouclier et d'offres limitées cadrent le refus comme une exposition de la cité et une perte définitive de bonus."
+    evidence:
+      - source_url: https://apps.apple.com/app/id1354260888
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id1354260888
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur rise-of-kingdoms (Rise of Kingdoms) : Les alertes d'expiration de bouclier et d'offres limitées cadrent le refus comme une exposition de la cité et une perte définitive de bonus."
+  - id: rise-of-kingdoms:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les guerres Royaume contre Royaume (KvK) et tableaux d'alliance tracent nominativement les dons, aides et points de victoire quotidiens ; l'inactivité ou le manque de puissance expose à l'exclusion ou au pillage."
+    evidence:
+      - source_url: https://apps.apple.com/app/id1354260888
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id1354260888
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur rise-of-kingdoms (Rise of Kingdoms) : Les guerres Royaume contre Royaume (KvK) et tableaux d'alliance tracent nominativement les dons, aides et points de victoire quotidiens ; l'inactivité ou le manque de puissance expose à l'exclusion ou au pillage."
+  - id: rise-of-kingdoms:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs surgissants s'adaptent dynamiquement aux défaites, paliers et dépenses antérieures du compte avec escalade de prix."
+    evidence:
+      - source_url: https://apps.apple.com/app/id1354260888
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id1354260888
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur rise-of-kingdoms (Rise of Kingdoms) : Les packs surgissants s'adaptent dynamiquement aux défaites, paliers et dépenses antérieures du compte avec escalade de prix."
 ---
 
 # Rise of Kingdoms

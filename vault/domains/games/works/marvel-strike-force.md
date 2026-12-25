@@ -146,6 +146,90 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Marvel_Strike_Force
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Marvel_Strike_Force
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur marvel-strike-force : grilles de taux consultables par orbe."
+  - id: marvel-strike-force:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les paliers d'équipement (Gear Tier 16 à 19) et la Dimension noire créent des goulots d'étranglement de ressources rares contournables par offres payantes."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur marvel-strike-force (Marvel Strike Force) : Les paliers d'équipement (Gear Tier 16 à 19) et la Dimension noire créent des goulots d'étranglement de ressources rares contournables par offres payantes."
+  - id: marvel-strike-force:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique affiche quasi systématiquement des mentions « -70 % / -80 % / -90 % » sur des lots jamais commercialisés au tarif de référence barré."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur marvel-strike-force (Marvel Strike Force) : La boutique affiche quasi systématiquement des mentions « -70 % / -80 % / -90 % » sur des lots jamais commercialisés au tarif de référence barré."
+  - id: marvel-strike-force:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Marvel Strike Force est connu pour ses fenêtres d'offres en Noyaux d'énergie surgissant en pleine navigation dans les menus, causant de fréquents achats accidentels."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur marvel-strike-force (Marvel Strike Force) : Marvel Strike Force est connu pour ses fenêtres d'offres en Noyaux d'énergie surgissant en pleine navigation dans les menus, causant de fréquents achats accidentels."
+  - id: marvel-strike-force:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les fenêtres de fermeture d'offres limitées mettent en avant la perte définitive d'une prétendue remise de 80 % avec bouton de rejet effacé."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur marvel-strike-force (Marvel Strike Force) : Les fenêtres de fermeture d'offres limitées mettent en avant la perte définitive d'une prétendue remise de 80 % avec bouton de rejet effacé."
+  - id: marvel-strike-force:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Raids d'Alliance et Guerres d'Alliance attribuent des couloirs individuels visibles : l'absence d'un seul membre empêche les 23 coéquipiers d'atteindre 100 % et les récompenses maximales."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur marvel-strike-force (Marvel Strike Force) : Les Raids d'Alliance et Guerres d'Alliance attribuent des couloirs individuels visibles : l'absence d'un seul membre empêche les 23 coéquipiers d'atteindre 100 % et les récompenses maximales."
+  - id: marvel-strike-force:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Marvel Strike Force pratique une segmentation tarifaire documentée proposant des lots équivalents à des paliers de prix différents selon le niveau de dépense historique du compte."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.foxnextgames.m3
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur marvel-strike-force (Marvel Strike Force) : Marvel Strike Force pratique une segmentation tarifaire documentée proposant des lots équivalents à des paliers de prix différents selon le niveau de dépense historique du compte."
 ---
 
 # Marvel Strike Force

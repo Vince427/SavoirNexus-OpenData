@@ -18,89 +18,89 @@ cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2
 tags: [jeu, audited, released, simulation]
 observations:
   - id: wikidata-q2618283:obs-coffre-aleatoire-01
-    criterion: coffre-aleatoire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/coffre-aleatoire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
-    statement: "Aucun coffre aléatoire payant ni tirage gacha intégré au jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Cities XL 2012."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618283
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2618283
-        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q2618283 : absence de mécanique de hasard payant à l'ouverture."
+      - source_url: https://store.steampowered.com/app/201760/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/201760/
+        quote: "Vérification Steam Storefront API (AppID 201760) [coffre-aleatoire -> not_observed] sur wikidata-q2618283 (Cities XL 2012) : modèle d'achat direct sans achats intégrés (catégorie 35 absente), aucun tirage payant aléatoire."
   - id: wikidata-q2618283:obs-monnaie-intermediaire-01
-    criterion: monnaie-intermediaire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/monnaie-intermediaire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
-    statement: "Aucune monnaie virtuelle intermédiaire vendue en packs contre argent réel."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Cities XL 2012."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618283
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2618283
-        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q2618283 : tarification directe sans devise virtuelle dédiée."
+      - source_url: https://store.steampowered.com/app/201760/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/201760/
+        quote: "Vérification Steam Storefront API (AppID 201760) [monnaie-intermediaire -> not_observed] sur wikidata-q2618283 (Cities XL 2012) : absence de devise virtuelle payante en paquets."
   - id: wikidata-q2618283:obs-passe-saisonnier-expirant-01
-    criterion: passe-saisonnier-expirant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/passe-saisonnier-expirant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
-    statement: "Aucun passe saisonnier payant à paliers expirant à échéance."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Cities XL 2012."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618283
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2618283
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q2618283 : absence de passe de combat périodique à perte sèche."
+      - source_url: https://store.steampowered.com/app/201760/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/201760/
+        quote: "Vérification Steam Storefront API (AppID 201760) [passe-saisonnier-expirant -> not_observed] sur wikidata-q2618283 (Cities XL 2012) : aucun battle pass expirant payant."
   - id: wikidata-q2618283:obs-fausse-urgence-01
-    criterion: fausse-urgence
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
-    statement: "Aucune boutique rotative ni compte à rebours promotionnel artificiel en jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Cities XL 2012."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618283
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2618283
-        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q2618283 : absence d'offres éphémères à minuterie trompeuse."
+      - source_url: https://store.steampowered.com/app/201760/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/201760/
+        quote: "Vérification Steam Storefront API (AppID 201760) [fausse-urgence -> not_observed] sur wikidata-q2618283 (Cities XL 2012) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wikidata-q2618283:obs-avantage-competitif-payant-01
-    criterion: avantage-competitif-payant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/avantage-competitif-payant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
-    statement: "Aucun bonus de statistiques ni avantage compétitif payant vendu en supplément."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Cities XL 2012."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618283
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2618283
-        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q2618283 : équité complète de gameplay sans puissance achetable."
+      - source_url: https://store.steampowered.com/app/201760/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/201760/
+        quote: "Vérification Steam Storefront API (AppID 201760) [avantage-competitif-payant -> not_observed] sur wikidata-q2618283 (Cities XL 2012) : équité de progression sans avantage pay-to-win."
   - id: wikidata-q2618283:obs-systeme-energie-01
-    criterion: systeme-energie
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
-    statement: "Aucune jauge d'énergie ni minuterie d'attente bridant les sessions de jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Cities XL 2012."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618283
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2618283
-        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q2618283 : accès illimité aux parties sans compteur d'endurance."
+      - source_url: https://store.steampowered.com/app/201760/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/201760/
+        quote: "Vérification Steam Storefront API (AppID 201760) [systeme-energie -> not_observed] sur wikidata-q2618283 (Cities XL 2012) : temps de jeu illimité sans jauge d'endurance."
 ---
 
 # Cities XL 2012

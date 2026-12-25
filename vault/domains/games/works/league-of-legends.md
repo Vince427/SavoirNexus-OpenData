@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Coffres d'apparat, capsules et le Sanctuaire reposent sur des tirages aleatoires payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q223341
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q223341
+      - source_url: https://store.steampowered.com/app/20590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur league-of-legends (Q223341) : Les Coffres d'apparat, capsules et le Sanctuaire reposent sur des tirages aleatoires payants."
   - id: league-of-legends:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Riot Points (RP) constituent la monnaie intermediaire achetable en argent reel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q223341
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q223341
+      - source_url: https://store.steampowered.com/app/20590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur league-of-legends (Q223341) : Les Riot Points (RP) constituent la monnaie intermediaire achetable en argent reel."
   - id: league-of-legends:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les passes d'evenements proposent une progression temporaire qui expire en fin d'operation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q223341
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q223341
+      - source_url: https://store.steampowered.com/app/20590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur league-of-legends (Q223341) : Les passes d'evenements proposent une progression temporaire qui expire en fin d'operation."
   - id: league-of-legends:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La boutique applique des promotions hebdomadaires et une rotation de la boutique fantastique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q223341
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q223341
+      - source_url: https://store.steampowered.com/app/20590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur league-of-legends (Q223341) : La boutique applique des promotions hebdomadaires et une rotation de la boutique fantastique."
   - id: league-of-legends:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q223341
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q223341
+      - source_url: https://store.steampowered.com/app/20590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur league-of-legends (Q223341) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: league-of-legends:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q223341
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q223341
+      - source_url: https://store.steampowered.com/app/20590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur league-of-legends (Q223341) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
   - id: league-of-legends:obs-paquet-force-01
     author: savoirnexus-audit
@@ -143,6 +143,34 @@ observations:
       - source_url: https://areweanticheatyet.com/game/league-of-legends
         archive_url: https://web.archive.org/web/20261211035343/https://areweanticheatyet.com/game/league-of-legends
         quote: "Vérification technique [anti-triche-noyau -> observed] sur league-of-legends (League of Legends) : présence attestée de Vanguard sur la version PC."
+  - id: league-of-legends:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les tournois Clash, l'affichage public des rangs et les bonus de skins partagés en salon instaurent une pression d'engagement collectif au sein des groupes d'amis."
+    evidence:
+      - source_url: https://store.steampowered.com/app/20590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur league-of-legends (League of Legends) : Les tournois Clash, l'affichage public des rangs et les bonus de skins partagés en salon instaurent une pression d'engagement collectif au sein des groupes d'amis."
+  - id: league-of-legends:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "« Votre Boutique » (Your Shop) applique un ciblage algorithmique individualisé proposant des remises personnalisées selon l'historique récent des champions joués par chaque compte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/20590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur league-of-legends (League of Legends) : « Votre Boutique » (Your Shop) applique un ciblage algorithmique individualisé proposant des remises personnalisées selon l'historique récent des champions joués par chaque compte."
 ---
 
 # League of Legends

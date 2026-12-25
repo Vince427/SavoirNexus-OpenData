@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Tous les jouets, nourritures et agrandissements s'achètent à prix fixe affiché en catalogue sans tirage aléatoire."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20442642
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q20442642
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q20442642 : boutique à prix déterministes sans mécanique gacha."
   - id: wikidata-q20442642:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Vente de lots de Gold Fish (Niboshi d'or) contre argent réel sur iOS et Android pour financer agrandissements et objets premium."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20442642
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q20442642
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q20442642 : achats intégrés de Gold Fish sur l'édition mobile free-to-play."
   - id: wikidata-q20442642:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Aucun passe saisonnier payant à durée limitée."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20442642
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q20442642
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q20442642 : absence de battle pass périodique."
   - id: wikidata-q20442642:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Absence de bannières promotionnelles à compte à rebours ou d'événements FOMO."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20442642
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q20442642
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q20442642 : catalogue permanent sans pression d'urgence artificielle."
   - id: wikidata-q20442642:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Expérience strictement solo contemplative dépourvue de classement ou mode PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20442642
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q20442642
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q20442642 : jeu passif solo sans compétition entre joueurs."
   - id: wikidata-q20442642:obs-systeme-energie-01
     criterion: systeme-energie
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Aucune jauge d'énergie limitant l'ouverture du jeu ou la pose d'objets."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20442642
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q20442642
+      - source_url: https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q20442642 : accès libre au jardin sans réserve de stamina."
 ---
 

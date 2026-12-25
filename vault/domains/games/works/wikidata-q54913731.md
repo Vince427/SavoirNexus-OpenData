@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Action-RPG F2P (mobile/Switch) avec Gemmes (devise premium), Coffres Anciens/Légendaires aléatoires (Elder/Legendary Chests), offres limitées à minuteur, accélérateurs de construction et équipement utilisable en Arène PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913731
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913731
+      - source_url: https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bethsoft.blade
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q54913731 (The Elder Scrolls: Blades) [OBSERVED] : Action-RPG F2P (mobile/Switch) avec Gemmes (devise premium), Coffres Anciens/Légendaires aléatoires (Elder/Legendary Chests), offres limitées à minuteur, accélérateurs de construction et équipement utilisable en Arène PvP."
   - id: wikidata-q54913731:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Action-RPG F2P (mobile/Switch) avec Gemmes (devise premium), Coffres Anciens/Légendaires aléatoires (Elder/Legendary Chests), offres limitées à minuteur, accélérateurs de construction et équipement utilisable en Arène PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913731
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913731
+      - source_url: https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bethsoft.blade
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q54913731 (The Elder Scrolls: Blades) [OBSERVED] : Action-RPG F2P (mobile/Switch) avec Gemmes (devise premium), Coffres Anciens/Légendaires aléatoires (Elder/Legendary Chests), offres limitées à minuteur, accélérateurs de construction et équipement utilisable en Arène PvP."
   - id: wikidata-q54913731:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913731
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913731
+      - source_url: https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bethsoft.blade
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q54913731 (The Elder Scrolls: Blades) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q54913731:obs-fausse-urgence-01
     author: audit-stream-1-action-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Action-RPG F2P (mobile/Switch) avec Gemmes (devise premium), Coffres Anciens/Légendaires aléatoires (Elder/Legendary Chests), offres limitées à minuteur, accélérateurs de construction et équipement utilisable en Arène PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913731
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913731
+      - source_url: https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bethsoft.blade
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q54913731 (The Elder Scrolls: Blades) [OBSERVED] : Action-RPG F2P (mobile/Switch) avec Gemmes (devise premium), Coffres Anciens/Légendaires aléatoires (Elder/Legendary Chests), offres limitées à minuteur, accélérateurs de construction et équipement utilisable en Arène PvP."
   - id: wikidata-q54913731:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Action-RPG F2P (mobile/Switch) avec Gemmes (devise premium), Coffres Anciens/Légendaires aléatoires (Elder/Legendary Chests), offres limitées à minuteur, accélérateurs de construction et équipement utilisable en Arène PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913731
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913731
+      - source_url: https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bethsoft.blade
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q54913731 (The Elder Scrolls: Blades) [OBSERVED] : Action-RPG F2P (mobile/Switch) avec Gemmes (devise premium), Coffres Anciens/Légendaires aléatoires (Elder/Legendary Chests), offres limitées à minuteur, accélérateurs de construction et équipement utilisable en Arène PvP."
   - id: wikidata-q54913731:obs-systeme-energie-01
     author: audit-stream-1-action-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54913731
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913731
+      - source_url: https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bethsoft.blade
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54913731 (The Elder Scrolls: Blades) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q54913731:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -116,6 +116,62 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/The_Elder_Scrolls:_Blades
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/The_Elder_Scrolls:_Blades
         quote: "Vérification [connexion-permanente-solo -> observed] sur The Elder Scrolls Blades : donjons et ville solo dépendants d'une connexion continue aux serveurs Bethesda."
+  - id: wikidata-q54913731:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Gemmes de The Elder Scrolls: Blades sont vendues par paliers fixes (50 à 14 000) décalés du prix des coffres légendaires (2 500 Gemmes)."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q54913731 (The Elder Scrolls: Blades) : Les Gemmes de The Elder Scrolls: Blades sont vendues par paliers fixes (50 à 14 000) décalés du prix des coffres légendaires (2 500 Gemmes)."
+  - id: wikidata-q54913731:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "The Elder Scrolls: Blades intègre des cadeaux quotidiens et récompenses de connexion régulières."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q54913731 (The Elder Scrolls: Blades) : The Elder Scrolls: Blades intègre des cadeaux quotidiens et récompenses de connexion régulières."
+  - id: wikidata-q54913731:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "The Elder Scrolls: Blades imposait des minuteurs d'ouverture de coffres (3 à 24 heures) et des murs d'amélioration de ville contournables contre des Gemmes payantes."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q54913731 (The Elder Scrolls: Blades) : The Elder Scrolls: Blades imposait des minuteurs d'ouverture de coffres (3 à 24 heures) et des murs d'amélioration de ville contournables contre des Gemmes payantes."
+  - id: wikidata-q54913731:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "The Elder Scrolls: Blades affichait dès le lancement des offres « -50 % » et prix barrés sur des objets jamais vendus au plein tarif."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bethsoft.blade
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q54913731 (The Elder Scrolls: Blades) : The Elder Scrolls: Blades affichait dès le lancement des offres « -50 % » et prix barrés sur des objets jamais vendus au plein tarif."
 ---
 
 # The Elder Scrolls: Blades

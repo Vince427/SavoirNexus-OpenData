@@ -127,6 +127,20 @@ observations:
       - source_url: https://tcgpocket.pokemon.com/
         archive_url: https://web.archive.org/web/20261224000000/https://tcgpocket.pokemon.com/
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur pokemon-tcg-pocket : L'écran Taux d'apparition expose avant ouverture la probabilité exacte de chaque carte individuelle au centième de pourcent selon sa positio"
+  - id: pokemon-tcg-pocket:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Cadeaux quotidiens de connexion, boosters gratuits à rechargement horaire plafonné et campagnes de présence sur plusieurs jours incitant à ouvrir l'application chaque jour."
+    evidence:
+      - source_url: https://tcgpocket.pokemon.com/
+        archive_url: https://web.archive.org/web/20261117000000/https://tcgpocket.pokemon.com/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur pokemon-tcg-pocket (Pokémon TCG Pocket) : Cadeaux quotidiens de connexion, boosters gratuits à rechargement horaire plafonné et campagnes de présence sur plusieurs jours incitant à ouvrir l'application chaque jour."
 ---
 
 # Pokémon TCG Pocket

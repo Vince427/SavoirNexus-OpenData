@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Intégrait des Crédits (devise premium), une boutique cosmétique rotative à minuteur (Marketplace), des Shipments aléatoires (système de boîte à butin avec pitié à 100 tirages) et la vente controversée de consommables payants (Hero's Catalysts / Fragment Extractors) accélérant l'XP et les ressources. (Note : les Hero Challenge Cards étaient des Battle Passes payants à 1000 Crédits mais sans date d'expiration)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54666134
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54666134
+      - source_url: https://store.steampowered.com/app/997070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/997070/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q54666134 (Avengers) [OBSERVED] : Intégrait des Crédits (devise premium), une boutique cosmétique rotative à minuteur (Marketplace), des Shipments aléatoires (système de boîte à butin avec pitié à 100 tirages) et la vente controversée de consommables payants (Hero's Catalysts / Fragment Extractors) accélérant l'XP et les ressources. (Note : les Hero Challenge Cards étaient des Battle Passes payants à 1000 Crédits mais sans date d'expiration)."
   - id: wikidata-q54666134:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Intégrait des Crédits (devise premium), une boutique cosmétique rotative à minuteur (Marketplace), des Shipments aléatoires (système de boîte à butin avec pitié à 100 tirages) et la vente controversée de consommables payants (Hero's Catalysts / Fragment Extractors) accélérant l'XP et les ressources. (Note : les Hero Challenge Cards étaient des Battle Passes payants à 1000 Crédits mais sans date d'expiration)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54666134
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54666134
+      - source_url: https://store.steampowered.com/app/997070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/997070/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q54666134 (Avengers) [OBSERVED] : Intégrait des Crédits (devise premium), une boutique cosmétique rotative à minuteur (Marketplace), des Shipments aléatoires (système de boîte à butin avec pitié à 100 tirages) et la vente controversée de consommables payants (Hero's Catalysts / Fragment Extractors) accélérant l'XP et les ressources. (Note : les Hero Challenge Cards étaient des Battle Passes payants à 1000 Crédits mais sans date d'expiration)."
   - id: wikidata-q54666134:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54666134
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54666134
+      - source_url: https://store.steampowered.com/app/997070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/997070/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q54666134 (Avengers) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q54666134:obs-fausse-urgence-01
     author: audit-stream-3-horror
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Intégrait des Crédits (devise premium), une boutique cosmétique rotative à minuteur (Marketplace), des Shipments aléatoires (système de boîte à butin avec pitié à 100 tirages) et la vente controversée de consommables payants (Hero's Catalysts / Fragment Extractors) accélérant l'XP et les ressources. (Note : les Hero Challenge Cards étaient des Battle Passes payants à 1000 Crédits mais sans date d'expiration)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54666134
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54666134
+      - source_url: https://store.steampowered.com/app/997070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/997070/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q54666134 (Avengers) [OBSERVED] : Intégrait des Crédits (devise premium), une boutique cosmétique rotative à minuteur (Marketplace), des Shipments aléatoires (système de boîte à butin avec pitié à 100 tirages) et la vente controversée de consommables payants (Hero's Catalysts / Fragment Extractors) accélérant l'XP et les ressources. (Note : les Hero Challenge Cards étaient des Battle Passes payants à 1000 Crédits mais sans date d'expiration)."
   - id: wikidata-q54666134:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Intégrait des Crédits (devise premium), une boutique cosmétique rotative à minuteur (Marketplace), des Shipments aléatoires (système de boîte à butin avec pitié à 100 tirages) et la vente controversée de consommables payants (Hero's Catalysts / Fragment Extractors) accélérant l'XP et les ressources. (Note : les Hero Challenge Cards étaient des Battle Passes payants à 1000 Crédits mais sans date d'expiration)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54666134
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54666134
+      - source_url: https://store.steampowered.com/app/997070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/997070/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q54666134 (Avengers) [OBSERVED] : Intégrait des Crédits (devise premium), une boutique cosmétique rotative à minuteur (Marketplace), des Shipments aléatoires (système de boîte à butin avec pitié à 100 tirages) et la vente controversée de consommables payants (Hero's Catalysts / Fragment Extractors) accélérant l'XP et les ressources. (Note : les Hero Challenge Cards étaient des Battle Passes payants à 1000 Crédits mais sans date d'expiration)."
   - id: wikidata-q54666134:obs-systeme-energie-01
     author: audit-stream-3-horror
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54666134
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54666134
+      - source_url: https://store.steampowered.com/app/997070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/997070/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54666134 (Avengers) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q54666134:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Crédits de Marvel's Avengers étaient vendus en paliers fixes (500, 1 000, 2 200) décalés du prix des tenues exotiques (1 400 Crédits)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/997070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/997070/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q54666134 (Avengers) : Les Crédits de Marvel's Avengers étaient vendus en paliers fixes (500, 1 000, 2 200) décalés du prix des tenues exotiques (1 400 Crédits)."
+  - id: wikidata-q54666134:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Marvel's Avengers proposait des lots de tenues lancés directement avec un prix barré."
+    evidence:
+      - source_url: https://store.steampowered.com/app/997070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/997070/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q54666134 (Avengers) : La boutique de Marvel's Avengers proposait des lots de tenues lancés directement avec un prix barré."
 ---
 
 # Avengers

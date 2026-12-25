@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q85738917
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q85738917
+      - source_url: https://store.steampowered.com/app/1519310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1519310/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q85738917 (AI Dungeon 2) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q85738917:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-b2
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu d'aventure textuel IA freemium/abonnement : devise payante (**Dragon Scales**) et système de barre d'énergie (**Energy**) limitant le nombre d'actions IA par session pour les joueurs gratuits (avant passage aux paliers d'abonnement)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q85738917
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q85738917
+      - source_url: https://store.steampowered.com/app/1519310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1519310/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q85738917 (AI Dungeon 2) [OBSERVED] : Jeu d'aventure textuel IA freemium/abonnement : devise payante (**Dragon Scales**) et système de barre d'énergie (**Energy**) limitant le nombre d'actions IA par session pour les joueurs gratuits (avant passage aux paliers d'abonnement)."
   - id: wikidata-q85738917:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-b2
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q85738917
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q85738917
+      - source_url: https://store.steampowered.com/app/1519310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1519310/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q85738917 (AI Dungeon 2) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q85738917:obs-fausse-urgence-01
     author: audit-stream-4-indie-b2
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q85738917
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q85738917
+      - source_url: https://store.steampowered.com/app/1519310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1519310/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q85738917 (AI Dungeon 2) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q85738917:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-b2
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q85738917
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q85738917
+      - source_url: https://store.steampowered.com/app/1519310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1519310/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q85738917 (AI Dungeon 2) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q85738917:obs-systeme-energie-01
     author: audit-stream-4-indie-b2
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu d'aventure textuel IA freemium/abonnement : devise payante (**Dragon Scales**) et système de barre d'énergie (**Energy**) limitant le nombre d'actions IA par session pour les joueurs gratuits (avant passage aux paliers d'abonnement)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q85738917
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q85738917
+      - source_url: https://store.steampowered.com/app/1519310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1519310/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q85738917 (AI Dungeon 2) [OBSERVED] : Jeu d'aventure textuel IA freemium/abonnement : devise payante (**Dragon Scales**) et système de barre d'énergie (**Energy**) limitant le nombre d'actions IA par session pour les joueurs gratuits (avant passage aux paliers d'abonnement)."
 ---
 

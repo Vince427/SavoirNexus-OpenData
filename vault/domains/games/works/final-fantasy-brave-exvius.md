@@ -146,6 +146,34 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Final_Fantasy_Brave_Exvius
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Final_Fantasy_Brave_Exvius
         quote: "Relevé Palier 2 [paquet-force -> observed] sur final-fantasy-brave-exvius : lots de Lapis à tranches fixes."
+  - id: final-fantasy-brave-exvius:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Final Fantasy Brave Exvius affichait en jeu les taux chiffrés complets de chaque unité par rareté (Neo Vision, 5★) dans l'onglet Taux de chaque bannière."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFBEWW
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFBEWW
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur final-fantasy-brave-exvius (Final Fantasy Brave Exvius) : Final Fantasy Brave Exvius affichait en jeu les taux chiffrés complets de chaque unité par rareté (Neo Vision, 5★) dans l'onglet Taux de chaque bannière."
+  - id: final-fantasy-brave-exvius:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'éveil des unités Neo Vision et leurs paliers EX+3 exigeaient de multiples doublons et matériaux rares contournables par tirages et packs payants."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFBEWW
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFBEWW
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur final-fantasy-brave-exvius (Final Fantasy Brave Exvius) : L'éveil des unités Neo Vision et leurs paliers EX+3 exigeaient de multiples doublons et matériaux rares contournables par tirages et packs payants."
 ---
 
 # Final Fantasy Brave Exvius

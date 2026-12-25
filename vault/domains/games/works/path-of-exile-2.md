@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Boites mysteres cosmetiques partagent leur systeme de tirage aleatoire."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q75135732
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q75135732
+      - source_url: https://store.steampowered.com/app/2694490/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur path-of-exile-2 (Q75135732) : Les Boites mysteres cosmetiques partagent leur systeme de tirage aleatoire."
   - id: path-of-exile-2:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Points Path of Exile servent de monnaie intermediaire pour la boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q75135732
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q75135732
+      - source_url: https://store.steampowered.com/app/2694490/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur path-of-exile-2 (Q75135732) : Les Points Path of Exile servent de monnaie intermediaire pour la boutique."
   - id: path-of-exile-2:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun passe saisonnier payant a expiration temporelle n'est integre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q75135732
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q75135732
+      - source_url: https://store.steampowered.com/app/2694490/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> not_observed] sur path-of-exile-2 (Q75135732) : Aucun passe saisonnier payant a expiration temporelle n'est integre."
   - id: path-of-exile-2:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La boutique propose des offres cosmetiques en rotation periodique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q75135732
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q75135732
+      - source_url: https://store.steampowered.com/app/2694490/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur path-of-exile-2 (Q75135732) : La boutique propose des offres cosmetiques en rotation periodique."
   - id: path-of-exile-2:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q75135732
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q75135732
+      - source_url: https://store.steampowered.com/app/2694490/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur path-of-exile-2 (Q75135732) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: path-of-exile-2:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q75135732
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q75135732
+      - source_url: https://store.steampowered.com/app/2694490/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur path-of-exile-2 (Q75135732) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
   - id: path-of-exile-2:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -130,6 +130,20 @@ observations:
       - source_url: https://store.steampowered.com/app/2694490/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
         quote: "Audit Palier 2 [paquet-force -> observed] sur path-of-exile-2 : Les Points de boutique sont commercialisés par paliers forfaitaires (50, 100, 200 Points) ne coïncidant pas avec les prix de nombreux cosmét"
+  - id: path-of-exile-2:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Path of Exile 2 fonctionne à prix fermes affichés et publie les probabilités exactes lorsqu'une boîte mystère sans doublon est proposée."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2694490/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur path-of-exile-2 (Path of Exile 2) : La boutique de Path of Exile 2 fonctionne à prix fermes affichés et publie les probabilités exactes lorsqu'une boîte mystère sans doublon est proposée."
 ---
 
 # Path of Exile 2

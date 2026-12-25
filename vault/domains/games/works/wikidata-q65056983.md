@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65056983
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65056983
+      - source_url: https://worldofwarcraft.blizzard.com/en-us/wowclassic
+        archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/en-us/wowclassic
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q65056983 (World of Warcraft Classique) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a abonnement (subscription))."
   - id: wikidata-q65056983:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG à abonnement mensuel obligatoire ; intègre le **WoW Token** (Jeton WoW achetable en argent réel et convertible en or) ainsi que des services de **Character Boost** (Sésame de niveau) payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65056983
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65056983
+      - source_url: https://worldofwarcraft.blizzard.com/en-us/wowclassic
+        archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/en-us/wowclassic
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q65056983 (World of Warcraft Classique) [OBSERVED] : MMORPG à abonnement mensuel obligatoire ; intègre le **WoW Token** (Jeton WoW achetable en argent réel et convertible en or) ainsi que des services de **Character Boost** (Sésame de niveau) payants."
   - id: wikidata-q65056983:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65056983
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65056983
+      - source_url: https://worldofwarcraft.blizzard.com/en-us/wowclassic
+        archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/en-us/wowclassic
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q65056983 (World of Warcraft Classique) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a abonnement (subscription))."
   - id: wikidata-q65056983:obs-fausse-urgence-01
     author: audit-stream-1-action-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65056983
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65056983
+      - source_url: https://worldofwarcraft.blizzard.com/en-us/wowclassic
+        archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/en-us/wowclassic
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q65056983 (World of Warcraft Classique) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a abonnement (subscription))."
   - id: wikidata-q65056983:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG à abonnement mensuel obligatoire ; intègre le **WoW Token** (Jeton WoW achetable en argent réel et convertible en or) ainsi que des services de **Character Boost** (Sésame de niveau) payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65056983
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65056983
+      - source_url: https://worldofwarcraft.blizzard.com/en-us/wowclassic
+        archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/en-us/wowclassic
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q65056983 (World of Warcraft Classique) [OBSERVED] : MMORPG à abonnement mensuel obligatoire ; intègre le **WoW Token** (Jeton WoW achetable en argent réel et convertible en or) ainsi que des services de **Character Boost** (Sésame de niveau) payants."
   - id: wikidata-q65056983:obs-systeme-energie-01
     author: audit-stream-1-action-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65056983
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65056983
+      - source_url: https://worldofwarcraft.blizzard.com/en-us/wowclassic
+        archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/en-us/wowclassic
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q65056983 (World of Warcraft Classique) [NOT_OBSERVED] : critere systeme-energie non observe (modele a abonnement (subscription))."
   - id: wikidata-q65056983:obs-resiliation-difficile-01
     author: savoirnexus-editorial
@@ -116,6 +116,34 @@ observations:
       - source_url: https://us.battle.net/support/en/article/30333
         archive_url: https://web.archive.org/web/20261224000000/https://us.battle.net/support/en/article/30333
         quote: "Vérification [resiliation-difficile -> observed] sur World of Warcraft Classique : parcours multi-étapes externe Battle.net avec écrans de rétention."
+  - id: wikidata-q65056983:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les services et objets boutique de World of Warcraft Classique sont déterministes sans aucun coffre aléatoire payant."
+    evidence:
+      - source_url: https://worldofwarcraft.blizzard.com/en-us/wowclassic
+        archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/en-us/wowclassic
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q65056983 (World of Warcraft Classique) : Les services et objets boutique de World of Warcraft Classique sont déterministes sans aucun coffre aléatoire payant."
+  - id: wikidata-q65056983:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les raids à 40 joueurs de World of Warcraft Classique reposent sur une présence et une préparation collectives strictement suivies par la guilde."
+    evidence:
+      - source_url: https://worldofwarcraft.blizzard.com/en-us/wowclassic
+        archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/en-us/wowclassic
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q65056983 (World of Warcraft Classique) : Les raids à 40 joueurs de World of Warcraft Classique reposent sur une présence et une préparation collectives strictement suivies par la guilde."
 ---
 
 # World of Warcraft Classique

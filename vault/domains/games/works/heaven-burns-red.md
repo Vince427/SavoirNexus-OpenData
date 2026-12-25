@@ -132,6 +132,20 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Heaven_Burns_Red
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Heaven_Burns_Red
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur heaven-burns-red : affichage transparent des probabilités."
+  - id: heaven-burns-red:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Quartz payants de Heaven Burns Red sont vendus en paliers fixes décalés du coût d'un tirage multiple (3 000 Quartz), créant un solde résiduel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1973710/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur heaven-burns-red (Heaven Burns Red) : Les Quartz payants de Heaven Burns Red sont vendus en paliers fixes décalés du coût d'un tirage multiple (3 000 Quartz), créant un solde résiduel."
 ---
 
 # Heaven Burns Red

@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Les achats de la boutique de Rubies portent sur des bonus déterministes (auto-clickers, x2 DPS, Quick Ascensions)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031729
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20031729
+      - source_url: https://store.steampowered.com/app/363970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/363970/
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q20031729 : boutique de bonus fixes sans coffre à tirage aléatoire."
   - id: wikidata-q20031729:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Vente de packs de Rubies contre argent réel pour acquérir auto-clickers, améliorations permanentes et sauts temporels."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031729
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20031729
+      - source_url: https://store.steampowered.com/app/363970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/363970/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q20031729 : monnaie premium Rubies commercialisée sur PC, web et mobile."
   - id: wikidata-q20031729:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun passe saisonnier payant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031729
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20031729
+      - source_url: https://store.steampowered.com/app/363970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/363970/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q20031729 : absence de battle pass périodique."
   - id: wikidata-q20031729:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Boutique de Rubies permanente sans bannières FOMO à expiration punitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031729
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20031729
+      - source_url: https://store.steampowered.com/app/363970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/363970/
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q20031729 : catalogue boutique permanent sans rotation forcée."
   - id: wikidata-q20031729:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Jeu incrémental solo doté uniquement de raids de clan coopératifs sans mode PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031729
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20031729
+      - source_url: https://store.steampowered.com/app/363970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/363970/
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q20031729 : accélération solo/coop sans affrontement entre joueurs."
   - id: wikidata-q20031729:obs-systeme-energie-01
     criterion: systeme-energie
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Progression continue sans jauge d'énergie bloquant les clics."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031729
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20031729
+      - source_url: https://store.steampowered.com/app/363970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/363970/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q20031729 : jeu continu sans stamina."
 ---
 

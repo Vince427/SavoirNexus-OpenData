@@ -17,89 +17,89 @@ cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1
 tags: [jeu, audited, released, casual]
 observations:
   - id: wikidata-q15103408:obs-coffre-aleatoire-01
-    criterion: coffre-aleatoire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/coffre-aleatoire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Aucun coffre aléatoire payant sur navigateur, Steam ou Android."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Cookie Clicker."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15103408
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15103408
-        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q15103408 : absence totale de tirage aléatoire payant."
+      - source_url: https://store.steampowered.com/app/1454400/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1454400/
+        quote: "Vérification Steam Storefront API (AppID 1454400) [coffre-aleatoire -> not_observed] sur wikidata-q15103408 (Cookie Clicker) : modèle d'achat direct sans achats intégrés (catégorie 35 absente), aucun tirage payant aléatoire."
   - id: wikidata-q15103408:obs-monnaie-intermediaire-01
-    criterion: monnaie-intermediaire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/monnaie-intermediaire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Les Sugar Lumps s'obtiennent uniquement par le temps réel écoulé (1 toutes les 24h environ) et ne s'achètent jamais contre argent réel."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Cookie Clicker."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15103408
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15103408
-        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q15103408 : aucune vente de devise virtuelle ni pack de cookies."
+      - source_url: https://store.steampowered.com/app/1454400/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1454400/
+        quote: "Vérification Steam Storefront API (AppID 1454400) [monnaie-intermediaire -> not_observed] sur wikidata-q15103408 (Cookie Clicker) : absence de devise virtuelle payante en paquets."
   - id: wikidata-q15103408:obs-passe-saisonnier-expirant-01
-    criterion: passe-saisonnier-expirant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/passe-saisonnier-expirant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Aucun passe saisonnier payant."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Cookie Clicker."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15103408
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15103408
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q15103408 : absence de battle pass."
+      - source_url: https://store.steampowered.com/app/1454400/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1454400/
+        quote: "Vérification Steam Storefront API (AppID 1454400) [passe-saisonnier-expirant -> not_observed] sur wikidata-q15103408 (Cookie Clicker) : aucun battle pass expirant payant."
   - id: wikidata-q15103408:obs-fausse-urgence-01
-    criterion: fausse-urgence
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Aucune boutique à compte à rebours ni bannière FOMO."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Cookie Clicker."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15103408
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15103408
-        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q15103408 : aucune sollicitation commerciale urgente."
+      - source_url: https://store.steampowered.com/app/1454400/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1454400/
+        quote: "Vérification Steam Storefront API (AppID 1454400) [fausse-urgence -> not_observed] sur wikidata-q15103408 (Cookie Clicker) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wikidata-q15103408:obs-avantage-competitif-payant-01
-    criterion: avantage-competitif-payant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/avantage-competitif-payant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Jeu incrémental exclusivement solo sans aucun achat de puissance."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Cookie Clicker."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15103408
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15103408
-        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q15103408 : progression purement solo sans microtransaction."
+      - source_url: https://store.steampowered.com/app/1454400/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1454400/
+        quote: "Vérification Steam Storefront API (AppID 1454400) [avantage-competitif-payant -> not_observed] sur wikidata-q15103408 (Cookie Clicker) : équité de progression sans avantage pay-to-win."
   - id: wikidata-q15103408:obs-systeme-energie-01
-    criterion: systeme-energie
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
-    statement: "Clics et production continue sans jauge d'énergie bloquant les sessions."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Cookie Clicker."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15103408
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15103408
-        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q15103408 : accès continu sans restriction de stamina."
+      - source_url: https://store.steampowered.com/app/1454400/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1454400/
+        quote: "Vérification Steam Storefront API (AppID 1454400) [systeme-energie -> not_observed] sur wikidata-q15103408 (Cookie Clicker) : temps de jeu illimité sans jauge d'endurance."
 ---
 
 # Cookie Clicker

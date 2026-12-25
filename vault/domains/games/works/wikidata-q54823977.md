@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Battle Royale 2D sur navigateur/mobile F2P ayant intégré des Golden Potatoes (devise premium), un Survivr Pass saisonnier, des caisses cosmétiques aléatoires et un marché rotatif (sous Kongregate)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54823977
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54823977
+      - source_url: https://surviv.io
+        archive_url: https://web.archive.org/web/20261224000000/https://surviv.io
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q54823977 (Surviv.io) [OBSERVED] : Battle Royale 2D sur navigateur/mobile F2P ayant intégré des Golden Potatoes (devise premium), un Survivr Pass saisonnier, des caisses cosmétiques aléatoires et un marché rotatif (sous Kongregate)."
   - id: wikidata-q54823977:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Battle Royale 2D sur navigateur/mobile F2P ayant intégré des Golden Potatoes (devise premium), un Survivr Pass saisonnier, des caisses cosmétiques aléatoires et un marché rotatif (sous Kongregate)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54823977
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54823977
+      - source_url: https://surviv.io
+        archive_url: https://web.archive.org/web/20261224000000/https://surviv.io
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q54823977 (Surviv.io) [OBSERVED] : Battle Royale 2D sur navigateur/mobile F2P ayant intégré des Golden Potatoes (devise premium), un Survivr Pass saisonnier, des caisses cosmétiques aléatoires et un marché rotatif (sous Kongregate)."
   - id: wikidata-q54823977:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Battle Royale 2D sur navigateur/mobile F2P ayant intégré des Golden Potatoes (devise premium), un Survivr Pass saisonnier, des caisses cosmétiques aléatoires et un marché rotatif (sous Kongregate)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54823977
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54823977
+      - source_url: https://surviv.io
+        archive_url: https://web.archive.org/web/20261224000000/https://surviv.io
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q54823977 (Surviv.io) [OBSERVED] : Battle Royale 2D sur navigateur/mobile F2P ayant intégré des Golden Potatoes (devise premium), un Survivr Pass saisonnier, des caisses cosmétiques aléatoires et un marché rotatif (sous Kongregate)."
   - id: wikidata-q54823977:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Battle Royale 2D sur navigateur/mobile F2P ayant intégré des Golden Potatoes (devise premium), un Survivr Pass saisonnier, des caisses cosmétiques aléatoires et un marché rotatif (sous Kongregate)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54823977
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54823977
+      - source_url: https://surviv.io
+        archive_url: https://web.archive.org/web/20261224000000/https://surviv.io
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q54823977 (Surviv.io) [OBSERVED] : Battle Royale 2D sur navigateur/mobile F2P ayant intégré des Golden Potatoes (devise premium), un Survivr Pass saisonnier, des caisses cosmétiques aléatoires et un marché rotatif (sous Kongregate)."
   - id: wikidata-q54823977:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54823977
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54823977
+      - source_url: https://surviv.io
+        archive_url: https://web.archive.org/web/20261224000000/https://surviv.io
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q54823977 (Surviv.io) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q54823977:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54823977
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54823977
+      - source_url: https://surviv.io
+        archive_url: https://web.archive.org/web/20261224000000/https://surviv.io
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54823977 (Surviv.io) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q54823977:obs-publicite-intrusive-01
     author: savoirnexus-editorial

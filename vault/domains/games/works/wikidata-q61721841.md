@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61721841
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61721841
+      - source_url: http://tetris99.nintendo.com
+        archive_url: https://web.archive.org/web/20261224000000/http://tetris99.nintendo.com
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q61721841 (Tetris 99) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a abonnement (subscription))."
   - id: wikidata-q61721841:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61721841
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61721841
+      - source_url: http://tetris99.nintendo.com
+        archive_url: https://web.archive.org/web/20261224000000/http://tetris99.nintendo.com
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q61721841 (Tetris 99) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a abonnement (subscription))."
   - id: wikidata-q61721841:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61721841
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61721841
+      - source_url: http://tetris99.nintendo.com
+        archive_url: https://web.archive.org/web/20261224000000/http://tetris99.nintendo.com
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q61721841 (Tetris 99) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a abonnement (subscription))."
   - id: wikidata-q61721841:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Battle Royale requérant un abonnement Nintendo Switch Online actif, avec événements Maximus Cup temporaires pour débloquer des thèmes."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61721841
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61721841
+      - source_url: http://tetris99.nintendo.com
+        archive_url: https://web.archive.org/web/20261224000000/http://tetris99.nintendo.com
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q61721841 (Tetris 99) [OBSERVED] : Battle Royale requérant un abonnement Nintendo Switch Online actif, avec événements Maximus Cup temporaires pour débloquer des thèmes."
   - id: wikidata-q61721841:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61721841
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61721841
+      - source_url: http://tetris99.nintendo.com
+        archive_url: https://web.archive.org/web/20261224000000/http://tetris99.nintendo.com
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q61721841 (Tetris 99) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele a abonnement (subscription))."
   - id: wikidata-q61721841:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61721841
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61721841
+      - source_url: http://tetris99.nintendo.com
+        archive_url: https://web.archive.org/web/20261224000000/http://tetris99.nintendo.com
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q61721841 (Tetris 99) [NOT_OBSERVED] : critere systeme-energie non observe (modele a abonnement (subscription))."
 ---
 

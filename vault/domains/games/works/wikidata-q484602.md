@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : TPS F2P utilisant des AP (Aeria Points / alaplaya Points), des G's Capsules (loot boxes) donnant des armes et costumes permanents aux statistiques Force Pack nettement supérieures aux versions standard (PEN)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484602
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484602
+      - source_url: https://store.epicgames.com/en-US/p/s4-league-f34d33
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/s4-league-f34d33
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q484602 (S4 League) [OBSERVED] : TPS F2P utilisant des AP (Aeria Points / alaplaya Points), des G's Capsules (loot boxes) donnant des armes et costumes permanents aux statistiques Force Pack nettement supérieures aux versions standard (PEN)."
   - id: wikidata-q484602:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : TPS F2P utilisant des AP (Aeria Points / alaplaya Points), des G's Capsules (loot boxes) donnant des armes et costumes permanents aux statistiques Force Pack nettement supérieures aux versions standard (PEN)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484602
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484602
+      - source_url: https://store.epicgames.com/en-US/p/s4-league-f34d33
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/s4-league-f34d33
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q484602 (S4 League) [OBSERVED] : TPS F2P utilisant des AP (Aeria Points / alaplaya Points), des G's Capsules (loot boxes) donnant des armes et costumes permanents aux statistiques Force Pack nettement supérieures aux versions standard (PEN)."
   - id: wikidata-q484602:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484602
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484602
+      - source_url: https://store.epicgames.com/en-US/p/s4-league-f34d33
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/s4-league-f34d33
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q484602 (S4 League) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q484602:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : TPS F2P utilisant des AP (Aeria Points / alaplaya Points), des G's Capsules (loot boxes) donnant des armes et costumes permanents aux statistiques Force Pack nettement supérieures aux versions standard (PEN)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484602
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484602
+      - source_url: https://store.epicgames.com/en-US/p/s4-league-f34d33
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/s4-league-f34d33
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q484602 (S4 League) [OBSERVED] : TPS F2P utilisant des AP (Aeria Points / alaplaya Points), des G's Capsules (loot boxes) donnant des armes et costumes permanents aux statistiques Force Pack nettement supérieures aux versions standard (PEN)."
   - id: wikidata-q484602:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : TPS F2P utilisant des AP (Aeria Points / alaplaya Points), des G's Capsules (loot boxes) donnant des armes et costumes permanents aux statistiques Force Pack nettement supérieures aux versions standard (PEN)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484602
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484602
+      - source_url: https://store.epicgames.com/en-US/p/s4-league-f34d33
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/s4-league-f34d33
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q484602 (S4 League) [OBSERVED] : TPS F2P utilisant des AP (Aeria Points / alaplaya Points), des G's Capsules (loot boxes) donnant des armes et costumes permanents aux statistiques Force Pack nettement supérieures aux versions standard (PEN)."
   - id: wikidata-q484602:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484602
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484602
+      - source_url: https://store.epicgames.com/en-US/p/s4-league-f34d33
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/s4-league-f34d33
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q484602 (S4 League) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q484602:obs-anti-triche-noyau-01
     author: savoirnexus-editorial

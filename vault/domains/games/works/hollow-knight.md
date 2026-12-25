@@ -170,6 +170,20 @@ observations:
       - source_url: https://store.steampowered.com/app/367520/Hollow_Knight/
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/367520/Hollow_Knight/
         quote: "Relevé Palier 2 [publicite-intrusive -> not_observed] sur hollow-knight : zéro affichage publicitaire tiers."
+  - id: hollow-knight:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Articule l'effondrement de Hallownest autour du culte oublié de la Radiance, de l'adoration du Roi Pâle et du sacrifice rituel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/367520/Hollow_Knight/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/367520/Hollow_Knight/
+        quote: "Vérification thématique [religion-centrale -> observed] sur hollow-knight (Hollow Knight) : Articule l'effondrement de Hallownest autour du culte oublié de la Radiance, de l'adoration du Roi Pâle et du sacrifice rituel."
 ---
 
 # Hollow Knight

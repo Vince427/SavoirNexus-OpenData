@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Aucune boîte à butin aléatoire dans le catalogue musical."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17155554
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17155554
+      - source_url: http://justdancenow.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://justdancenow.com/
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q17155554 : sélection directe des chorégraphies sans tirage aléatoire."
   - id: wikidata-q17155554:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Les Coins gratuits servent de jauge d'essai temporisée tandis que l'accès illimité passe par l'abonnement direct VIP Pass en monnaie réelle."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17155554
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17155554
+      - source_url: http://justdancenow.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://justdancenow.com/
         quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q17155554 : abonnement direct VIP Pass sans vente de paquets de monnaie opaque."
   - id: wikidata-q17155554:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Le VIP Pass (24h, mensuel, trimestriel ou annuel) est un abonnement d'accès au catalogue, et non un passe à paliers expirant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17155554
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17155554
+      - source_url: http://justdancenow.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://justdancenow.com/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q17155554 : formule d'abonnement temporel sans progression par paliers à perdre."
   - id: wikidata-q17155554:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Pas de boutique rotative à compte à rebours trompeur sur le catalogue de chansons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17155554
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17155554
+      - source_url: http://justdancenow.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://justdancenow.com/
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q17155554 : catalogue permanent et tarification explicite des abonnements."
   - id: wikidata-q17155554:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Le score dépend exclusivement de la captation des mouvements ; le VIP Pass déverrouille simplement les chansons pour la salle."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17155554
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17155554
+      - source_url: http://justdancenow.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://justdancenow.com/
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q17155554 : aucun modificateur de score payant en danse multijoueur."
   - id: wikidata-q17155554:obs-systeme-energie-01
     criterion: systeme-energie
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Jauge de Coins plafonnée à 200 unités (100 dépensées par chanson) avec minuterie d'attente de recharge ou levée payante par VIP Pass."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17155554
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17155554
+      - source_url: http://justdancenow.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://justdancenow.com/
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q17155554 : plafond d'essai à 200 Coins (2 chansons) soumis à recharge horaire ou VIP Pass."
 ---
 

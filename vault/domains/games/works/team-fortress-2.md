@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Caisses Mann Co. necessitent l'achat d'une cle payante pour obtenir un objet aleatoire."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q382108
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q382108
+      - source_url: https://store.steampowered.com/app/440/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur team-fortress-2 (Q382108) : Les Caisses Mann Co. necessitent l'achat d'une cle payante pour obtenir un objet aleatoire."
   - id: team-fortress-2:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q382108
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q382108
+      - source_url: https://store.steampowered.com/app/440/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> not_observed] sur team-fortress-2 (Q382108) : Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
   - id: team-fortress-2:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun passe saisonnier payant a expiration temporelle n'est integre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q382108
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q382108
+      - source_url: https://store.steampowered.com/app/440/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> not_observed] sur team-fortress-2 (Q382108) : Aucun passe saisonnier payant a expiration temporelle n'est integre."
   - id: team-fortress-2:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q382108
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q382108
+      - source_url: https://store.steampowered.com/app/440/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440/
         quote: "Releve d'audit Observatoire [fausse-urgence -> not_observed] sur team-fortress-2 (Q382108) : Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
   - id: team-fortress-2:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q382108
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q382108
+      - source_url: https://store.steampowered.com/app/440/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur team-fortress-2 (Q382108) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: team-fortress-2:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q382108
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q382108
+      - source_url: https://store.steampowered.com/app/440/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440/
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur team-fortress-2 (Q382108) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
   - id: team-fortress-2:obs-probabilites-opaques-01
     author: savoirnexus-editorial

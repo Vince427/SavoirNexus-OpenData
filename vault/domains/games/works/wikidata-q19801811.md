@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun coffre aléatoire payant dans Guitar Hero Live."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19801811
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q19801811
+      - source_url: https://www.guitarhero.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.guitarhero.com/
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q19801811 : pas de boîte à butin aléatoire dans GHTV."
   - id: wikidata-q19801811:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Achat de Hero Cash contre argent réel dans le mode GHTV pour obtenir des jetons Plays ou des pass temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19801811
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q19801811
+      - source_url: https://www.guitarhero.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.guitarhero.com/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q19801811 : monnaie Hero Cash vendue en argent réel pour la rotation à la demande."
   - id: wikidata-q19801811:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun passe saisonnier à paliers expirant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19801811
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q19801811
+      - source_url: https://www.guitarhero.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.guitarhero.com/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q19801811 : absence de battle pass."
   - id: wikidata-q19801811:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Pas d'offres promotionnelles à rebours trompeuses sur la boutique GHTV."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19801811
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q19801811
+      - source_url: https://www.guitarhero.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.guitarhero.com/
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q19801811 : grille TV continue sans manipulation FOMO."
   - id: wikidata-q19801811:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun avantage achetable sur le score ou les classements."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19801811
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q19801811
+      - source_url: https://www.guitarhero.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.guitarhero.com/
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q19801811 : améliorations d'avatar cosmétiques ou gagnables."
   - id: wikidata-q19801811:obs-systeme-energie-01
     criterion: systeme-energie
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Consommation de jetons Plays (rechargés par jeu ou contre Hero Cash payant) pour lancer individuellement les morceaux GHTV à la demande."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19801811
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q19801811
+      - source_url: https://www.guitarhero.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.guitarhero.com/
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q19801811 : chaque morceau à la demande dans GHTV coûte un jeton Play achetable en Hero Cash."
   - id: wikidata-q19801811:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial

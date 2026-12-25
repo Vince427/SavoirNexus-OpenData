@@ -132,6 +132,62 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Squad_Busters
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Squad_Busters
         quote: "Relevé Palier 2 [recompense-quotidienne -> observed] sur squad-busters : mécaniques de retour quotidien et séries à maintenir."
+  - id: squad-busters:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Pièces de Squad Busters sont vendues en paliers fixes décalés du tarif des personnages et tickets en boutique."
+    evidence:
+      - source_url: https://apps.apple.com/app/id1668983788
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id1668983788
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur squad-busters (Squad Busters) : Les Pièces de Squad Busters sont vendues en paliers fixes décalés du tarif des personnages et tickets en boutique."
+  - id: squad-busters:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'évolution des personnages vers les rangs Super, Ultra et Ultime exige des milliers de bébés accumulés très lentement sans achats en boutique."
+    evidence:
+      - source_url: https://apps.apple.com/app/id1668983788
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id1668983788
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur squad-busters (Squad Busters) : L'évolution des personnages vers les rangs Super, Ultra et Ultime exige des milliers de bébés accumulés très lentement sans achats en boutique."
+  - id: squad-busters:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique reprend les badges Supercell « x3 / x5 / x10 Valeur » calculés sur des valorisations théoriques non pratiquées."
+    evidence:
+      - source_url: https://apps.apple.com/app/id1668983788
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id1668983788
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur squad-busters (Squad Busters) : La boutique reprend les badges Supercell « x3 / x5 / x10 Valeur » calculés sur des valorisations théoriques non pratiquées."
+  - id: squad-busters:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'écran de défaite de Squad Busters mettait en avant la rupture de la série de victoires (« Perdre votre série ? ») avec un bouton vert saillant de paiement en Pièces face au discret « Abandonner »."
+    evidence:
+      - source_url: https://apps.apple.com/app/id1668983788
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id1668983788
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur squad-busters (Squad Busters) : L'écran de défaite de Squad Busters mettait en avant la rupture de la série de victoires (« Perdre votre série ? ») avec un bouton vert saillant de paiement en Pièces face au discret « Abandonner »."
 ---
 
 # Squad Busters

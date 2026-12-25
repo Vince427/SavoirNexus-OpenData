@@ -18,89 +18,103 @@ cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4
 tags: [jeu, audited, released, adventure]
 observations:
   - id: wikidata-q22690912:obs-coffre-aleatoire-01
-    criterion: coffre-aleatoire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/coffre-aleatoire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Mini-série narrative épisodique sans coffres aléatoires."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans The Walking Dead: Michonne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22690912
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22690912
-        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q22690912 : épisodes narratifs fixes sans hasard payant."
+      - source_url: https://store.steampowered.com/app/429570/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/429570/
+        quote: "Vérification Steam Storefront API (AppID 429570) [coffre-aleatoire -> not_observed] sur wikidata-q22690912 (The Walking Dead: Michonne) : modèle d'achat direct sans achats intégrés (catégorie 35 absente), aucun tirage payant aléatoire."
   - id: wikidata-q22690912:obs-monnaie-intermediaire-01
-    criterion: monnaie-intermediaire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/monnaie-intermediaire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucune monnaie virtuelle vendue contre argent réel."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans The Walking Dead: Michonne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22690912
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22690912
-        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q22690912 : pack des 3 épisodes vendu directement."
+      - source_url: https://store.steampowered.com/app/429570/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/429570/
+        quote: "Vérification Steam Storefront API (AppID 429570) [monnaie-intermediaire -> not_observed] sur wikidata-q22690912 (The Walking Dead: Michonne) : absence de devise virtuelle payante en paquets."
   - id: wikidata-q22690912:obs-passe-saisonnier-expirant-01
-    criterion: passe-saisonnier-expirant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/passe-saisonnier-expirant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucun passe de combat expirant (le Season Pass épisodique débloque définitivement les 3 chapitres)."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans The Walking Dead: Michonne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22690912
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22690912
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q22690912 : chapitres acquis définitivement."
+      - source_url: https://store.steampowered.com/app/429570/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/429570/
+        quote: "Vérification Steam Storefront API (AppID 429570) [passe-saisonnier-expirant -> not_observed] sur wikidata-q22690912 (The Walking Dead: Michonne) : aucun battle pass expirant payant."
   - id: wikidata-q22690912:obs-fausse-urgence-01
-    criterion: fausse-urgence
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucune offre temporaire pressante en jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans The Walking Dead: Michonne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22690912
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22690912
-        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q22690912 : absence de boutique à durée limitée."
+      - source_url: https://store.steampowered.com/app/429570/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/429570/
+        quote: "Vérification Steam Storefront API (AppID 429570) [fausse-urgence -> not_observed] sur wikidata-q22690912 (The Walking Dead: Michonne) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wikidata-q22690912:obs-avantage-competitif-payant-01
-    criterion: avantage-competitif-payant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/avantage-competitif-payant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucun avantage achetable."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans The Walking Dead: Michonne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22690912
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22690912
-        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q22690912 : aventure narrative solo sans PvP."
+      - source_url: https://store.steampowered.com/app/429570/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/429570/
+        quote: "Vérification Steam Storefront API (AppID 429570) [avantage-competitif-payant -> not_observed] sur wikidata-q22690912 (The Walking Dead: Michonne) : équité de progression sans avantage pay-to-win."
   - id: wikidata-q22690912:obs-systeme-energie-01
-    criterion: systeme-energie
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucune jauge d'énergie."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans The Walking Dead: Michonne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22690912
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22690912
-        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q22690912 : lecture continue des épisodes."
+      - source_url: https://store.steampowered.com/app/429570/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/429570/
+        quote: "Vérification Steam Storefront API (AppID 429570) [systeme-energie -> not_observed] sur wikidata-q22690912 (The Walking Dead: Michonne) : temps de jeu illimité sans jauge d'endurance."
+  - id: wikidata-q22690912:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/429570/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/429570/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur wikidata-q22690912 (The Walking Dead: Michonne) : violence graphique et gore explicites déclarés."
 ---
 
 # The Walking Dead: Michonne

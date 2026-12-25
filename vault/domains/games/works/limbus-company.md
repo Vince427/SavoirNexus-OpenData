@@ -126,6 +126,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1973530/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1973530/
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur limbus-company : Les bannières d'Extraction publient avant tirage les probabilités exactes de chaque Identité (2,9 % 000) et E.G.O (1,3 %) ainsi que le systè"
+  - id: limbus-company:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La Lunacy payante de Limbus Company est vendue par paliers fixes (130 à 13 000) décalés du coût du passe (1 300) et des tirages multiples (1 300), laissant des reliquats sur les petits paliers."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973530
+        archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur limbus-company (Limbus Company) : La Lunacy payante de Limbus Company est vendue par paliers fixes (130 à 13 000) décalés du coût du passe (1 300) et des tirages multiples (1 300), laissant des reliquats sur les petits paliers."
+  - id: limbus-company:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Calendriers de connexion quotidienne cumulée lors des événements et campagnes de saison, ainsi qu'un pass mensuel à récupération journalière perdue en cas d'absence."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973530
+        archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur limbus-company (Limbus Company) : Calendriers de connexion quotidienne cumulée lors des événements et campagnes de saison, ainsi qu'un pass mensuel à récupération journalière perdue en cas d'absence."
 ---
 
 # Limbus Company

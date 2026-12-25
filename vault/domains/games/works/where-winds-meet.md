@@ -118,6 +118,34 @@ observations:
       - source_url: https://store.steampowered.com/app/3564740/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3564740/
         quote: "Vérification [connexion-permanente-solo -> observed] sur where-winds-meet : campagne solo requérant une connexion permanente aux serveurs NetEase."
+  - id: where-winds-meet:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Échos de Jade payants de Where Winds Meet sont vendus en paliers fixes (60 à 6 480) décalés du tarif des tenues boutique (1 280 à 2 580)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3564740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3564740/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur where-winds-meet (Where Winds Meet) : Les Échos de Jade payants de Where Winds Meet sont vendus en paliers fixes (60 à 6 480) décalés du tarif des tenues boutique (1 280 à 2 580)."
+  - id: where-winds-meet:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Calendriers de présence quotidienne à récompenses croissantes et pass mensuel dont les jours non connectés sont perdus."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3564740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3564740/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur where-winds-meet (Where Winds Meet) : Calendriers de présence quotidienne à récompenses croissantes et pass mensuel dont les jours non connectés sont perdus."
 ---
 
 # Where Winds Meet

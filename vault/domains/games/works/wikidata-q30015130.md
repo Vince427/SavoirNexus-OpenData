@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30015130
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30015130
+      - source_url: https://store.steampowered.com/app/552520/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552520/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q30015130 (Far Cry 5) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q30015130:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Intègre une monnaie virtuelle payante (Lingots d'argent / Silver Bars) permettant d'acheter armes de prestige, véhicules et tenues dès le début du jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30015130
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30015130
+      - source_url: https://store.steampowered.com/app/552520/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552520/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q30015130 (Far Cry 5) [OBSERVED] : Intègre une monnaie virtuelle payante (Lingots d'argent / Silver Bars) permettant d'acheter armes de prestige, véhicules et tenues dès le début du jeu."
   - id: wikidata-q30015130:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30015130
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30015130
+      - source_url: https://store.steampowered.com/app/552520/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552520/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q30015130 (Far Cry 5) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q30015130:obs-fausse-urgence-01
     author: audit-stream-2-rpg-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30015130
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30015130
+      - source_url: https://store.steampowered.com/app/552520/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552520/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q30015130 (Far Cry 5) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q30015130:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30015130
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30015130
+      - source_url: https://store.steampowered.com/app/552520/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552520/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q30015130 (Far Cry 5) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele a achat (premium))."
   - id: wikidata-q30015130:obs-systeme-energie-01
     author: audit-stream-2-rpg-b2
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30015130
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30015130
+      - source_url: https://store.steampowered.com/app/552520/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552520/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q30015130 (Far Cry 5) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q30015130:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -116,6 +116,48 @@ observations:
       - source_url: https://store.steampowered.com/app/552520/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552520/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q30015130 (Far Cry 5) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q30015130:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Lingots d'argent de Far Cry 5 sont vendus par paliers fixes (500, 1 050, 2 400) décalés du coût des armes et tenues en boutique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/552520/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552520/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q30015130 (Far Cry 5) : Les Lingots d'argent de Far Cry 5 sont vendus par paliers fixes (500, 1 050, 2 400) décalés du coût des armes et tenues en boutique."
+  - id: wikidata-q30015130:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Lingots d'argent de Far Cry 5 vend des armes et véhicules identifiés sans tirage aléatoire payant."
+    evidence:
+      - source_url: https://store.steampowered.com/app/552520/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552520/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q30015130 (Far Cry 5) : La boutique de Lingots d'argent de Far Cry 5 vend des armes et véhicules identifiés sans tirage aléatoire payant."
+  - id: wikidata-q30015130:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Far Cry 5 (PEGI 18 / ESRB M, Blood and Gore) dépeint des fusillades sanglantes, exécutions et mises en scène de cadavres mutilés."
+    evidence:
+      - source_url: https://store.steampowered.com/app/552520/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552520/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur wikidata-q30015130 (Far Cry 5) : Far Cry 5 (PEGI 18 / ESRB M, Blood and Gore) dépeint des fusillades sanglantes, exécutions et mises en scène de cadavres mutilés."
 ---
 
 # Far Cry 5

@@ -102,6 +102,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1088790/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/1088790/
         quote: "Audit structurel [systeme-energie] sur wikidata-q85857934 (Rebel Inc.) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q85857934:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1088790/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1088790/
+        quote: "Vérification thématique [guerre -> observed] sur wikidata-q85857934 (Rebel Inc.) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
+  - id: wikidata-q85857934:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Simulation de stabilisation politique et anti-insurrectionnelle gérant légitimité gouvernante, corruption et négociations de paix."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1088790/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1088790/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q85857934 (Rebel Inc.) : Simulation de stabilisation politique et anti-insurrectionnelle gérant légitimité gouvernante, corruption et négociations de paix."
 ---
 
 # Rebel Inc.

@@ -142,6 +142,76 @@ observations:
       - source_url: https://www.dreamgames.com/
         archive_url: https://web.archive.org/web/20261224000000/https://www.dreamgames.com/
         quote: "Audit Palier 2 [mur-de-progression -> observed] sur royal-match : L'enchaînement de niveaux « Difficiles » et « Super Difficiles » à nombre de coups très serré ralentit brutalement l'avancée et incite à dép"
+  - id: royal-match:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Royal Match vend des pièces et boosters au contenu déterministe sans mécanisme de coffre aléatoire payant."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/royal-match/id1482155844
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/royal-match/id1482155844
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur royal-match (Royal Match) : La boutique de Royal Match vend des pièces et boosters au contenu déterministe sans mécanisme de coffre aléatoire payant."
+  - id: royal-match:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les offres de pièces et boosters affichent en permanence des remises barrées et badges « Super Valeur » servant d'ancrage tarifaire."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/royal-match/id1482155844
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/royal-match/id1482155844
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur royal-match (Royal Match) : Les offres de pièces et boosters affichent en permanence des remises barrées et badges « Super Valeur » servant d'ancrage tarifaire."
+  - id: royal-match:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Lors de l'échec d'un niveau, le bouton vert « Continuer » (900 pièces) apparaît immédiatement dans la zone centrale de jeu sans boîte de confirmation secondaire."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/royal-match/id1482155844
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/royal-match/id1482155844
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur royal-match (Royal Match) : Lors de l'échec d'un niveau, le bouton vert « Continuer » (900 pièces) apparaît immédiatement dans la zone centrale de jeu sans boîte de confirmation secondaire."
+  - id: royal-match:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "En fin de niveau échoué, le roi Robert implore le joueur avec une mise en garde sur la perte de la Super Boule de Lumière, opposant un bouton vert saillant « Continuer » à un petit bouton « Abandonner »."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/royal-match/id1482155844
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/royal-match/id1482155844
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur royal-match (Royal Match) : En fin de niveau échoué, le roi Robert implore le joueur avec une mise en garde sur la perte de la Super Boule de Lumière, opposant un bouton vert saillant « Continuer » à un petit bouton « Abandonner »."
+  - id: royal-match:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les paliers de prix des offres promotionnelles s'ajustent dynamiquement selon l'historique d'achats du compte (offres d'entrée à bas prix pour non-payeurs, lots plus chers pour acheteurs réguliers)."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/royal-match/id1482155844
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/royal-match/id1482155844
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur royal-match (Royal Match) : Les paliers de prix des offres promotionnelles s'ajustent dynamiquement selon l'historique d'achats du compte (offres d'entrée à bas prix pour non-payeurs, lots plus chers pour acheteurs réguliers)."
 ---
 
 # Royal Match

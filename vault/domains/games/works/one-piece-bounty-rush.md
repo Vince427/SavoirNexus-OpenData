@@ -146,6 +146,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/One_Piece_Bounty_Rush
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/One_Piece_Bounty_Rush
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur one-piece-bounty-rush : taux officiels affichés avant tirage."
+  - id: one-piece-bounty-rush:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La montée au niveau 100 (6★) et l'Hyperboost exigent des centaines de fragments accumulés sur des mois sans tirages ou passes payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2918150/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2918150/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur one-piece-bounty-rush (One Piece Bounty Rush) : La montée au niveau 100 (6★) et l'Hyperboost exigent des centaines de fragments accumulés sur des mois sans tirages ou passes payants."
+  - id: one-piece-bounty-rush:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les offres de promotion de ligue affichent des badges de remise permanente sans vente préalable au tarif facial."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2918150/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2918150/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur one-piece-bounty-rush (One Piece Bounty Rush) : Les offres de promotion de ligue affichent des badges de remise permanente sans vente préalable au tarif facial."
+  - id: one-piece-bounty-rush:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Alliances suivent les encouragements quotidiens et les performances de ligue des membres."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2918150/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2918150/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur one-piece-bounty-rush (One Piece Bounty Rush) : Les Alliances suivent les encouragements quotidiens et les performances de ligue des membres."
 ---
 
 # One Piece Bounty Rush

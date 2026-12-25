@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG F2P (Aeria Games / X-Legend) avec Aeria Points (AP), boîtes gacha aléatoires (Paragon Table / Mystery Boxes), boutique rotative et parchemins de fortification d'équipement."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14754782
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14754782
+      - source_url: https://store.steampowered.com/app/268420/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/268420/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q14754782 (Aura Kingdom) [OBSERVED] : MMORPG F2P (Aeria Games / X-Legend) avec Aeria Points (AP), boîtes gacha aléatoires (Paragon Table / Mystery Boxes), boutique rotative et parchemins de fortification d'équipement."
   - id: wikidata-q14754782:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG F2P (Aeria Games / X-Legend) avec Aeria Points (AP), boîtes gacha aléatoires (Paragon Table / Mystery Boxes), boutique rotative et parchemins de fortification d'équipement."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14754782
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14754782
+      - source_url: https://store.steampowered.com/app/268420/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/268420/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q14754782 (Aura Kingdom) [OBSERVED] : MMORPG F2P (Aeria Games / X-Legend) avec Aeria Points (AP), boîtes gacha aléatoires (Paragon Table / Mystery Boxes), boutique rotative et parchemins de fortification d'équipement."
   - id: wikidata-q14754782:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14754782
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14754782
+      - source_url: https://store.steampowered.com/app/268420/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/268420/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q14754782 (Aura Kingdom) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q14754782:obs-fausse-urgence-01
     author: audit-stream-1-action-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG F2P (Aeria Games / X-Legend) avec Aeria Points (AP), boîtes gacha aléatoires (Paragon Table / Mystery Boxes), boutique rotative et parchemins de fortification d'équipement."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14754782
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14754782
+      - source_url: https://store.steampowered.com/app/268420/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/268420/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q14754782 (Aura Kingdom) [OBSERVED] : MMORPG F2P (Aeria Games / X-Legend) avec Aeria Points (AP), boîtes gacha aléatoires (Paragon Table / Mystery Boxes), boutique rotative et parchemins de fortification d'équipement."
   - id: wikidata-q14754782:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG F2P (Aeria Games / X-Legend) avec Aeria Points (AP), boîtes gacha aléatoires (Paragon Table / Mystery Boxes), boutique rotative et parchemins de fortification d'équipement."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14754782
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14754782
+      - source_url: https://store.steampowered.com/app/268420/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/268420/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q14754782 (Aura Kingdom) [OBSERVED] : MMORPG F2P (Aeria Games / X-Legend) avec Aeria Points (AP), boîtes gacha aléatoires (Paragon Table / Mystery Boxes), boutique rotative et parchemins de fortification d'équipement."
   - id: wikidata-q14754782:obs-systeme-energie-01
     author: audit-stream-1-action-fin
@@ -98,9 +98,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q14754782
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14754782
+      - source_url: https://store.steampowered.com/app/268420/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/268420/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q14754782 (Aura Kingdom) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q14754782:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Aura Kingdom intègre un tableau de connexion quotidienne mensuel à récompenses croissantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/268420/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/268420/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q14754782 (Aura Kingdom) : Aura Kingdom intègre un tableau de connexion quotidienne mensuel à récompenses croissantes."
 ---
 
 # Aura Kingdom

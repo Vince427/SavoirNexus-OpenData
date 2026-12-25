@@ -132,6 +132,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/War_of_the_Visions:_Final_Fantasy_Brave_Exvius
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/War_of_the_Visions:_Final_Fantasy_Brave_Exvius
         quote: "Relevé Palier 2 [recompense-quotidienne -> observed] sur war-of-the-visions-final-fantasy-brave-exvius : calendrier de connexion quotidien."
+  - id: war-of-the-visions-final-fantasy-brave-exvius:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "War of the Visions publiait avant chaque invocation la table complète des pourcentages individuels de chaque unité et carte Vision."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.WOTVffbeww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.WOTVffbeww
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur war-of-the-visions-final-fantasy-brave-exvius (War of the Visions: Final Fantasy Brave Exvius) : War of the Visions publiait avant chaque invocation la table complète des pourcentages individuels de chaque unité et carte Vision."
+  - id: war-of-the-visions-final-fantasy-brave-exvius:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'éveil des unités au niveau 120–140 exigeait des centaines de fragments et sphères rares fortement accélérés par achats en boutique."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.WOTVffbeww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.WOTVffbeww
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur war-of-the-visions-final-fantasy-brave-exvius (War of the Visions: Final Fantasy Brave Exvius) : L'éveil des unités au niveau 120–140 exigeait des centaines de fragments et sphères rares fortement accélérés par achats en boutique."
+  - id: war-of-the-visions-final-fantasy-brave-exvius:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Batailles de Guilde affichaient nominativement chaque membre n'ayant pas effectué ses attaques quotidiennes ni envoyé ses cadeaux."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.WOTVffbeww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.WOTVffbeww
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur war-of-the-visions-final-fantasy-brave-exvius (War of the Visions: Final Fantasy Brave Exvius) : Les Batailles de Guilde affichaient nominativement chaque membre n'ayant pas effectué ses attaques quotidiennes ni envoyé ses cadeaux."
 ---
 
 # War of the Visions: Final Fantasy Brave Exvius

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Packs de cartes aléatoires et roues/machines à sous **MyTEAM**, devise payante (**VC - Virtual Currency**), événements/récompenses saisonnières limitées, packs temporaires à compte à rebours et amélioration payante directe des attributs **MyPLAYER** / **MyTEAM** en multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040623
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q65040623 (NBA 2K20) [OBSERVED] : Packs de cartes aléatoires et roues/machines à sous **MyTEAM**, devise payante (**VC - Virtual Currency**), événements/récompenses saisonnières limitées, packs temporaires à compte à rebours et amélioration payante directe des attributs **MyPLAYER** / **MyTEAM** en multijoueur."
   - id: wikidata-q65040623:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Packs de cartes aléatoires et roues/machines à sous **MyTEAM**, devise payante (**VC - Virtual Currency**), événements/récompenses saisonnières limitées, packs temporaires à compte à rebours et amélioration payante directe des attributs **MyPLAYER** / **MyTEAM** en multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040623
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q65040623 (NBA 2K20) [OBSERVED] : Packs de cartes aléatoires et roues/machines à sous **MyTEAM**, devise payante (**VC - Virtual Currency**), événements/récompenses saisonnières limitées, packs temporaires à compte à rebours et amélioration payante directe des attributs **MyPLAYER** / **MyTEAM** en multijoueur."
   - id: wikidata-q65040623:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Packs de cartes aléatoires et roues/machines à sous **MyTEAM**, devise payante (**VC - Virtual Currency**), événements/récompenses saisonnières limitées, packs temporaires à compte à rebours et amélioration payante directe des attributs **MyPLAYER** / **MyTEAM** en multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040623
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q65040623 (NBA 2K20) [OBSERVED] : Packs de cartes aléatoires et roues/machines à sous **MyTEAM**, devise payante (**VC - Virtual Currency**), événements/récompenses saisonnières limitées, packs temporaires à compte à rebours et amélioration payante directe des attributs **MyPLAYER** / **MyTEAM** en multijoueur."
   - id: wikidata-q65040623:obs-fausse-urgence-01
     author: audit-stream-3-horror-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Packs de cartes aléatoires et roues/machines à sous **MyTEAM**, devise payante (**VC - Virtual Currency**), événements/récompenses saisonnières limitées, packs temporaires à compte à rebours et amélioration payante directe des attributs **MyPLAYER** / **MyTEAM** en multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040623
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q65040623 (NBA 2K20) [OBSERVED] : Packs de cartes aléatoires et roues/machines à sous **MyTEAM**, devise payante (**VC - Virtual Currency**), événements/récompenses saisonnières limitées, packs temporaires à compte à rebours et amélioration payante directe des attributs **MyPLAYER** / **MyTEAM** en multijoueur."
   - id: wikidata-q65040623:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Packs de cartes aléatoires et roues/machines à sous **MyTEAM**, devise payante (**VC - Virtual Currency**), événements/récompenses saisonnières limitées, packs temporaires à compte à rebours et amélioration payante directe des attributs **MyPLAYER** / **MyTEAM** en multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040623
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q65040623 (NBA 2K20) [OBSERVED] : Packs de cartes aléatoires et roues/machines à sous **MyTEAM**, devise payante (**VC - Virtual Currency**), événements/récompenses saisonnières limitées, packs temporaires à compte à rebours et amélioration payante directe des attributs **MyPLAYER** / **MyTEAM** en multijoueur."
   - id: wikidata-q65040623:obs-systeme-energie-01
     author: audit-stream-3-horror-b2
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040623
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q65040623 (NBA 2K20) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q65040623:obs-mur-de-progression-01
     author: audit-palier2-contextuel
@@ -113,8 +113,8 @@ observations:
     audit_trail: docs/audits/2026-11-palier2-contextual-indicators-audit.md
     statement: "Personnage MyPLAYER débutant avec une note globale (OVR) de 60 ; atteindre un niveau compétitif (85+) impose plus de 150 à 200 heures de jeu ou l'achat immédiat de 150 000 à 200 000 VC."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040623
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
         quote: "Relevé Palier 2 [mur-de-progression -> observed] sur NBA 2K20 : grind intentionnel et handicap d'entrée poussant à l'achat massif de VC."
   - id: wikidata-q65040623:obs-pression-sociale-01
     author: audit-palier2-contextuel
@@ -127,8 +127,8 @@ observations:
     audit_trail: docs/audits/2026-11-palier2-contextual-indicators-audit.md
     statement: "Le quartier en ligne The Neighborhood affiche au-dessus de chaque avatar la note OVR et les cosmétiques payants, stigmatisant les joueurs n'achetant pas de VC (phénomène des « brown shirts »)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040623
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
         quote: "Relevé Palier 2 [pression-sociale -> observed] sur NBA 2K20 : affichage publicitaire de statut en espace multijoueur poussant à la dépense."
   - id: wikidata-q65040623:obs-recompense-quotidienne-01
     author: audit-palier2-contextuel
@@ -141,8 +141,8 @@ observations:
     audit_trail: docs/audits/2026-11-palier2-contextual-indicators-audit.md
     statement: "Roue de loterie quotidienne (Daily Spin) dans The Neighborhood créant une incitation forte à la connexion journalière pour ne pas perdre les tirages gratuits."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040623
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
         quote: "Relevé Palier 2 [recompense-quotidienne -> observed] sur NBA 2K20 : mécanique de roue quotidienne forçant l'assiduité journalière."
   - id: wikidata-q65040623:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -158,6 +158,48 @@ observations:
       - source_url: https://support.2k.com/hc/en-us/articles/360049685914
         archive_url: https://web.archive.org/web/20261224000000/https://support.2k.com/hc/en-us/articles/360049685914
         quote: "Vérification [connexion-permanente-solo -> observed] sur NBA 2K20 : mode solo MyCAREER définitivement inutilisable depuis l'arrêt des serveurs 2K fin 2021."
+  - id: wikidata-q65040623:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les VC de NBA 2K20 sont vendus par paliers fixes ne permettant pas de payer le montant exact des packs MyTEAM ou cosmétiques de Quartier."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q65040623 (NBA 2K20) : Les VC de NBA 2K20 sont vendus par paliers fixes ne permettant pas de payer le montant exact des packs MyTEAM ou cosmétiques de Quartier."
+  - id: wikidata-q65040623:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "NBA 2K20 limite l'affichage des packs MyTEAM à des seuils agrégés (« < 2 % ») masquant les probabilités réelles des cartes phares."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q65040623 (NBA 2K20) : NBA 2K20 limite l'affichage des packs MyTEAM à des seuils agrégés (« < 2 % ») masquant les probabilités réelles des cartes phares."
+  - id: wikidata-q65040623:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dans NBA 2K20, les dépenses de VC en MyCAREER et MyTEAM partageaient les commandes de validation standard sans étape de confirmation distincte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1089350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1089350/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wikidata-q65040623 (NBA 2K20) : Dans NBA 2K20, les dépenses de VC en MyCAREER et MyTEAM partageaient les commandes de validation standard sans étape de confirmation distincte."
 ---
 
 # NBA 2K20

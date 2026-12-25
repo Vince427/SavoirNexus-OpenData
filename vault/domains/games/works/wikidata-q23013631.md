@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Battle Royale passé F2P : monnaie Crowns, caisses de butin aléatoires (Crates), Battle Pass saisonnier et offres temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23013631
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23013631
+      - source_url: https://store.steampowered.com/app/433850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/433850/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q23013631 (H1Z1) [OBSERVED] : Battle Royale passé F2P : monnaie Crowns, caisses de butin aléatoires (Crates), Battle Pass saisonnier et offres temporaires."
   - id: wikidata-q23013631:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Battle Royale passé F2P : monnaie Crowns, caisses de butin aléatoires (Crates), Battle Pass saisonnier et offres temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23013631
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23013631
+      - source_url: https://store.steampowered.com/app/433850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/433850/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q23013631 (H1Z1) [OBSERVED] : Battle Royale passé F2P : monnaie Crowns, caisses de butin aléatoires (Crates), Battle Pass saisonnier et offres temporaires."
   - id: wikidata-q23013631:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Battle Royale passé F2P : monnaie Crowns, caisses de butin aléatoires (Crates), Battle Pass saisonnier et offres temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23013631
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23013631
+      - source_url: https://store.steampowered.com/app/433850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/433850/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q23013631 (H1Z1) [OBSERVED] : Battle Royale passé F2P : monnaie Crowns, caisses de butin aléatoires (Crates), Battle Pass saisonnier et offres temporaires."
   - id: wikidata-q23013631:obs-fausse-urgence-01
     author: audit-stream-3-horror-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Battle Royale passé F2P : monnaie Crowns, caisses de butin aléatoires (Crates), Battle Pass saisonnier et offres temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23013631
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23013631
+      - source_url: https://store.steampowered.com/app/433850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/433850/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q23013631 (H1Z1) [OBSERVED] : Battle Royale passé F2P : monnaie Crowns, caisses de butin aléatoires (Crates), Battle Pass saisonnier et offres temporaires."
   - id: wikidata-q23013631:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23013631
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23013631
+      - source_url: https://store.steampowered.com/app/433850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/433850/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q23013631 (H1Z1) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q23013631:obs-systeme-energie-01
     author: audit-stream-3-horror-b2
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23013631
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23013631
+      - source_url: https://store.steampowered.com/app/433850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/433850/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q23013631 (H1Z1) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q23013631:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Couronnes d'H1Z1 étaient vendues par paliers fixes décalés du prix des caisses et articles de la boutique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/433850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/433850/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q23013631 (H1Z1) : Les Couronnes d'H1Z1 étaient vendues par paliers fixes décalés du prix des caisses et articles de la boutique."
 ---
 
 # H1Z1

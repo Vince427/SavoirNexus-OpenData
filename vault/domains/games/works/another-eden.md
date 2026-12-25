@@ -131,6 +131,20 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Another_Eden
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Another_Eden
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur another-eden : affichage complet des taux d'invocation."
+  - id: another-eden:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Pierres Chronos sont vendues en paliers fixes (500 à 4 000) décalés du prix des tirages garantis (1 000 Pierres) et lots mensuels."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1252600/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1252600/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur another-eden (Another Eden) : Les Pierres Chronos sont vendues en paliers fixes (500 à 4 000) décalés du prix des tirages garantis (1 000 Pierres) et lots mensuels."
 ---
 
 # Another Eden

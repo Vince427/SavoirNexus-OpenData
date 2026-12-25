@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54871545
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54871545
+      - source_url: https://store.steampowered.com/app/841370/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/841370/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q54871545 (NBA 2K19) [OBSERVED] : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
   - id: wikidata-q54871545:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54871545
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54871545
+      - source_url: https://store.steampowered.com/app/841370/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/841370/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q54871545 (NBA 2K19) [OBSERVED] : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
   - id: wikidata-q54871545:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54871545
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54871545
+      - source_url: https://store.steampowered.com/app/841370/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/841370/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q54871545 (NBA 2K19) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q54871545:obs-fausse-urgence-01
     author: audit-stream-3-horror-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54871545
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54871545
+      - source_url: https://store.steampowered.com/app/841370/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/841370/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q54871545 (NBA 2K19) [OBSERVED] : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
   - id: wikidata-q54871545:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54871545
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54871545
+      - source_url: https://store.steampowered.com/app/841370/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/841370/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q54871545 (NBA 2K19) [OBSERVED] : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
   - id: wikidata-q54871545:obs-systeme-energie-01
     author: audit-stream-3-horror-b2
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54871545
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54871545
+      - source_url: https://store.steampowered.com/app/841370/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/841370/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54871545 (NBA 2K19) [OBSERVED] : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
   - id: wikidata-q54871545:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -116,6 +116,62 @@ observations:
       - source_url: https://support.2k.com/hc/en-us/articles/360039990773
         archive_url: https://web.archive.org/web/20261224000000/https://support.2k.com/hc/en-us/articles/360039990773
         quote: "Vérification [connexion-permanente-solo -> observed] sur NBA 2K19 : mode solo MyCAREER définitivement perdu depuis l'arrêt des serveurs 2K fin 2020."
+  - id: wikidata-q54871545:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les VC de NBA 2K19 sont vendus en paquets fixes incommensurables avec le prix unitaire des améliorations MyCAREER et packs MyTEAM."
+    evidence:
+      - source_url: https://store.steampowered.com/app/841370/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/841370/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q54871545 (NBA 2K19) : Les VC de NBA 2K19 sont vendus en paquets fixes incommensurables avec le prix unitaire des améliorations MyCAREER et packs MyTEAM."
+  - id: wikidata-q54871545:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "NBA 2K19 vendait des packs MyTEAM aléatoires sans table détaillée des probabilités individuelles."
+    evidence:
+      - source_url: https://store.steampowered.com/app/841370/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/841370/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q54871545 (NBA 2K19) : NBA 2K19 vendait des packs MyTEAM aléatoires sans table détaillée des probabilités individuelles."
+  - id: wikidata-q54871545:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La courbe d'amélioration d'attributs MyCAREER de NBA 2K19 impose un grind prolongé de VC contournable par microtransactions."
+    evidence:
+      - source_url: https://store.steampowered.com/app/841370/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/841370/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q54871545 (NBA 2K19) : La courbe d'amélioration d'attributs MyCAREER de NBA 2K19 impose un grind prolongé de VC contournable par microtransactions."
+  - id: wikidata-q54871545:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dans NBA 2K19, l'affichage public de la note OVR au Quartier exposait les joueurs gratuits à l'évitement par leurs coéquipiers."
+    evidence:
+      - source_url: https://store.steampowered.com/app/841370/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/841370/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q54871545 (NBA 2K19) : Dans NBA 2K19, l'affichage public de la note OVR au Quartier exposait les joueurs gratuits à l'évitement par leurs coéquipiers."
 ---
 
 # NBA 2K19

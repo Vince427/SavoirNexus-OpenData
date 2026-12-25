@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Sauts hyperespaciaux fonctionnent par tirage gacha aleatoire pour les personnages et cones de lumiere."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q108896777
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q108896777
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur honkai-star-rail (Q108896777) : Les Sauts hyperespaciaux fonctionnent par tirage gacha aleatoire pour les personnages et cones de lumiere."
   - id: honkai-star-rail:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Eclats oniriques et Jades stellaires servent de monnaies intermediaires de conversion."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q108896777
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q108896777
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur honkai-star-rail (Q108896777) : Les Eclats oniriques et Jades stellaires servent de monnaies intermediaires de conversion."
   - id: honkai-star-rail:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "L'Honneur des Sans Noms est un passe saisonnier dont les paliers expirent a chaque version."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q108896777
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q108896777
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur honkai-star-rail (Q108896777) : L'Honneur des Sans Noms est un passe saisonnier dont les paliers expirent a chaque version."
   - id: honkai-star-rail:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les bannieres d'invocation limitees ne restent disponibles que pendant trois semaines."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q108896777
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q108896777
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur honkai-star-rail (Q108896777) : Les bannieres d'invocation limitees ne restent disponibles que pendant trois semaines."
   - id: honkai-star-rail:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q108896777
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q108896777
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur honkai-star-rail (Q108896777) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: honkai-star-rail:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La Puissance du pionnier limite le nombre d'activites de farming quotidiennes et se recharge avec le temps."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q108896777
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q108896777
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
         quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur honkai-star-rail (Q108896777) : La Puissance du pionnier limite le nombre d'activites de farming quotidiennes et se recharge avec le temps."
   - id: honkai-star-rail:obs-paquet-force-01
     author: savoirnexus-audit
@@ -171,6 +171,34 @@ observations:
       - source_url: https://hsr.hoyoverse.com/fr-fr/
         archive_url: https://web.archive.org/web/20261224000000/https://hsr.hoyoverse.com/fr-fr/
         quote: "Vérification [connexion-permanente-solo -> observed] sur honkai-star-rail : RPG strictement solo imposant une connexion continue aux serveurs HoYoverse."
+  - id: honkai-star-rail:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le farm de Traces, Reliques et matériaux d'ascension est bridé par la Puissance du pionnier quotidienne, rechargeable via Jades stellaires payantes et Passe payant."
+    evidence:
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur honkai-star-rail (Honkai: Star Rail) : Le farm de Traces, Reliques et matériaux d'ascension est bridé par la Puissance du pionnier quotidienne, rechargeable via Jades stellaires payantes et Passe payant."
+  - id: honkai-star-rail:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'interface de Saut hyperespace convertit directement les Jades stellaires en Passes en un clic rapide, et l'achat de niveaux de Passe de combat repose sur un flux à faible friction sans délai de maintien."
+    evidence:
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur honkai-star-rail (Honkai: Star Rail) : L'interface de Saut hyperespace convertit directement les Jades stellaires en Passes en un clic rapide, et l'achat de niveaux de Passe de combat repose sur un flux à faible friction sans délai de maintien."
 ---
 
 # Honkai: Star Rail

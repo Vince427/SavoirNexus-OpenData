@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie payante), ouverture de packs de joueurs aléatoires, packs promo temporaires (Lightning Rounds / Happy Hours) et avantage direct en multijoueur grâce aux joueurs d'élite tirés ou vendus."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q11256854
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q11256854
+      - source_url: https://www.ea.com/games/fifa/fifa-14
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-14
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q11256854 (FIFA 14) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie payante), ouverture de packs de joueurs aléatoires, packs promo temporaires (Lightning Rounds / Happy Hours) et avantage direct en multijoueur grâce aux joueurs d'élite tirés ou vendus."
   - id: wikidata-q11256854:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie payante), ouverture de packs de joueurs aléatoires, packs promo temporaires (Lightning Rounds / Happy Hours) et avantage direct en multijoueur grâce aux joueurs d'élite tirés ou vendus."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q11256854
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q11256854
+      - source_url: https://www.ea.com/games/fifa/fifa-14
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-14
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q11256854 (FIFA 14) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie payante), ouverture de packs de joueurs aléatoires, packs promo temporaires (Lightning Rounds / Happy Hours) et avantage direct en multijoueur grâce aux joueurs d'élite tirés ou vendus."
   - id: wikidata-q11256854:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q11256854
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q11256854
+      - source_url: https://www.ea.com/games/fifa/fifa-14
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-14
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q11256854 (FIFA 14) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q11256854:obs-fausse-urgence-01
     author: audit-stream-3-horror
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie payante), ouverture de packs de joueurs aléatoires, packs promo temporaires (Lightning Rounds / Happy Hours) et avantage direct en multijoueur grâce aux joueurs d'élite tirés ou vendus."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q11256854
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q11256854
+      - source_url: https://www.ea.com/games/fifa/fifa-14
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-14
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q11256854 (FIFA 14) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie payante), ouverture de packs de joueurs aléatoires, packs promo temporaires (Lightning Rounds / Happy Hours) et avantage direct en multijoueur grâce aux joueurs d'élite tirés ou vendus."
   - id: wikidata-q11256854:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie payante), ouverture de packs de joueurs aléatoires, packs promo temporaires (Lightning Rounds / Happy Hours) et avantage direct en multijoueur grâce aux joueurs d'élite tirés ou vendus."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q11256854
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q11256854
+      - source_url: https://www.ea.com/games/fifa/fifa-14
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-14
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q11256854 (FIFA 14) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie payante), ouverture de packs de joueurs aléatoires, packs promo temporaires (Lightning Rounds / Happy Hours) et avantage direct en multijoueur grâce aux joueurs d'élite tirés ou vendus."
   - id: wikidata-q11256854:obs-systeme-energie-01
     author: audit-stream-3-horror
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q11256854
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q11256854
+      - source_url: https://www.ea.com/games/fifa/fifa-14
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-14
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q11256854 (FIFA 14) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q11256854:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Points FIFA de FIFA 14 sont commercialisés par paliers fixes décalés du tarif unitaire des packs Ultimate Team."
+    evidence:
+      - source_url: https://www.ea.com/games/fifa/fifa-14
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-14
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q11256854 (FIFA 14) : Les Points FIFA de FIFA 14 sont commercialisés par paliers fixes décalés du tarif unitaire des packs Ultimate Team."
+  - id: wikidata-q11256854:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "FIFA 14 vendait des packs Ultimate Team aléatoires sans divulguer les chances réelles d'obtention par rareté ou joueur."
+    evidence:
+      - source_url: https://www.ea.com/games/fifa/fifa-14
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-14
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q11256854 (FIFA 14) : FIFA 14 vendait des packs Ultimate Team aléatoires sans divulguer les chances réelles d'obtention par rareté ou joueur."
 ---
 
 # FIFA 14

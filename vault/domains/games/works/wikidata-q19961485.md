@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu Gameloft passé F2P : Diamants/Cash, mallettes/caisses de butin aléatoires, Battle Pass, offres limitées et vente d'armes/véhicules VIP surpuissants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19961485
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19961485
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q19961485 (Gangstar: Vegas) [OBSERVED] : Jeu Gameloft passé F2P : Diamants/Cash, mallettes/caisses de butin aléatoires, Battle Pass, offres limitées et vente d'armes/véhicules VIP surpuissants."
   - id: wikidata-q19961485:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu Gameloft passé F2P : Diamants/Cash, mallettes/caisses de butin aléatoires, Battle Pass, offres limitées et vente d'armes/véhicules VIP surpuissants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19961485
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19961485
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q19961485 (Gangstar: Vegas) [OBSERVED] : Jeu Gameloft passé F2P : Diamants/Cash, mallettes/caisses de butin aléatoires, Battle Pass, offres limitées et vente d'armes/véhicules VIP surpuissants."
   - id: wikidata-q19961485:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Jeu Gameloft passé F2P : Diamants/Cash, mallettes/caisses de butin aléatoires, Battle Pass, offres limitées et vente d'armes/véhicules VIP surpuissants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19961485
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19961485
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q19961485 (Gangstar: Vegas) [OBSERVED] : Jeu Gameloft passé F2P : Diamants/Cash, mallettes/caisses de butin aléatoires, Battle Pass, offres limitées et vente d'armes/véhicules VIP surpuissants."
   - id: wikidata-q19961485:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu Gameloft passé F2P : Diamants/Cash, mallettes/caisses de butin aléatoires, Battle Pass, offres limitées et vente d'armes/véhicules VIP surpuissants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19961485
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19961485
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q19961485 (Gangstar: Vegas) [OBSERVED] : Jeu Gameloft passé F2P : Diamants/Cash, mallettes/caisses de butin aléatoires, Battle Pass, offres limitées et vente d'armes/véhicules VIP surpuissants."
   - id: wikidata-q19961485:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu Gameloft passé F2P : Diamants/Cash, mallettes/caisses de butin aléatoires, Battle Pass, offres limitées et vente d'armes/véhicules VIP surpuissants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19961485
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19961485
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q19961485 (Gangstar: Vegas) [OBSERVED] : Jeu Gameloft passé F2P : Diamants/Cash, mallettes/caisses de butin aléatoires, Battle Pass, offres limitées et vente d'armes/véhicules VIP surpuissants."
   - id: wikidata-q19961485:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19961485
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19961485
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q19961485 (Gangstar: Vegas) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q19961485:obs-publicite-intrusive-01
     author: savoirnexus-editorial
@@ -115,6 +115,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Gangstar_Vegas
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Gangstar_Vegas
         quote: "Vérification [publicite-intrusive -> observed] sur Gangstar Vegas : vidéos interstitielles forcées entre les missions sur mobile."
+  - id: wikidata-q19961485:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Gangstar: Vegas applique un calendrier de connexion quotidienne consécutive de 7 jours à valeur croissante."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q19961485 (Gangstar: Vegas) : Gangstar: Vegas applique un calendrier de connexion quotidienne consécutive de 7 jours à valeur croissante."
+  - id: wikidata-q19961485:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les missions avancées et véhicules de rang élevé dans Gangstar: Vegas exigent un farm important contournable par Diamants payants."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q19961485 (Gangstar: Vegas) : Les missions avancées et véhicules de rang élevé dans Gangstar: Vegas exigent un farm important contournable par Diamants payants."
+  - id: wikidata-q19961485:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les lots d'équipement de Gangstar: Vegas affichent des remises barrées permanentes en boutique."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q19961485 (Gangstar: Vegas) : Les lots d'équipement de Gangstar: Vegas affichent des remises barrées permanentes en boutique."
 ---
 
 # Gangstar: Vegas

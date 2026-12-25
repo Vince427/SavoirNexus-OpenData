@@ -8,7 +8,7 @@ platforms_source: ["macOS", "web browser", "Microsoft Windows"]
 genres: [strategy]
 game_modes: [multiplayer]
 genres_source: ["strategy video game", "social deduction video game"]
-monetization_model: free-to-play
+monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20031736
 developer: "BlankMediaGames"
@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Lancé en F2P web/mobile avec Town Points, Mystery Boxes / chaudron aléatoire et offres quotidiennes limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20031736
+      - source_url: https://store.steampowered.com/app/334230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/334230/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q20031736 (Town of Salem) [OBSERVED] : Lancé en F2P web/mobile avec Town Points, Mystery Boxes / chaudron aléatoire et offres quotidiennes limitées."
   - id: wikidata-q20031736:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-b2
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Lancé en F2P web/mobile avec Town Points, Mystery Boxes / chaudron aléatoire et offres quotidiennes limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20031736
+      - source_url: https://store.steampowered.com/app/334230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/334230/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q20031736 (Town of Salem) [OBSERVED] : Lancé en F2P web/mobile avec Town Points, Mystery Boxes / chaudron aléatoire et offres quotidiennes limitées."
   - id: wikidata-q20031736:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-b2
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20031736
+      - source_url: https://store.steampowered.com/app/334230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/334230/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q20031736 (Town of Salem) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q20031736:obs-fausse-urgence-01
     author: audit-stream-4-indie-b2
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Lancé en F2P web/mobile avec Town Points, Mystery Boxes / chaudron aléatoire et offres quotidiennes limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20031736
+      - source_url: https://store.steampowered.com/app/334230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/334230/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q20031736 (Town of Salem) [OBSERVED] : Lancé en F2P web/mobile avec Town Points, Mystery Boxes / chaudron aléatoire et offres quotidiennes limitées."
   - id: wikidata-q20031736:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-b2
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20031736
+      - source_url: https://store.steampowered.com/app/334230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/334230/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q20031736 (Town of Salem) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q20031736:obs-systeme-energie-01
     author: audit-stream-4-indie-b2
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031736
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20031736
+      - source_url: https://store.steampowered.com/app/334230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/334230/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20031736 (Town of Salem) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

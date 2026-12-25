@@ -103,6 +103,20 @@ observations:
       - source_url: https://store.steampowered.com/app/3287520/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3287520/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur ninja-gaiden-2-black : titre solo sans avantage payant."
+  - id: ninja-gaiden-2-black:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3287520/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/3287520/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur ninja-gaiden-2-black (NINJA GAIDEN 2 Black) : violence graphique et gore explicites déclarés."
 ---
 
 # NINJA GAIDEN 2 Black

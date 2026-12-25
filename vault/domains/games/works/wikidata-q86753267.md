@@ -102,6 +102,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1402320/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/1402320/
         quote: "Audit structurel [systeme-energie] sur wikidata-q86753267 (Medal of Honor: Above and Beyond) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q86753267:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1402320/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1402320/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur wikidata-q86753267 (Medal of Honor: Above and Beyond) : violence graphique et gore explicites déclarés."
+  - id: wikidata-q86753267:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1402320/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1402320/
+        quote: "Vérification thématique [guerre -> observed] sur wikidata-q86753267 (Medal of Honor: Above and Beyond) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
 ---
 
 # Medal of Honor: Above and Beyond

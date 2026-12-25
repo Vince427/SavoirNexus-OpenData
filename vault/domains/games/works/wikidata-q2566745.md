@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/2130460/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/2130460/
         quote: "Audit structurel [systeme-energie] sur wikidata-q2566745 (Project Zero : Le Masque de l'Éclipse Lunaire) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q2566745:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2130460/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2130460/
+        quote: "Vérification thématique [horreur -> observed] sur wikidata-q2566745 (Project Zero : Le Masque de l'Éclipse Lunaire) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
 ---
 
 # Project Zero : Le Masque de l'Éclipse Lunaire

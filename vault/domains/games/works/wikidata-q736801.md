@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q736801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q736801
+      - source_url: https://at.valofe.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://at.valofe.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q736801 (Atlantica Online) [OBSERVED] : MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**)."
   - id: wikidata-q736801:obs-monnaie-intermediaire-01
     author: audit-stream-8-sandbox-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q736801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q736801
+      - source_url: https://at.valofe.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://at.valofe.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q736801 (Atlantica Online) [OBSERVED] : MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**)."
   - id: wikidata-q736801:obs-passe-saisonnier-expirant-01
     author: audit-stream-8-sandbox-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q736801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q736801
+      - source_url: https://at.valofe.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://at.valofe.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q736801 (Atlantica Online) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q736801:obs-fausse-urgence-01
     author: audit-stream-8-sandbox-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q736801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q736801
+      - source_url: https://at.valofe.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://at.valofe.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q736801 (Atlantica Online) [OBSERVED] : MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**)."
   - id: wikidata-q736801:obs-avantage-competitif-payant-01
     author: audit-stream-8-sandbox-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q736801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q736801
+      - source_url: https://at.valofe.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://at.valofe.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q736801 (Atlantica Online) [OBSERVED] : MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**)."
   - id: wikidata-q736801:obs-systeme-energie-01
     author: audit-stream-8-sandbox-fin
@@ -98,9 +98,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q736801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q736801
+      - source_url: https://at.valofe.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://at.valofe.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q736801 (Atlantica Online) [OBSERVED] : MMORPG tactique F2P : **Random Boxes** de montures/mercenaires dans l'Item Mall, devise payante (**Gcoins** / VCoins), offres temporaires, achat d'**Atlas Ore**, montures à statistiques et mercenaires pour le PvP, et système d'endurance (**Stamina**)."
+  - id: wikidata-q736801:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Atlantica Online intègre un calendrier mensuel de présence quotidienne à paliers croissants."
+    evidence:
+      - source_url: https://at.valofe.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://at.valofe.com/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q736801 (Atlantica Online) : Atlantica Online intègre un calendrier mensuel de présence quotidienne à paliers croissants."
 ---
 
 # Atlantica Online

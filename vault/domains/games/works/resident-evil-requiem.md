@@ -99,6 +99,34 @@ observations:
       - source_url: https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/
         archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur resident-evil-requiem : aucune jauge de rechargement."
+  - id: resident-evil-requiem:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur resident-evil-requiem (Resident Evil Requiem) : violence graphique et gore explicites déclarés."
+  - id: resident-evil-requiem:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/
+        quote: "Vérification thématique [horreur -> observed] sur resident-evil-requiem (Resident Evil Requiem) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
 ---
 
 # Resident Evil Requiem

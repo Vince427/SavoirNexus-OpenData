@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18215877
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18215877
+      - source_url: https://fr.wikipedia.org/wiki/Dream_League_Soccer
+        archive_url: https://web.archive.org/web/20261224000000/https://fr.wikipedia.org/wiki/Dream_League_Soccer
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q18215877 (Dream League Soccer) [OBSERVED] : Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne."
   - id: wikidata-q18215877:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18215877
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18215877
+      - source_url: https://fr.wikipedia.org/wiki/Dream_League_Soccer
+        archive_url: https://web.archive.org/web/20261224000000/https://fr.wikipedia.org/wiki/Dream_League_Soccer
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q18215877 (Dream League Soccer) [OBSERVED] : Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne."
   - id: wikidata-q18215877:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18215877
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18215877
+      - source_url: https://fr.wikipedia.org/wiki/Dream_League_Soccer
+        archive_url: https://web.archive.org/web/20261224000000/https://fr.wikipedia.org/wiki/Dream_League_Soccer
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q18215877 (Dream League Soccer) [OBSERVED] : Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne."
   - id: wikidata-q18215877:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18215877
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18215877
+      - source_url: https://fr.wikipedia.org/wiki/Dream_League_Soccer
+        archive_url: https://web.archive.org/web/20261224000000/https://fr.wikipedia.org/wiki/Dream_League_Soccer
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q18215877 (Dream League Soccer) [OBSERVED] : Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne."
   - id: wikidata-q18215877:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18215877
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18215877
+      - source_url: https://fr.wikipedia.org/wiki/Dream_League_Soccer
+        archive_url: https://web.archive.org/web/20261224000000/https://fr.wikipedia.org/wiki/Dream_League_Soccer
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q18215877 (Dream League Soccer) [OBSERVED] : Football mobile F2P (First Touch Games) avec Pièces et Gemmes (monnaies payantes), agents/éclaireurs aléatoires, Dream Pass saisonnier, marché des transferts rotatif à minuteur et amélioration payante des joueurs en ligne."
   - id: wikidata-q18215877:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18215877
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18215877
+      - source_url: https://fr.wikipedia.org/wiki/Dream_League_Soccer
+        archive_url: https://web.archive.org/web/20261224000000/https://fr.wikipedia.org/wiki/Dream_League_Soccer
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18215877 (Dream League Soccer) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q18215877:obs-publicite-intrusive-01
     author: savoirnexus-editorial
@@ -113,6 +113,34 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Dream_League_Soccer
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Dream_League_Soccer
         quote: "Vérification [publicite-intrusive -> observed] sur Dream League Soccer : coupures publicitaires vidéo forcées à la mi-temps et en fin de match."
+  - id: wikidata-q18215877:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dream League Soccer propose un bonus de présence quotidienne croissant et des récompenses de connexion."
+    evidence:
+      - source_url: https://fr.wikipedia.org/wiki/Dream_League_Soccer
+        archive_url: https://web.archive.org/web/20261224000000/https://fr.wikipedia.org/wiki/Dream_League_Soccer
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q18215877 (Dream League Soccer) : Dream League Soccer propose un bonus de présence quotidienne croissant et des récompenses de connexion."
+  - id: wikidata-q18215877:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'amélioration du stade et de l'effectif légendaire dans Dream League Soccer impose un farm prolongé de pièces et diamants contournable par achats."
+    evidence:
+      - source_url: https://fr.wikipedia.org/wiki/Dream_League_Soccer
+        archive_url: https://web.archive.org/web/20261224000000/https://fr.wikipedia.org/wiki/Dream_League_Soccer
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q18215877 (Dream League Soccer) : L'amélioration du stade et de l'effectif légendaire dans Dream League Soccer impose un farm prolongé de pièces et diamants contournable par achats."
 ---
 
 # Dream League Soccer

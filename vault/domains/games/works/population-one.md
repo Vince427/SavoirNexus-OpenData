@@ -117,6 +117,20 @@ observations:
       - source_url: https://store.steampowered.com/app/691260/
         archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/691260/
         quote: "Relevé Palier 2 [paquet-force -> observed] sur population-one : packs de Bureau Gold créant un solde résiduel captif."
+  - id: population-one:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Population: One vend des skins et packs cosmétiques déterministes sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/691260/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/691260/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur population-one (Population: One) : La boutique de Population: One vend des skins et packs cosmétiques déterministes sans coffres aléatoires payants."
 ---
 
 # Population: One

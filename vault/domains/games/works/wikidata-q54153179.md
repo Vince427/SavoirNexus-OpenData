@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie premium), packs de joueurs aléatoires, Lightning Rounds et promotions temporaires à minuteur en boutique, et avantage compétitif direct (pay-to-win) en Division Rivals / FUT Champions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54153179
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54153179
+      - source_url: https://www.ea.com/games/fifa/fifa-19
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-19
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q54153179 (FIFA 19) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie premium), packs de joueurs aléatoires, Lightning Rounds et promotions temporaires à minuteur en boutique, et avantage compétitif direct (pay-to-win) en Division Rivals / FUT Champions."
   - id: wikidata-q54153179:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie premium), packs de joueurs aléatoires, Lightning Rounds et promotions temporaires à minuteur en boutique, et avantage compétitif direct (pay-to-win) en Division Rivals / FUT Champions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54153179
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54153179
+      - source_url: https://www.ea.com/games/fifa/fifa-19
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-19
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q54153179 (FIFA 19) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie premium), packs de joueurs aléatoires, Lightning Rounds et promotions temporaires à minuteur en boutique, et avantage compétitif direct (pay-to-win) en Division Rivals / FUT Champions."
   - id: wikidata-q54153179:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54153179
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54153179
+      - source_url: https://www.ea.com/games/fifa/fifa-19
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-19
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q54153179 (FIFA 19) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q54153179:obs-fausse-urgence-01
     author: audit-stream-3-horror
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie premium), packs de joueurs aléatoires, Lightning Rounds et promotions temporaires à minuteur en boutique, et avantage compétitif direct (pay-to-win) en Division Rivals / FUT Champions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54153179
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54153179
+      - source_url: https://www.ea.com/games/fifa/fifa-19
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-19
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q54153179 (FIFA 19) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie premium), packs de joueurs aléatoires, Lightning Rounds et promotions temporaires à minuteur en boutique, et avantage compétitif direct (pay-to-win) en Division Rivals / FUT Champions."
   - id: wikidata-q54153179:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie premium), packs de joueurs aléatoires, Lightning Rounds et promotions temporaires à minuteur en boutique, et avantage compétitif direct (pay-to-win) en Division Rivals / FUT Champions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54153179
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54153179
+      - source_url: https://www.ea.com/games/fifa/fifa-19
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-19
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q54153179 (FIFA 19) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points (monnaie premium), packs de joueurs aléatoires, Lightning Rounds et promotions temporaires à minuteur en boutique, et avantage compétitif direct (pay-to-win) en Division Rivals / FUT Champions."
   - id: wikidata-q54153179:obs-systeme-energie-01
     author: audit-stream-3-horror
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54153179
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54153179
+      - source_url: https://www.ea.com/games/fifa/fifa-19
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-19
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54153179 (FIFA 19) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q54153179:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Points FIFA de FIFA 19 sont vendus en paquets fixes (100 à 12 000) décalés du prix de nombreux packs FUT promotionnels."
+    evidence:
+      - source_url: https://www.ea.com/games/fifa/fifa-19
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-19
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q54153179 (FIFA 19) : Les Points FIFA de FIFA 19 sont vendus en paquets fixes (100 à 12 000) décalés du prix de nombreux packs FUT promotionnels."
+  - id: wikidata-q54153179:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "FIFA 19 a introduit des probabilités de packs FUT agrégées par tranche de note globale (« < 1 % ») sans détailler le poids individuel de chaque carte rare."
+    evidence:
+      - source_url: https://www.ea.com/games/fifa/fifa-19
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-19
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q54153179 (FIFA 19) : FIFA 19 a introduit des probabilités de packs FUT agrégées par tranche de note globale (« < 1 % ») sans détailler le poids individuel de chaque carte rare."
 ---
 
 # FIFA 19

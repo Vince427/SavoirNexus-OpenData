@@ -104,6 +104,48 @@ observations:
       - source_url: https://store.steampowered.com/app/310360/
         archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/310360/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur higurashi-when-they-cry : titre solo sans avantage compétitif payant."
+  - id: higurashi-when-they-cry:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/310360/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/310360/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur higurashi-when-they-cry (Higurashi When They Cry) : violence graphique et gore explicites déclarés."
+  - id: higurashi-when-they-cry:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/310360/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/310360/
+        quote: "Vérification thématique [horreur -> observed] sur higurashi-when-they-cry (Higurashi When They Cry) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
+  - id: higurashi-when-they-cry:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint explicitement l'automutilation sévère et le suicide liés à la paranoïa du syndrome d'Hinamizawa."
+    evidence:
+      - source_url: https://store.steampowered.com/app/310360/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/310360/
+        quote: "Vérification thématique [suicide -> observed] sur higurashi-when-they-cry (Higurashi When They Cry) : Dépeint explicitement l'automutilation sévère et le suicide liés à la paranoïa du syndrome d'Hinamizawa."
 ---
 
 # Higurashi When They Cry

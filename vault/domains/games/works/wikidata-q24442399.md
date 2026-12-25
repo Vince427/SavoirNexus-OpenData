@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode FIFA Ultimate Team (FUT) avec FIFA Points, packs de joueurs aléatoires, Lightning Rounds/packs temporaires et avantage compétitif en FUT Champions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24442399
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24442399
+      - source_url: https://www.ea.com/games/fifa/fifa-17
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-17
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q24442399 (FIFA 17) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points, packs de joueurs aléatoires, Lightning Rounds/packs temporaires et avantage compétitif en FUT Champions."
   - id: wikidata-q24442399:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Mode FIFA Ultimate Team (FUT) avec FIFA Points, packs de joueurs aléatoires, Lightning Rounds/packs temporaires et avantage compétitif en FUT Champions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24442399
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24442399
+      - source_url: https://www.ea.com/games/fifa/fifa-17
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-17
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q24442399 (FIFA 17) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points, packs de joueurs aléatoires, Lightning Rounds/packs temporaires et avantage compétitif en FUT Champions."
   - id: wikidata-q24442399:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24442399
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24442399
+      - source_url: https://www.ea.com/games/fifa/fifa-17
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-17
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q24442399 (FIFA 17) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q24442399:obs-fausse-urgence-01
     author: audit-stream-2-rpg-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Mode FIFA Ultimate Team (FUT) avec FIFA Points, packs de joueurs aléatoires, Lightning Rounds/packs temporaires et avantage compétitif en FUT Champions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24442399
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24442399
+      - source_url: https://www.ea.com/games/fifa/fifa-17
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-17
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q24442399 (FIFA 17) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points, packs de joueurs aléatoires, Lightning Rounds/packs temporaires et avantage compétitif en FUT Champions."
   - id: wikidata-q24442399:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode FIFA Ultimate Team (FUT) avec FIFA Points, packs de joueurs aléatoires, Lightning Rounds/packs temporaires et avantage compétitif en FUT Champions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24442399
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24442399
+      - source_url: https://www.ea.com/games/fifa/fifa-17
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-17
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q24442399 (FIFA 17) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec FIFA Points, packs de joueurs aléatoires, Lightning Rounds/packs temporaires et avantage compétitif en FUT Champions."
   - id: wikidata-q24442399:obs-systeme-energie-01
     author: audit-stream-2-rpg-b2
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24442399
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24442399
+      - source_url: https://www.ea.com/games/fifa/fifa-17
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-17
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q24442399 (FIFA 17) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q24442399:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Points FIFA de FIFA 17 sont vendus en paliers forfaitaires fixes créant un solde résiduel après ouverture de packs FUT."
+    evidence:
+      - source_url: https://www.ea.com/games/fifa/fifa-17
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-17
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q24442399 (FIFA 17) : Les Points FIFA de FIFA 17 sont vendus en paliers forfaitaires fixes créant un solde résiduel après ouverture de packs FUT."
+  - id: wikidata-q24442399:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "FIFA 17 vendait des packs Ultimate Team payants sans aucune divulgation chiffrée des chances d'obtenir des joueurs rares."
+    evidence:
+      - source_url: https://www.ea.com/games/fifa/fifa-17
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/fifa/fifa-17
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q24442399 (FIFA 17) : FIFA 17 vendait des packs Ultimate Team payants sans aucune divulgation chiffrée des chances d'obtenir des joueurs rares."
 ---
 
 # FIFA 17

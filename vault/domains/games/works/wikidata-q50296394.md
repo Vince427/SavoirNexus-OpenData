@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q50296394
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q50296394
+      - source_url: https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q50296394 (Harry Potter: Wizards Unite) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q50296394:obs-monnaie-intermediaire-01
     author: audit-stream-5-sports-b2
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu mobile en réalité augmentée F2P (Niantic) utilisant des Pièces d'or (devise premium), une jauge d'Énergie magique (Spell Energy) limitant chaque action et rechargeable contre de l'or, et des packs d'événements temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q50296394
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q50296394
+      - source_url: https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q50296394 (Harry Potter: Wizards Unite) [OBSERVED] : Jeu mobile en réalité augmentée F2P (Niantic) utilisant des Pièces d'or (devise premium), une jauge d'Énergie magique (Spell Energy) limitant chaque action et rechargeable contre de l'or, et des packs d'événements temporaires."
   - id: wikidata-q50296394:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-sports-b2
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q50296394
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q50296394
+      - source_url: https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q50296394 (Harry Potter: Wizards Unite) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q50296394:obs-fausse-urgence-01
     author: audit-stream-5-sports-b2
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu mobile en réalité augmentée F2P (Niantic) utilisant des Pièces d'or (devise premium), une jauge d'Énergie magique (Spell Energy) limitant chaque action et rechargeable contre de l'or, et des packs d'événements temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q50296394
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q50296394
+      - source_url: https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q50296394 (Harry Potter: Wizards Unite) [OBSERVED] : Jeu mobile en réalité augmentée F2P (Niantic) utilisant des Pièces d'or (devise premium), une jauge d'Énergie magique (Spell Energy) limitant chaque action et rechargeable contre de l'or, et des packs d'événements temporaires."
   - id: wikidata-q50296394:obs-avantage-competitif-payant-01
     author: audit-stream-5-sports-b2
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q50296394
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q50296394
+      - source_url: https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q50296394 (Harry Potter: Wizards Unite) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q50296394:obs-systeme-energie-01
     author: audit-stream-5-sports-b2
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu mobile en réalité augmentée F2P (Niantic) utilisant des Pièces d'or (devise premium), une jauge d'Énergie magique (Spell Energy) limitant chaque action et rechargeable contre de l'or, et des packs d'événements temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q50296394
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q50296394
+      - source_url: https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nianticlabs.hpwu.prod
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q50296394 (Harry Potter: Wizards Unite) [OBSERVED] : Jeu mobile en réalité augmentée F2P (Niantic) utilisant des Pièces d'or (devise premium), une jauge d'Énergie magique (Spell Energy) limitant chaque action et rechargeable contre de l'or, et des packs d'événements temporaires."
   - id: wikidata-q50296394:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial

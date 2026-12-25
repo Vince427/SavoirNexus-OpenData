@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/245620/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/245620/
         quote: "Audit structurel [systeme-energie] sur wikidata-q14737197 (Tropico 5) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q14737197:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Simulation politique centrée sur la rédaction constitutionnelle, les révolutions et les luttes idéologiques sur plusieurs ères."
+    evidence:
+      - source_url: https://store.steampowered.com/app/245620/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/245620/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q14737197 (Tropico 5) : Simulation politique centrée sur la rédaction constitutionnelle, les révolutions et les luttes idéologiques sur plusieurs ères."
 ---
 
 # Tropico 5

@@ -8,7 +8,7 @@ platforms_source: ["Microsoft Windows"]
 genres: [horror, simulation, survival]
 game_modes: [single-player]
 genres_source: ["business simulation game", "survival horror"]
-monetization_model: premium
+monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q46177356
 developer: "Scott Cawthon"
@@ -101,6 +101,20 @@ observations:
       - source_url: https://store.steampowered.com/app/738060/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/738060/
         quote: "Audit structurel [systeme-energie] sur wikidata-q46177356 (Freddy Fazbear's Pizzeria Simulator) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q46177356:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/738060/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/738060/
+        quote: "Vérification thématique [horreur -> observed] sur wikidata-q46177356 (Freddy Fazbear's Pizzeria Simulator) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
 ---
 
 # Freddy Fazbear's Pizzeria Simulator

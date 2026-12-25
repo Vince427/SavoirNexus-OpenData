@@ -113,6 +113,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1808500/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1808500/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur arc-raiders (ARC Raiders) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: arc-raiders:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La devise premium d'ARC Raiders est vendue par lots forfaitaires fixes décalés du prix unitaire des cosmétiques et passes en boutique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1808500/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1808500/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur arc-raiders (ARC Raiders) : La devise premium d'ARC Raiders est vendue par lots forfaitaires fixes décalés du prix unitaire des cosmétiques et passes en boutique."
+  - id: arc-raiders:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique d'ARC Raiders vend des cosmétiques et passes au contenu identifié sans mécanisme de coffre aléatoire payant."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1808500/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1808500/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur arc-raiders (ARC Raiders) : La boutique d'ARC Raiders vend des cosmétiques et passes au contenu identifié sans mécanisme de coffre aléatoire payant."
 ---
 
 # ARC Raiders

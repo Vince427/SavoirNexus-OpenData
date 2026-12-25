@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu de course mobile F2P avec Rubis (devise premium), Tuyaux gacha (Pipes, remplacés ensuite par le Spotlight Shop rotatif), Pass Or et défis saisonniers expirants, et système de niveaux de pilotes/karts/ailes multipliant directement les points et la frénésie en classé."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47530747
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47530747
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaka
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q47530747 (Mario Kart Tour) [OBSERVED] : Jeu de course mobile F2P avec Rubis (devise premium), Tuyaux gacha (Pipes, remplacés ensuite par le Spotlight Shop rotatif), Pass Or et défis saisonniers expirants, et système de niveaux de pilotes/karts/ailes multipliant directement les points et la frénésie en classé."
   - id: wikidata-q47530747:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de course mobile F2P avec Rubis (devise premium), Tuyaux gacha (Pipes, remplacés ensuite par le Spotlight Shop rotatif), Pass Or et défis saisonniers expirants, et système de niveaux de pilotes/karts/ailes multipliant directement les points et la frénésie en classé."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47530747
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47530747
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaka
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q47530747 (Mario Kart Tour) [OBSERVED] : Jeu de course mobile F2P avec Rubis (devise premium), Tuyaux gacha (Pipes, remplacés ensuite par le Spotlight Shop rotatif), Pass Or et défis saisonniers expirants, et système de niveaux de pilotes/karts/ailes multipliant directement les points et la frénésie en classé."
   - id: wikidata-q47530747:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Jeu de course mobile F2P avec Rubis (devise premium), Tuyaux gacha (Pipes, remplacés ensuite par le Spotlight Shop rotatif), Pass Or et défis saisonniers expirants, et système de niveaux de pilotes/karts/ailes multipliant directement les points et la frénésie en classé."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47530747
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47530747
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaka
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q47530747 (Mario Kart Tour) [OBSERVED] : Jeu de course mobile F2P avec Rubis (devise premium), Tuyaux gacha (Pipes, remplacés ensuite par le Spotlight Shop rotatif), Pass Or et défis saisonniers expirants, et système de niveaux de pilotes/karts/ailes multipliant directement les points et la frénésie en classé."
   - id: wikidata-q47530747:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu de course mobile F2P avec Rubis (devise premium), Tuyaux gacha (Pipes, remplacés ensuite par le Spotlight Shop rotatif), Pass Or et défis saisonniers expirants, et système de niveaux de pilotes/karts/ailes multipliant directement les points et la frénésie en classé."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47530747
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47530747
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaka
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q47530747 (Mario Kart Tour) [OBSERVED] : Jeu de course mobile F2P avec Rubis (devise premium), Tuyaux gacha (Pipes, remplacés ensuite par le Spotlight Shop rotatif), Pass Or et défis saisonniers expirants, et système de niveaux de pilotes/karts/ailes multipliant directement les points et la frénésie en classé."
   - id: wikidata-q47530747:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de course mobile F2P avec Rubis (devise premium), Tuyaux gacha (Pipes, remplacés ensuite par le Spotlight Shop rotatif), Pass Or et défis saisonniers expirants, et système de niveaux de pilotes/karts/ailes multipliant directement les points et la frénésie en classé."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47530747
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47530747
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaka
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q47530747 (Mario Kart Tour) [OBSERVED] : Jeu de course mobile F2P avec Rubis (devise premium), Tuyaux gacha (Pipes, remplacés ensuite par le Spotlight Shop rotatif), Pass Or et défis saisonniers expirants, et système de niveaux de pilotes/karts/ailes multipliant directement les points et la frénésie en classé."
   - id: wikidata-q47530747:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47530747
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47530747
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaka
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q47530747 (Mario Kart Tour) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q47530747:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -115,6 +115,62 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Mario_Kart_Tour
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Mario_Kart_Tour
         quote: "Vérification [connexion-permanente-solo -> observed] sur Mario Kart Tour : coupes solo contre IA impossibles hors connexion aux serveurs Nintendo."
+  - id: wikidata-q47530747:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Rubis de Mario Kart Tour sont vendus en paliers fixes (3, 10, 23, 48, 93, 135) décalés des pilotes/karts en boutique (100 ou 150 Rubis)."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q47530747 (Mario Kart Tour) : Les Rubis de Mario Kart Tour sont vendus en paliers fixes (3, 10, 23, 48, 93, 135) décalés des pilotes/karts en boutique (100 ou 150 Rubis)."
+  - id: wikidata-q47530747:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Mario Kart Tour impose un bonus de connexion de saison sur 10 jours à récompenses croissantes incitant à se connecter chaque jour."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q47530747 (Mario Kart Tour) : Mario Kart Tour impose un bonus de connexion de saison sur 10 jours à récompenses croissantes incitant à se connecter chaque jour."
+  - id: wikidata-q47530747:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Mario Kart Tour affichait les taux exacts de chaque élément du tuyau (tirage sans remise) avant de basculer vers une boutique déterministe en 2022."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q47530747 (Mario Kart Tour) : Mario Kart Tour affichait les taux exacts de chaque élément du tuyau (tirage sans remise) avant de basculer vers une boutique déterministe en 2022."
+  - id: wikidata-q47530747:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les coupes classées de Mario Kart Tour exigent des pilotes, karts et ailes de niveau élevé pour atteindre les scores requis, contournables en Rubis payants."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaka
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q47530747 (Mario Kart Tour) : Les coupes classées de Mario Kart Tour exigent des pilotes, karts et ailes de niveau élevé pour atteindre les scores requis, contournables en Rubis payants."
 ---
 
 # Mario Kart Tour

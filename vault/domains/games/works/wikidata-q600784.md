@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q600784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q600784
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q600784 (Throne and Liberty) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q600784:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q600784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q600784
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q600784 (Throne and Liberty) [OBSERVED] : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
   - id: wikidata-q600784:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q600784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q600784
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q600784 (Throne and Liberty) [OBSERVED] : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
   - id: wikidata-q600784:obs-fausse-urgence-01
     author: audit-stream-3-horror
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q600784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q600784
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q600784 (Throne and Liberty) [OBSERVED] : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
   - id: wikidata-q600784:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q600784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q600784
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q600784 (Throne and Liberty) [OBSERVED] : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
   - id: wikidata-q600784:obs-systeme-energie-01
     author: audit-stream-3-horror
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q600784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q600784
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q600784 (Throne and Liberty) [OBSERVED] : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
   - id: wikidata-q600784:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -130,6 +130,76 @@ observations:
       - source_url: https://store.steampowered.com/app/2429640/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
         quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q600784 : Le Lucent de Throne and Liberty est vendu par paquets forfaitaires fixes ne correspondant pas aux prix des cosmétiques et lots de la boutiqu"
+  - id: wikidata-q600784:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Throne and Liberty déploie des calendriers de présence quotidienne mensuels (Daily Login) à valeur croissante."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q600784 (Throne and Liberty) : Throne and Liberty déploie des calendriers de présence quotidienne mensuels (Daily Login) à valeur croissante."
+  - id: wikidata-q600784:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique Lucent de Throne and Liberty vend des cosmétiques et lots identifiés à prix fixe sans loot boxes payantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q600784 (Throne and Liberty) : La boutique Lucent de Throne and Liberty vend des cosmétiques et lots identifiés à prix fixe sans loot boxes payantes."
+  - id: wikidata-q600784:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'optimisation des traits d'équipement épique et d'Archboss dans Throne and Liberty crée un mur de progression contournable à l'hôtel des ventes en Lucent payant."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q600784 (Throne and Liberty) : L'optimisation des traits d'équipement épique et d'Archboss dans Throne and Liberty crée un mur de progression contournable à l'hôtel des ventes en Lucent payant."
+  - id: wikidata-q600784:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Throne and Liberty propose des ensembles cosmétiques et packs de progression lancés avec prix barrés d'ancrage."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q600784 (Throne and Liberty) : La boutique de Throne and Liberty propose des ensembles cosmétiques et packs de progression lancés avec prix barrés d'ancrage."
+  - id: wikidata-q600784:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Throne and Liberty affiche publiquement les points de réputation hebdomadaires de guilde et lie souvent la distribution du butin d'Archboss à l'assiduité enregistrée."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q600784 (Throne and Liberty) : Throne and Liberty affiche publiquement les points de réputation hebdomadaires de guilde et lie souvent la distribution du butin d'Archboss à l'assiduité enregistrée."
 ---
 
 # Throne and Liberty

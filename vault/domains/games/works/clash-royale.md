@@ -188,6 +188,62 @@ observations:
       - source_url: https://supercell.com/en/games/clashroyale/
         archive_url: https://web.archive.org/web/20261224000000/https://supercell.com/en/games/clashroyale/
         quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur clash-royale : La boutique affiche régulièrement des étiquettes « x4 / x10 / x15 Valeur » sur des lots exclusifs sans qu'un tarif unitaire de référence équ"
+  - id: clash-royale:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le passage des cartes au niveau 14 et au niveau 15 Élite (50 000 jokers élite par carte) impose un mur de progression massif contournable par packs payants."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur clash-royale (Clash Royale) : Le passage des cartes au niveau 14 et au niveau 15 Élite (50 000 jokers élite par carte) impose un mur de progression massif contournable par packs payants."
+  - id: clash-royale:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'ouverture instantanée de coffres, les offres quotidiennes et les réentrées de défis en Gemmes se déclenchent en un tapotement rapide à l'endroit des boutons d'action habituels."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur clash-royale (Clash Royale) : L'ouverture instantanée de coffres, les offres quotidiennes et les réentrées de défis en Gemmes se déclenchent en un tapotement rapide à l'endroit des boutons d'action habituels."
+  - id: clash-royale:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les écrans de fin de défi et de récompenses verrouillées du Pass Royale cadrent le refus comme la perte des coffres déjà gagnés, avec contraste visuel asymétrique."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur clash-royale (Clash Royale) : Les écrans de fin de défi et de récompenses verrouillées du Pass Royale cadrent le refus comme la perte des coffres déjà gagnés, avec contraste visuel asymétrique."
+  - id: clash-royale:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La Guerre des Clans II (Course fluviale) affiche nominativement chaque jour l'usage des decks par membre : toute absence fait perdre des points et des coffres à tout le clan."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur clash-royale (Clash Royale) : La Guerre des Clans II (Course fluviale) affiche nominativement chaque jour l'usage des decks par membre : toute absence fait perdre des points et des coffres à tout le clan."
 ---
 
 # Clash Royale

@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch]
 genres: [shooter, action]
 game_modes: [multiplayer, co-op, pvp]
-monetization_model: premium-plus-mtx
+monetization_model: free-to-play
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/header.jpg
 coverage_status: audited
 first_release: 2016-05-24
@@ -163,7 +163,48 @@ observations:
       - source_url: https://overwatch.blizzard.com/en-us/
         archive_url: https://web.archive.org/web/20261222235005/https://overwatch.blizzard.com/en-us/
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur overwatch : boutique cosmétique à contenu affiché sans coffres aléatoires payants depuis août 2022."
-
+  - id: overwatch:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La Galerie des héros et la boutique d'Overwatch 2 ont été largement documentées pour leurs achats instantanés en Pièces Overwatch en un seul clic sans maintien ni annulation."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2357570/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2357570/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur overwatch (Overwatch) : La Galerie des héros et la boutique d'Overwatch 2 ont été largement documentées pour leurs achats instantanés en Pièces Overwatch en un seul clic sans maintien ni annulation."
+  - id: overwatch:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les files compétitives en groupe et l'exposition des skins mythiques en salon nourrissent des attentes sociales d'assiduité et de statut entre coéquipiers."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2357570/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2357570/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur overwatch (Overwatch) : Les files compétitives en groupe et l'exposition des skins mythiques en salon nourrissent des attentes sociales d'assiduité et de statut entre coéquipiers."
+  - id: overwatch:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'onglet « Pour vous » (Just For You) et le Coffre de Maximilien proposent des offres et remises individualisées variant d'un compte à un autre au même instant."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2357570/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2357570/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur overwatch (Overwatch) : L'onglet « Pour vous » (Just For You) et le Coffre de Maximilien proposent des offres et remises individualisées variant d'un compte à un autre au même instant."
 ---
 
 # Overwatch

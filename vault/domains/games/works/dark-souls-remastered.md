@@ -102,6 +102,20 @@ observations:
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/
         quote: "Audit structurel [systeme-energie] sur dark-souls-remastered : accès continu aux parties sans système de vies ou d'énergie payant."
 
+  - id: dark-souls-remastered:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Articule son univers autour du dogme religieux de la Voie Blanche et de la prophétie manipulée de l'embrasement de la Première Flamme."
+    evidence:
+      - source_url: https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/
+        quote: "Vérification thématique [religion-centrale -> observed] sur dark-souls-remastered (DARK SOULS™: REMASTERED) : Articule son univers autour du dogme religieux de la Voie Blanche et de la prophétie manipulée de l'embrasement de la Première Flamme."
 ---
 
 # DARK SOULS™: REMASTERED

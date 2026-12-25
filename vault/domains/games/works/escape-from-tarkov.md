@@ -151,6 +151,48 @@ observations:
       - source_url: https://store.steampowered.com/app/3932890/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3932890/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur escape-from-tarkov (Escape from Tarkov) : présence attestée de BattlEye sur la version PC."
+  - id: escape-from-tarkov:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les éditions et extensions de réserve d'Escape from Tarkov portent sur des ajouts déterministes sans loot boxes payantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3932890/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3932890/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur escape-from-tarkov (Escape from Tarkov) : Les éditions et extensions de réserve d'Escape from Tarkov portent sur des ajouts déterministes sans loot boxes payantes."
+  - id: escape-from-tarkov:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Escape from Tarkov met en scène un conflit armé militaire réaliste entre sociétés militaires privées dans une zone de guerre bouclée."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3932890/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3932890/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur escape-from-tarkov (Escape from Tarkov) : Escape from Tarkov met en scène un conflit armé militaire réaliste entre sociétés militaires privées dans une zone de guerre bouclée."
+  - id: escape-from-tarkov:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Combats réalistes mettant en scène blessures balistiques, hémorragies sévères et fractures létales."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3932890/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3932890/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur escape-from-tarkov (Escape from Tarkov) : Combats réalistes mettant en scène blessures balistiques, hémorragies sévères et fractures létales."
 ---
 
 # Escape from Tarkov

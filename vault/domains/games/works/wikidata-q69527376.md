@@ -116,6 +116,20 @@ observations:
       - source_url: https://store.steampowered.com/app/1099410/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1099410/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q69527376 (Total War Saga : Troy) : présence attestée de Denuvo Anti-Tamper sur la version PC."
+  - id: wikidata-q69527376:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1099410/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1099410/
+        quote: "Vérification thématique [guerre -> observed] sur wikidata-q69527376 (Total War Saga : Troy) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
 ---
 
 # Total War Saga : Troy

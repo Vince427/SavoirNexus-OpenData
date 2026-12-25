@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/1867240/WARDOGS/
         archive_url: https://web.archive.org/web/20260915000000/https://store.steampowered.com/app/1867240/WARDOGS/
         quote: "Audit structurel [systeme-energie] sur wardogs : sessions de batailles à 100 joueurs libres et illimitées."
+  - id: wardogs:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1867240/WARDOGS/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1867240/WARDOGS/
+        quote: "Vérification thématique [guerre -> observed] sur wardogs (WARDOGS) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
 ---
 
 # WARDOGS

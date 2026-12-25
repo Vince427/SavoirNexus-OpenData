@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031743
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20031743
+      - source_url: https://store.steampowered.com/app/252950/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur rocket-league (Q20031743) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
   - id: rocket-league:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Credits constituent la monnaie intermediaire achetable pour la boutique et les plans."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031743
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20031743
+      - source_url: https://store.steampowered.com/app/252950/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur rocket-league (Q20031743) : Les Credits constituent la monnaie intermediaire achetable pour la boutique et les plans."
   - id: rocket-league:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Le Rocket Pass propose une piste premium qui expire a la fin de chaque saison."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031743
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20031743
+      - source_url: https://store.steampowered.com/app/252950/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur rocket-league (Q20031743) : Le Rocket Pass propose une piste premium qui expire a la fin de chaque saison."
   - id: rocket-league:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La boutique d'objets renouvelle ses articles toutes les 24 et 48 heures avec compte a rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031743
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20031743
+      - source_url: https://store.steampowered.com/app/252950/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur rocket-league (Q20031743) : La boutique d'objets renouvelle ses articles toutes les 24 et 48 heures avec compte a rebours."
   - id: rocket-league:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031743
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20031743
+      - source_url: https://store.steampowered.com/app/252950/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur rocket-league (Q20031743) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: rocket-league:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20031743
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20031743
+      - source_url: https://store.steampowered.com/app/252950/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur rocket-league (Q20031743) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
   - id: rocket-league:obs-paquet-force-01
     author: savoirnexus-audit
@@ -142,6 +142,34 @@ observations:
       - source_url: https://store.steampowered.com/app/252950/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur rocket-league (Rocket League) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: rocket-league:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les écrans de plans (Blueprints) et de boutique d'objets permettent de dépenser des Crédits par pression rapide sur une touche partagée avec la navigation courante, sans friction suffisante avant révision."
+    evidence:
+      - source_url: https://store.steampowered.com/app/252950/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur rocket-league (Rocket League) : Les écrans de plans (Blueprints) et de boutique d'objets permettent de dépenser des Crédits par pression rapide sur une touche partagée avec la navigation courante, sans friction suffisante avant révision."
+  - id: rocket-league:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les tournois planifiés en équipe et la visibilité permanente des cosmétiques rares en salon alimentent la pression sociale entre joueurs."
+    evidence:
+      - source_url: https://store.steampowered.com/app/252950/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur rocket-league (Rocket League) : Les tournois planifiés en équipe et la visibilité permanente des cosmétiques rares en salon alimentent la pression sociale entre joueurs."
 ---
 
 # Rocket League

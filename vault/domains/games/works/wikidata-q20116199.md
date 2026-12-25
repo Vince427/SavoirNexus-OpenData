@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu F2P avec Nuka-Cola Quantum, Lunchboxes et Pet Carriers aléatoires, offres limitées et accélération payante des temps d'attente."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20116199
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20116199
+      - source_url: https://store.steampowered.com/app/588430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/588430/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q20116199 (Fallout Shelter) [OBSERVED] : Jeu F2P avec Nuka-Cola Quantum, Lunchboxes et Pet Carriers aléatoires, offres limitées et accélération payante des temps d'attente."
   - id: wikidata-q20116199:obs-monnaie-intermediaire-01
     author: audit-stream-5-sports-b2
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu F2P avec Nuka-Cola Quantum, Lunchboxes et Pet Carriers aléatoires, offres limitées et accélération payante des temps d'attente."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20116199
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20116199
+      - source_url: https://store.steampowered.com/app/588430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/588430/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q20116199 (Fallout Shelter) [OBSERVED] : Jeu F2P avec Nuka-Cola Quantum, Lunchboxes et Pet Carriers aléatoires, offres limitées et accélération payante des temps d'attente."
   - id: wikidata-q20116199:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-sports-b2
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20116199
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20116199
+      - source_url: https://store.steampowered.com/app/588430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/588430/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q20116199 (Fallout Shelter) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q20116199:obs-fausse-urgence-01
     author: audit-stream-5-sports-b2
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu F2P avec Nuka-Cola Quantum, Lunchboxes et Pet Carriers aléatoires, offres limitées et accélération payante des temps d'attente."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20116199
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20116199
+      - source_url: https://store.steampowered.com/app/588430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/588430/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q20116199 (Fallout Shelter) [OBSERVED] : Jeu F2P avec Nuka-Cola Quantum, Lunchboxes et Pet Carriers aléatoires, offres limitées et accélération payante des temps d'attente."
   - id: wikidata-q20116199:obs-avantage-competitif-payant-01
     author: audit-stream-5-sports-b2
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu F2P avec Nuka-Cola Quantum, Lunchboxes et Pet Carriers aléatoires, offres limitées et accélération payante des temps d'attente."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20116199
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20116199
+      - source_url: https://store.steampowered.com/app/588430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/588430/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q20116199 (Fallout Shelter) [OBSERVED] : Jeu F2P avec Nuka-Cola Quantum, Lunchboxes et Pet Carriers aléatoires, offres limitées et accélération payante des temps d'attente."
   - id: wikidata-q20116199:obs-systeme-energie-01
     author: audit-stream-5-sports-b2
@@ -98,9 +98,65 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20116199
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20116199
+      - source_url: https://store.steampowered.com/app/588430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/588430/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20116199 (Fallout Shelter) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q20116199:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Nuka-Cola Quantum de Fallout Shelter sont vendus par paliers fixes décalés du coût des accélérations et lots."
+    evidence:
+      - source_url: https://store.steampowered.com/app/588430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/588430/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q20116199 (Fallout Shelter) : Les Nuka-Cola Quantum de Fallout Shelter sont vendus par paliers fixes décalés du coût des accélérations et lots."
+  - id: wikidata-q20116199:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Fallout Shelter impose un rapport quotidien sur 7 jours consécutifs culminant par une boîte à sandwich (Lunchbox) le 7e jour, remis à zéro en cas d'absence."
+    evidence:
+      - source_url: https://store.steampowered.com/app/588430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/588430/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q20116199 (Fallout Shelter) : Fallout Shelter impose un rapport quotidien sur 7 jours consécutifs culminant par une boîte à sandwich (Lunchbox) le 7e jour, remis à zéro en cas d'absence."
+  - id: wikidata-q20116199:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les boîtes à sandwich (Lunchboxes) et caisses d'animaux payantes de Fallout Shelter n'affichent pas la table complète des probabilités individuelles avant achat."
+    evidence:
+      - source_url: https://store.steampowered.com/app/588430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/588430/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q20116199 (Fallout Shelter) : Les boîtes à sandwich (Lunchboxes) et caisses d'animaux payantes de Fallout Shelter n'affichent pas la table complète des probabilités individuelles avant achat."
+  - id: wikidata-q20116199:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les délais d'entraînement, de fabrication d'équipements légendaires et d'exploration dans Fallout Shelter atteignent plusieurs jours, accélérables contre des Nuka-Cola Quantum payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/588430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/588430/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q20116199 (Fallout Shelter) : Les délais d'entraînement, de fabrication d'équipements légendaires et d'exploration dans Fallout Shelter atteignent plusieurs jours, accélérables contre des Nuka-Cola Quantum payants."
 ---
 
 # Fallout Shelter

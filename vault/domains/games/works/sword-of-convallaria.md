@@ -145,6 +145,48 @@ observations:
       - source_url: https://store.steampowered.com/app/2526380/
         archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2526380/
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur sword-of-convallaria : affichage des probabilités avant tirage."
+  - id: sword-of-convallaria:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La montée en étoiles par fragments limités quotidiennement et les matériaux de talents ralentissent fortement la progression sans packs payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2526380/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2526380/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur sword-of-convallaria (Sword of Convallaria) : La montée en étoiles par fragments limités quotidiennement et les matériaux de talents ralentissent fortement la progression sans packs payants."
+  - id: sword-of-convallaria:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs de recrutement et de croissance affichent dès le lancement des badges de valeur multipliée et prix barrés."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2526380/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2526380/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur sword-of-convallaria (Sword of Convallaria) : Les packs de recrutement et de croissance affichent dès le lancement des badges de valeur multipliée et prix barrés."
+  - id: sword-of-convallaria:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les guildes de Sword of Convallaria suivent nominativement l'activité hebdomadaire des membres pour les paliers de récompenses collectives."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2526380/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2526380/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur sword-of-convallaria (Sword of Convallaria) : Les guildes de Sword of Convallaria suivent nominativement l'activité hebdomadaire des membres pour les paliers de récompenses collectives."
 ---
 
 # Sword of Convallaria

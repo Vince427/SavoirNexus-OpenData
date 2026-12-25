@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Les véhicules et améliorations s'achètent directement avec des Bills ou du Gold sans boîte à butin aléatoire."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18148319
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18148319
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q18148319 : catalogue direct de voitures et améliorations sans coffre gacha."
   - id: wikidata-q18148319:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Vente contre argent réel de packs de Gold servant à acquérir des véhicules d'élite, améliorer les voitures et recharger l'énergie."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18148319
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18148319
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q18148319 : devise premium Gold commercialisée par Gameloft contre argent réel."
   - id: wikidata-q18148319:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Aucun passe de combat saisonnier à paliers expirant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18148319
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18148319
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q18148319 : absence de passe saisonnier payant dans cet opus."
   - id: wikidata-q18148319:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Offres promotionnelles temporaires sur les véhicules sous licence et événements hebdomadaires de Gang et de Ligue limités."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18148319
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18148319
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q18148319 : rotations promotionnelles temporaires et défis hebdomadaires chronométrés."
   - id: wikidata-q18148319:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Runner sur rails solo doté d'objectifs de Gang et classements asynchrones sans course PvP en confrontation directe."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18148319
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18148319
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q18148319 : épreuves de score asynchrones sans duel PvP direct entre joueurs."
   - id: wikidata-q18148319:obs-systeme-energie-01
     criterion: systeme-energie
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Jauge d'Énergie plafonnée à 10 points consommée au lancement de chaque mission, rechargée par attente, publicité ou Gold."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18148319
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18148319
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q18148319 : barre d'Énergie à 10 unités limitant les courses avec recharge payante."
   - id: wikidata-q18148319:obs-publicite-intrusive-01
     author: savoirnexus-editorial
@@ -115,6 +115,34 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
         quote: "Vérification [publicite-intrusive -> observed] sur Asphalt Overdrive : coupures publicitaires interstitielles forcées entre les manches."
+  - id: wikidata-q18148319:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Asphalt Overdrive intégrait un calendrier de connexion quotidienne croissant réinitialisé en cas d'absence."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q18148319 (Asphalt Overdrive) : Asphalt Overdrive intégrait un calendrier de connexion quotidienne croissant réinitialisé en cas d'absence."
+  - id: wikidata-q18148319:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les défis de boss d'Asphalt Overdrive imposaient des seuils de performance élevés couplés à une jauge d'énergie contournables en Or payant."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q18148319 (Asphalt Overdrive) : Les défis de boss d'Asphalt Overdrive imposaient des seuils de performance élevés couplés à une jauge d'énergie contournables en Or payant."
 ---
 
 # Asphalt Overdrive

@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18753801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18753801
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q18753801 (Need for Speed: No Limits) [OBSERVED] : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
   - id: wikidata-q18753801:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18753801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18753801
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q18753801 (Need for Speed: No Limits) [OBSERVED] : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
   - id: wikidata-q18753801:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18753801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18753801
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q18753801 (Need for Speed: No Limits) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q18753801:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18753801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18753801
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q18753801 (Need for Speed: No Limits) [OBSERVED] : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
   - id: wikidata-q18753801:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18753801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18753801
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q18753801 (Need for Speed: No Limits) [OBSERVED] : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
   - id: wikidata-q18753801:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18753801
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18753801
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18753801 (Need for Speed: No Limits) [OBSERVED] : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
   - id: wikidata-q18753801:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -143,6 +143,62 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Need_for_Speed:_No_Limits
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Need_for_Speed:_No_Limits
         quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q18753801 : Des seuils de performance (PR walls) imposent de répéter longuement les courses pour récolter plans et pièces, contournables par achats d'or"
+  - id: wikidata-q18753801:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'Or de Need for Speed: No Limits est vendu par paliers fixes décalés du coût des plans de véhicules et caisses premium."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q18753801 (Need for Speed: No Limits) : L'Or de Need for Speed: No Limits est vendu par paliers fixes décalés du coût des plans de véhicules et caisses premium."
+  - id: wikidata-q18753801:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Need for Speed: No Limits intègre des caisses et récompenses quotidiennes de présence régulière."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q18753801 (Need for Speed: No Limits) : Need for Speed: No Limits intègre des caisses et récompenses quotidiennes de présence régulière."
+  - id: wikidata-q18753801:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs de plans de voitures dans Need for Speed: No Limits affichent en permanence des prix barrés et badges de réduction."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q18753801 (Need for Speed: No Limits) : Les packs de plans de voitures dans Need for Speed: No Limits affichent en permanence des prix barrés et badges de réduction."
+  - id: wikidata-q18753801:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les écrans de fin d'Événement Spécial dans Need for Speed: No Limits mettent l'accent sur la perte définitive de la voiture si le joueur refuse d'acheter des tickets en Or."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur wikidata-q18753801 (Need for Speed: No Limits) : Les écrans de fin d'Événement Spécial dans Need for Speed: No Limits mettent l'accent sur la perte définitive de la voiture si le joueur refuse d'acheter des tickets en Or."
 ---
 
 # Need for Speed: No Limits

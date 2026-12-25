@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Battle Royale mobile F2P : caisses aléatoires (**Crates**) et roues **Lucky Spin**, devise payante (**UC - Unknown Cash**), **Royale Pass** saisonnier expirant et tirages à compte à rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63595820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63595820
+      - source_url: https://play.google.com/store/apps/details?id=com.tencent.ig
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tencent.ig
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q63595820 (PUBG Mobile) [OBSERVED] : Battle Royale mobile F2P : caisses aléatoires (**Crates**) et roues **Lucky Spin**, devise payante (**UC - Unknown Cash**), **Royale Pass** saisonnier expirant et tirages à compte à rebours."
   - id: wikidata-q63595820:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Battle Royale mobile F2P : caisses aléatoires (**Crates**) et roues **Lucky Spin**, devise payante (**UC - Unknown Cash**), **Royale Pass** saisonnier expirant et tirages à compte à rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63595820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63595820
+      - source_url: https://play.google.com/store/apps/details?id=com.tencent.ig
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tencent.ig
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q63595820 (PUBG Mobile) [OBSERVED] : Battle Royale mobile F2P : caisses aléatoires (**Crates**) et roues **Lucky Spin**, devise payante (**UC - Unknown Cash**), **Royale Pass** saisonnier expirant et tirages à compte à rebours."
   - id: wikidata-q63595820:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Battle Royale mobile F2P : caisses aléatoires (**Crates**) et roues **Lucky Spin**, devise payante (**UC - Unknown Cash**), **Royale Pass** saisonnier expirant et tirages à compte à rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63595820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63595820
+      - source_url: https://play.google.com/store/apps/details?id=com.tencent.ig
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tencent.ig
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q63595820 (PUBG Mobile) [OBSERVED] : Battle Royale mobile F2P : caisses aléatoires (**Crates**) et roues **Lucky Spin**, devise payante (**UC - Unknown Cash**), **Royale Pass** saisonnier expirant et tirages à compte à rebours."
   - id: wikidata-q63595820:obs-fausse-urgence-01
     author: audit-stream-1-action-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Battle Royale mobile F2P : caisses aléatoires (**Crates**) et roues **Lucky Spin**, devise payante (**UC - Unknown Cash**), **Royale Pass** saisonnier expirant et tirages à compte à rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63595820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63595820
+      - source_url: https://play.google.com/store/apps/details?id=com.tencent.ig
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tencent.ig
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q63595820 (PUBG Mobile) [OBSERVED] : Battle Royale mobile F2P : caisses aléatoires (**Crates**) et roues **Lucky Spin**, devise payante (**UC - Unknown Cash**), **Royale Pass** saisonnier expirant et tirages à compte à rebours."
   - id: wikidata-q63595820:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63595820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63595820
+      - source_url: https://play.google.com/store/apps/details?id=com.tencent.ig
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tencent.ig
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q63595820 (PUBG Mobile) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q63595820:obs-systeme-energie-01
     author: audit-stream-1-action-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63595820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63595820
+      - source_url: https://play.google.com/store/apps/details?id=com.tencent.ig
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tencent.ig
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q63595820 (PUBG Mobile) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q63595820:obs-paquet-force-01
     author: savoirnexus-editorial
@@ -157,6 +157,62 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/PUBG_Mobile
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/PUBG_Mobile
         quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wikidata-q63595820 : Les caisses payantes agrègent des centaines de cosmétiques sous des pourcentages globaux de rareté sans détailler la probabilité exacte de c"
+  - id: wikidata-q63595820:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "PUBG Mobile empile des fenêtres promotionnelles plein écran au lancement et propose des tirages UC en un seul tapotement sans double confirmation."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.tencent.ig
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tencent.ig
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wikidata-q63595820 (PUBG Mobile) : PUBG Mobile empile des fenêtres promotionnelles plein écran au lancement et propose des tirages UC en un seul tapotement sans double confirmation."
+  - id: wikidata-q63595820:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les fenêtres de sortie de tirages et offres RP de PUBG Mobile rappellent les remises et bons perdus en cas de refus, avec un bouton de rejet discret."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.tencent.ig
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tencent.ig
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur wikidata-q63595820 (PUBG Mobile) : Les fenêtres de sortie de tirages et offres RP de PUBG Mobile rappellent les remises et bons perdus en cas de refus, avec un bouton de rejet discret."
+  - id: wikidata-q63595820:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "PUBG Mobile combine quotas d'activité de Clan visibles, classements de popularité par cadeaux payants et groupes d'achat collectif de Royale Pass."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.tencent.ig
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tencent.ig
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q63595820 (PUBG Mobile) : PUBG Mobile combine quotas d'activité de Clan visibles, classements de popularité par cadeaux payants et groupes d'achat collectif de Royale Pass."
+  - id: wikidata-q63595820:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les largages aériens chanceux (Lucky Air Drops) de PUBG Mobile génèrent des remises individualisées variant d'un compte à l'autre au même moment."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.tencent.ig
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tencent.ig
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur wikidata-q63595820 (PUBG Mobile) : Les largages aériens chanceux (Lucky Air Drops) de PUBG Mobile génèrent des remises individualisées variant d'un compte à l'autre au même moment."
 ---
 
 # PUBG Mobile

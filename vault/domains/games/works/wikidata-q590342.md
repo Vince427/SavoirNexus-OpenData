@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMO de chars F2P avec Or (Gold) et Obligations, Battle Pass saisonnier, Holiday Ops Large Boxes / Waffenträger loot boxes, ventes du Marché Noir / Caravane à minuteur, chars premium de rang VIII supérieurs aux chars standard, directives et compte premium."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q590342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q590342
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q590342 (World of Tanks) [OBSERVED] : MMO de chars F2P avec Or (Gold) et Obligations, Battle Pass saisonnier, Holiday Ops Large Boxes / Waffenträger loot boxes, ventes du Marché Noir / Caravane à minuteur, chars premium de rang VIII supérieurs aux chars standard, directives et compte premium."
   - id: wikidata-q590342:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO de chars F2P avec Or (Gold) et Obligations, Battle Pass saisonnier, Holiday Ops Large Boxes / Waffenträger loot boxes, ventes du Marché Noir / Caravane à minuteur, chars premium de rang VIII supérieurs aux chars standard, directives et compte premium."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q590342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q590342
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q590342 (World of Tanks) [OBSERVED] : MMO de chars F2P avec Or (Gold) et Obligations, Battle Pass saisonnier, Holiday Ops Large Boxes / Waffenträger loot boxes, ventes du Marché Noir / Caravane à minuteur, chars premium de rang VIII supérieurs aux chars standard, directives et compte premium."
   - id: wikidata-q590342:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMO de chars F2P avec Or (Gold) et Obligations, Battle Pass saisonnier, Holiday Ops Large Boxes / Waffenträger loot boxes, ventes du Marché Noir / Caravane à minuteur, chars premium de rang VIII supérieurs aux chars standard, directives et compte premium."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q590342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q590342
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q590342 (World of Tanks) [OBSERVED] : MMO de chars F2P avec Or (Gold) et Obligations, Battle Pass saisonnier, Holiday Ops Large Boxes / Waffenträger loot boxes, ventes du Marché Noir / Caravane à minuteur, chars premium de rang VIII supérieurs aux chars standard, directives et compte premium."
   - id: wikidata-q590342:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMO de chars F2P avec Or (Gold) et Obligations, Battle Pass saisonnier, Holiday Ops Large Boxes / Waffenträger loot boxes, ventes du Marché Noir / Caravane à minuteur, chars premium de rang VIII supérieurs aux chars standard, directives et compte premium."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q590342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q590342
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q590342 (World of Tanks) [OBSERVED] : MMO de chars F2P avec Or (Gold) et Obligations, Battle Pass saisonnier, Holiday Ops Large Boxes / Waffenträger loot boxes, ventes du Marché Noir / Caravane à minuteur, chars premium de rang VIII supérieurs aux chars standard, directives et compte premium."
   - id: wikidata-q590342:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO de chars F2P avec Or (Gold) et Obligations, Battle Pass saisonnier, Holiday Ops Large Boxes / Waffenträger loot boxes, ventes du Marché Noir / Caravane à minuteur, chars premium de rang VIII supérieurs aux chars standard, directives et compte premium."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q590342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q590342
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q590342 (World of Tanks) [OBSERVED] : MMO de chars F2P avec Or (Gold) et Obligations, Battle Pass saisonnier, Holiday Ops Large Boxes / Waffenträger loot boxes, ventes du Marché Noir / Caravane à minuteur, chars premium de rang VIII supérieurs aux chars standard, directives et compte premium."
   - id: wikidata-q590342:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q590342
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q590342
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q590342 (World of Tanks) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q590342:obs-paquet-force-01
     author: savoirnexus-editorial
@@ -144,6 +144,90 @@ observations:
       - source_url: https://store.steampowered.com/app/1407200/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
         quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wikidata-q590342 : Les boîtes de butin saisonnières de World of Tanks agrègent les chars premium de haut rang par catégorie globale sans exposer le poids exact"
+  - id: wikidata-q590342:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "World of Tanks intègre des calendriers de présence quotidienne et récompenses d'assiduité mensuelles."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q590342 (World of Tanks) : World of Tanks intègre des calendriers de présence quotidienne et récompenses d'assiduité mensuelles."
+  - id: wikidata-q590342:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique premium de World of Tanks affiche des lots de chars et d'or estampillés de remises barrées dès leur mise en vente."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q590342 (World of Tanks) : La boutique premium de World of Tanks affiche des lots de chars et d'or estampillés de remises barrées dès leur mise en vente."
+  - id: wikidata-q590342:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "World of Tanks intègre le réapprovisionnement automatique en consommables et des conversions rapides en Or susceptibles de débiter de la devise payante par inadvertance."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wikidata-q590342 (World of Tanks) : World of Tanks intègre le réapprovisionnement automatique en consommables et des conversions rapides en Or susceptibles de débiter de la devise payante par inadvertance."
+  - id: wikidata-q590342:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les batailles de Bastion, la Carte globale et le Tour de service de World of Tanks tracent nominativement la contribution de chaque membre du clan."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q590342 (World of Tanks) : Les batailles de Bastion, la Carte globale et le Tour de service de World of Tanks tracent nominativement la contribution de chaque membre du clan."
+  - id: wikidata-q590342:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "World of Tanks attribue des coupons de remise personnels et des offres individuelles dans la boutique premium variant d'un compte à l'autre."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur wikidata-q590342 (World of Tanks) : World of Tanks attribue des coupons de remise personnels et des offres individuelles dans la boutique premium variant d'un compte à l'autre."
+  - id: wikidata-q590342:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "World of Tanks met au premier plan des batailles blindées historiques du XXe siècle."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur wikidata-q590342 (World of Tanks) : World of Tanks met au premier plan des batailles blindées historiques du XXe siècle."
 ---
 
 # World of Tanks

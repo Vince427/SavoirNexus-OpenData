@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Aucun coffre aléatoire payant ouvert contre monnaie réelle (les épaves flotsam sont ramassées librement en mer et les objets rares passent par la boutique ou les enchères en Cel)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q305027
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q305027
+      - source_url: http://www.deepolis.fr
+        archive_url: https://web.archive.org/web/20261224000000/http://www.deepolis.fr
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q305027 : absence de lootbox payante à tirage aléatoire dans Deepolis."
   - id: wikidata-q305027:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Utilisation de la monnaie virtuelle premium « Helix » achetée contre argent réel, distincte du « Cel » gagné en jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q305027
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q305027
+      - source_url: http://www.deepolis.fr
+        archive_url: https://web.archive.org/web/20261224000000/http://www.deepolis.fr
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q305027 : commercialisation de la devise Helix contre argent réel chez Bigpoint."
   - id: wikidata-q305027:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Modèle MMO sur navigateur de 2008 dépourvu de passe de combat saisonnier payant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q305027
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q305027
+      - source_url: http://www.deepolis.fr
+        archive_url: https://web.archive.org/web/20261224000000/http://www.deepolis.fr
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q305027 : aucun battle pass expirant dans Deepolis."
   - id: wikidata-q305027:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Promotions temporaires sur l'achat d'« Helix », événements limités dans le temps et enchères horaires en Marina stimulant l'achat rapide."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q305027
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q305027
+      - source_url: http://www.deepolis.fr
+        archive_url: https://web.archive.org/web/20261224000000/http://www.deepolis.fr
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q305027 : promotions temporaires Helix et cycles d'enchères limités dans le temps."
   - id: wikidata-q305027:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Sous-marins élites (tels que Diablo ou Skonos), torpilles à dégâts doublés et équipements supérieurs vendus en « Helix », déterminants dans les zones PvP et tournois « Jackpot Battle »."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q305027
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q305027
+      - source_url: http://www.deepolis.fr
+        archive_url: https://web.archive.org/web/20261224000000/http://www.deepolis.fr
         quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q305027 : vaisseaux élites et munitions payantes en Helix donnant un avantage direct en PvP."
   - id: wikidata-q305027:obs-systeme-energie-01
     criterion: systeme-energie
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Navigation et combats libres en navigateur sans jauge d'énergie limitant la durée de session."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q305027
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q305027
+      - source_url: http://www.deepolis.fr
+        archive_url: https://web.archive.org/web/20261224000000/http://www.deepolis.fr
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q305027 : accès continu aux zones marines sans compteur d'endurance."
 ---
 

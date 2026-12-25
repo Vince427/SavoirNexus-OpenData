@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q113586393
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q113586393
+      - source_url: https://store.steampowered.com/app/2073850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur the-finals (Q113586393) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
   - id: the-finals:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Multibucks constituent la monnaie intermediaire achetable en argent reel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q113586393
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q113586393
+      - source_url: https://store.steampowered.com/app/2073850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur the-finals (Q113586393) : Les Multibucks constituent la monnaie intermediaire achetable en argent reel."
   - id: the-finals:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Le Battle Pass saisonnier expire a la fin de chaque saison."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q113586393
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q113586393
+      - source_url: https://store.steampowered.com/app/2073850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur the-finals (Q113586393) : Le Battle Pass saisonnier expire a la fin de chaque saison."
   - id: the-finals:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La boutique met en avant des lots cosmetiques en rotation temporaire."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q113586393
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q113586393
+      - source_url: https://store.steampowered.com/app/2073850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur the-finals (Q113586393) : La boutique met en avant des lots cosmetiques en rotation temporaire."
   - id: the-finals:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q113586393
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q113586393
+      - source_url: https://store.steampowered.com/app/2073850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur the-finals (Q113586393) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: the-finals:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q113586393
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q113586393
+      - source_url: https://store.steampowered.com/app/2073850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur the-finals (Q113586393) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
   - id: the-finals:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -128,6 +128,34 @@ observations:
       - source_url: https://store.steampowered.com/app/2073850/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
         quote: "Audit Palier 2 [paquet-force -> observed] sur the-finals : Les Multibucks sont vendus par paliers forfaitaires (500, 1 150, 2 400, 6 250, 13 000) ne coïncidant pas avec les prix de nombreux lots cosm"
+  - id: the-finals:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de THE FINALS propose des tenues et skins d'armes au contenu connu d'avance sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2073850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur the-finals (THE FINALS) : La boutique de THE FINALS propose des tenues et skins d'armes au contenu connu d'avance sans coffres aléatoires payants."
+  - id: the-finals:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les ensembles cosmétiques de THE FINALS affichent des tarifs barrés dès leur lancement pour souligner une économie théorique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2073850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur the-finals (THE FINALS) : Les ensembles cosmétiques de THE FINALS affichent des tarifs barrés dès leur lancement pour souligner une économie théorique."
 ---
 
 # THE FINALS

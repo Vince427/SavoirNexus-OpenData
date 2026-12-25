@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/303310/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/303310/
         quote: "Audit structurel [systeme-energie] sur wikidata-q22129090 (The House in Fata Morgana) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q22129090:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aborde explicitement le suicide et l'automutilation à travers plusieurs chapitres tragiques du récit."
+    evidence:
+      - source_url: https://store.steampowered.com/app/303310/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/303310/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q22129090 (The House in Fata Morgana) : Aborde explicitement le suicide et l'automutilation à travers plusieurs chapitres tragiques du récit."
 ---
 
 # The House in Fata Morgana

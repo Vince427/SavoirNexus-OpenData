@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Shooter tactique F2P (Ubisoft) avec Ghost Coins, Mystery Boxes aléatoires, offres limitées et armes/armures/munitions supérieures pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2370558
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2370558
+      - source_url: https://store.steampowered.com/app/272350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/272350/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2370558 (Tom Clancy's Ghost Recon Phantoms) [OBSERVED] : Shooter tactique F2P (Ubisoft) avec Ghost Coins, Mystery Boxes aléatoires, offres limitées et armes/armures/munitions supérieures pay-to-win."
   - id: wikidata-q2370558:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Shooter tactique F2P (Ubisoft) avec Ghost Coins, Mystery Boxes aléatoires, offres limitées et armes/armures/munitions supérieures pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2370558
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2370558
+      - source_url: https://store.steampowered.com/app/272350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/272350/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2370558 (Tom Clancy's Ghost Recon Phantoms) [OBSERVED] : Shooter tactique F2P (Ubisoft) avec Ghost Coins, Mystery Boxes aléatoires, offres limitées et armes/armures/munitions supérieures pay-to-win."
   - id: wikidata-q2370558:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2370558
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2370558
+      - source_url: https://store.steampowered.com/app/272350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/272350/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2370558 (Tom Clancy's Ghost Recon Phantoms) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q2370558:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Shooter tactique F2P (Ubisoft) avec Ghost Coins, Mystery Boxes aléatoires, offres limitées et armes/armures/munitions supérieures pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2370558
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2370558
+      - source_url: https://store.steampowered.com/app/272350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/272350/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2370558 (Tom Clancy's Ghost Recon Phantoms) [OBSERVED] : Shooter tactique F2P (Ubisoft) avec Ghost Coins, Mystery Boxes aléatoires, offres limitées et armes/armures/munitions supérieures pay-to-win."
   - id: wikidata-q2370558:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Shooter tactique F2P (Ubisoft) avec Ghost Coins, Mystery Boxes aléatoires, offres limitées et armes/armures/munitions supérieures pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2370558
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2370558
+      - source_url: https://store.steampowered.com/app/272350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/272350/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2370558 (Tom Clancy's Ghost Recon Phantoms) [OBSERVED] : Shooter tactique F2P (Ubisoft) avec Ghost Coins, Mystery Boxes aléatoires, offres limitées et armes/armures/munitions supérieures pay-to-win."
   - id: wikidata-q2370558:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2370558
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2370558
+      - source_url: https://store.steampowered.com/app/272350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/272350/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2370558 (Tom Clancy's Ghost Recon Phantoms) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

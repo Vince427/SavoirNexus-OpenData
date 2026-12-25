@@ -160,6 +160,48 @@ observations:
       - source_url: https://store.steampowered.com/app/4356430/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4356430/
         quote: "Audit Palier 2 [probabilites-opaques -> observed] sur nba-2k27 : Les packs MyTEAM n'exposent que des probabilités agrégées par tranche de note globale (« < 2 % ») sans poids individuel par carte."
+  - id: nba-2k27:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Mode MyTEAM proposant une série de connexions journalières croissantes dont toute absence rompt la progression hebdomadaire."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4356430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4356430/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur nba-2k27 (NBA 2K27) : Mode MyTEAM proposant une série de connexions journalières croissantes dont toute absence rompt la progression hebdomadaire."
+  - id: nba-2k27:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La dépense de VC sur les attributs MyPLAYER et packs MyTEAM de NBA 2K27 s'effectue sans confirmation renforcée ni droit à l'erreur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4356430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4356430/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur nba-2k27 (NBA 2K27) : La dépense de VC sur les attributs MyPLAYER et packs MyTEAM de NBA 2K27 s'effectue sans confirmation renforcée ni droit à l'erreur."
+  - id: nba-2k27:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La visibilité publique des notes OVR dans les terrains de La Ville perpétue la pression de groupe incitant à acheter des VC dès le lancement."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4356430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4356430/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur nba-2k27 (NBA 2K27) : La visibilité publique des notes OVR dans les terrains de La Ville perpétue la pression de groupe incitant à acheter des VC dès le lancement."
 ---
 
 # NBA 2K27

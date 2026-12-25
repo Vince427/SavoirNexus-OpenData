@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24717189
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24717189
+      - source_url: https://store.steampowered.com/app/627270/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/627270/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q24717189 (Injustice 2) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q24717189:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Source Crystals achetables en argent réel permettant notamment de faire passer instantanément ses personnages au niveau 20 (et Mother Boxes sur la version mobile)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24717189
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24717189
+      - source_url: https://store.steampowered.com/app/627270/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/627270/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q24717189 (Injustice 2) [OBSERVED] : Source Crystals achetables en argent réel permettant notamment de faire passer instantanément ses personnages au niveau 20 (et Mother Boxes sur la version mobile)."
   - id: wikidata-q24717189:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24717189
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24717189
+      - source_url: https://store.steampowered.com/app/627270/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/627270/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q24717189 (Injustice 2) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q24717189:obs-fausse-urgence-01
     author: audit-stream-1-action-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24717189
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24717189
+      - source_url: https://store.steampowered.com/app/627270/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/627270/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q24717189 (Injustice 2) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q24717189:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Source Crystals achetables en argent réel permettant notamment de faire passer instantanément ses personnages au niveau 20 (et Mother Boxes sur la version mobile)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24717189
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24717189
+      - source_url: https://store.steampowered.com/app/627270/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/627270/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q24717189 (Injustice 2) [OBSERVED] : Source Crystals achetables en argent réel permettant notamment de faire passer instantanément ses personnages au niveau 20 (et Mother Boxes sur la version mobile)."
   - id: wikidata-q24717189:obs-systeme-energie-01
     author: audit-stream-1-action-fin
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24717189
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24717189
+      - source_url: https://store.steampowered.com/app/627270/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/627270/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q24717189 (Injustice 2) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q24717189:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Cristaux de source d'Injustice 2 sont vendus en paliers fixes (2 000 à 150 000) décalés des apparences premier (6 000 Cristaux) et shaders."
+    evidence:
+      - source_url: https://store.steampowered.com/app/627270/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/627270/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q24717189 (Injustice 2) : Les Cristaux de source d'Injustice 2 sont vendus en paliers fixes (2 000 à 150 000) décalés des apparences premier (6 000 Cristaux) et shaders."
 ---
 
 # Injustice 2

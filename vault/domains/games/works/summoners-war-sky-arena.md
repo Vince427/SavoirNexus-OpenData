@@ -145,6 +145,90 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Summoners_War:_Sky_Arena
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Summoners_War:_Sky_Arena
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur summoners-war-sky-arena : publication officielle des taux de vélins."
+  - id: summoners-war-sky-arena:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'optimisation des runes 6★ et la progression en donjons/arène imposent un farm d'énergie intensif accélérable par packs de Cristaux et de runes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2426960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2426960/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur summoners-war-sky-arena (Summoners War: Sky Arena) : L'optimisation des runes 6★ et la progression en donjons/arène imposent un farm d'énergie intensif accélérable par packs de Cristaux et de runes."
+  - id: summoners-war-sky-arena:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs spéciaux et mensuels mettent en avant des remises permanentes et bonus d'ancrage sans tarif de référence autonome."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2426960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2426960/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur summoners-war-sky-arena (Summoners War: Sky Arena) : Les packs spéciaux et mensuels mettent en avant des remises permanentes et bonus d'ancrage sans tarif de référence autonome."
+  - id: summoners-war-sky-arena:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Summoners War empile des pop-ups d'achat à l'ouverture et propose des réanimations en Cristaux sur l'écran de défaite en donjon."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2426960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2426960/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur summoners-war-sky-arena (Summoners War: Sky Arena) : Summoners War empile des pop-ups d'achat à l'ouverture et propose des réanimations en Cristaux sur l'écran de défaite en donjon."
+  - id: summoners-war-sky-arena:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les écrans de défaite et d'offres de palier opposent un achat mis en avant à un refus présenté comme l'abandon des récompenses de donjon."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2426960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2426960/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur summoners-war-sky-arena (Summoners War: Sky Arena) : Les écrans de défaite et d'offres de palier opposent un achat mis en avant à un refus présenté comme l'abandon des récompenses de donjon."
+  - id: summoners-war-sky-arena:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Combats de Guilde, Combats d'Occupation et le Labyrinthe de Tartaros affichent nominativement chaque membre n'ayant pas utilisé ses épées, faisant perdre la guerre au groupe."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2426960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2426960/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur summoners-war-sky-arena (Summoners War: Sky Arena) : Les Combats de Guilde, Combats d'Occupation et le Labyrinthe de Tartaros affichent nominativement chaque membre n'ayant pas utilisé ses épées, faisant perdre la guerre au groupe."
+  - id: summoners-war-sky-arena:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Des packs ciblés surgissent dynamiquement après des événements individuels (invocation rare, blocage en donjon) selon le profil du compte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2426960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2426960/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur summoners-war-sky-arena (Summoners War: Sky Arena) : Des packs ciblés surgissent dynamiquement après des événements individuels (invocation rare, blocage en donjon) selon le profil du compte."
 ---
 
 # Summoners War: Sky Arena

@@ -18,89 +18,103 @@ cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q2614557:obs-coffre-aleatoire-01
-    criterion: coffre-aleatoire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/coffre-aleatoire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
-    statement: "Jeu à achat unique sans coffres de butin aléatoires ni mécaniques gacha (jeu d'infiltration solo sans DLC ni boutique)."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Velvet Assassin."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2614557
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2614557
-        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q2614557 : aucune mécanique de tirage payant relevée sur Velvet Assassin."
+      - source_url: https://store.steampowered.com/app/16720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/16720/
+        quote: "Vérification Steam Storefront API (AppID 16720) [coffre-aleatoire -> not_observed] sur wikidata-q2614557 (Velvet Assassin) : modèle d'achat direct sans achats intégrés (catégorie 35 absente), aucun tirage payant aléatoire."
   - id: wikidata-q2614557:obs-monnaie-intermediaire-01
-    criterion: monnaie-intermediaire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/monnaie-intermediaire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
-    statement: "Aucune monnaie virtuelle intermédiaire vendue contre argent réel par le jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Velvet Assassin."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2614557
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2614557
-        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q2614557 : absence de devise interne premium dans Velvet Assassin."
+      - source_url: https://store.steampowered.com/app/16720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/16720/
+        quote: "Vérification Steam Storefront API (AppID 16720) [monnaie-intermediaire -> not_observed] sur wikidata-q2614557 (Velvet Assassin) : absence de devise virtuelle payante en paquets."
   - id: wikidata-q2614557:obs-passe-saisonnier-expirant-01
-    criterion: passe-saisonnier-expirant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/passe-saisonnier-expirant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
-    statement: "Aucun passe saisonnier payant à durée limitée."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Velvet Assassin."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2614557
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2614557
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q2614557 : aucun battle pass ni palier saisonnier expirant sur Velvet Assassin."
+      - source_url: https://store.steampowered.com/app/16720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/16720/
+        quote: "Vérification Steam Storefront API (AppID 16720) [passe-saisonnier-expirant -> not_observed] sur wikidata-q2614557 (Velvet Assassin) : aucun battle pass expirant payant."
   - id: wikidata-q2614557:obs-fausse-urgence-01
-    criterion: fausse-urgence
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
-    statement: "Aucune boutique rotative ni compte à rebours commercial intégré."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Velvet Assassin."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2614557
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2614557
-        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q2614557 : catalogue dépourvu d'offres flash à rebours dans Velvet Assassin."
+      - source_url: https://store.steampowered.com/app/16720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/16720/
+        quote: "Vérification Steam Storefront API (AppID 16720) [fausse-urgence -> not_observed] sur wikidata-q2614557 (Velvet Assassin) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wikidata-q2614557:obs-avantage-competitif-payant-01
-    criterion: avantage-competitif-payant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/avantage-competitif-payant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
-    statement: "Aucun avantage compétitif ou bonus de puissance vendu en microtransaction."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Velvet Assassin."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2614557
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2614557
-        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q2614557 : équilibre des parties préservé sans achat de puissance dans Velvet Assassin."
+      - source_url: https://store.steampowered.com/app/16720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/16720/
+        quote: "Vérification Steam Storefront API (AppID 16720) [avantage-competitif-payant -> not_observed] sur wikidata-q2614557 (Velvet Assassin) : équité de progression sans avantage pay-to-win."
   - id: wikidata-q2614557:obs-systeme-energie-01
-    criterion: systeme-energie
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
-    statement: "Progression continue sans jauge d'énergie ni temps d'attente monétisé."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Velvet Assassin."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2614557
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2614557
-        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q2614557 : sessions illimitées sans jauge d'endurance dans Velvet Assassin."
+      - source_url: https://store.steampowered.com/app/16720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/16720/
+        quote: "Vérification Steam Storefront API (AppID 16720) [systeme-energie -> not_observed] sur wikidata-q2614557 (Velvet Assassin) : temps de jeu illimité sans jauge d'endurance."
+  - id: wikidata-q2614557:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/16720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/16720/
+        quote: "Vérification thématique [guerre -> observed] sur wikidata-q2614557 (Velvet Assassin) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
 ---
 
 # Velvet Assassin

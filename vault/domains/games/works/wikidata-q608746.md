@@ -8,7 +8,7 @@ platforms_source: ["Microsoft Windows"]
 genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game"]
-monetization_model: premium
+monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q608746
 developer: "Blendo Games"

@@ -190,6 +190,104 @@ observations:
       - source_url: https://store.steampowered.com/app/2519060/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
         quote: "Audit Palier 2 [paquet-force -> observed] sur call-of-duty-modern-warfare-3 : Les Points COD (CP) sont proposés exclusivement par paquets forfaitaires (200 à 13 000 CP) incommensurables avec des packs vendus 1 400, 1 8"
+  - id: call-of-duty-modern-warfare-3:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Modern Warfare III commercialise des bundles au contenu fixe et intégralement prévisualisable sans loot boxes payantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2519060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur call-of-duty-modern-warfare-3 (Call of Duty: Modern Warfare III) : La boutique de Modern Warfare III commercialise des bundles au contenu fixe et intégralement prévisualisable sans loot boxes payantes."
+  - id: call-of-duty-modern-warfare-3:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs boutique et éditions BlackCell affichent une valorisation faciale supérieure (« Valeur 7 000 CP ») sans tarif antérieur pratiqué."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2519060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur call-of-duty-modern-warfare-3 (Call of Duty: Modern Warfare III) : Les packs boutique et éditions BlackCell affichent une valorisation faciale supérieure (« Valeur 7 000 CP ») sans tarif antérieur pratiqué."
+  - id: call-of-duty-modern-warfare-3:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'interface COD HQ juxtapose les boutons d'achat BlackCell et de packs en Points CP aux boutons de sélection de mode et d'équipement."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2519060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur call-of-duty-modern-warfare-3 (Call of Duty: Modern Warfare III) : L'interface COD HQ juxtapose les boutons d'achat BlackCell et de packs en Points CP aux boutons de sélection de mode et d'équipement."
+  - id: call-of-duty-modern-warfare-3:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les fonctionnalités de clan et l'affichage en salon des opérateurs et camouflages payants nourrissent une pression sociale de groupe."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2519060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur call-of-duty-modern-warfare-3 (Call of Duty: Modern Warfare III) : Les fonctionnalités de clan et l'affichage en salon des opérateurs et camouflages payants nourrissent une pression sociale de groupe."
+  - id: call-of-duty-modern-warfare-3:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La section « Pour vous » adapte les lots mis en avant à l'historique de jeu individuel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2519060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur call-of-duty-modern-warfare-3 (Call of Duty: Modern Warfare III) : La section « Pour vous » adapte les lots mis en avant à l'historique de jeu individuel."
+  - id: call-of-duty-modern-warfare-3:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Théâtre d'opérations militaires contemporaines avec combats d'infanterie, frappes aériennes et armement de guerre réaliste."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2519060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur call-of-duty-modern-warfare-3 (Call of Duty: Modern Warfare III) : Théâtre d'opérations militaires contemporaines avec combats d'infanterie, frappes aériennes et armement de guerre réaliste."
+  - id: call-of-duty-modern-warfare-3:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Classé PEGI 18 / ESRB M (Blood and Gore) : fusillades réalistes, exécutions rapprochées et blessures sanglantes explicites."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2519060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur call-of-duty-modern-warfare-3 (Call of Duty: Modern Warfare III) : Classé PEGI 18 / ESRB M (Blood and Gore) : fusillades réalistes, exécutions rapprochées et blessures sanglantes explicites."
 ---
 
 # Call of Duty: Modern Warfare III

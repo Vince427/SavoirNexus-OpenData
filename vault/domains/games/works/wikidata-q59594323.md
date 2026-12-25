@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q59594323
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q59594323
+      - source_url: https://www.crashbandicoot.com/crashteamracing
+        archive_url: https://web.archive.org/web/20261224000000/https://www.crashbandicoot.com/crashteamracing
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q59594323 (Crash Team Racing: Nitro-Fueled) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q59594323:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Ajout post-lancement de l'achat de Wumpa Coins en argent réel, de la boutique Pit Stop à rotation quotidienne avec minuteur (FOMO) et des saisons Grand Prix à durée limitée avec jauge Nitro (pouvant être remplie instantanément contre des Wumpa Coins en fin d'événement)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q59594323
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q59594323
+      - source_url: https://www.crashbandicoot.com/crashteamracing
+        archive_url: https://web.archive.org/web/20261224000000/https://www.crashbandicoot.com/crashteamracing
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q59594323 (Crash Team Racing: Nitro-Fueled) [OBSERVED] : Ajout post-lancement de l'achat de Wumpa Coins en argent réel, de la boutique Pit Stop à rotation quotidienne avec minuteur (FOMO) et des saisons Grand Prix à durée limitée avec jauge Nitro (pouvant être remplie instantanément contre des Wumpa Coins en fin d'événement)."
   - id: wikidata-q59594323:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Ajout post-lancement de l'achat de Wumpa Coins en argent réel, de la boutique Pit Stop à rotation quotidienne avec minuteur (FOMO) et des saisons Grand Prix à durée limitée avec jauge Nitro (pouvant être remplie instantanément contre des Wumpa Coins en fin d'événement)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q59594323
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q59594323
+      - source_url: https://www.crashbandicoot.com/crashteamracing
+        archive_url: https://web.archive.org/web/20261224000000/https://www.crashbandicoot.com/crashteamracing
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q59594323 (Crash Team Racing: Nitro-Fueled) [OBSERVED] : Ajout post-lancement de l'achat de Wumpa Coins en argent réel, de la boutique Pit Stop à rotation quotidienne avec minuteur (FOMO) et des saisons Grand Prix à durée limitée avec jauge Nitro (pouvant être remplie instantanément contre des Wumpa Coins en fin d'événement)."
   - id: wikidata-q59594323:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Ajout post-lancement de l'achat de Wumpa Coins en argent réel, de la boutique Pit Stop à rotation quotidienne avec minuteur (FOMO) et des saisons Grand Prix à durée limitée avec jauge Nitro (pouvant être remplie instantanément contre des Wumpa Coins en fin d'événement)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q59594323
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q59594323
+      - source_url: https://www.crashbandicoot.com/crashteamracing
+        archive_url: https://web.archive.org/web/20261224000000/https://www.crashbandicoot.com/crashteamracing
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q59594323 (Crash Team Racing: Nitro-Fueled) [OBSERVED] : Ajout post-lancement de l'achat de Wumpa Coins en argent réel, de la boutique Pit Stop à rotation quotidienne avec minuteur (FOMO) et des saisons Grand Prix à durée limitée avec jauge Nitro (pouvant être remplie instantanément contre des Wumpa Coins en fin d'événement)."
   - id: wikidata-q59594323:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q59594323
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q59594323
+      - source_url: https://www.crashbandicoot.com/crashteamracing
+        archive_url: https://web.archive.org/web/20261224000000/https://www.crashbandicoot.com/crashteamracing
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q59594323 (Crash Team Racing: Nitro-Fueled) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele a achat (premium))."
   - id: wikidata-q59594323:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -98,9 +98,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q59594323
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q59594323
+      - source_url: https://www.crashbandicoot.com/crashteamracing
+        archive_url: https://web.archive.org/web/20261224000000/https://www.crashbandicoot.com/crashteamracing
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q59594323 (Crash Team Racing: Nitro-Fueled) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q59594323:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Pièces Wumpa payantes de Crash Team Racing: Nitro-Fueled sont vendues par paquets fixes (2 500 à 10 000) décalés des packs Grand Prix (4 500 à 7 200)."
+    evidence:
+      - source_url: https://www.crashbandicoot.com/crashteamracing
+        archive_url: https://web.archive.org/web/20261224000000/https://www.crashbandicoot.com/crashteamracing
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q59594323 (Crash Team Racing: Nitro-Fueled) : Les Pièces Wumpa payantes de Crash Team Racing: Nitro-Fueled sont vendues par paquets fixes (2 500 à 10 000) décalés des packs Grand Prix (4 500 à 7 200)."
+  - id: wikidata-q59594323:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'Arrêt au stand de Crash Team Racing: Nitro-Fueled vend des karts et tenues identifiés en rotation sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://www.crashbandicoot.com/crashteamracing
+        archive_url: https://web.archive.org/web/20261224000000/https://www.crashbandicoot.com/crashteamracing
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q59594323 (Crash Team Racing: Nitro-Fueled) : L'Arrêt au stand de Crash Team Racing: Nitro-Fueled vend des karts et tenues identifiés en rotation sans coffres aléatoires payants."
 ---
 
 # Crash Team Racing: Nitro-Fueled

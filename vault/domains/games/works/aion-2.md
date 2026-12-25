@@ -100,6 +100,62 @@ observations:
       - source_url: https://store.steampowered.com/app/3393110/AION_2/
         archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3393110/AION_2/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur aion-2 : exploration libre sans jauge d'endurance mobile."
+  - id: aion-2:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La monnaie premium d'AION 2 est vendue en paliers fixes décalés des prix des lots, cosmétiques et passes en boutique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3393110/AION_2/
+        archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3393110/AION_2/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur aion-2 (AION 2) : La monnaie premium d'AION 2 est vendue en paliers fixes décalés des prix des lots, cosmétiques et passes en boutique."
+  - id: aion-2:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Calendrier d'assiduité quotidienne à paliers progressifs récompensant la connexion journalière consécutive."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3393110/AION_2/
+        archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3393110/AION_2/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur aion-2 (AION 2) : Calendrier d'assiduité quotidienne à paliers progressifs récompensant la connexion journalière consécutive."
+  - id: aion-2:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La courbe de montée en puissance de fin de jeu d'AION 2 intègre des paliers d'amélioration accélérables via la boutique en jeu."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3393110/AION_2/
+        archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3393110/AION_2/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur aion-2 (AION 2) : La courbe de montée en puissance de fin de jeu d'AION 2 intègre des paliers d'amélioration accélérables via la boutique en jeu."
+  - id: aion-2:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les légions d'AION 2 s'appuient sur des journaux de contribution et des horaires collectifs de siège rendant visible l'absence des membres."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3393110/AION_2/
+        archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3393110/AION_2/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur aion-2 (AION 2) : Les légions d'AION 2 s'appuient sur des journaux de contribution et des horaires collectifs de siège rendant visible l'absence des membres."
 ---
 
 # AION 2

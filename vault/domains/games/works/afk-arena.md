@@ -145,6 +145,90 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/AFK_Arena
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/AFK_Arena
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur afk-arena : publication officielle des taux de tirage."
+  - id: afk-arena:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La progression de campagne bute sur des murs de Poussière de héros et d'ascension multi-copies au Cristal résonnant, contournables via packs de ressources et abonnements payants."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur afk-arena (AFK Arena) : La progression de campagne bute sur des murs de Poussière de héros et d'ascension multi-copies au Cristal résonnant, contournables via packs de ressources et abonnements payants."
+  - id: afk-arena:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique et les fenêtres surgissantes affichent en permanence des badges « +300 % à +1 200 % Valeur » et prix barrés sans tarif de référence effectivement pratiqué."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur afk-arena (AFK Arena) : La boutique et les fenêtres surgissantes affichent en permanence des badges « +300 % à +1 200 % Valeur » et prix barrés sans tarif de référence effectivement pratiqué."
+  - id: afk-arena:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "AFK Arena déclenche des fenêtres surgissantes d'offres limitées en pleine navigation entre les étapes de campagne, exposant aux appuis accidentels."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur afk-arena (AFK Arena) : AFK Arena déclenche des fenêtres surgissantes d'offres limitées en pleine navigation entre les étapes de campagne, exposant aux appuis accidentels."
+  - id: afk-arena:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La fermeture des packs limités de progression avertit le joueur qu'il renonce définitivement à un lot présenté comme à +800 % de valeur, en minimisant l'option de refus."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur afk-arena (AFK Arena) : La fermeture des packs limités de progression avertit le joueur qu'il renonce définitivement à un lot présenté comme à +800 % de valeur, en minimisant l'option de refus."
+  - id: afk-arena:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'Expédition abyssale et les Chasses de guilde tracent nominativement l'activité de chaque membre : les joueurs absents bloquent la progression collective de la guilde."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur afk-arena (AFK Arena) : L'Expédition abyssale et les Chasses de guilde tracent nominativement l'activité de chaque membre : les joueurs absents bloquent la progression collective de la guilde."
+  - id: afk-arena:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les offres limitées surgissantes sont déclenchées dynamiquement lors de blocages ou franchissements d'étapes et calibrées selon le niveau de dépense du compte."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur afk-arena (AFK Arena) : Les offres limitées surgissantes sont déclenchées dynamiquement lors de blocages ou franchissements d'étapes et calibrées selon le niveau de dépense du compte."
 ---
 
 # AFK Arena

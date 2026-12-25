@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMO de ferme sur navigateur F2P (Bigpoint) : **Mystery Seedlings / Mystery Stables** et roue **Farmwheel** payante, devise payante (**Barnyard Bills** / Fleurains), **Season Pass** expirant, ventes flash à compte à rebours et achat de Super-engrais / automatisation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q911460
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q911460
+      - source_url: https://www.farmerama.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.farmerama.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q911460 (Farmerama) [OBSERVED] : MMO de ferme sur navigateur F2P (Bigpoint) : **Mystery Seedlings / Mystery Stables** et roue **Farmwheel** payante, devise payante (**Barnyard Bills** / Fleurains), **Season Pass** expirant, ventes flash à compte à rebours et achat de Super-engrais / automatisation."
   - id: wikidata-q911460:obs-monnaie-intermediaire-01
     author: audit-stream-8-sandbox-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO de ferme sur navigateur F2P (Bigpoint) : **Mystery Seedlings / Mystery Stables** et roue **Farmwheel** payante, devise payante (**Barnyard Bills** / Fleurains), **Season Pass** expirant, ventes flash à compte à rebours et achat de Super-engrais / automatisation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q911460
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q911460
+      - source_url: https://www.farmerama.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.farmerama.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q911460 (Farmerama) [OBSERVED] : MMO de ferme sur navigateur F2P (Bigpoint) : **Mystery Seedlings / Mystery Stables** et roue **Farmwheel** payante, devise payante (**Barnyard Bills** / Fleurains), **Season Pass** expirant, ventes flash à compte à rebours et achat de Super-engrais / automatisation."
   - id: wikidata-q911460:obs-passe-saisonnier-expirant-01
     author: audit-stream-8-sandbox-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMO de ferme sur navigateur F2P (Bigpoint) : **Mystery Seedlings / Mystery Stables** et roue **Farmwheel** payante, devise payante (**Barnyard Bills** / Fleurains), **Season Pass** expirant, ventes flash à compte à rebours et achat de Super-engrais / automatisation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q911460
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q911460
+      - source_url: https://www.farmerama.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.farmerama.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q911460 (Farmerama) [OBSERVED] : MMO de ferme sur navigateur F2P (Bigpoint) : **Mystery Seedlings / Mystery Stables** et roue **Farmwheel** payante, devise payante (**Barnyard Bills** / Fleurains), **Season Pass** expirant, ventes flash à compte à rebours et achat de Super-engrais / automatisation."
   - id: wikidata-q911460:obs-fausse-urgence-01
     author: audit-stream-8-sandbox-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMO de ferme sur navigateur F2P (Bigpoint) : **Mystery Seedlings / Mystery Stables** et roue **Farmwheel** payante, devise payante (**Barnyard Bills** / Fleurains), **Season Pass** expirant, ventes flash à compte à rebours et achat de Super-engrais / automatisation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q911460
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q911460
+      - source_url: https://www.farmerama.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.farmerama.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q911460 (Farmerama) [OBSERVED] : MMO de ferme sur navigateur F2P (Bigpoint) : **Mystery Seedlings / Mystery Stables** et roue **Farmwheel** payante, devise payante (**Barnyard Bills** / Fleurains), **Season Pass** expirant, ventes flash à compte à rebours et achat de Super-engrais / automatisation."
   - id: wikidata-q911460:obs-avantage-competitif-payant-01
     author: audit-stream-8-sandbox-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO de ferme sur navigateur F2P (Bigpoint) : **Mystery Seedlings / Mystery Stables** et roue **Farmwheel** payante, devise payante (**Barnyard Bills** / Fleurains), **Season Pass** expirant, ventes flash à compte à rebours et achat de Super-engrais / automatisation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q911460
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q911460
+      - source_url: https://www.farmerama.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.farmerama.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q911460 (Farmerama) [OBSERVED] : MMO de ferme sur navigateur F2P (Bigpoint) : **Mystery Seedlings / Mystery Stables** et roue **Farmwheel** payante, devise payante (**Barnyard Bills** / Fleurains), **Season Pass** expirant, ventes flash à compte à rebours et achat de Super-engrais / automatisation."
   - id: wikidata-q911460:obs-systeme-energie-01
     author: audit-stream-8-sandbox-fin
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q911460
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q911460
+      - source_url: https://www.farmerama.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.farmerama.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q911460 (Farmerama) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q911460:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Farmerama applique un bonus quotidien de présence consécutive à valeur croissante réinitialisé en cas d'interruption."
+    evidence:
+      - source_url: https://www.farmerama.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.farmerama.com/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q911460 (Farmerama) : Farmerama applique un bonus quotidien de présence consécutive à valeur croissante réinitialisé en cas d'interruption."
+  - id: wikidata-q911460:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les durées de croissance et paliers de niveaux avancés dans Farmerama imposent une progression très lente accélérable contre des Fleurains payants."
+    evidence:
+      - source_url: https://www.farmerama.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.farmerama.com/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q911460 (Farmerama) : Les durées de croissance et paliers de niveaux avancés dans Farmerama imposent une progression très lente accélérable contre des Fleurains payants."
 ---
 
 # Farmerama

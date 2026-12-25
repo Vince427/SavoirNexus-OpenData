@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17118361
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17118361
+      - source_url: https://store.steampowered.com/app/307780/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/307780/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q17118361 (Mortal Kombat X) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q17118361:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Achat en argent réel de jetons consommables « Easy Fatalities » et de déblocage intégral de la Krypte (ainsi qu'une version mobile F2P à gacha, Âmes et Énergie)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17118361
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17118361
+      - source_url: https://store.steampowered.com/app/307780/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/307780/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q17118361 (Mortal Kombat X) [OBSERVED] : Achat en argent réel de jetons consommables « Easy Fatalities » et de déblocage intégral de la Krypte (ainsi qu'une version mobile F2P à gacha, Âmes et Énergie)."
   - id: wikidata-q17118361:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17118361
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17118361
+      - source_url: https://store.steampowered.com/app/307780/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/307780/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q17118361 (Mortal Kombat X) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q17118361:obs-fausse-urgence-01
     author: audit-stream-1-action-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17118361
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17118361
+      - source_url: https://store.steampowered.com/app/307780/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/307780/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q17118361 (Mortal Kombat X) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q17118361:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Achat en argent réel de jetons consommables « Easy Fatalities » et de déblocage intégral de la Krypte (ainsi qu'une version mobile F2P à gacha, Âmes et Énergie)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17118361
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17118361
+      - source_url: https://store.steampowered.com/app/307780/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/307780/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q17118361 (Mortal Kombat X) [OBSERVED] : Achat en argent réel de jetons consommables « Easy Fatalities » et de déblocage intégral de la Krypte (ainsi qu'une version mobile F2P à gacha, Âmes et Énergie)."
   - id: wikidata-q17118361:obs-systeme-energie-01
     author: audit-stream-1-action-fin
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17118361
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17118361
+      - source_url: https://store.steampowered.com/app/307780/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/307780/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q17118361 (Mortal Kombat X) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q17118361:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Jetons Easy Fatality et lots de Mortal Kombat X sont vendus en paliers fixes imposant un surplus pour des consommables unitaires."
+    evidence:
+      - source_url: https://store.steampowered.com/app/307780/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/307780/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q17118361 (Mortal Kombat X) : Les Jetons Easy Fatality et lots de Mortal Kombat X sont vendus en paliers fixes imposant un surplus pour des consommables unitaires."
+  - id: wikidata-q17118361:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Mortal Kombat X (PEGI 18 / ESRB M) met en scène des mutilations, démembrements et exécutions sanglantes explicites."
+    evidence:
+      - source_url: https://store.steampowered.com/app/307780/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/307780/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur wikidata-q17118361 (Mortal Kombat X) : Mortal Kombat X (PEGI 18 / ESRB M) met en scène des mutilations, démembrements et exécutions sanglantes explicites."
 ---
 
 # Mortal Kombat X

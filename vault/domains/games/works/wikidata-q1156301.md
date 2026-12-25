@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/57690/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/57690/
         quote: "Audit structurel [systeme-energie] sur wikidata-q1156301 (Tropico 4) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q1156301:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Simulation politique centrale reposant sur les décrets gouvernementaux, les élections truquées ou libres et les factions idéologiques."
+    evidence:
+      - source_url: https://store.steampowered.com/app/57690/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/57690/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q1156301 (Tropico 4) : Simulation politique centrale reposant sur les décrets gouvernementaux, les élections truquées ou libres et les factions idéologiques."
 ---
 
 # Tropico 4

@@ -104,6 +104,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/EA_Sports_College_Football_25
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/EA_Sports_College_Football_25
         quote: "Audit Palier 1 [avantage-competitif-payant -> observed] sur ea-sports-college-football-25 : Les joueurs les mieux notés de College Football Ultimate Team s'obtiennent nettement plus vite par l'achat de packs que par la seule progression gratuite."
+  - id: ea-sports-college-football-25:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Points College Football sont vendus en paliers forfaitaires fixes (100 à 12 000) décalés du prix de nombreux packs Ultimate Team, imposant un achat de surplus."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-college-football/college-football-25
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/ea-sports-college-football/college-football-25
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur ea-sports-college-football-25 (EA Sports College Football 25) : Les Points College Football sont vendus en paliers forfaitaires fixes (100 à 12 000) décalés du prix de nombreux packs Ultimate Team, imposant un achat de surplus."
+  - id: ea-sports-college-football-25:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les probabilités affichées sur les packs Ultimate Team se limitent à des tranches agrégées de note globale (ex. « < 1 % ») sans poids individuel par joueur."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-college-football/college-football-25
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/ea-sports-college-football/college-football-25
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur ea-sports-college-football-25 (EA Sports College Football 25) : Les probabilités affichées sur les packs Ultimate Team se limitent à des tranches agrégées de note globale (ex. « < 1 % ») sans poids individuel par joueur."
+  - id: ea-sports-college-football-25:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La progression en mode Ultimate Team repose sur des paliers de note d'équipe rapidement renouvelés contournables par Points payants."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-college-football/college-football-25
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/ea-sports-college-football/college-football-25
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur ea-sports-college-football-25 (EA Sports College Football 25) : La progression en mode Ultimate Team repose sur des paliers de note d'équipe rapidement renouvelés contournables par Points payants."
 ---
 
 # EA Sports College Football 25

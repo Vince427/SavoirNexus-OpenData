@@ -118,6 +118,62 @@ observations:
       - source_url: https://store.steampowered.com/app/2878960/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878960/
         quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wwe-2k25 : Les packs payants MyFACTION affichent uniquement des tranches agrégées (« < 2 % ») par palier de rareté sans indiquer le taux individuel des"
+  - id: wwe-2k25:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La monnaie virtuelle VC utilisée dans MyFACTION est vendue par paquets forfaitaires fixes décalés des prix des packs et cartes, créant un solde résiduel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2878960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878960/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wwe-2k25 (WWE 2K25) : La monnaie virtuelle VC utilisée dans MyFACTION est vendue par paquets forfaitaires fixes décalés des prix des packs et cartes, créant un solde résiduel."
+  - id: wwe-2k25:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Mode MyFACTION intégrant un calendrier de connexion quotidienne consécutive de 5 jours dont la récompense maximale est perdue si un jour est manqué."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2878960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878960/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wwe-2k25 (WWE 2K25) : Mode MyFACTION intégrant un calendrier de connexion quotidienne consécutive de 5 jours dont la récompense maximale est perdue si un jour est manqué."
+  - id: wwe-2k25:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La collection de cartes de haut rang en mode MyFACTION exige un farm intensif de MFP contournable par achat de VC."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2878960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878960/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wwe-2k25 (WWE 2K25) : La collection de cartes de haut rang en mode MyFACTION exige un farm intensif de MFP contournable par achat de VC."
+  - id: wwe-2k25:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique MyFACTION de WWE 2K25 juxtapose paiement en VC payants et en MFP gratuits sur un parcours de validation directe par touche standard."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2878960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878960/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wwe-2k25 (WWE 2K25) : La boutique MyFACTION de WWE 2K25 juxtapose paiement en VC payants et en MFP gratuits sur un parcours de validation directe par touche standard."
 ---
 
 # WWE 2K25

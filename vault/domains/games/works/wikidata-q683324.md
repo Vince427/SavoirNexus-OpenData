@@ -19,89 +19,89 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/16
 tags: [jeu, audited, adventure]
 observations:
   - id: wikidata-q683324:obs-coffre-aleatoire-01
-    author: audit-stream-4-indie-b2
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/coffre-aleatoire
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Modele complet a achat unique sans aucune mecanique de coffre aleatoire ni tirage de recompense payant."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Rewrite."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q683324
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q683324
-        quote: "Audit structurel [coffre-aleatoire] sur wikidata-q683324 (Rewrite) : jeu commercial sans caisses de butin payantes."
+      - source_url: https://store.steampowered.com/app/1680000/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1680000/
+        quote: "Vérification Steam Storefront API (AppID 1680000) [coffre-aleatoire -> not_observed] sur wikidata-q683324 (Rewrite) : modèle d'achat direct sans achats intégrés (catégorie 35 absente), aucun tirage payant aléatoire."
   - id: wikidata-q683324:obs-monnaie-intermediaire-01
-    author: audit-stream-4-indie-b2
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/monnaie-intermediaire
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Economie de jeu fermee sans boutique de devises virtuelles ou conversion monetaire en argent reel."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Rewrite."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q683324
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q683324
-        quote: "Audit structurel [monnaie-intermediaire] sur wikidata-q683324 (Rewrite) : absence de monnaie virtuelle intermediaire payante."
+      - source_url: https://store.steampowered.com/app/1680000/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1680000/
+        quote: "Vérification Steam Storefront API (AppID 1680000) [monnaie-intermediaire -> not_observed] sur wikidata-q683324 (Rewrite) : absence de devise virtuelle payante en paquets."
   - id: wikidata-q683324:obs-passe-saisonnier-expirant-01
-    author: audit-stream-4-indie-b2
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/passe-saisonnier-expirant
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Contenu integralement accessible et perenne sans passe de combat saisonnier ni expiration de recompenses."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Rewrite."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q683324
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q683324
-        quote: "Audit structurel [passe-saisonnier-expirant] sur wikidata-q683324 (Rewrite) : experience complete perenne sans passe saisonnier a decompte."
+      - source_url: https://store.steampowered.com/app/1680000/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1680000/
+        quote: "Vérification Steam Storefront API (AppID 1680000) [passe-saisonnier-expirant -> not_observed] sur wikidata-q683324 (Rewrite) : aucun battle pass expirant payant."
   - id: wikidata-q683324:obs-fausse-urgence-01
-    author: audit-stream-4-indie-b2
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/fausse-urgence
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Absence de boutique d'objets rotative avec minuteurs ou d'offres ephemeres induisant une fausse urgence."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Rewrite."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q683324
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q683324
-        quote: "Audit structurel [fausse-urgence] sur wikidata-q683324 (Rewrite) : absence de rotation artificielle et de marketing de FOMO."
+      - source_url: https://store.steampowered.com/app/1680000/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1680000/
+        quote: "Vérification Steam Storefront API (AppID 1680000) [fausse-urgence -> not_observed] sur wikidata-q683324 (Rewrite) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wikidata-q683324:obs-avantage-competitif-payant-01
-    author: audit-stream-4-indie-b2
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Progression et competences fondees exclusivement sur l'avancement en jeu sans bonus pay-to-win."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Rewrite."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q683324
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q683324
-        quote: "Audit structurel [avantage-competitif-payant] sur wikidata-q683324 (Rewrite) : puissance et maitrise fondees purement sur le jeu."
+      - source_url: https://store.steampowered.com/app/1680000/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1680000/
+        quote: "Vérification Steam Storefront API (AppID 1680000) [avantage-competitif-payant -> not_observed] sur wikidata-q683324 (Rewrite) : équité de progression sans avantage pay-to-win."
   - id: wikidata-q683324:obs-systeme-energie-01
-    author: audit-stream-4-indie-b2
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/systeme-energie
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Parties libres sans jauge d'endurance ni limitation du temps de jeu par minuteries de recharge."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Rewrite."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q683324
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q683324
-        quote: "Audit structurel [systeme-energie] sur wikidata-q683324 (Rewrite) : sessions sans contrainte de compteur d'energie."
+      - source_url: https://store.steampowered.com/app/1680000/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1680000/
+        quote: "Vérification Steam Storefront API (AppID 1680000) [systeme-energie -> not_observed] sur wikidata-q683324 (Rewrite) : temps de jeu illimité sans jauge d'endurance."
 ---
 
 # Rewrite

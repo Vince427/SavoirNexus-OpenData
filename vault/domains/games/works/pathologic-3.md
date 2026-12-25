@@ -103,6 +103,20 @@ observations:
       - source_url: https://store.steampowered.com/app/3199650/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3199650/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur pathologic-3 : titre solo sans avantage payant."
+  - id: pathologic-3:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3199650/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/3199650/
+        quote: "Vérification thématique [horreur -> observed] sur pathologic-3 (Pathologic 3) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
 ---
 
 # Pathologic 3

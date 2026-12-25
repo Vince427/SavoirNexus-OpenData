@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu mobile F2P (Rovio) avec Gemmes, coffres aléatoires, jauge d'énergie (3 vies à recharge minutée), boosters payants et événements limités."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23952265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23952265
+      - source_url: https://www.angrybirds.com/games/angry-birds-action/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.angrybirds.com/games/angry-birds-action/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q23952265 (Angry Birds Action!) [OBSERVED] : Jeu mobile F2P (Rovio) avec Gemmes, coffres aléatoires, jauge d'énergie (3 vies à recharge minutée), boosters payants et événements limités."
   - id: wikidata-q23952265:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu mobile F2P (Rovio) avec Gemmes, coffres aléatoires, jauge d'énergie (3 vies à recharge minutée), boosters payants et événements limités."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23952265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23952265
+      - source_url: https://www.angrybirds.com/games/angry-birds-action/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.angrybirds.com/games/angry-birds-action/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q23952265 (Angry Birds Action!) [OBSERVED] : Jeu mobile F2P (Rovio) avec Gemmes, coffres aléatoires, jauge d'énergie (3 vies à recharge minutée), boosters payants et événements limités."
   - id: wikidata-q23952265:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23952265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23952265
+      - source_url: https://www.angrybirds.com/games/angry-birds-action/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.angrybirds.com/games/angry-birds-action/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q23952265 (Angry Birds Action!) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q23952265:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu mobile F2P (Rovio) avec Gemmes, coffres aléatoires, jauge d'énergie (3 vies à recharge minutée), boosters payants et événements limités."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23952265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23952265
+      - source_url: https://www.angrybirds.com/games/angry-birds-action/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.angrybirds.com/games/angry-birds-action/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q23952265 (Angry Birds Action!) [OBSERVED] : Jeu mobile F2P (Rovio) avec Gemmes, coffres aléatoires, jauge d'énergie (3 vies à recharge minutée), boosters payants et événements limités."
   - id: wikidata-q23952265:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu mobile F2P (Rovio) avec Gemmes, coffres aléatoires, jauge d'énergie (3 vies à recharge minutée), boosters payants et événements limités."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23952265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23952265
+      - source_url: https://www.angrybirds.com/games/angry-birds-action/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.angrybirds.com/games/angry-birds-action/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q23952265 (Angry Birds Action!) [OBSERVED] : Jeu mobile F2P (Rovio) avec Gemmes, coffres aléatoires, jauge d'énergie (3 vies à recharge minutée), boosters payants et événements limités."
   - id: wikidata-q23952265:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -97,9 +97,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu mobile F2P (Rovio) avec Gemmes, coffres aléatoires, jauge d'énergie (3 vies à recharge minutée), boosters payants et événements limités."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23952265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23952265
+      - source_url: https://www.angrybirds.com/games/angry-birds-action/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.angrybirds.com/games/angry-birds-action/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q23952265 (Angry Birds Action!) [OBSERVED] : Jeu mobile F2P (Rovio) avec Gemmes, coffres aléatoires, jauge d'énergie (3 vies à recharge minutée), boosters payants et événements limités."
+  - id: wikidata-q23952265:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Angry Birds Action! diffusait des publicités interstitielles plein écran non sollicitées entre les niveaux."
+    evidence:
+      - source_url: https://www.angrybirds.com/games/angry-birds-action/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.angrybirds.com/games/angry-birds-action/
+        quote: "Audit Palier 2-3 [publicite-intrusive -> observed] sur wikidata-q23952265 (Angry Birds Action!) : Angry Birds Action! diffusait des publicités interstitielles plein écran non sollicitées entre les niveaux."
 ---
 
 # Angry Birds Action!

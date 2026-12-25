@@ -185,6 +185,34 @@ observations:
       - source_url: https://genshin.hoyoverse.com/fr/
         archive_url: https://web.archive.org/web/20261224000000/https://genshin.hoyoverse.com/fr/
         quote: "Vérification [connexion-permanente-solo -> observed] sur genshin-impact : campagne solo intégralement dépendante des serveurs HoYoverse sans mode hors-ligne."
+  - id: genshin-impact:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La montée des personnages, aptitudes et artéfacts est plafonnée par la Résine originelle quotidienne (200/jour), contournable par recharges payantes en Primo-gemmes et Passe de bataille."
+    evidence:
+      - source_url: https://genshin.hoyoverse.com/fr/
+        archive_url: https://web.archive.org/web/20241015000000/https://genshin.hoyoverse.com/fr/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur genshin-impact (Genshin Impact) : La montée des personnages, aptitudes et artéfacts est plafonnée par la Résine originelle quotidienne (200/jour), contournable par recharges payantes en Primo-gemmes et Passe de bataille."
+  - id: genshin-impact:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dans son ordonnance de janvier 2025 (20 M$), la FTC a documenté l'opacité des conversions multi-devises et les flux de tirage convertissant directement les Primo-gemmes en Pierres de la fatalité sans clarté tarifaire réelle."
+    evidence:
+      - source_url: https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur genshin-impact (Genshin Impact) : Dans son ordonnance de janvier 2025 (20 M$), la FTC a documenté l'opacité des conversions multi-devises et les flux de tirage convertissant directement les Primo-gemmes en Pierres de la fatalité sans clarté tarifaire réelle."
 ---
 
 # Genshin Impact

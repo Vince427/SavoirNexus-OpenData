@@ -145,6 +145,34 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Path_to_Nowhere
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Path_to_Nowhere
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur path-to-nowhere : taux officiels publiés avant dépense."
+  - id: path-to-nowhere:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'ascension Phase 3 et les matériaux de compétences avancées sont fortement rationnés par l'endurance, contournable par recharges en Hypercubes payants."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.zy.wqmt.global
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.zy.wqmt.global
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur path-to-nowhere (Path to Nowhere) : L'ascension Phase 3 et les matériaux de compétences avancées sont fortement rationnés par l'endurance, contournable par recharges en Hypercubes payants."
+  - id: path-to-nowhere:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs de surveillance et lots de recrutement affichent dès leur publication des mentions de remise (« -60 % / +300 % »)."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.zy.wqmt.global
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.zy.wqmt.global
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur path-to-nowhere (Path to Nowhere) : Les packs de surveillance et lots de recrutement affichent dès leur publication des mentions de remise (« -60 % / +300 % »)."
 ---
 
 # Path to Nowhere

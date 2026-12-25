@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/42960/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/42960/
         quote: "Audit structurel [systeme-energie] sur wikidata-q1366277 (Victoria 2) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q1366277:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Simulation de politique économique et idéologique du XIXe siècle gérant partis politiques, réformes sociales et révolutions."
+    evidence:
+      - source_url: https://store.steampowered.com/app/42960/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/42960/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q1366277 (Victoria 2) : Simulation de politique économique et idéologique du XIXe siècle gérant partis politiques, réformes sociales et révolutions."
 ---
 
 # Victoria 2

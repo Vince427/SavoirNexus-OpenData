@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode Madden Ultimate Team (MUT) avec Madden Points, packs de joueurs aléatoires, packs promotionnels limités et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23762935
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23762935
+      - source_url: https://en.wikipedia.org/wiki/Madden_NFL_17
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Madden_NFL_17
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q23762935 (Madden NFL 17) [OBSERVED] : Mode Madden Ultimate Team (MUT) avec Madden Points, packs de joueurs aléatoires, packs promotionnels limités et avantage compétitif en ligne."
   - id: wikidata-q23762935:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Mode Madden Ultimate Team (MUT) avec Madden Points, packs de joueurs aléatoires, packs promotionnels limités et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23762935
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23762935
+      - source_url: https://en.wikipedia.org/wiki/Madden_NFL_17
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Madden_NFL_17
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q23762935 (Madden NFL 17) [OBSERVED] : Mode Madden Ultimate Team (MUT) avec Madden Points, packs de joueurs aléatoires, packs promotionnels limités et avantage compétitif en ligne."
   - id: wikidata-q23762935:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23762935
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23762935
+      - source_url: https://en.wikipedia.org/wiki/Madden_NFL_17
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Madden_NFL_17
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q23762935 (Madden NFL 17) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q23762935:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Mode Madden Ultimate Team (MUT) avec Madden Points, packs de joueurs aléatoires, packs promotionnels limités et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23762935
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23762935
+      - source_url: https://en.wikipedia.org/wiki/Madden_NFL_17
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Madden_NFL_17
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q23762935 (Madden NFL 17) [OBSERVED] : Mode Madden Ultimate Team (MUT) avec Madden Points, packs de joueurs aléatoires, packs promotionnels limités et avantage compétitif en ligne."
   - id: wikidata-q23762935:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode Madden Ultimate Team (MUT) avec Madden Points, packs de joueurs aléatoires, packs promotionnels limités et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23762935
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23762935
+      - source_url: https://en.wikipedia.org/wiki/Madden_NFL_17
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Madden_NFL_17
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q23762935 (Madden NFL 17) [OBSERVED] : Mode Madden Ultimate Team (MUT) avec Madden Points, packs de joueurs aléatoires, packs promotionnels limités et avantage compétitif en ligne."
   - id: wikidata-q23762935:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -97,9 +97,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q23762935
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q23762935
+      - source_url: https://en.wikipedia.org/wiki/Madden_NFL_17
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Madden_NFL_17
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q23762935 (Madden NFL 17) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q23762935:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Points Madden de Madden NFL 17 sont vendus en lots fixes laissant un solde résiduel après l'achat de packs MUT."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Madden_NFL_17
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Madden_NFL_17
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q23762935 (Madden NFL 17) : Les Points Madden de Madden NFL 17 sont vendus en lots fixes laissant un solde résiduel après l'achat de packs MUT."
+  - id: wikidata-q23762935:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Madden NFL 17 commercialisait des packs MUT aléatoires sans aucun affichage de probabilités."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Madden_NFL_17
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Madden_NFL_17
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q23762935 (Madden NFL 17) : Madden NFL 17 commercialisait des packs MUT aléatoires sans aucun affichage de probabilités."
 ---
 
 # Madden NFL 17

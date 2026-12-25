@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47473874
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47473874
+      - source_url: https://play.google.com/store/apps/details?id=com.tinyco.potter
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tinyco.potter
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q47473874 (Harry Potter : Secret à Poudlard) [OBSERVED] : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
   - id: wikidata-q47473874:obs-monnaie-intermediaire-01
     author: audit-stream-5-sports-b2
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47473874
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47473874
+      - source_url: https://play.google.com/store/apps/details?id=com.tinyco.potter
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tinyco.potter
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q47473874 (Harry Potter : Secret à Poudlard) [OBSERVED] : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
   - id: wikidata-q47473874:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-sports-b2
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47473874
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47473874
+      - source_url: https://play.google.com/store/apps/details?id=com.tinyco.potter
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tinyco.potter
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q47473874 (Harry Potter : Secret à Poudlard) [OBSERVED] : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
   - id: wikidata-q47473874:obs-fausse-urgence-01
     author: audit-stream-5-sports-b2
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47473874
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47473874
+      - source_url: https://play.google.com/store/apps/details?id=com.tinyco.potter
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tinyco.potter
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q47473874 (Harry Potter : Secret à Poudlard) [OBSERVED] : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
   - id: wikidata-q47473874:obs-avantage-competitif-payant-01
     author: audit-stream-5-sports-b2
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47473874
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47473874
+      - source_url: https://play.google.com/store/apps/details?id=com.tinyco.potter
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tinyco.potter
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q47473874 (Harry Potter : Secret à Poudlard) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q47473874:obs-systeme-energie-01
     author: audit-stream-5-sports-b2
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q47473874
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47473874
+      - source_url: https://play.google.com/store/apps/details?id=com.tinyco.potter
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tinyco.potter
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q47473874 (Harry Potter : Secret à Poudlard) [OBSERVED] : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
   - id: wikidata-q47473874:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -141,6 +141,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Harry_Potter:_Hogwarts_Mystery
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Harry_Potter:_Hogwarts_Mystery
         quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q47473874 : Les scènes narratives chronométrées interrompent brutalement la progression faute d'énergie en plein chapitre (cas emblématique du filet du"
+  - id: wikidata-q47473874:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Gemmes d'Harry Potter : Secret à Poudlard sont vendues en paliers fixes (25 à 3 125) décalés des recharges d'énergie (55 Gemmes) et du passe (345 Gemmes)."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.tinyco.potter
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tinyco.potter
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q47473874 (Harry Potter : Secret à Poudlard) : Les Gemmes d'Harry Potter : Secret à Poudlard sont vendues en paliers fixes (25 à 3 125) décalés des recharges d'énergie (55 Gemmes) et du passe (345 Gemmes)."
+  - id: wikidata-q47473874:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les lots d'énergie et tenues d'Harry Potter : Secret à Poudlard affichent en continu des badges de valeur et prix barrés."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.tinyco.potter
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tinyco.potter
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q47473874 (Harry Potter : Secret à Poudlard) : Les lots d'énergie et tenues d'Harry Potter : Secret à Poudlard affichent en continu des badges de valeur et prix barrés."
+  - id: wikidata-q47473874:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Harry Potter : Secret à Poudlard est célèbre pour ses scènes de danger (filet du Diable) interrompues par manque d'énergie, culpabilisant le refus d'achat d'énergie en Gemmes."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.tinyco.potter
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.tinyco.potter
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur wikidata-q47473874 (Harry Potter : Secret à Poudlard) : Harry Potter : Secret à Poudlard est célèbre pour ses scènes de danger (filet du Diable) interrompues par manque d'énergie, culpabilisant le refus d'achat d'énergie en Gemmes."
 ---
 
 # Harry Potter : Secret à Poudlard

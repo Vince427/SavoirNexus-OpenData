@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Vente de Battlepacks (Or/Argent/Bronze) contenant des accessoires d'armes, camouflages et bonus d'XP aléatoires, ainsi que des 'Shortcut Kits' payants débloquant instantanément toutes les armes d'une classe en multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618557
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2618557
+      - source_url: https://store.steampowered.com/app/1238860/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238860/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2618557 (Battlefield 4) [OBSERVED] : Vente de Battlepacks (Or/Argent/Bronze) contenant des accessoires d'armes, camouflages et bonus d'XP aléatoires, ainsi que des 'Shortcut Kits' payants débloquant instantanément toutes les armes d'une classe en multijoueur."
   - id: wikidata-q2618557:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618557
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2618557
+      - source_url: https://store.steampowered.com/app/1238860/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238860/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2618557 (Battlefield 4) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q2618557:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618557
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2618557
+      - source_url: https://store.steampowered.com/app/1238860/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238860/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2618557 (Battlefield 4) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q2618557:obs-fausse-urgence-01
     author: audit-stream-1-action-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618557
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2618557
+      - source_url: https://store.steampowered.com/app/1238860/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238860/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2618557 (Battlefield 4) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q2618557:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Vente de Battlepacks (Or/Argent/Bronze) contenant des accessoires d'armes, camouflages et bonus d'XP aléatoires, ainsi que des 'Shortcut Kits' payants débloquant instantanément toutes les armes d'une classe en multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618557
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2618557
+      - source_url: https://store.steampowered.com/app/1238860/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238860/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2618557 (Battlefield 4) [OBSERVED] : Vente de Battlepacks (Or/Argent/Bronze) contenant des accessoires d'armes, camouflages et bonus d'XP aléatoires, ainsi que des 'Shortcut Kits' payants débloquant instantanément toutes les armes d'une classe en multijoueur."
   - id: wikidata-q2618557:obs-systeme-energie-01
     author: audit-stream-1-action-b2
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2618557
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2618557
+      - source_url: https://store.steampowered.com/app/1238860/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238860/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2618557 (Battlefield 4) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q2618557:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Battlepacks payants de Battlefield 4 ne comportaient aucun tableau public de probabilités d'obtention."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1238860/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238860/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q2618557 (Battlefield 4) : Les Battlepacks payants de Battlefield 4 ne comportaient aucun tableau public de probabilités d'obtention."
+  - id: wikidata-q2618557:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Battlefield 4 met en scène un conflit militaire contemporain interarmes avec blindés, navires et aviation de combat."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1238860/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238860/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur wikidata-q2618557 (Battlefield 4) : Battlefield 4 met en scène un conflit militaire contemporain interarmes avec blindés, navires et aviation de combat."
 ---
 
 # Battlefield 4

@@ -102,6 +102,62 @@ observations:
       - source_url: https://store.steampowered.com/app/50300/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/50300/
         quote: "Audit structurel [systeme-energie] sur wikidata-q962443 (Spec Ops: The Line) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q962443:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence graphique, blessures réalistes ou mutilations (classification mature PEGI 18 / ESRB M Blood & Gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/50300/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/50300/
+        quote: "Vérification classification mature [violence-graphique -> observed] sur wikidata-q962443 (Spec Ops: The Line) : représentations explicites de violence sanglante et mutilations."
+  - id: wikidata-q962443:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/50300/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/50300/
+        quote: "Vérification thématique [guerre -> observed] sur wikidata-q962443 (Spec Ops: The Line) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
+  - id: wikidata-q962443:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Traite explicitement du suicide, de la culpabilité de guerre et propose une scène de suicide dans ses dénouements."
+    evidence:
+      - source_url: https://store.steampowered.com/app/50300/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/50300/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q962443 (Spec Ops: The Line) : Traite explicitement du suicide, de la culpabilité de guerre et propose une scène de suicide dans ses dénouements."
+  - id: wikidata-q962443:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Propose une critique politique et morale incisive de l'interventionnisme militaire moderne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/50300/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/50300/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q962443 (Spec Ops: The Line) : Propose une critique politique et morale incisive de l'interventionnisme militaire moderne."
 ---
 
 # Spec Ops: The Line

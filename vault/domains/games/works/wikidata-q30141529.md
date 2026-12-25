@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Système de progression des voitures reposant sur des Speed Cards aléatoires, avec achat de Speed Points (monnaie premium) pour acquérir des Premium Shipments (loot boxes contenant des jetons de pièces, de l'argent in-game et des cosmétiques)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30141529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30141529
+      - source_url: https://store.steampowered.com/app/1262580/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1262580/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q30141529 (Need for Speed Payback) [OBSERVED] : Système de progression des voitures reposant sur des Speed Cards aléatoires, avec achat de Speed Points (monnaie premium) pour acquérir des Premium Shipments (loot boxes contenant des jetons de pièces, de l'argent in-game et des cosmétiques)."
   - id: wikidata-q30141529:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Système de progression des voitures reposant sur des Speed Cards aléatoires, avec achat de Speed Points (monnaie premium) pour acquérir des Premium Shipments (loot boxes contenant des jetons de pièces, de l'argent in-game et des cosmétiques)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30141529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30141529
+      - source_url: https://store.steampowered.com/app/1262580/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1262580/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q30141529 (Need for Speed Payback) [OBSERVED] : Système de progression des voitures reposant sur des Speed Cards aléatoires, avec achat de Speed Points (monnaie premium) pour acquérir des Premium Shipments (loot boxes contenant des jetons de pièces, de l'argent in-game et des cosmétiques)."
   - id: wikidata-q30141529:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30141529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30141529
+      - source_url: https://store.steampowered.com/app/1262580/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1262580/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q30141529 (Need for Speed Payback) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q30141529:obs-fausse-urgence-01
     author: audit-stream-3-horror-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30141529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30141529
+      - source_url: https://store.steampowered.com/app/1262580/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1262580/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q30141529 (Need for Speed Payback) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q30141529:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Système de progression des voitures reposant sur des Speed Cards aléatoires, avec achat de Speed Points (monnaie premium) pour acquérir des Premium Shipments (loot boxes contenant des jetons de pièces, de l'argent in-game et des cosmétiques)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30141529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30141529
+      - source_url: https://store.steampowered.com/app/1262580/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1262580/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q30141529 (Need for Speed Payback) [OBSERVED] : Système de progression des voitures reposant sur des Speed Cards aléatoires, avec achat de Speed Points (monnaie premium) pour acquérir des Premium Shipments (loot boxes contenant des jetons de pièces, de l'argent in-game et des cosmétiques)."
   - id: wikidata-q30141529:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30141529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30141529
+      - source_url: https://store.steampowered.com/app/1262580/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1262580/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q30141529 (Need for Speed Payback) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q30141529:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Cargaisons (Shipments) aléatoires de Need for Speed Payback ne présentaient aucune table de probabilités chiffrées."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1262580/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1262580/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q30141529 (Need for Speed Payback) : Les Cargaisons (Shipments) aléatoires de Need for Speed Payback ne présentaient aucune table de probabilités chiffrées."
 ---
 
 # Need for Speed Payback

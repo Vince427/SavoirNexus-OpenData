@@ -145,6 +145,34 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Girls%27_Frontline:_Neural_Cloud
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Girls%27_Frontline:_Neural_Cloud
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur girls-frontline-neural-cloud : publication officielle des taux."
+  - id: girls-frontline-neural-cloud:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le farm d'algorithmes et de fragments de poupées est bridé par les Clés quotidiennes, rechargeables par Quartz payants."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.sunborn.neuralcloud.en
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sunborn.neuralcloud.en
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur girls-frontline-neural-cloud (Girls' Frontline: Neural Cloud) : Le farm d'algorithmes et de fragments de poupées est bridé par les Clés quotidiennes, rechargeables par Quartz payants."
+  - id: girls-frontline-neural-cloud:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs de Quartz et de recherche affichent des taux de remise permanents dès leur mise en ligne."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.sunborn.neuralcloud.en
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sunborn.neuralcloud.en
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur girls-frontline-neural-cloud (Girls' Frontline: Neural Cloud) : Les packs de Quartz et de recherche affichent des taux de remise permanents dès leur mise en ligne."
 ---
 
 # Girls' Frontline: Neural Cloud

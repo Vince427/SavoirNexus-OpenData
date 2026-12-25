@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu de cartes F2P : tonneaux de cartes aléatoires (Kegs), Meteorite Powder, passe saisonnier Journey, offres limitées et acquisition rapide de decks compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24591290
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24591290
+      - source_url: https://store.steampowered.com/app/1284410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284410/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q24591290 (Gwent: The Witcher Card Game) [OBSERVED] : Jeu de cartes F2P : tonneaux de cartes aléatoires (Kegs), Meteorite Powder, passe saisonnier Journey, offres limitées et acquisition rapide de decks compétitifs."
   - id: wikidata-q24591290:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-b2
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de cartes F2P : tonneaux de cartes aléatoires (Kegs), Meteorite Powder, passe saisonnier Journey, offres limitées et acquisition rapide de decks compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24591290
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24591290
+      - source_url: https://store.steampowered.com/app/1284410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284410/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q24591290 (Gwent: The Witcher Card Game) [OBSERVED] : Jeu de cartes F2P : tonneaux de cartes aléatoires (Kegs), Meteorite Powder, passe saisonnier Journey, offres limitées et acquisition rapide de decks compétitifs."
   - id: wikidata-q24591290:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-b2
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Jeu de cartes F2P : tonneaux de cartes aléatoires (Kegs), Meteorite Powder, passe saisonnier Journey, offres limitées et acquisition rapide de decks compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24591290
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24591290
+      - source_url: https://store.steampowered.com/app/1284410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284410/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q24591290 (Gwent: The Witcher Card Game) [OBSERVED] : Jeu de cartes F2P : tonneaux de cartes aléatoires (Kegs), Meteorite Powder, passe saisonnier Journey, offres limitées et acquisition rapide de decks compétitifs."
   - id: wikidata-q24591290:obs-fausse-urgence-01
     author: audit-stream-4-indie-b2
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu de cartes F2P : tonneaux de cartes aléatoires (Kegs), Meteorite Powder, passe saisonnier Journey, offres limitées et acquisition rapide de decks compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24591290
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24591290
+      - source_url: https://store.steampowered.com/app/1284410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284410/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q24591290 (Gwent: The Witcher Card Game) [OBSERVED] : Jeu de cartes F2P : tonneaux de cartes aléatoires (Kegs), Meteorite Powder, passe saisonnier Journey, offres limitées et acquisition rapide de decks compétitifs."
   - id: wikidata-q24591290:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-b2
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de cartes F2P : tonneaux de cartes aléatoires (Kegs), Meteorite Powder, passe saisonnier Journey, offres limitées et acquisition rapide de decks compétitifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24591290
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24591290
+      - source_url: https://store.steampowered.com/app/1284410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284410/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q24591290 (Gwent: The Witcher Card Game) [OBSERVED] : Jeu de cartes F2P : tonneaux de cartes aléatoires (Kegs), Meteorite Powder, passe saisonnier Journey, offres limitées et acquisition rapide de decks compétitifs."
   - id: wikidata-q24591290:obs-systeme-energie-01
     author: audit-stream-4-indie-b2
@@ -98,9 +98,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24591290
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24591290
+      - source_url: https://store.steampowered.com/app/1284410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284410/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q24591290 (Gwent: The Witcher Card Game) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q24591290:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La Poussière de météorite de Gwent est vendue en paliers fixes décalés du coût des plateaux et dos de cartes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1284410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284410/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q24591290 (Gwent: The Witcher Card Game) : La Poussière de météorite de Gwent est vendue en paliers fixes décalés du coût des plateaux et dos de cartes."
+  - id: wikidata-q24591290:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Gwent intègre un calendrier de connexion quotidienne croissant sur 7 jours récompensant la présence journalière."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1284410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284410/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q24591290 (Gwent: The Witcher Card Game) : Gwent intègre un calendrier de connexion quotidienne croissant sur 7 jours récompensant la présence journalière."
 ---
 
 # Gwent: The Witcher Card Game

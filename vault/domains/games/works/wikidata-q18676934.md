@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18676934
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18676934
+      - source_url: https://store.steampowered.com/app/536930/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/536930/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q18676934 (Mobius Final Fantasy) [OBSERVED] : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
   - id: wikidata-q18676934:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18676934
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18676934
+      - source_url: https://store.steampowered.com/app/536930/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/536930/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q18676934 (Mobius Final Fantasy) [OBSERVED] : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
   - id: wikidata-q18676934:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18676934
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18676934
+      - source_url: https://store.steampowered.com/app/536930/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/536930/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q18676934 (Mobius Final Fantasy) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q18676934:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18676934
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18676934
+      - source_url: https://store.steampowered.com/app/536930/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/536930/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q18676934 (Mobius Final Fantasy) [OBSERVED] : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
   - id: wikidata-q18676934:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18676934
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18676934
+      - source_url: https://store.steampowered.com/app/536930/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/536930/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q18676934 (Mobius Final Fantasy) [OBSERVED] : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
   - id: wikidata-q18676934:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18676934
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18676934
+      - source_url: https://store.steampowered.com/app/536930/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/536930/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18676934 (Mobius Final Fantasy) [OBSERVED] : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
   - id: wikidata-q18676934:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -116,6 +116,20 @@ observations:
       - source_url: https://store.steampowered.com/app/536930/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/536930/
         quote: "Vérification [connexion-permanente-solo -> observed] sur Mobius Final Fantasy : RPG solo définitivement injouable depuis le 30 juin 2020."
+  - id: wikidata-q18676934:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Mobius Final Fantasy disposait d'un tableau mensuel de connexion quotidienne croissante et d'une boîte Mobius."
+    evidence:
+      - source_url: https://store.steampowered.com/app/536930/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/536930/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q18676934 (Mobius Final Fantasy) : Mobius Final Fantasy disposait d'un tableau mensuel de connexion quotidienne croissante et d'une boîte Mobius."
 ---
 
 # Mobius Final Fantasy

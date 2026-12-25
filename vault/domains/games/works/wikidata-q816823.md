@@ -8,7 +8,7 @@ platforms_source: ["Amiga CD32", "DOS", "macOS", "Microsoft Windows", "Linux"]
 genres: [adventure]
 game_modes: [single-player]
 genres_source: ["adventure video game", "point-and-click adventure", "science fiction video game", "cyberpunk video game"]
-monetization_model: premium
+monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q816823
 published_by: /domains/games/orgs/virgin-interactive

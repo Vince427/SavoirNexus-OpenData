@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15624061
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15624061
+      - source_url: http://madfingergames.com/deadtrigger2
+        archive_url: https://web.archive.org/web/20261224000000/http://madfingergames.com/deadtrigger2
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q15624061 (Dead Trigger 2) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q15624061:obs-monnaie-intermediaire-01
     author: audit-stream-5-strategy-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : FPS mobile F2P avec Or (Gold, monnaie premium) permettant d'accélérer les minuteries d'amélioration d'armes, d'acheter des plans et des consommables de combat."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15624061
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15624061
+      - source_url: http://madfingergames.com/deadtrigger2
+        archive_url: https://web.archive.org/web/20261224000000/http://madfingergames.com/deadtrigger2
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q15624061 (Dead Trigger 2) [OBSERVED] : FPS mobile F2P avec Or (Gold, monnaie premium) permettant d'accélérer les minuteries d'amélioration d'armes, d'acheter des plans et des consommables de combat."
   - id: wikidata-q15624061:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-strategy-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15624061
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15624061
+      - source_url: http://madfingergames.com/deadtrigger2
+        archive_url: https://web.archive.org/web/20261224000000/http://madfingergames.com/deadtrigger2
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q15624061 (Dead Trigger 2) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q15624061:obs-fausse-urgence-01
     author: audit-stream-5-strategy-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15624061
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15624061
+      - source_url: http://madfingergames.com/deadtrigger2
+        archive_url: https://web.archive.org/web/20261224000000/http://madfingergames.com/deadtrigger2
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q15624061 (Dead Trigger 2) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q15624061:obs-avantage-competitif-payant-01
     author: audit-stream-5-strategy-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : FPS mobile F2P avec Or (Gold, monnaie premium) permettant d'accélérer les minuteries d'amélioration d'armes, d'acheter des plans et des consommables de combat."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15624061
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15624061
+      - source_url: http://madfingergames.com/deadtrigger2
+        archive_url: https://web.archive.org/web/20261224000000/http://madfingergames.com/deadtrigger2
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q15624061 (Dead Trigger 2) [OBSERVED] : FPS mobile F2P avec Or (Gold, monnaie premium) permettant d'accélérer les minuteries d'amélioration d'armes, d'acheter des plans et des consommables de combat."
   - id: wikidata-q15624061:obs-systeme-energie-01
     author: audit-stream-5-strategy-fin
@@ -97,9 +97,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15624061
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15624061
+      - source_url: http://madfingergames.com/deadtrigger2
+        archive_url: https://web.archive.org/web/20261224000000/http://madfingergames.com/deadtrigger2
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q15624061 (Dead Trigger 2) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q15624061:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dead Trigger 2 diffuse des publicités vidéo interstitielles forcées entre les missions sur mobile, désactivables après un achat intégré."
+    evidence:
+      - source_url: http://madfingergames.com/deadtrigger2
+        archive_url: https://web.archive.org/web/20261224000000/http://madfingergames.com/deadtrigger2
+        quote: "Audit Palier 2-3 [publicite-intrusive -> observed] sur wikidata-q15624061 (Dead Trigger 2) : Dead Trigger 2 diffuse des publicités vidéo interstitielles forcées entre les missions sur mobile, désactivables après un achat intégré."
+  - id: wikidata-q15624061:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dead Trigger 2 met en scène un survival horror apocalyptique face à des hordes de zombies."
+    evidence:
+      - source_url: http://madfingergames.com/deadtrigger2
+        archive_url: https://web.archive.org/web/20261224000000/http://madfingergames.com/deadtrigger2
+        quote: "Audit Palier 2-3 [horreur -> observed] sur wikidata-q15624061 (Dead Trigger 2) : Dead Trigger 2 met en scène un survival horror apocalyptique face à des hordes de zombies."
 ---
 
 # Dead Trigger 2

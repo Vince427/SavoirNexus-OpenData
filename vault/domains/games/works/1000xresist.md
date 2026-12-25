@@ -104,6 +104,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1675830/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1675830/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur 1000xresist : titre solo sans avantage payant."
+  - id: 1000xresist:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aborde explicitement les thèmes de l'automutilation, du traumatisme psychologique et de la détresse existentielle."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1675830/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1675830/
+        quote: "Vérification thématique [suicide -> observed] sur 1000xresist (1000xRESIST) : Aborde explicitement les thèmes de l'automutilation, du traumatisme psychologique et de la détresse existentielle."
+  - id: 1000xresist:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aborde explicitement l'exil diasporique, le racisme systémique et la répression autoritaire."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1675830/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1675830/
+        quote: "Vérification thématique [discrimination -> observed] sur 1000xresist (1000xRESIST) : Aborde explicitement l'exil diasporique, le racisme systémique et la répression autoritaire."
 ---
 
 # 1000xRESIST

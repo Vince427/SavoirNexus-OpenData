@@ -151,7 +151,48 @@ observations:
       - source_url: https://playvalorant.com/en-us/
         archive_url: https://web.archive.org/web/20261221190950/https://playvalorant.com/en-us/
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur valorant : boutique cosmétique à contenu déterministe sans mécanisme aléatoire payant."
-
+  - id: valorant:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les collections d'armes de Valorant débutent dès le jour de sortie avec un prix global barré et la mention « Gratuit » sur l'arme de mêlée pour ancrer la valeur du pack."
+    evidence:
+      - source_url: https://playvalorant.com/fr-fr/
+        archive_url: https://web.archive.org/web/20241015000000/https://playvalorant.com/fr-fr/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur valorant (Valorant) : Les collections d'armes de Valorant débutent dès le jour de sortie avec un prix global barré et la mention « Gratuit » sur l'arme de mêlée pour ancrer la valeur du pack."
+  - id: valorant:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le mode compétitif Premier impose des créneaux horaires d'équipe fixes et le partage visible de skins d'armes en partie alimente la pression cosmétique de groupe."
+    evidence:
+      - source_url: https://playvalorant.com/fr-fr/
+        archive_url: https://web.archive.org/web/20241015000000/https://playvalorant.com/fr-fr/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur valorant (Valorant) : Le mode compétitif Premier impose des créneaux horaires d'équipe fixes et le partage visible de skins d'armes en partie alimente la pression cosmétique de groupe."
+  - id: valorant:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le Marché nocturne (Night Market) génère des remises aléatoires individualisées variant d'un compte à l'autre au même moment en fonction des skins déjà détenus."
+    evidence:
+      - source_url: https://playvalorant.com/fr-fr/
+        archive_url: https://web.archive.org/web/20241015000000/https://playvalorant.com/fr-fr/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur valorant (Valorant) : Le Marché nocturne (Night Market) génère des remises aléatoires individualisées variant d'un compte à l'autre au même moment en fonction des skins déjà détenus."
 ---
 
 # Valorant

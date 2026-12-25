@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54497595
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54497595
+      - source_url: https://store.steampowered.com/app/1151340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q54497595 (Fallout 76) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q54497595:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Intègre les Atomes (Atoms, devise premium), les Saisons ( tableaux S.C.O.R.E. / passes saisonniers expirants), la boutique Atomique rotative avec compte à rebours FOMO, et la vente de kits de réparation/recyclage, boosters de S.C.O.R.E. et abonnement Fallout 1st (stockage illimité de bric-à-brac et de munitions)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54497595
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54497595
+      - source_url: https://store.steampowered.com/app/1151340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q54497595 (Fallout 76) [OBSERVED] : Intègre les Atomes (Atoms, devise premium), les Saisons ( tableaux S.C.O.R.E. / passes saisonniers expirants), la boutique Atomique rotative avec compte à rebours FOMO, et la vente de kits de réparation/recyclage, boosters de S.C.O.R.E. et abonnement Fallout 1st (stockage illimité de bric-à-brac et de munitions)."
   - id: wikidata-q54497595:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Intègre les Atomes (Atoms, devise premium), les Saisons ( tableaux S.C.O.R.E. / passes saisonniers expirants), la boutique Atomique rotative avec compte à rebours FOMO, et la vente de kits de réparation/recyclage, boosters de S.C.O.R.E. et abonnement Fallout 1st (stockage illimité de bric-à-brac et de munitions)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54497595
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54497595
+      - source_url: https://store.steampowered.com/app/1151340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q54497595 (Fallout 76) [OBSERVED] : Intègre les Atomes (Atoms, devise premium), les Saisons ( tableaux S.C.O.R.E. / passes saisonniers expirants), la boutique Atomique rotative avec compte à rebours FOMO, et la vente de kits de réparation/recyclage, boosters de S.C.O.R.E. et abonnement Fallout 1st (stockage illimité de bric-à-brac et de munitions)."
   - id: wikidata-q54497595:obs-fausse-urgence-01
     author: audit-stream-3-horror
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Intègre les Atomes (Atoms, devise premium), les Saisons ( tableaux S.C.O.R.E. / passes saisonniers expirants), la boutique Atomique rotative avec compte à rebours FOMO, et la vente de kits de réparation/recyclage, boosters de S.C.O.R.E. et abonnement Fallout 1st (stockage illimité de bric-à-brac et de munitions)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54497595
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54497595
+      - source_url: https://store.steampowered.com/app/1151340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q54497595 (Fallout 76) [OBSERVED] : Intègre les Atomes (Atoms, devise premium), les Saisons ( tableaux S.C.O.R.E. / passes saisonniers expirants), la boutique Atomique rotative avec compte à rebours FOMO, et la vente de kits de réparation/recyclage, boosters de S.C.O.R.E. et abonnement Fallout 1st (stockage illimité de bric-à-brac et de munitions)."
   - id: wikidata-q54497595:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Intègre les Atomes (Atoms, devise premium), les Saisons ( tableaux S.C.O.R.E. / passes saisonniers expirants), la boutique Atomique rotative avec compte à rebours FOMO, et la vente de kits de réparation/recyclage, boosters de S.C.O.R.E. et abonnement Fallout 1st (stockage illimité de bric-à-brac et de munitions)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54497595
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54497595
+      - source_url: https://store.steampowered.com/app/1151340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q54497595 (Fallout 76) [OBSERVED] : Intègre les Atomes (Atoms, devise premium), les Saisons ( tableaux S.C.O.R.E. / passes saisonniers expirants), la boutique Atomique rotative avec compte à rebours FOMO, et la vente de kits de réparation/recyclage, boosters de S.C.O.R.E. et abonnement Fallout 1st (stockage illimité de bric-à-brac et de munitions)."
   - id: wikidata-q54497595:obs-systeme-energie-01
     author: audit-stream-3-horror
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54497595
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54497595
+      - source_url: https://store.steampowered.com/app/1151340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54497595 (Fallout 76) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q54497595:obs-resiliation-difficile-01
     author: savoirnexus-editorial
@@ -144,6 +144,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1151340/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
         quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur wikidata-q54497595 : La boutique atomique de Fallout 76 a commercialisé des lots inédits affichant un prix barré fictif dès leur lancement (notamment le pack d'é"
+  - id: wikidata-q54497595:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La Boutique atomique de Fallout 76 propose des objets de C.A.M.P. et cosmétiques déterministes sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1151340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q54497595 (Fallout 76) : La Boutique atomique de Fallout 76 propose des objets de C.A.M.P. et cosmétiques déterministes sans coffres aléatoires payants."
+  - id: wikidata-q54497595:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les équipes publiques, bonus partagés et visites de C.A.M.P. exposent les objets payants Fallout 1st et Boutique atomique au regard social."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1151340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q54497595 (Fallout 76) : Les équipes publiques, bonus partagés et visites de C.A.M.P. exposent les objets payants Fallout 1st et Boutique atomique au regard social."
 ---
 
 # Fallout 76

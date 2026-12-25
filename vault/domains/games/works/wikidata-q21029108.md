@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21029108
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21029108
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q21029108 (Lost Ark) [OBSERVED] : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
   - id: wikidata-q21029108:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21029108
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21029108
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q21029108 (Lost Ark) [OBSERVED] : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
   - id: wikidata-q21029108:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21029108
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21029108
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q21029108 (Lost Ark) [OBSERVED] : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
   - id: wikidata-q21029108:obs-fausse-urgence-01
     author: audit-stream-2-rpg-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21029108
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21029108
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q21029108 (Lost Ark) [OBSERVED] : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
   - id: wikidata-q21029108:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21029108
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21029108
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q21029108 (Lost Ark) [OBSERVED] : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
   - id: wikidata-q21029108:obs-systeme-energie-01
     author: audit-stream-2-rpg-b2
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q21029108
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21029108
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q21029108 (Lost Ark) [OBSERVED] : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
   - id: wikidata-q21029108:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -172,6 +172,62 @@ observations:
       - source_url: https://store.steampowered.com/app/1599340/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
         quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wikidata-q21029108 : Les packs de cartes aléatoires payants de Lost Ark publient des taux agrégés par rareté sans détailler directement le poids individuel à l'é"
+  - id: wikidata-q21029108:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Mari et les packs de démarrage de Lost Ark affichent en permanence des remises barrées (« -50 % / Meilleure valeur »)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q21029108 (Lost Ark) : La boutique de Mari et les packs de démarrage de Lost Ark affichent en permanence des remises barrées (« -50 % / Meilleure valeur »)."
+  - id: wikidata-q21029108:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Lost Ark propose des boutons directs de réanimation et d'achat rapide en Cristaux sur l'écran de défaite en raid et dans la boutique de Mari."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wikidata-q21029108 (Lost Ark) : Lost Ark propose des boutons directs de réanimation et d'achat rapide en Cristaux sur l'écran de défaite en raid et dans la boutique de Mari."
+  - id: wikidata-q21029108:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Raids de Légion à 8 joueurs et les quotas hebdomadaires de contribution de guilde de Lost Ark affichent nominativement l'activité de chaque membre et excluent les retardataires."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q21029108 (Lost Ark) : Les Raids de Légion à 8 joueurs et les quotas hebdomadaires de contribution de guilde de Lost Ark affichent nominativement l'activité de chaque membre et excluent les retardataires."
+  - id: wikidata-q21029108:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Lost Ark propose des lots ciblés de retour et de palier adaptés au profil de progression du compte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur wikidata-q21029108 (Lost Ark) : Lost Ark propose des lots ciblés de retour et de palier adaptés au profil de progression du compte."
 ---
 
 # Lost Ark

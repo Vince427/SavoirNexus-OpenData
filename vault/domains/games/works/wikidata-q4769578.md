@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu de gestion sur navigateur F2P avec Rubis (devise premium), accélérateurs de construction/production payants, coffres mystères et promotions limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4769578
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4769578
+      - source_url: https://store.steampowered.com/app/336510/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/336510/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q4769578 (Anno Online) [OBSERVED] : Jeu de gestion sur navigateur F2P avec Rubis (devise premium), accélérateurs de construction/production payants, coffres mystères et promotions limitées."
   - id: wikidata-q4769578:obs-monnaie-intermediaire-01
     author: audit-stream-5-sports-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de gestion sur navigateur F2P avec Rubis (devise premium), accélérateurs de construction/production payants, coffres mystères et promotions limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4769578
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4769578
+      - source_url: https://store.steampowered.com/app/336510/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/336510/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q4769578 (Anno Online) [OBSERVED] : Jeu de gestion sur navigateur F2P avec Rubis (devise premium), accélérateurs de construction/production payants, coffres mystères et promotions limitées."
   - id: wikidata-q4769578:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-sports-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4769578
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4769578
+      - source_url: https://store.steampowered.com/app/336510/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/336510/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q4769578 (Anno Online) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q4769578:obs-fausse-urgence-01
     author: audit-stream-5-sports-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu de gestion sur navigateur F2P avec Rubis (devise premium), accélérateurs de construction/production payants, coffres mystères et promotions limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4769578
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4769578
+      - source_url: https://store.steampowered.com/app/336510/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/336510/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q4769578 (Anno Online) [OBSERVED] : Jeu de gestion sur navigateur F2P avec Rubis (devise premium), accélérateurs de construction/production payants, coffres mystères et promotions limitées."
   - id: wikidata-q4769578:obs-avantage-competitif-payant-01
     author: audit-stream-5-sports-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de gestion sur navigateur F2P avec Rubis (devise premium), accélérateurs de construction/production payants, coffres mystères et promotions limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4769578
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4769578
+      - source_url: https://store.steampowered.com/app/336510/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/336510/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q4769578 (Anno Online) [OBSERVED] : Jeu de gestion sur navigateur F2P avec Rubis (devise premium), accélérateurs de construction/production payants, coffres mystères et promotions limitées."
   - id: wikidata-q4769578:obs-systeme-energie-01
     author: audit-stream-5-sports-b2
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4769578
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4769578
+      - source_url: https://store.steampowered.com/app/336510/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/336510/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q4769578 (Anno Online) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q4769578:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La construction de monuments et navires dans Anno Online exigeait des attentes de plusieurs jours contournables contre des Rubis payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/336510/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/336510/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q4769578 (Anno Online) : La construction de monuments et navires dans Anno Online exigeait des attentes de plusieurs jours contournables contre des Rubis payants."
 ---
 
 # Anno Online

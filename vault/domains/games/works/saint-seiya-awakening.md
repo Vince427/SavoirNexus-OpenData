@@ -146,6 +146,34 @@ observations:
       - source_url: https://sskotz.gtarcade.com/
         archive_url: https://web.archive.org/web/20261225000000/https://sskotz.gtarcade.com/
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur saint-seiya-awakening : affichage officiel des probabilités."
+  - id: saint-seiya-awakening:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'amélioration des compétences par Tomes de compétence et l'éveil d'armure créent un mur de progression majeur contournable par packs payants."
+    evidence:
+      - source_url: https://sskotz.gtarcade.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://sskotz.gtarcade.com/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur saint-seiya-awakening (Saint Seiya Awakening) : L'amélioration des compétences par Tomes de compétence et l'éveil d'armure créent un mur de progression majeur contournable par packs payants."
+  - id: saint-seiya-awakening:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique affiche en continu des packs à remises barrées (« -70 % / -80 % ») jamais vendus au prix de référence."
+    evidence:
+      - source_url: https://sskotz.gtarcade.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://sskotz.gtarcade.com/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur saint-seiya-awakening (Saint Seiya Awakening) : La boutique affiche en continu des packs à remises barrées (« -70 % / -80 % ») jamais vendus au prix de référence."
 ---
 
 # Saint Seiya Awakening

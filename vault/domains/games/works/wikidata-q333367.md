@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMOFPS F2P avec Daybreak Cash (DBC), packs d'implants aléatoires (Implant Packs), boosters d'XP/ressources, déblocage direct d'armes en argent réel et offres limitées en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q333367
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q333367
+      - source_url: https://store.steampowered.com/app/218230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/218230/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q333367 (PlanetSide 2) [OBSERVED] : MMOFPS F2P avec Daybreak Cash (DBC), packs d'implants aléatoires (Implant Packs), boosters d'XP/ressources, déblocage direct d'armes en argent réel et offres limitées en boutique."
   - id: wikidata-q333367:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMOFPS F2P avec Daybreak Cash (DBC), packs d'implants aléatoires (Implant Packs), boosters d'XP/ressources, déblocage direct d'armes en argent réel et offres limitées en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q333367
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q333367
+      - source_url: https://store.steampowered.com/app/218230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/218230/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q333367 (PlanetSide 2) [OBSERVED] : MMOFPS F2P avec Daybreak Cash (DBC), packs d'implants aléatoires (Implant Packs), boosters d'XP/ressources, déblocage direct d'armes en argent réel et offres limitées en boutique."
   - id: wikidata-q333367:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q333367
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q333367
+      - source_url: https://store.steampowered.com/app/218230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/218230/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q333367 (PlanetSide 2) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q333367:obs-fausse-urgence-01
     author: audit-stream-1-action-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMOFPS F2P avec Daybreak Cash (DBC), packs d'implants aléatoires (Implant Packs), boosters d'XP/ressources, déblocage direct d'armes en argent réel et offres limitées en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q333367
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q333367
+      - source_url: https://store.steampowered.com/app/218230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/218230/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q333367 (PlanetSide 2) [OBSERVED] : MMOFPS F2P avec Daybreak Cash (DBC), packs d'implants aléatoires (Implant Packs), boosters d'XP/ressources, déblocage direct d'armes en argent réel et offres limitées en boutique."
   - id: wikidata-q333367:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMOFPS F2P avec Daybreak Cash (DBC), packs d'implants aléatoires (Implant Packs), boosters d'XP/ressources, déblocage direct d'armes en argent réel et offres limitées en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q333367
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q333367
+      - source_url: https://store.steampowered.com/app/218230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/218230/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q333367 (PlanetSide 2) [OBSERVED] : MMOFPS F2P avec Daybreak Cash (DBC), packs d'implants aléatoires (Implant Packs), boosters d'XP/ressources, déblocage direct d'armes en argent réel et offres limitées en boutique."
   - id: wikidata-q333367:obs-systeme-energie-01
     author: audit-stream-1-action-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q333367
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q333367
+      - source_url: https://store.steampowered.com/app/218230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/218230/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q333367 (PlanetSide 2) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q333367:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -116,6 +116,34 @@ observations:
       - source_url: https://store.steampowered.com/app/218230/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/218230/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q333367 (PlanetSide 2) : présence attestée de BattlEye sur la version PC."
+  - id: wikidata-q333367:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le Daybreak Cash de PlanetSide 2 est vendu par paliers fixes (500 à 10 000) décalés du prix unitaire des armes et camouflages (699 à 799 DBC)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/218230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/218230/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q333367 (PlanetSide 2) : Le Daybreak Cash de PlanetSide 2 est vendu par paliers fixes (500 à 10 000) décalés du prix unitaire des armes et camouflages (699 à 799 DBC)."
+  - id: wikidata-q333367:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "PlanetSide 2 octroie des bonus quotidiens de présence et certifications journalières aux membres connectés."
+    evidence:
+      - source_url: https://store.steampowered.com/app/218230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/218230/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q333367 (PlanetSide 2) : PlanetSide 2 octroie des bonus quotidiens de présence et certifications journalières aux membres connectés."
 ---
 
 # PlanetSide 2

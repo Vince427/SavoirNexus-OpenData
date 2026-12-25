@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18754082
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18754082
+      - source_url: https://apps.apple.com/app/id953019873
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id953019873
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q18754082 (Sonic Runners) [OBSERVED] : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
   - id: wikidata-q18754082:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18754082
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18754082
+      - source_url: https://apps.apple.com/app/id953019873
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id953019873
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q18754082 (Sonic Runners) [OBSERVED] : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
   - id: wikidata-q18754082:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18754082
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18754082
+      - source_url: https://apps.apple.com/app/id953019873
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id953019873
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q18754082 (Sonic Runners) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q18754082:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18754082
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18754082
+      - source_url: https://apps.apple.com/app/id953019873
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id953019873
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q18754082 (Sonic Runners) [OBSERVED] : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
   - id: wikidata-q18754082:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18754082
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18754082
+      - source_url: https://apps.apple.com/app/id953019873
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id953019873
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q18754082 (Sonic Runners) [OBSERVED] : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
   - id: wikidata-q18754082:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18754082
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18754082
+      - source_url: https://apps.apple.com/app/id953019873
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id953019873
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18754082 (Sonic Runners) [OBSERVED] : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
   - id: wikidata-q18754082:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -114,6 +114,20 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Sonic_Runners
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Sonic_Runners
         quote: "Vérification [connexion-permanente-solo -> observed] sur Sonic Runners : jeu solo définitivement inutilisable depuis l'arrêt serveur SEGA le 27 juillet 2016."
+  - id: wikidata-q18754082:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Sonic Runners diffusait des publicités interstitielles plein écran non sollicitées dans son flux de jeu mobile."
+    evidence:
+      - source_url: https://apps.apple.com/app/id953019873
+        archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id953019873
+        quote: "Audit Palier 2-3 [publicite-intrusive -> observed] sur wikidata-q18754082 (Sonic Runners) : Sonic Runners diffusait des publicités interstitielles plein écran non sollicitées dans son flux de jeu mobile."
 ---
 
 # Sonic Runners

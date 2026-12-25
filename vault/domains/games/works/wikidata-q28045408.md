@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/474750/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/474750/
         quote: "Audit structurel [systeme-energie] sur wikidata-q28045408 (Reigns) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q28045408:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Fonde toute sa mécanique sur l'équilibre politique entre quatre piliers du pouvoir (Église, Peuple, Armée, Trésor)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/474750/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/474750/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q28045408 (Reigns) : Fonde toute sa mécanique sur l'équilibre politique entre quatre piliers du pouvoir (Église, Peuple, Armée, Trésor)."
 ---
 
 # Reigns

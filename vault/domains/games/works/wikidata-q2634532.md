@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/22140/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/22140/
         quote: "Audit structurel [systeme-energie] sur wikidata-q2634532 (Penumbra: Requiem) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q2634532:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/22140/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/22140/
+        quote: "Vérification thématique [horreur -> observed] sur wikidata-q2634532 (Penumbra: Requiem) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
 ---
 
 # Penumbra: Requiem

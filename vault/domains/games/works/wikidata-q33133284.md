@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q33133284
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q33133284
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.tnt
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.tnt
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q33133284 (Angry Birds Evolution) [OBSERVED] : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
   - id: wikidata-q33133284:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q33133284
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q33133284
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.tnt
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.tnt
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q33133284 (Angry Birds Evolution) [OBSERVED] : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
   - id: wikidata-q33133284:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q33133284
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q33133284
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.tnt
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.tnt
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q33133284 (Angry Birds Evolution) [OBSERVED] : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
   - id: wikidata-q33133284:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q33133284
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q33133284
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.tnt
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.tnt
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q33133284 (Angry Birds Evolution) [OBSERVED] : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
   - id: wikidata-q33133284:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q33133284
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q33133284
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.tnt
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.tnt
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q33133284 (Angry Birds Evolution) [OBSERVED] : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
   - id: wikidata-q33133284:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -97,9 +97,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q33133284
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q33133284
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.tnt
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.tnt
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q33133284 (Angry Birds Evolution) [OBSERVED] : RPG/gacha mobile F2P avec éclosion d'œufs aléatoires (gacha), Gemmes payantes, bannières d'événements temporaires, tickets/énergie d'exploration et PvP d'arène où la puissance dépend des oiseaux tirés."
+  - id: wikidata-q33133284:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Angry Birds Evolution intègre un calendrier de présence quotidienne croissant sur 28 jours."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.tnt
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.tnt
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q33133284 (Angry Birds Evolution) : Angry Birds Evolution intègre un calendrier de présence quotidienne croissant sur 28 jours."
+  - id: wikidata-q33133284:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Angry Birds Evolution diffuse des publicités interstitielles forcées sur mobile en plus de ses achats intégrés."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.tnt
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.tnt
+        quote: "Audit Palier 2-3 [publicite-intrusive -> observed] sur wikidata-q33133284 (Angry Birds Evolution) : Angry Birds Evolution diffuse des publicités interstitielles forcées sur mobile en plus de ses achats intégrés."
 ---
 
 # Angry Birds Evolution

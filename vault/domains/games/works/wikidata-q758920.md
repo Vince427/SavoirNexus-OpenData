@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Présence de tickets gacha, boîtes Mystery Shopper et tirages aléatoires en boutique pour remporter des tenues permanentes rares."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q758920
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q758920
+      - source_url: https://store.steampowered.com/app/349720/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/349720/
         quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q758920 : mécaniques gacha documentées sur les boutiques officielles d'Audition."
   - id: wikidata-q758920:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Double monnaie distinguant les Den gagnés en jeu du Cash premium (Bana Cash / Nexon Cash) acheté en argent réel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q758920
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q758920
+      - source_url: https://store.steampowered.com/app/349720/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/349720/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q758920 : achats au Fashion Mall facturés en monnaie Cash intermédiaire."
   - id: wikidata-q758920:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Aucun passe de combat saisonnier payant à paliers sur le client PC historique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q758920
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q758920
+      - source_url: https://store.steampowered.com/app/349720/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/349720/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q758920 : modèle de boutique directe et gacha sans battle pass PC."
   - id: wikidata-q758920:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Système de location d'articles à durée limitée (7 ou 30 jours) et ventes temporaires d'accessoires exclusifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q758920
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q758920
+      - source_url: https://store.steampowered.com/app/349720/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/349720/
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q758920 : expiration programmée des tenues louées incitant au rachat."
   - id: wikidata-q758920:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Boutique vendant des métronome/guides visuels de rythme, multiplicateurs de Den/EXP et objets à bonus statistiques."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q758920
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q758920
+      - source_url: https://store.steampowered.com/app/349720/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/349720/
         quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q758920 : objets fonctionnels payants facilitant le timing, le score et les gains."
   - id: wikidata-q758920:obs-systeme-energie-01
     criterion: systeme-energie
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Aucune jauge d'énergie bloquant l'entrée dans les salons de danse sur PC."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q758920
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q758920
+      - source_url: https://store.steampowered.com/app/349720/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/349720/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q758920 : parties rythmiques enchaînables sans limite d'endurance."
   - id: wikidata-q758920:obs-anti-triche-noyau-01
     author: savoirnexus-editorial

@@ -170,7 +170,62 @@ observations:
       - source_url: https://www.king.com/game/candycrush
         archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur candy-crush-saga : boutique à contenu défini sans loterie payante."
-
+  - id: candy-crush-saga:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique et les pop-ups affichent en continu des lots de lingots et boosters à prix barré sans vente durable au tarif barré affiché."
+    evidence:
+      - source_url: https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur candy-crush-saga (Candy Crush Saga) : La boutique et les pop-ups affichent en continu des lots de lingots et boosters à prix barré sans vente durable au tarif barré affiché."
+  - id: candy-crush-saga:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "À la fin d'un niveau échoué, la fenêtre d'achat de +5 coups supplémentaires en Lingots d'or surgit immédiatement au centre de la zone tactile active, favorisant un appui réflexe involontaire."
+    evidence:
+      - source_url: https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur candy-crush-saga (Candy Crush Saga) : À la fin d'un niveau échoué, la fenêtre d'achat de +5 coups supplémentaires en Lingots d'or surgit immédiatement au centre de la zone tactile active, favorisant un appui réflexe involontaire."
+  - id: candy-crush-saga:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Lors d'un échec de niveau, l'interface met en scène des personnages attristés et oppose un bouton vert saillant « Continuer » (payant) à un lien discret « Abandonner » mettant en garde contre la perte de la série de victoires."
+    evidence:
+      - source_url: https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur candy-crush-saga (Candy Crush Saga) : Lors d'un échec de niveau, l'interface met en scène des personnages attristés et oppose un bouton vert saillant « Continuer » (payant) à un lien discret « Abandonner » mettant en garde contre la perte de la série de victoires."
+  - id: candy-crush-saga:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "King adapte dynamiquement le prix, la taille des lots de lingots d'or, la Tirelire et la fréquence des offres selon l'historique de dépense et le risque de décrochage de chaque compte."
+    evidence:
+      - source_url: https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur candy-crush-saga (Candy Crush Saga) : King adapte dynamiquement le prix, la taille des lots de lingots d'or, la Tirelire et la fréquence des offres selon l'historique de dépense et le risque de décrochage de chaque compte."
 ---
 
 # Candy Crush Saga

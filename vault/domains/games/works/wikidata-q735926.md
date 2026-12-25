@@ -102,6 +102,48 @@ observations:
       - source_url: https://store.steampowered.com/app/47810/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/47810/
         quote: "Audit structurel [systeme-energie] sur wikidata-q735926 (Dragon Age: Origins) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q735926:obs-sexualite-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/sexualite
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Comporte des scènes explicites de nudité ou de contenu sexuel adulte (classification mature PEGI 18 / ESRB M Nudity & Sexual Content)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/47810/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/47810/
+        quote: "Vérification classification mature [sexualite -> observed] sur wikidata-q735926 (Dragon Age: Origins) : présence attestée de scènes de nudité ou de sexualité explicite."
+  - id: wikidata-q735926:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint explicitement la ségrégation des elfes dans les bas-quartiers (Bascloître) et l'oppression institutionnelle des mages."
+    evidence:
+      - source_url: https://store.steampowered.com/app/47810/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/47810/
+        quote: "Vérification thématique [discrimination -> observed] sur wikidata-q735926 (Dragon Age: Origins) : Dépeint explicitement la ségrégation des elfes dans les bas-quartiers (Bascloître) et l'oppression institutionnelle des mages."
+  - id: wikidata-q735926:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place la Chantrie, ses dogmes sur la magie, ses Templiers et l'urne des Cendres sacrées au centre de l'ordre social de Thédas."
+    evidence:
+      - source_url: https://store.steampowered.com/app/47810/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/47810/
+        quote: "Vérification thématique [religion-centrale -> observed] sur wikidata-q735926 (Dragon Age: Origins) : Place la Chantrie, ses dogmes sur la magie, ses Templiers et l'urne des Cendres sacrées au centre de l'ordre social de Thédas."
 ---
 
 # Dragon Age: Origins

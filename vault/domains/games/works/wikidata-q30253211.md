@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30253211
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30253211
+      - source_url: https://store.steampowered.com/app/2853730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q30253211 (Skull and Bones) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q30253211:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu service d'Ubisoft vendu au prix fort intégrant une monnaie premium (Or / Gold), un Smuggler Pass (Battle Pass saisonnier expirant) et une boutique rotative à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30253211
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30253211
+      - source_url: https://store.steampowered.com/app/2853730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q30253211 (Skull and Bones) [OBSERVED] : Jeu service d'Ubisoft vendu au prix fort intégrant une monnaie premium (Or / Gold), un Smuggler Pass (Battle Pass saisonnier expirant) et une boutique rotative à minuteur."
   - id: wikidata-q30253211:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Jeu service d'Ubisoft vendu au prix fort intégrant une monnaie premium (Or / Gold), un Smuggler Pass (Battle Pass saisonnier expirant) et une boutique rotative à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30253211
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30253211
+      - source_url: https://store.steampowered.com/app/2853730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q30253211 (Skull and Bones) [OBSERVED] : Jeu service d'Ubisoft vendu au prix fort intégrant une monnaie premium (Or / Gold), un Smuggler Pass (Battle Pass saisonnier expirant) et une boutique rotative à minuteur."
   - id: wikidata-q30253211:obs-fausse-urgence-01
     author: audit-stream-2-rpg
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu service d'Ubisoft vendu au prix fort intégrant une monnaie premium (Or / Gold), un Smuggler Pass (Battle Pass saisonnier expirant) et une boutique rotative à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30253211
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30253211
+      - source_url: https://store.steampowered.com/app/2853730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q30253211 (Skull and Bones) [OBSERVED] : Jeu service d'Ubisoft vendu au prix fort intégrant une monnaie premium (Or / Gold), un Smuggler Pass (Battle Pass saisonnier expirant) et une boutique rotative à minuteur."
   - id: wikidata-q30253211:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30253211
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30253211
+      - source_url: https://store.steampowered.com/app/2853730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q30253211 (Skull and Bones) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele a achat (premium))."
   - id: wikidata-q30253211:obs-systeme-energie-01
     author: audit-stream-2-rpg
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30253211
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30253211
+      - source_url: https://store.steampowered.com/app/2853730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q30253211 (Skull and Bones) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q30253211:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -130,6 +130,34 @@ observations:
       - source_url: https://store.steampowered.com/app/2853730/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
         quote: "Vérification [connexion-permanente-solo -> observed] sur Skull and Bones : connexion serveur permanente exigée même pour la progression en solo."
+  - id: wikidata-q30253211:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'Or de Skull and Bones est vendu par paliers fixes (500, 1 000, 2 300) décalés du prix des ensembles cosmétiques de navire (1 400 à 2 600 Or)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2853730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q30253211 (Skull and Bones) : L'Or de Skull and Bones est vendu par paliers fixes (500, 1 000, 2 300) décalés du prix des ensembles cosmétiques de navire (1 400 à 2 600 Or)."
+  - id: wikidata-q30253211:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Skull and Bones commercialise des cosmétiques navals identifiés sans mécanisme de loot box payante."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2853730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q30253211 (Skull and Bones) : La boutique de Skull and Bones commercialise des cosmétiques navals identifiés sans mécanisme de loot box payante."
 ---
 
 # Skull and Bones

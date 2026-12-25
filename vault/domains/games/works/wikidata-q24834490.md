@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24834490
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24834490
+      - source_url: https://store.steampowered.com/app/3347970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3347970/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q24834490 (Girls' Frontline) [OBSERVED] : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
   - id: wikidata-q24834490:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24834490
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24834490
+      - source_url: https://store.steampowered.com/app/3347970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3347970/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q24834490 (Girls' Frontline) [OBSERVED] : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
   - id: wikidata-q24834490:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24834490
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24834490
+      - source_url: https://store.steampowered.com/app/3347970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3347970/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q24834490 (Girls' Frontline) [OBSERVED] : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
   - id: wikidata-q24834490:obs-fausse-urgence-01
     author: audit-stream-1-action-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24834490
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24834490
+      - source_url: https://store.steampowered.com/app/3347970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3347970/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q24834490 (Girls' Frontline) [OBSERVED] : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
   - id: wikidata-q24834490:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24834490
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24834490
+      - source_url: https://store.steampowered.com/app/3347970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3347970/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q24834490 (Girls' Frontline) [OBSERVED] : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
   - id: wikidata-q24834490:obs-systeme-energie-01
     author: audit-stream-1-action-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24834490
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24834490
+      - source_url: https://store.steampowered.com/app/3347970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3347970/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q24834490 (Girls' Frontline) [OBSERVED] : RPG tactique gacha F2P : Gems, gacha Procurement/Production, Frontline Protocol Pass, bannières limitées, anneaux d'Oath/échelons/ressources payants et énergie de simulation."
   - id: wikidata-q24834490:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -115,6 +115,62 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Girls%27_Frontline
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Girls%27_Frontline
         quote: "Vérification [connexion-permanente-solo -> observed] sur Girls Frontline : campagne tactique solo inaccessible hors connexion."
+  - id: wikidata-q24834490:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Gemmes de Girls' Frontline sont vendues en paliers fixes (60 à 6 480) décalés des ensembles cosmétiques (1 588 à 2 588 Gemmes)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3347970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3347970/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q24834490 (Girls' Frontline) : Les Gemmes de Girls' Frontline sont vendues en paliers fixes (60 à 6 480) décalés des ensembles cosmétiques (1 588 à 2 588 Gemmes)."
+  - id: wikidata-q24834490:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Girls' Frontline impose un calendrier mensuel de connexion quotidienne croissant et une carte mensuelle de Gemmes non rétroactive."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3347970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3347970/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q24834490 (Girls' Frontline) : Girls' Frontline impose un calendrier mensuel de connexion quotidienne croissant et une carte mensuelle de Gemmes non rétroactive."
+  - id: wikidata-q24834490:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Girls' Frontline affiche les taux détaillés de chaque bannière de ravitaillement cosmétique et le système d'échange par tickets."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3347970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3347970/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q24834490 (Girls' Frontline) : Girls' Frontline affiche les taux détaillés de chaque bannière de ravitaillement cosmétique et le système d'échange par tickets."
+  - id: wikidata-q24834490:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les temps de production, réparation et amélioration dans Girls' Frontline sont contournables via contrats rapides et Gemmes payantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3347970/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3347970/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q24834490 (Girls' Frontline) : Les temps de production, réparation et amélioration dans Girls' Frontline sont contournables via contrats rapides et Gemmes payantes."
 ---
 
 # Girls' Frontline

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Packs d'autocollants aléatoires (Sticker Packs) débloquant variantes de personnages aux statistiques/effets propres, améliorations d'armes et consommables en multijoueur, achetables en Pièces (Coins) vendues contre de l'argent réel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13455638
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13455638
+      - source_url: http://www.ea.com/uk/plants-zombies-garden-warfare
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/uk/plants-zombies-garden-warfare
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q13455638 (Plants vs. Zombies: Garden Warfare) [OBSERVED] : Packs d'autocollants aléatoires (Sticker Packs) débloquant variantes de personnages aux statistiques/effets propres, améliorations d'armes et consommables en multijoueur, achetables en Pièces (Coins) vendues contre de l'argent réel."
   - id: wikidata-q13455638:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Packs d'autocollants aléatoires (Sticker Packs) débloquant variantes de personnages aux statistiques/effets propres, améliorations d'armes et consommables en multijoueur, achetables en Pièces (Coins) vendues contre de l'argent réel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13455638
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13455638
+      - source_url: http://www.ea.com/uk/plants-zombies-garden-warfare
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/uk/plants-zombies-garden-warfare
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q13455638 (Plants vs. Zombies: Garden Warfare) [OBSERVED] : Packs d'autocollants aléatoires (Sticker Packs) débloquant variantes de personnages aux statistiques/effets propres, améliorations d'armes et consommables en multijoueur, achetables en Pièces (Coins) vendues contre de l'argent réel."
   - id: wikidata-q13455638:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13455638
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13455638
+      - source_url: http://www.ea.com/uk/plants-zombies-garden-warfare
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/uk/plants-zombies-garden-warfare
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q13455638 (Plants vs. Zombies: Garden Warfare) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q13455638:obs-fausse-urgence-01
     author: audit-stream-3-horror-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13455638
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13455638
+      - source_url: http://www.ea.com/uk/plants-zombies-garden-warfare
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/uk/plants-zombies-garden-warfare
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q13455638 (Plants vs. Zombies: Garden Warfare) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q13455638:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Packs d'autocollants aléatoires (Sticker Packs) débloquant variantes de personnages aux statistiques/effets propres, améliorations d'armes et consommables en multijoueur, achetables en Pièces (Coins) vendues contre de l'argent réel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13455638
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13455638
+      - source_url: http://www.ea.com/uk/plants-zombies-garden-warfare
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/uk/plants-zombies-garden-warfare
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q13455638 (Plants vs. Zombies: Garden Warfare) [OBSERVED] : Packs d'autocollants aléatoires (Sticker Packs) débloquant variantes de personnages aux statistiques/effets propres, améliorations d'armes et consommables en multijoueur, achetables en Pièces (Coins) vendues contre de l'argent réel."
   - id: wikidata-q13455638:obs-systeme-energie-01
     author: audit-stream-3-horror-b2
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13455638
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13455638
+      - source_url: http://www.ea.com/uk/plants-zombies-garden-warfare
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/uk/plants-zombies-garden-warfare
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q13455638 (Plants vs. Zombies: Garden Warfare) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q13455638:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs d'autocollants aléatoires de Plants vs. Zombies: Garden Warfare ne divulguaient pas les taux d'obtention chiffrés."
+    evidence:
+      - source_url: http://www.ea.com/uk/plants-zombies-garden-warfare
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/uk/plants-zombies-garden-warfare
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q13455638 (Plants vs. Zombies: Garden Warfare) : Les packs d'autocollants aléatoires de Plants vs. Zombies: Garden Warfare ne divulguaient pas les taux d'obtention chiffrés."
 ---
 
 # Plants vs. Zombies: Garden Warfare

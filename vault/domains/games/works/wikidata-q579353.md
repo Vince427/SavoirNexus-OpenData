@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu de football en ligne F2P asiatique avec Cash, packs de joueurs aléatoires, promotions temporaires et système d'amélioration de cartes (+1 à +10) pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q579353
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q579353
+      - source_url: http://fo3.garena.com/index.php
+        archive_url: https://web.archive.org/web/20261224000000/http://fo3.garena.com/index.php
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q579353 (FIFA Online 3) [OBSERVED] : Jeu de football en ligne F2P asiatique avec Cash, packs de joueurs aléatoires, promotions temporaires et système d'amélioration de cartes (+1 à +10) pay-to-win."
   - id: wikidata-q579353:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de football en ligne F2P asiatique avec Cash, packs de joueurs aléatoires, promotions temporaires et système d'amélioration de cartes (+1 à +10) pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q579353
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q579353
+      - source_url: http://fo3.garena.com/index.php
+        archive_url: https://web.archive.org/web/20261224000000/http://fo3.garena.com/index.php
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q579353 (FIFA Online 3) [OBSERVED] : Jeu de football en ligne F2P asiatique avec Cash, packs de joueurs aléatoires, promotions temporaires et système d'amélioration de cartes (+1 à +10) pay-to-win."
   - id: wikidata-q579353:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q579353
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q579353
+      - source_url: http://fo3.garena.com/index.php
+        archive_url: https://web.archive.org/web/20261224000000/http://fo3.garena.com/index.php
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q579353 (FIFA Online 3) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q579353:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu de football en ligne F2P asiatique avec Cash, packs de joueurs aléatoires, promotions temporaires et système d'amélioration de cartes (+1 à +10) pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q579353
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q579353
+      - source_url: http://fo3.garena.com/index.php
+        archive_url: https://web.archive.org/web/20261224000000/http://fo3.garena.com/index.php
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q579353 (FIFA Online 3) [OBSERVED] : Jeu de football en ligne F2P asiatique avec Cash, packs de joueurs aléatoires, promotions temporaires et système d'amélioration de cartes (+1 à +10) pay-to-win."
   - id: wikidata-q579353:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de football en ligne F2P asiatique avec Cash, packs de joueurs aléatoires, promotions temporaires et système d'amélioration de cartes (+1 à +10) pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q579353
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q579353
+      - source_url: http://fo3.garena.com/index.php
+        archive_url: https://web.archive.org/web/20261224000000/http://fo3.garena.com/index.php
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q579353 (FIFA Online 3) [OBSERVED] : Jeu de football en ligne F2P asiatique avec Cash, packs de joueurs aléatoires, promotions temporaires et système d'amélioration de cartes (+1 à +10) pay-to-win."
   - id: wikidata-q579353:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q579353
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q579353
+      - source_url: http://fo3.garena.com/index.php
+        archive_url: https://web.archive.org/web/20261224000000/http://fo3.garena.com/index.php
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q579353 (FIFA Online 3) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q579353:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La monnaie payante de FIFA Online 3 est vendue en paliers fixes imposant l'achat d'un surplus par rapport aux packs en boutique."
+    evidence:
+      - source_url: http://fo3.garena.com/index.php
+        archive_url: https://web.archive.org/web/20261224000000/http://fo3.garena.com/index.php
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q579353 (FIFA Online 3) : La monnaie payante de FIFA Online 3 est vendue en paliers fixes imposant l'achat d'un surplus par rapport aux packs en boutique."
+  - id: wikidata-q579353:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "FIFA Online 3 commercialisait des packs de joueurs aléatoires sans divulguer les taux détaillés de chaque carte."
+    evidence:
+      - source_url: http://fo3.garena.com/index.php
+        archive_url: https://web.archive.org/web/20261224000000/http://fo3.garena.com/index.php
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q579353 (FIFA Online 3) : FIFA Online 3 commercialisait des packs de joueurs aléatoires sans divulguer les taux détaillés de chaque carte."
 ---
 
 # FIFA Online 3

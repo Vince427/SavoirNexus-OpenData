@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/33230/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/33230/
         quote: "Audit structurel [systeme-energie] sur wikidata-q211735 (Assassin's Creed 2) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q211735:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Met en scène la corruption politique et religieuse de la Papauté de la Renaissance (Rodrigo Borgia) et des reliques sacrées."
+    evidence:
+      - source_url: https://store.steampowered.com/app/33230/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/33230/
+        quote: "Vérification thématique [religion-centrale -> observed] sur wikidata-q211735 (Assassin's Creed 2) : Met en scène la corruption politique et religieuse de la Papauté de la Renaissance (Rodrigo Borgia) et des reliques sacrées."
 ---
 
 # Assassin's Creed 2

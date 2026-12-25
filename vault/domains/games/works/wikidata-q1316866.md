@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/23490/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/23490/
         quote: "Audit structurel [systeme-energie] sur wikidata-q1316866 (Tropico 3) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q1316866:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Simulation de gouvernance politique (dictature ou démocratie bananière) gérant élections, factions politiques et puissances de la Guerre froide."
+    evidence:
+      - source_url: https://store.steampowered.com/app/23490/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/23490/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q1316866 (Tropico 3) : Simulation de gouvernance politique (dictature ou démocratie bananière) gérant élections, factions politiques et puissances de la Guerre froide."
 ---
 
 # Tropico 3

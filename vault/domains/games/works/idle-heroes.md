@@ -145,6 +145,90 @@ observations:
       - source_url: https://ih.dhgames.com/
         archive_url: https://web.archive.org/web/20261225000000/https://ih.dhgames.com/
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur idle-heroes : affichage réglementaire des taux d'invocation."
+  - id: idle-heroes:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'évolution des héros vers les rangs 10★ et E5 exige de multiples exemplaires et ressources accumulés sur des mois sans achat de packs et privilèges VIP."
+    evidence:
+      - source_url: https://ih.dhgames.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://ih.dhgames.com/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur idle-heroes (Idle Heroes) : L'évolution des héros vers les rangs 10★ et E5 exige de multiples exemplaires et ressources accumulés sur des mois sans achat de packs et privilèges VIP."
+  - id: idle-heroes:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique affiche en continu des packs « Value » et remises barrées permanentes sans période antérieure de vente au prix facial annoncé."
+    evidence:
+      - source_url: https://ih.dhgames.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://ih.dhgames.com/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur idle-heroes (Idle Heroes) : La boutique affiche en continu des packs « Value » et remises barrées permanentes sans période antérieure de vente au prix facial annoncé."
+  - id: idle-heroes:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'actualisation de taverne, les accélérations en Gemmes et les pop-ups empilés d'Idle Heroes s'activent facilement par tapotement involontaire."
+    evidence:
+      - source_url: https://ih.dhgames.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://ih.dhgames.com/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur idle-heroes (Idle Heroes) : L'actualisation de taverne, les accélérations en Gemmes et les pop-ups empilés d'Idle Heroes s'activent facilement par tapotement involontaire."
+  - id: idle-heroes:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les fenêtres d'offres limitées opposent un bouton d'achat saillant à un refus formulé comme un renoncement définitif aux récompenses de palier."
+    evidence:
+      - source_url: https://ih.dhgames.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://ih.dhgames.com/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur idle-heroes (Idle Heroes) : Les fenêtres d'offres limitées opposent un bouton d'achat saillant à un refus formulé comme un renoncement définitif aux récompenses de palier."
+  - id: idle-heroes:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Guerres de Guilde, le Moulin et l'Autel de Flamme tracent nominativement les connexions et attaques de chaque membre au sein de la guilde."
+    evidence:
+      - source_url: https://ih.dhgames.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://ih.dhgames.com/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur idle-heroes (Idle Heroes) : Les Guerres de Guilde, le Moulin et l'Autel de Flamme tracent nominativement les connexions et attaques de chaque membre au sein de la guilde."
+  - id: idle-heroes:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les offres surgissantes et lots VIP s'adaptent au segment de dépense et à l'activité récente du compte."
+    evidence:
+      - source_url: https://ih.dhgames.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://ih.dhgames.com/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur idle-heroes (Idle Heroes) : Les offres surgissantes et lots VIP s'adaptent au segment de dépense et à l'activité récente du compte."
 ---
 
 # Idle Heroes

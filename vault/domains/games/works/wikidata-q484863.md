@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMOFPS spatial F2P avec monnaie premium (Credits / WP), cartes d'enchantement et protections contre la destruction d'équipement en Cash Shop (pay-to-win) et boîtes mystères."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484863
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484863
+      - source_url: https://en.wikipedia.org/wiki/Ace_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Online
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q484863 (Ace Online) [OBSERVED] : MMOFPS spatial F2P avec monnaie premium (Credits / WP), cartes d'enchantement et protections contre la destruction d'équipement en Cash Shop (pay-to-win) et boîtes mystères."
   - id: wikidata-q484863:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMOFPS spatial F2P avec monnaie premium (Credits / WP), cartes d'enchantement et protections contre la destruction d'équipement en Cash Shop (pay-to-win) et boîtes mystères."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484863
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484863
+      - source_url: https://en.wikipedia.org/wiki/Ace_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Online
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q484863 (Ace Online) [OBSERVED] : MMOFPS spatial F2P avec monnaie premium (Credits / WP), cartes d'enchantement et protections contre la destruction d'équipement en Cash Shop (pay-to-win) et boîtes mystères."
   - id: wikidata-q484863:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484863
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484863
+      - source_url: https://en.wikipedia.org/wiki/Ace_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Online
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q484863 (Ace Online) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q484863:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484863
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484863
+      - source_url: https://en.wikipedia.org/wiki/Ace_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Online
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q484863 (Ace Online) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q484863:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMOFPS spatial F2P avec monnaie premium (Credits / WP), cartes d'enchantement et protections contre la destruction d'équipement en Cash Shop (pay-to-win) et boîtes mystères."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484863
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484863
+      - source_url: https://en.wikipedia.org/wiki/Ace_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Online
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q484863 (Ace Online) [OBSERVED] : MMOFPS spatial F2P avec monnaie premium (Credits / WP), cartes d'enchantement et protections contre la destruction d'équipement en Cash Shop (pay-to-win) et boîtes mystères."
   - id: wikidata-q484863:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q484863
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q484863
+      - source_url: https://en.wikipedia.org/wiki/Ace_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Online
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q484863 (Ace Online) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q484863:obs-anti-triche-noyau-01
     author: savoirnexus-editorial

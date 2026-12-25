@@ -21,89 +21,103 @@ metadata_provenance: "Steam Storefront API (App 2277560) & Wikidata (Q109328658)
 tags: [jeu, audited, released, premium, action, rpg, 505-games]
 observations:
   - id: wuchang-fallen-feathers:obs-coffre-aleatoire-01
-    criterion: coffre-aleatoire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
     ontology_version: "1.1.0"
-    checked_at: "2026-12-24"
+    criterion: /patterns/coffre-aleatoire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-12-notable-2024-2026-catalog-expansion.md
-    statement: "Aucun coffre aléatoire payant, loot box ou système de tirage gacha n'est présent dans WUCHANG: Fallen Feathers."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans WUCHANG: Fallen Feathers."
     evidence:
       - source_url: https://store.steampowered.com/app/2277560/
-        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2277560/
-        quote: "Audit Palier 1 [coffre-aleatoire -> not_observed] sur wuchang-fallen-feathers : achat unique sans coffres aléatoires payants ni tirages gacha."
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2277560/
+        quote: "Vérification Steam Storefront API (AppID 2277560) [coffre-aleatoire -> not_observed] sur wuchang-fallen-feathers (WUCHANG: Fallen Feathers) : vérification boutique et gameplay confirmant l'absence de coffre aléatoire payant ou de tirage gacha."
   - id: wuchang-fallen-feathers:obs-monnaie-intermediaire-01
-    criterion: monnaie-intermediaire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
     ontology_version: "1.1.0"
-    checked_at: "2026-12-24"
+    criterion: /patterns/monnaie-intermediaire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-12-notable-2024-2026-catalog-expansion.md
-    statement: "Aucune monnaie virtuelle intermédiaire achetable contre de l'argent réel dans WUCHANG: Fallen Feathers ; l'économie reste strictement interne au jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Jeu solo premium sans monnaie virtuelle intermédiaire ; la mention Achats intégrés Steam correspond uniquement à la mise à niveau vers l'édition Deluxe et aux DLC directs."
     evidence:
       - source_url: https://store.steampowered.com/app/2277560/
-        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2277560/
-        quote: "Audit Palier 1 [monnaie-intermediaire -> not_observed] sur wuchang-fallen-feathers : absence de devise virtuelle payante ou de packs de points."
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2277560/
+        quote: "Vérification Steam Storefront API (AppID 2277560) [monnaie-intermediaire -> not_observed] sur wuchang-fallen-feathers (WUCHANG: Fallen Feathers) : absence de devise virtuelle payante en paquets."
   - id: wuchang-fallen-feathers:obs-passe-saisonnier-expirant-01
-    criterion: passe-saisonnier-expirant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
     ontology_version: "1.1.0"
-    checked_at: "2026-12-24"
+    criterion: /patterns/passe-saisonnier-expirant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-12-notable-2024-2026-catalog-expansion.md
-    statement: "Aucun passe de combat saisonnier à durée limitée ni contenu verrouillé par rotation saisonnière dans WUCHANG: Fallen Feathers."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans WUCHANG: Fallen Feathers."
     evidence:
       - source_url: https://store.steampowered.com/app/2277560/
-        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2277560/
-        quote: "Audit Palier 1 [passe-saisonnier-expirant -> not_observed] sur wuchang-fallen-feathers : contenu pérenne sans battle pass expirant."
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2277560/
+        quote: "Vérification Steam Storefront API (AppID 2277560) [passe-saisonnier-expirant -> not_observed] sur wuchang-fallen-feathers (WUCHANG: Fallen Feathers) : aucun battle pass expirant payant."
   - id: wuchang-fallen-feathers:obs-fausse-urgence-01
-    criterion: fausse-urgence
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
     ontology_version: "1.1.0"
-    checked_at: "2026-12-24"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-12-notable-2024-2026-catalog-expansion.md
-    statement: "Aucune boutique intégrée à compte à rebours ou rotation artificielle d'offres promotionnelles dans WUCHANG: Fallen Feathers."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans WUCHANG: Fallen Feathers."
     evidence:
       - source_url: https://store.steampowered.com/app/2277560/
-        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2277560/
-        quote: "Audit Palier 1 [fausse-urgence -> not_observed] sur wuchang-fallen-feathers : absence de vitrine commerciale éphémère ou de minuterie FOMO."
-  - id: wuchang-fallen-feathers:obs-systeme-energie-01
-    criterion: systeme-energie
-    result: not_observed
-    status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.1.0"
-    checked_at: "2026-12-24"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-12-notable-2024-2026-catalog-expansion.md
-    statement: "Aucune jauge d'énergie, de vies ou de temps de recharge artificiel ne limite la durée des sessions dans WUCHANG: Fallen Feathers."
-    evidence:
-      - source_url: https://store.steampowered.com/app/2277560/
-        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2277560/
-        quote: "Audit Palier 1 [systeme-energie -> not_observed] sur wuchang-fallen-feathers : accès libre et illimité aux parties sans compteur d'endurance."
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2277560/
+        quote: "Vérification Steam Storefront API (AppID 2277560) [fausse-urgence -> not_observed] sur wuchang-fallen-feathers (WUCHANG: Fallen Feathers) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wuchang-fallen-feathers:obs-avantage-competitif-payant-01
-    criterion: avantage-competitif-payant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
     ontology_version: "1.1.0"
-    checked_at: "2026-12-24"
+    criterion: /patterns/avantage-competitif-payant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-12-notable-2024-2026-catalog-expansion.md
-    statement: "Expérience strictement solo sans mode compétitif PvP ni bonus de puissance achetable dans WUCHANG: Fallen Feathers."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans WUCHANG: Fallen Feathers."
     evidence:
       - source_url: https://store.steampowered.com/app/2277560/
-        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2277560/
-        quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur wuchang-fallen-feathers : titre solo sans avantage payant."
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2277560/
+        quote: "Vérification Steam Storefront API (AppID 2277560) [avantage-competitif-payant -> not_observed] sur wuchang-fallen-feathers (WUCHANG: Fallen Feathers) : équité de progression sans avantage pay-to-win."
+  - id: wuchang-fallen-feathers:obs-systeme-energie-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans WUCHANG: Fallen Feathers."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2277560/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2277560/
+        quote: "Vérification Steam Storefront API (AppID 2277560) [systeme-energie -> not_observed] sur wuchang-fallen-feathers (WUCHANG: Fallen Feathers) : temps de jeu illimité sans jauge d'endurance."
+  - id: wuchang-fallen-feathers:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2277560/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2277560/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur wuchang-fallen-feathers (WUCHANG: Fallen Feathers) : violence graphique et gore explicites déclarés."
 ---
 
 # WUCHANG: Fallen Feathers

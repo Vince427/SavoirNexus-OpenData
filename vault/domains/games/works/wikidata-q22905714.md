@@ -102,6 +102,34 @@ observations:
       - source_url: https://store.steampowered.com/app/391720/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/391720/
         quote: "Audit structurel [systeme-energie] sur wikidata-q22905714 (Layers of Fear) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q22905714:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/391720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/391720/
+        quote: "Vérification thématique [horreur -> observed] sur wikidata-q22905714 (Layers of Fear) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
+  - id: wikidata-q22905714:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "L'intrigue centrale repose explicitement sur le suicide de l'épouse du peintre et sa culpabilité obsédante."
+    evidence:
+      - source_url: https://store.steampowered.com/app/391720/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/391720/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q22905714 (Layers of Fear) : L'intrigue centrale repose explicitement sur le suicide de l'épouse du peintre et sa culpabilité obsédante."
 ---
 
 # Layers of Fear

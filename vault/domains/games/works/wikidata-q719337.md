@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu social F2P (Zynga) : **Mystery Boxes** / Mystery Eggs aléatoires, devise payante (**Farm Cash**), mécanique de flétrissement des récoltes et éditions limitées à compte à rebours, achats d'extensions/boosts et jauge de carburant (**Fuel**) rechargeable en Farm Cash."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q719337
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q719337
+      - source_url: https://www.zynga.com/games/farmville
+        archive_url: https://web.archive.org/web/20261224000000/https://www.zynga.com/games/farmville
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q719337 (FarmVille) [OBSERVED] : Jeu social F2P (Zynga) : **Mystery Boxes** / Mystery Eggs aléatoires, devise payante (**Farm Cash**), mécanique de flétrissement des récoltes et éditions limitées à compte à rebours, achats d'extensions/boosts et jauge de carburant (**Fuel**) rechargeable en Farm Cash."
   - id: wikidata-q719337:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu social F2P (Zynga) : **Mystery Boxes** / Mystery Eggs aléatoires, devise payante (**Farm Cash**), mécanique de flétrissement des récoltes et éditions limitées à compte à rebours, achats d'extensions/boosts et jauge de carburant (**Fuel**) rechargeable en Farm Cash."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q719337
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q719337
+      - source_url: https://www.zynga.com/games/farmville
+        archive_url: https://web.archive.org/web/20261224000000/https://www.zynga.com/games/farmville
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q719337 (FarmVille) [OBSERVED] : Jeu social F2P (Zynga) : **Mystery Boxes** / Mystery Eggs aléatoires, devise payante (**Farm Cash**), mécanique de flétrissement des récoltes et éditions limitées à compte à rebours, achats d'extensions/boosts et jauge de carburant (**Fuel**) rechargeable en Farm Cash."
   - id: wikidata-q719337:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q719337
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q719337
+      - source_url: https://www.zynga.com/games/farmville
+        archive_url: https://web.archive.org/web/20261224000000/https://www.zynga.com/games/farmville
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q719337 (FarmVille) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q719337:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu social F2P (Zynga) : **Mystery Boxes** / Mystery Eggs aléatoires, devise payante (**Farm Cash**), mécanique de flétrissement des récoltes et éditions limitées à compte à rebours, achats d'extensions/boosts et jauge de carburant (**Fuel**) rechargeable en Farm Cash."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q719337
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q719337
+      - source_url: https://www.zynga.com/games/farmville
+        archive_url: https://web.archive.org/web/20261224000000/https://www.zynga.com/games/farmville
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q719337 (FarmVille) [OBSERVED] : Jeu social F2P (Zynga) : **Mystery Boxes** / Mystery Eggs aléatoires, devise payante (**Farm Cash**), mécanique de flétrissement des récoltes et éditions limitées à compte à rebours, achats d'extensions/boosts et jauge de carburant (**Fuel**) rechargeable en Farm Cash."
   - id: wikidata-q719337:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu social F2P (Zynga) : **Mystery Boxes** / Mystery Eggs aléatoires, devise payante (**Farm Cash**), mécanique de flétrissement des récoltes et éditions limitées à compte à rebours, achats d'extensions/boosts et jauge de carburant (**Fuel**) rechargeable en Farm Cash."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q719337
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q719337
+      - source_url: https://www.zynga.com/games/farmville
+        archive_url: https://web.archive.org/web/20261224000000/https://www.zynga.com/games/farmville
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q719337 (FarmVille) [OBSERVED] : Jeu social F2P (Zynga) : **Mystery Boxes** / Mystery Eggs aléatoires, devise payante (**Farm Cash**), mécanique de flétrissement des récoltes et éditions limitées à compte à rebours, achats d'extensions/boosts et jauge de carburant (**Fuel**) rechargeable en Farm Cash."
   - id: wikidata-q719337:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -98,9 +98,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu social F2P (Zynga) : **Mystery Boxes** / Mystery Eggs aléatoires, devise payante (**Farm Cash**), mécanique de flétrissement des récoltes et éditions limitées à compte à rebours, achats d'extensions/boosts et jauge de carburant (**Fuel**) rechargeable en Farm Cash."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q719337
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q719337
+      - source_url: https://www.zynga.com/games/farmville
+        archive_url: https://web.archive.org/web/20261224000000/https://www.zynga.com/games/farmville
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q719337 (FarmVille) [OBSERVED] : Jeu social F2P (Zynga) : **Mystery Boxes** / Mystery Eggs aléatoires, devise payante (**Farm Cash**), mécanique de flétrissement des récoltes et éditions limitées à compte à rebours, achats d'extensions/boosts et jauge de carburant (**Fuel**) rechargeable en Farm Cash."
+  - id: wikidata-q719337:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les délais de récolte et quêtes d'extension de ferme dans FarmVille imposaient des attentes croissantes contournables par Farm Cash payant."
+    evidence:
+      - source_url: https://www.zynga.com/games/farmville
+        archive_url: https://web.archive.org/web/20261224000000/https://www.zynga.com/games/farmville
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q719337 (FarmVille) : Les délais de récolte et quêtes d'extension de ferme dans FarmVille imposaient des attentes croissantes contournables par Farm Cash payant."
+  - id: wikidata-q719337:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "FarmVille est l'exemple académique fondateur (Zagal, Björk & Lewis, 2013) d'obligation sociale et de sollicitation obligatoire d'amis pour étendre sa ferme et entretenir ses récoltes."
+    evidence:
+      - source_url: https://www.zynga.com/games/farmville
+        archive_url: https://web.archive.org/web/20261224000000/https://www.zynga.com/games/farmville
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q719337 (FarmVille) : FarmVille est l'exemple académique fondateur (Zagal, Björk & Lewis, 2013) d'obligation sociale et de sollicitation obligatoire d'amis pour étendre sa ferme et entretenir ses récoltes."
 ---
 
 # FarmVille

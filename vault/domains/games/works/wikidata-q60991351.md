@@ -18,89 +18,89 @@ cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4
 tags: [jeu, audited, released, platformer]
 observations:
   - id: wikidata-q60991351:obs-coffre-aleatoire-01
-    criterion: coffre-aleatoire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/coffre-aleatoire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucun coffre aléatoire payant dans ce metroidvania-bullet-hell."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Rabi-Ribi."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q60991351
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q60991351
-        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q60991351 : aucune boîte à butin marchande."
+      - source_url: https://store.steampowered.com/app/400910/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/400910/
+        quote: "Vérification Steam Storefront API (AppID 400910) [coffre-aleatoire -> not_observed] sur wikidata-q60991351 (Rabi-Ribi) : modèle d'achat direct sans achats intégrés (catégorie 35 absente), aucun tirage payant aléatoire."
   - id: wikidata-q60991351:obs-monnaie-intermediaire-01
-    criterion: monnaie-intermediaire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/monnaie-intermediaire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucune devise intermédiaire payante ; extensions et tenues vendues en DLC directs."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Rabi-Ribi."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q60991351
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q60991351
-        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q60991351 : achat direct sans monnaie virtuelle."
+      - source_url: https://store.steampowered.com/app/400910/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/400910/
+        quote: "Vérification Steam Storefront API (AppID 400910) [monnaie-intermediaire -> not_observed] sur wikidata-q60991351 (Rabi-Ribi) : absence de devise virtuelle payante en paquets."
   - id: wikidata-q60991351:obs-passe-saisonnier-expirant-01
-    criterion: passe-saisonnier-expirant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/passe-saisonnier-expirant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucun passe saisonnier expirant."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Rabi-Ribi."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q60991351
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q60991351
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q60991351 : contenu solo permanent."
+      - source_url: https://store.steampowered.com/app/400910/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/400910/
+        quote: "Vérification Steam Storefront API (AppID 400910) [passe-saisonnier-expirant -> not_observed] sur wikidata-q60991351 (Rabi-Ribi) : aucun battle pass expirant payant."
   - id: wikidata-q60991351:obs-fausse-urgence-01
-    criterion: fausse-urgence
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucune offre temporaire intégrée en jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Rabi-Ribi."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q60991351
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q60991351
-        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q60991351 : aucune minuterie promotionnelle."
+      - source_url: https://store.steampowered.com/app/400910/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/400910/
+        quote: "Vérification Steam Storefront API (AppID 400910) [fausse-urgence -> not_observed] sur wikidata-q60991351 (Rabi-Ribi) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wikidata-q60991351:obs-avantage-competitif-payant-01
-    criterion: avantage-competitif-payant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/avantage-competitif-payant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucun avantage PvP achetable."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Rabi-Ribi."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q60991351
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q60991351
-        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q60991351 : expérience solo sans P2W."
+      - source_url: https://store.steampowered.com/app/400910/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/400910/
+        quote: "Vérification Steam Storefront API (AppID 400910) [avantage-competitif-payant -> not_observed] sur wikidata-q60991351 (Rabi-Ribi) : équité de progression sans avantage pay-to-win."
   - id: wikidata-q60991351:obs-systeme-energie-01
-    criterion: systeme-energie
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
-    statement: "Aucune jauge d'énergie."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Rabi-Ribi."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q60991351
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q60991351
-        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q60991351 : exploration libre sans blocage temporel."
+      - source_url: https://store.steampowered.com/app/400910/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/400910/
+        quote: "Vérification Steam Storefront API (AppID 400910) [systeme-energie -> not_observed] sur wikidata-q60991351 (Rabi-Ribi) : temps de jeu illimité sans jauge d'endurance."
 ---
 
 # Rabi-Ribi

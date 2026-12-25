@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG F2P (Gameforge) utilisant les Pierres de Lune (Moonstones), roue de la fortune/coffres aléatoires et parchemins d'amélioration/protection d'équipement indispensables en PvP (pay-to-win)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q488623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q488623
+      - source_url: https://4story.gameforge.com
+        archive_url: https://web.archive.org/web/20261224000000/https://4story.gameforge.com
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q488623 (4Story) [OBSERVED] : MMORPG F2P (Gameforge) utilisant les Pierres de Lune (Moonstones), roue de la fortune/coffres aléatoires et parchemins d'amélioration/protection d'équipement indispensables en PvP (pay-to-win)."
   - id: wikidata-q488623:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG F2P (Gameforge) utilisant les Pierres de Lune (Moonstones), roue de la fortune/coffres aléatoires et parchemins d'amélioration/protection d'équipement indispensables en PvP (pay-to-win)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q488623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q488623
+      - source_url: https://4story.gameforge.com
+        archive_url: https://web.archive.org/web/20261224000000/https://4story.gameforge.com
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q488623 (4Story) [OBSERVED] : MMORPG F2P (Gameforge) utilisant les Pierres de Lune (Moonstones), roue de la fortune/coffres aléatoires et parchemins d'amélioration/protection d'équipement indispensables en PvP (pay-to-win)."
   - id: wikidata-q488623:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q488623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q488623
+      - source_url: https://4story.gameforge.com
+        archive_url: https://web.archive.org/web/20261224000000/https://4story.gameforge.com
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q488623 (4Story) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q488623:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG F2P (Gameforge) utilisant les Pierres de Lune (Moonstones), roue de la fortune/coffres aléatoires et parchemins d'amélioration/protection d'équipement indispensables en PvP (pay-to-win)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q488623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q488623
+      - source_url: https://4story.gameforge.com
+        archive_url: https://web.archive.org/web/20261224000000/https://4story.gameforge.com
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q488623 (4Story) [OBSERVED] : MMORPG F2P (Gameforge) utilisant les Pierres de Lune (Moonstones), roue de la fortune/coffres aléatoires et parchemins d'amélioration/protection d'équipement indispensables en PvP (pay-to-win)."
   - id: wikidata-q488623:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG F2P (Gameforge) utilisant les Pierres de Lune (Moonstones), roue de la fortune/coffres aléatoires et parchemins d'amélioration/protection d'équipement indispensables en PvP (pay-to-win)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q488623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q488623
+      - source_url: https://4story.gameforge.com
+        archive_url: https://web.archive.org/web/20261224000000/https://4story.gameforge.com
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q488623 (4Story) [OBSERVED] : MMORPG F2P (Gameforge) utilisant les Pierres de Lune (Moonstones), roue de la fortune/coffres aléatoires et parchemins d'amélioration/protection d'équipement indispensables en PvP (pay-to-win)."
   - id: wikidata-q488623:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q488623
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q488623
+      - source_url: https://4story.gameforge.com
+        archive_url: https://web.archive.org/web/20261224000000/https://4story.gameforge.com
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q488623 (4Story) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

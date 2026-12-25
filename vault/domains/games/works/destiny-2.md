@@ -163,6 +163,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1085660/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1085660/
         quote: "Vérification [connexion-permanente-solo -> observed] sur destiny-2 : campagnes solo liées aux serveurs Bungie et retrait définitif de campagnes achetées via le Content Vault."
+  - id: destiny-2:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique Eververse propose des lots saisonniers et d'archives affichant un prix barré d'ancrage dès leur disponibilité."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1085660/Destiny_2/
+        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1085660/Destiny_2/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur destiny-2 (Destiny 2) : La boutique Eververse propose des lots saisonniers et d'archives affichant un prix barré d'ancrage dès leur disponibilité."
+  - id: destiny-2:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les engrammes et l'XP hebdomadaires de clan ainsi que les créneaux de raids à 6 joueurs rendent visible l'inactivité des membres dans la liste de clan."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1085660/Destiny_2/
+        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1085660/Destiny_2/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur destiny-2 (Destiny 2) : Les engrammes et l'XP hebdomadaires de clan ainsi que les créneaux de raids à 6 joueurs rendent visible l'inactivité des membres dans la liste de clan."
 ---
 
 # Destiny 2

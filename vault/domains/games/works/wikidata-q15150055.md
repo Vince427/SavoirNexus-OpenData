@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15150055
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15150055
+      - source_url: https://www.starstable.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.starstable.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q15150055 (Star Stable) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a abonnement (subscription))."
   - id: wikidata-q15150055:obs-monnaie-intermediaire-01
     author: audit-stream-5-strategy-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG équestre à abonnement (Star Rider requis au-delà du niveau 5) avec monnaie virtuelle payante (Star Coins) pour acheter chevaux et équipement."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15150055
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15150055
+      - source_url: https://www.starstable.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.starstable.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q15150055 (Star Stable) [OBSERVED] : MMORPG équestre à abonnement (Star Rider requis au-delà du niveau 5) avec monnaie virtuelle payante (Star Coins) pour acheter chevaux et équipement."
   - id: wikidata-q15150055:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-strategy-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15150055
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15150055
+      - source_url: https://www.starstable.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.starstable.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q15150055 (Star Stable) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a abonnement (subscription))."
   - id: wikidata-q15150055:obs-fausse-urgence-01
     author: audit-stream-5-strategy-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15150055
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15150055
+      - source_url: https://www.starstable.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.starstable.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q15150055 (Star Stable) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a abonnement (subscription))."
   - id: wikidata-q15150055:obs-avantage-competitif-payant-01
     author: audit-stream-5-strategy-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15150055
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15150055
+      - source_url: https://www.starstable.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.starstable.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q15150055 (Star Stable) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele a abonnement (subscription))."
   - id: wikidata-q15150055:obs-systeme-energie-01
     author: audit-stream-5-strategy-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15150055
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15150055
+      - source_url: https://www.starstable.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.starstable.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q15150055 (Star Stable) [NOT_OBSERVED] : critere systeme-energie non observe (modele a abonnement (subscription))."
   - id: wikidata-q15150055:obs-resiliation-difficile-01
     author: savoirnexus-editorial

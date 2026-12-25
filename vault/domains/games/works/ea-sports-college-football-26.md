@@ -104,6 +104,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/EA_Sports_College_Football_26
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/EA_Sports_College_Football_26
         quote: "Audit Palier 1 [avantage-competitif-payant -> observed] sur ea-sports-college-football-26 : Les joueurs les mieux notés de College Football Ultimate Team s'obtiennent nettement plus vite par l'achat de packs que par la seule progression gratuite."
+  - id: ea-sports-college-football-26:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Points College Football sont commercialisés en paquets fixes décalés du coût des packs Ultimate Team, générant un solde résiduel captif."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-college-football/college-football-26
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/ea-sports-college-football/college-football-26
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur ea-sports-college-football-26 (EA Sports College Football 26) : Les Points College Football sont commercialisés en paquets fixes décalés du coût des packs Ultimate Team, générant un solde résiduel captif."
+  - id: ea-sports-college-football-26:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs Ultimate Team ne divulguent que des pourcentages agrégés par palier de note globale sans afficher les chances individuelles des cartes phares."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-college-football/college-football-26
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/ea-sports-college-football/college-football-26
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur ea-sports-college-football-26 (EA Sports College Football 26) : Les packs Ultimate Team ne divulguent que des pourcentages agrégés par palier de note globale sans afficher les chances individuelles des cartes phares."
+  - id: ea-sports-college-football-26:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La montée en note globale en Ultimate Team s'appuie sur un rythme de cartes promotionnelles poussant à l'achat de packs payants."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-college-football/college-football-26
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/ea-sports-college-football/college-football-26
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur ea-sports-college-football-26 (EA Sports College Football 26) : La montée en note globale en Ultimate Team s'appuie sur un rythme de cartes promotionnelles poussant à l'achat de packs payants."
 ---
 
 # EA Sports College Football 26

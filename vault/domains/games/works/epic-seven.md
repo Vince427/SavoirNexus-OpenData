@@ -145,6 +145,76 @@ observations:
       - source_url: https://epic7.onstove.com/
         archive_url: https://web.archive.org/web/20261225000000/https://epic7.onstove.com/
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur epic-seven : affichage des probabilités de tirage."
+  - id: epic-seven:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La montée en puissance des personnages est freinée par la rareté des MolaGora, catalyseurs et énergie de chasse aux équipements, contournables par packs payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/5019180/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/5019180/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur epic-seven (Epic Seven) : La montée en puissance des personnages est freinée par la rareté des MolaGora, catalyseurs et énergie de chasse aux équipements, contournables par packs payants."
+  - id: epic-seven:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs de palier et lots relais affichent des prix de référence barrés et taux de remise dès leur mise en vente initiale."
+    evidence:
+      - source_url: https://store.steampowered.com/app/5019180/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/5019180/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur epic-seven (Epic Seven) : Les packs de palier et lots relais affichent des prix de référence barrés et taux de remise dès leur mise en vente initiale."
+  - id: epic-seven:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs de rang limités soulignent le caractère irréversible du renoncement lors de la fermeture, avec un bouton de refus visuellement minimisé."
+    evidence:
+      - source_url: https://store.steampowered.com/app/5019180/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/5019180/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur epic-seven (Epic Seven) : Les packs de rang limités soulignent le caractère irréversible du renoncement lors de la fermeture, avec un bouton de refus visuellement minimisé."
+  - id: epic-seven:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Guerres de Guilde et l'Héritage ancien exposent nominativement les membres n'ayant pas consommé leurs 3 attaques, réduisant directement les récompenses mystiques de toute la guilde."
+    evidence:
+      - source_url: https://store.steampowered.com/app/5019180/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/5019180/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur epic-seven (Epic Seven) : Les Guerres de Guilde et l'Héritage ancien exposent nominativement les membres n'ayant pas consommé leurs 3 attaques, réduisant directement les récompenses mystiques de toute la guilde."
+  - id: epic-seven:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Des packs relais et offres surgissantes sont déclenchés individuellement selon les jalons atteints par chaque compte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/5019180/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/5019180/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur epic-seven (Epic Seven) : Des packs relais et offres surgissantes sont déclenchés individuellement selon les jalons atteints par chaque compte."
 ---
 
 # Epic Seven

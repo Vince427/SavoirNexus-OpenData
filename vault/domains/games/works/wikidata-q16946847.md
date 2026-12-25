@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/265300/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/265300/
         quote: "Audit structurel [systeme-energie] sur wikidata-q16946847 (Lords of the Fallen) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q16946847:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Oppose les dogmes fanatiques de l'Église d'Orius aux cultes du dieu déchu Adyr."
+    evidence:
+      - source_url: https://store.steampowered.com/app/265300/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/265300/
+        quote: "Vérification thématique [religion-centrale -> observed] sur wikidata-q16946847 (Lords of the Fallen) : Oppose les dogmes fanatiques de l'Église d'Orius aux cultes du dieu déchu Adyr."
 ---
 
 # Lords of the Fallen

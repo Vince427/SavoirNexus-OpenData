@@ -102,6 +102,34 @@ observations:
       - source_url: https://store.steampowered.com/app/294860/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/294860/
         quote: "Audit structurel [systeme-energie] sur wikidata-q1154150 (Valkyria Chronicles) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q1154150:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/294860/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/294860/
+        quote: "Vérification thématique [guerre -> observed] sur wikidata-q1154150 (Valkyria Chronicles) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
+  - id: wikidata-q1154150:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint explicitement la persécution ethnique, la déportation et les camps de concentration visant la minorité Darcsen."
+    evidence:
+      - source_url: https://store.steampowered.com/app/294860/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/294860/
+        quote: "Vérification thématique [discrimination -> observed] sur wikidata-q1154150 (Valkyria Chronicles) : Dépeint explicitement la persécution ethnique, la déportation et les camps de concentration visant la minorité Darcsen."
 ---
 
 # Valkyria Chronicles

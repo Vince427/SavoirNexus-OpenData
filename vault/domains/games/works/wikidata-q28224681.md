@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu mobile gacha F2P de Bandai Namco avec Pierres Dragon (Dragon Stones), bannières d'invocation temporaires (Dokkan Fest), et jauge d'ACT/Stamina (systeme-energie)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28224681
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28224681
+      - source_url: https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q28224681 (Dragon Ball Z: Dokkan Battle) [OBSERVED] : Jeu mobile gacha F2P de Bandai Namco avec Pierres Dragon (Dragon Stones), bannières d'invocation temporaires (Dokkan Fest), et jauge d'ACT/Stamina (systeme-energie)."
   - id: wikidata-q28224681:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu mobile gacha F2P de Bandai Namco avec Pierres Dragon (Dragon Stones), bannières d'invocation temporaires (Dokkan Fest), et jauge d'ACT/Stamina (systeme-energie)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28224681
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28224681
+      - source_url: https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q28224681 (Dragon Ball Z: Dokkan Battle) [OBSERVED] : Jeu mobile gacha F2P de Bandai Namco avec Pierres Dragon (Dragon Stones), bannières d'invocation temporaires (Dokkan Fest), et jauge d'ACT/Stamina (systeme-energie)."
   - id: wikidata-q28224681:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28224681
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28224681
+      - source_url: https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q28224681 (Dragon Ball Z: Dokkan Battle) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q28224681:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu mobile gacha F2P de Bandai Namco avec Pierres Dragon (Dragon Stones), bannières d'invocation temporaires (Dokkan Fest), et jauge d'ACT/Stamina (systeme-energie)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28224681
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28224681
+      - source_url: https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q28224681 (Dragon Ball Z: Dokkan Battle) [OBSERVED] : Jeu mobile gacha F2P de Bandai Namco avec Pierres Dragon (Dragon Stones), bannières d'invocation temporaires (Dokkan Fest), et jauge d'ACT/Stamina (systeme-energie)."
   - id: wikidata-q28224681:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28224681
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28224681
+      - source_url: https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q28224681 (Dragon Ball Z: Dokkan Battle) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q28224681:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu mobile gacha F2P de Bandai Namco avec Pierres Dragon (Dragon Stones), bannières d'invocation temporaires (Dokkan Fest), et jauge d'ACT/Stamina (systeme-energie)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28224681
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28224681
+      - source_url: https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q28224681 (Dragon Ball Z: Dokkan Battle) [OBSERVED] : Jeu mobile gacha F2P de Bandai Namco avec Pierres Dragon (Dragon Stones), bannières d'invocation temporaires (Dokkan Fest), et jauge d'ACT/Stamina (systeme-energie)."
   - id: wikidata-q28224681:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -128,6 +128,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Dragon_Ball_Z:_Dokkan_Battle
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Dragon_Ball_Z:_Dokkan_Battle
         quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q28224681 : Maintient une série de connexions consécutives réinitialisée en cas d'absence ainsi qu'un abonnement quotidien aux Pierres Dragon nécessitan"
+  - id: wikidata-q28224681:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Pierres Dragon de Dokkan Battle sont vendues en paliers fixes (1, 6, 12, 32, 63, 91) décalés du coût d'une multi-invocation (50 Pierres)."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q28224681 (Dragon Ball Z: Dokkan Battle) : Les Pierres Dragon de Dokkan Battle sont vendues en paliers fixes (1, 6, 12, 32, 63, 91) décalés du coût d'une multi-invocation (50 Pierres)."
+  - id: wikidata-q28224681:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dragon Ball Z: Dokkan Battle affiche avant chaque invocation la table complète des taux individuels (10 % SSR dont 5 % vedette) de chaque carte."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q28224681 (Dragon Ball Z: Dokkan Battle) : Dragon Ball Z: Dokkan Battle affiche avant chaque invocation la table complète des taux individuels (10 % SSR dont 5 % vedette) de chaque carte."
+  - id: wikidata-q28224681:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les événements Extrême Z-Battle et Red Zone de Dokkan Battle poussent à obtenir les nouvelles unités vedettes et doublons via Pierres Dragon payantes."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q28224681 (Dragon Ball Z: Dokkan Battle) : Les événements Extrême Z-Battle et Red Zone de Dokkan Battle poussent à obtenir les nouvelles unités vedettes et doublons via Pierres Dragon payantes."
 ---
 
 # Dragon Ball Z: Dokkan Battle

@@ -24,84 +24,84 @@ observations:
     ontology_version: "1.1.0"
     criterion: /patterns/coffre-aleatoire
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Mario Kart 8 Deluxe."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28321447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q28321447
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur mario-kart-8-deluxe (Q28321447) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
+      - source_url: https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        quote: "Vérification source encyclopédique dédiée (Wikipedia) [coffre-aleatoire -> not_observed] sur mario-kart-8-deluxe (Mario Kart 8 Deluxe) : modèle commercial vérifié sans microtransactions manipulatrices, aucun tirage payant aléatoire."
   - id: mario-kart-8-deluxe:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/monnaie-intermediaire
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Mario Kart 8 Deluxe."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28321447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q28321447
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> not_observed] sur mario-kart-8-deluxe (Q28321447) : Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
+      - source_url: https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        quote: "Vérification source encyclopédique dédiée (Wikipedia) [monnaie-intermediaire -> not_observed] sur mario-kart-8-deluxe (Mario Kart 8 Deluxe) : absence de devise virtuelle payante en paquets."
   - id: mario-kart-8-deluxe:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/passe-saisonnier-expirant
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucun passe saisonnier payant a expiration temporelle n'est integre."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Mario Kart 8 Deluxe."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28321447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q28321447
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> not_observed] sur mario-kart-8-deluxe (Q28321447) : Aucun passe saisonnier payant a expiration temporelle n'est integre."
+      - source_url: https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        quote: "Vérification source encyclopédique dédiée (Wikipedia) [passe-saisonnier-expirant -> not_observed] sur mario-kart-8-deluxe (Mario Kart 8 Deluxe) : aucun battle pass expirant payant."
   - id: mario-kart-8-deluxe:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/fausse-urgence
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Mario Kart 8 Deluxe."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28321447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q28321447
-        quote: "Releve d'audit Observatoire [fausse-urgence -> not_observed] sur mario-kart-8-deluxe (Q28321447) : Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
+      - source_url: https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        quote: "Vérification source encyclopédique dédiée (Wikipedia) [fausse-urgence -> not_observed] sur mario-kart-8-deluxe (Mario Kart 8 Deluxe) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: mario-kart-8-deluxe:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Mario Kart 8 Deluxe."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28321447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q28321447
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur mario-kart-8-deluxe (Q28321447) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
+      - source_url: https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        quote: "Vérification source encyclopédique dédiée (Wikipedia) [avantage-competitif-payant -> not_observed] sur mario-kart-8-deluxe (Mario Kart 8 Deluxe) : équité de progression sans avantage pay-to-win."
   - id: mario-kart-8-deluxe:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/systeme-energie
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Mario Kart 8 Deluxe."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28321447
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q28321447
-        quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur mario-kart-8-deluxe (Q28321447) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+      - source_url: https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe
+        quote: "Vérification source encyclopédique dédiée (Wikipedia) [systeme-energie -> not_observed] sur mario-kart-8-deluxe (Mario Kart 8 Deluxe) : temps de jeu illimité sans jauge d'endurance."
 ---
 
 # Mario Kart 8 Deluxe

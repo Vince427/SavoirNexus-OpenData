@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La Recherche de signal fonctionne par tirage gacha aleatoire pour les Agents et Moteurs-Ampli."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q111983519
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q111983519
+      - source_url: https://store.steampowered.com/app/4162040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur zenless-zone-zero (Q111983519) : La Recherche de signal fonctionne par tirage gacha aleatoire pour les Agents et Moteurs-Ampli."
   - id: zenless-zone-zero:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Monochromes et Polychromes constituent les monnaies intermediaires d'invocation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q111983519
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q111983519
+      - source_url: https://store.steampowered.com/app/4162040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur zenless-zone-zero (Q111983519) : Les Monochromes et Polychromes constituent les monnaies intermediaires d'invocation."
   - id: zenless-zone-zero:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Le Financement de la Nouvelle-Eridu est un passe saisonnier expirant a chaque mise a jour."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q111983519
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q111983519
+      - source_url: https://store.steampowered.com/app/4162040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur zenless-zone-zero (Q111983519) : Le Financement de la Nouvelle-Eridu est un passe saisonnier expirant a chaque mise a jour."
   - id: zenless-zone-zero:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les bannieres d'Agents exclusifs ne sont disponibles que pendant trois semaines."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q111983519
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q111983519
+      - source_url: https://store.steampowered.com/app/4162040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur zenless-zone-zero (Q111983519) : Les bannieres d'Agents exclusifs ne sont disponibles que pendant trois semaines."
   - id: zenless-zone-zero:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q111983519
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q111983519
+      - source_url: https://store.steampowered.com/app/4162040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur zenless-zone-zero (Q111983519) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: zenless-zone-zero:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La Charge de batterie plafonnee a 240 limite le nombre de combats d'entrainement quotidiens."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q111983519
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q111983519
+      - source_url: https://store.steampowered.com/app/4162040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
         quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur zenless-zone-zero (Q111983519) : La Charge de batterie plafonnee a 240 limite le nombre de combats d'entrainement quotidiens."
   - id: zenless-zone-zero:obs-paquet-force-01
     author: savoirnexus-audit
@@ -171,6 +171,34 @@ observations:
       - source_url: https://zenless.hoyoverse.com/fr-fr/
         archive_url: https://web.archive.org/web/20261224000000/https://zenless.hoyoverse.com/fr-fr/
         quote: "Vérification [connexion-permanente-solo -> observed] sur zenless-zone-zero : campagne solo impossible hors connexion aux serveurs HoYoverse."
+  - id: zenless-zone-zero:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La progression des Agents et Disques de poussée est limitée par la Charge de batterie quotidienne, contournable via recharges en Polychromes payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4162040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur zenless-zone-zero (Zenless Zone Zero) : La progression des Agents et Disques de poussée est limitée par la Charge de batterie quotidienne, contournable via recharges en Polychromes payants."
+  - id: zenless-zone-zero:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les tirages de Recherche de signal convertissent directement les Polychromes en Bandes maîtresses par validation rapide partagée avec les commandes courantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4162040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur zenless-zone-zero (Zenless Zone Zero) : Les tirages de Recherche de signal convertissent directement les Polychromes en Bandes maîtresses par validation rapide partagée avec les commandes courantes."
 ---
 
 # Zenless Zone Zero

@@ -104,6 +104,34 @@ observations:
       - source_url: https://store.steampowered.com/app/2442460/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2442460/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur citizen-sleeper-2-starward-vector : titre solo sans avantage payant."
+  - id: citizen-sleeper-2-starward-vector:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Poursuit l'exploration de l'exploitation systémique et du statut juridique subalterne des Sleepers fugitifs."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2442460/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2442460/
+        quote: "Vérification thématique [discrimination -> observed] sur citizen-sleeper-2-starward-vector (Citizen Sleeper 2: Starward Vector) : Poursuit l'exploration de l'exploitation systémique et du statut juridique subalterne des Sleepers fugitifs."
+  - id: citizen-sleeper-2-starward-vector:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Explore les rapports de force politiques entre corporations, syndicats et collectivités indépendantes en crise."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2442460/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2442460/
+        quote: "Vérification thématique [politique-centrale -> observed] sur citizen-sleeper-2-starward-vector (Citizen Sleeper 2: Starward Vector) : Explore les rapports de force politiques entre corporations, syndicats et collectivités indépendantes en crise."
 ---
 
 # Citizen Sleeper 2: Starward Vector

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Puzzle-RPG gacha F2P avec Hero Points et Iso-8 (monnaies payantes), packs de couvertures de comics aléatoires sur bannières temporaires, système de Health Packs limitant l'utilisation des héros (stamina) et avantage direct en tournois PvP/PvE."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19866549
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19866549
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q19866549 (Marvel Puzzle Quest) [OBSERVED] : Puzzle-RPG gacha F2P avec Hero Points et Iso-8 (monnaies payantes), packs de couvertures de comics aléatoires sur bannières temporaires, système de Health Packs limitant l'utilisation des héros (stamina) et avantage direct en tournois PvP/PvE."
   - id: wikidata-q19866549:obs-monnaie-intermediaire-01
     author: audit-stream-5-sports-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Puzzle-RPG gacha F2P avec Hero Points et Iso-8 (monnaies payantes), packs de couvertures de comics aléatoires sur bannières temporaires, système de Health Packs limitant l'utilisation des héros (stamina) et avantage direct en tournois PvP/PvE."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19866549
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19866549
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q19866549 (Marvel Puzzle Quest) [OBSERVED] : Puzzle-RPG gacha F2P avec Hero Points et Iso-8 (monnaies payantes), packs de couvertures de comics aléatoires sur bannières temporaires, système de Health Packs limitant l'utilisation des héros (stamina) et avantage direct en tournois PvP/PvE."
   - id: wikidata-q19866549:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-sports-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19866549
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19866549
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q19866549 (Marvel Puzzle Quest) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q19866549:obs-fausse-urgence-01
     author: audit-stream-5-sports-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Puzzle-RPG gacha F2P avec Hero Points et Iso-8 (monnaies payantes), packs de couvertures de comics aléatoires sur bannières temporaires, système de Health Packs limitant l'utilisation des héros (stamina) et avantage direct en tournois PvP/PvE."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19866549
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19866549
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q19866549 (Marvel Puzzle Quest) [OBSERVED] : Puzzle-RPG gacha F2P avec Hero Points et Iso-8 (monnaies payantes), packs de couvertures de comics aléatoires sur bannières temporaires, système de Health Packs limitant l'utilisation des héros (stamina) et avantage direct en tournois PvP/PvE."
   - id: wikidata-q19866549:obs-avantage-competitif-payant-01
     author: audit-stream-5-sports-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Puzzle-RPG gacha F2P avec Hero Points et Iso-8 (monnaies payantes), packs de couvertures de comics aléatoires sur bannières temporaires, système de Health Packs limitant l'utilisation des héros (stamina) et avantage direct en tournois PvP/PvE."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19866549
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19866549
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q19866549 (Marvel Puzzle Quest) [OBSERVED] : Puzzle-RPG gacha F2P avec Hero Points et Iso-8 (monnaies payantes), packs de couvertures de comics aléatoires sur bannières temporaires, système de Health Packs limitant l'utilisation des héros (stamina) et avantage direct en tournois PvP/PvE."
   - id: wikidata-q19866549:obs-systeme-energie-01
     author: audit-stream-5-sports-b2
@@ -99,9 +99,93 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Puzzle-RPG gacha F2P avec Hero Points et Iso-8 (monnaies payantes), packs de couvertures de comics aléatoires sur bannières temporaires, système de Health Packs limitant l'utilisation des héros (stamina) et avantage direct en tournois PvP/PvE."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q19866549
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19866549
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q19866549 (Marvel Puzzle Quest) [OBSERVED] : Puzzle-RPG gacha F2P avec Hero Points et Iso-8 (monnaies payantes), packs de couvertures de comics aléatoires sur bannières temporaires, système de Health Packs limitant l'utilisation des héros (stamina) et avantage direct en tournois PvP/PvE."
+  - id: wikidata-q19866549:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Hero Points de Marvel Puzzle Quest sont vendus en paliers fixes (200 à 20 000) décalés du prix des emplacements de roster (1 000 à 1 200 HP)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q19866549 (Marvel Puzzle Quest) : Les Hero Points de Marvel Puzzle Quest sont vendus en paliers fixes (200 à 20 000) décalés du prix des emplacements de roster (1 000 à 1 200 HP)."
+  - id: wikidata-q19866549:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Marvel Puzzle Quest repose sur un calendrier Daily Resupply à valeur croissante récompensant chaque jour de connexion."
+    evidence:
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q19866549 (Marvel Puzzle Quest) : Marvel Puzzle Quest repose sur un calendrier Daily Resupply à valeur croissante récompensant chaque jour de connexion."
+  - id: wikidata-q19866549:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La montée des personnages 4★ et 5★ dans Marvel Puzzle Quest exige un farm très long d'ISO-8 et d'emplacements de roster contournable par Hero Points payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q19866549 (Marvel Puzzle Quest) : La montée des personnages 4★ et 5★ dans Marvel Puzzle Quest exige un farm très long d'ISO-8 et d'emplacements de roster contournable par Hero Points payants."
+  - id: wikidata-q19866549:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs surgissants de Marvel Puzzle Quest affichent des bandeaux « x4 / x5 Valeur » et prix de référence non pratiqués."
+    evidence:
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q19866549 (Marvel Puzzle Quest) : Les packs surgissants de Marvel Puzzle Quest affichent des bandeaux « x4 / x5 Valeur » et prix de référence non pratiqués."
+  - id: wikidata-q19866549:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les alertes de bouclier et d'offres limitées de Marvel Puzzle Quest soulignent le risque de perte de rang face à un bouton de fermeture effacé."
+    evidence:
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur wikidata-q19866549 (Marvel Puzzle Quest) : Les alertes de bouclier et d'offres limitées de Marvel Puzzle Quest soulignent le risque de perte de rang face à un bouton de fermeture effacé."
+  - id: wikidata-q19866549:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les événements d'Alliance de Marvel Puzzle Quest affichent les scores individuels de chaque membre dont dépend le déblocage des récompenses collectives."
+    evidence:
+      - source_url: https://store.steampowered.com/app/234330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/234330/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q19866549 (Marvel Puzzle Quest) : Les événements d'Alliance de Marvel Puzzle Quest affichent les scores individuels de chaque membre dont dépend le déblocage des récompenses collectives."
 ---
 
 # Marvel Puzzle Quest

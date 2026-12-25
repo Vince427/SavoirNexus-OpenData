@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64549401
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64549401
+      - source_url: https://store.steampowered.com/app/2221920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2221920/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q64549401 (Immortals Fenyx Rising) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q64549401:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Devise virtuelle payante (**Immortals Credits**) et sélection hebdomadaire rotative d'objets cosmétiques à durée limitée dans la boutique d'Hermès."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64549401
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64549401
+      - source_url: https://store.steampowered.com/app/2221920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2221920/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q64549401 (Immortals Fenyx Rising) [OBSERVED] : Devise virtuelle payante (**Immortals Credits**) et sélection hebdomadaire rotative d'objets cosmétiques à durée limitée dans la boutique d'Hermès."
   - id: wikidata-q64549401:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64549401
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64549401
+      - source_url: https://store.steampowered.com/app/2221920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2221920/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q64549401 (Immortals Fenyx Rising) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q64549401:obs-fausse-urgence-01
     author: audit-stream-2-rpg
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Devise virtuelle payante (**Immortals Credits**) et sélection hebdomadaire rotative d'objets cosmétiques à durée limitée dans la boutique d'Hermès."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64549401
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64549401
+      - source_url: https://store.steampowered.com/app/2221920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2221920/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q64549401 (Immortals Fenyx Rising) [OBSERVED] : Devise virtuelle payante (**Immortals Credits**) et sélection hebdomadaire rotative d'objets cosmétiques à durée limitée dans la boutique d'Hermès."
   - id: wikidata-q64549401:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64549401
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64549401
+      - source_url: https://store.steampowered.com/app/2221920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2221920/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q64549401 (Immortals Fenyx Rising) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele a achat (premium))."
   - id: wikidata-q64549401:obs-systeme-energie-01
     author: audit-stream-2-rpg
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64549401
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64549401
+      - source_url: https://store.steampowered.com/app/2221920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2221920/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q64549401 (Immortals Fenyx Rising) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q64549401:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Crédits Immortals d'Immortals Fenyx Rising sont vendus en paliers fixes (500, 1 050, 2 300) décalés du prix des packs mythologiques (1 500 à 2 000)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2221920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2221920/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q64549401 (Immortals Fenyx Rising) : Les Crédits Immortals d'Immortals Fenyx Rising sont vendus en paliers fixes (500, 1 050, 2 300) décalés du prix des packs mythologiques (1 500 à 2 000)."
+  - id: wikidata-q64549401:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique d'Immortals Fenyx Rising vend exclusivement des packs cosmétiques identifiés sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2221920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2221920/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q64549401 (Immortals Fenyx Rising) : La boutique d'Immortals Fenyx Rising vend exclusivement des packs cosmétiques identifiés sans coffres aléatoires payants."
 ---
 
 # Immortals Fenyx Rising

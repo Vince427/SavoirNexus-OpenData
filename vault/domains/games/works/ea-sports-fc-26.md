@@ -141,6 +141,62 @@ observations:
       - source_url: https://www.ea.com/games/ea-sports-fc/fc-26
         archive_url: https://web.archive.org/web/20260928061421/https://www.ea.com/games/ea-sports-fc/fc-26
         quote: "Audit Palier 2 [paquet-force -> observed] sur ea-sports-fc-26 : lots forfaitaires de Points FC (100 à 12 000) incommensurables avec les tarifs des packs Ultimate Team."
+  - id: ea-sports-fc-26:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La courbe de puissance accélérée d'Ultimate Team incite au contournement du farm par l'achat de packs en Points FC."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3405690/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3405690/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur ea-sports-fc-26 (EA Sports FC 26) : La courbe de puissance accélérée d'Ultimate Team incite au contournement du farm par l'achat de packs en Points FC."
+  - id: ea-sports-fc-26:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique Ultimate Team d'EA SPORTS FC 26 conserve un parcours de dépense en Points FC à faible friction adjacent au paiement en crédits de jeu."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3405690/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3405690/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur ea-sports-fc-26 (EA Sports FC 26) : La boutique Ultimate Team d'EA SPORTS FC 26 conserve un parcours de dépense en Points FC à faible friction adjacent au paiement en crédits de jeu."
+  - id: ea-sports-fc-26:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La progression de Club collective et la visibilité des équipes Ultimate Team dans les classements d'amis renforcent la pression sociale."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3405690/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3405690/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur ea-sports-fc-26 (EA Sports FC 26) : La progression de Club collective et la visibilité des équipes Ultimate Team dans les classements d'amis renforcent la pression sociale."
+  - id: ea-sports-fc-26:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique Ultimate Team d'EA SPORTS FC 26 affiche des offres « Pour vous » segmentées selon le profil de jeu et de dépense."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3405690/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3405690/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur ea-sports-fc-26 (EA Sports FC 26) : La boutique Ultimate Team d'EA SPORTS FC 26 affiche des offres « Pour vous » segmentées selon le profil de jeu et de dépense."
 ---
 
 # EA Sports FC 26

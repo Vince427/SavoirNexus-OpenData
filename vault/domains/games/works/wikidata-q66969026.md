@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode multijoueur asymétrique (inclus avec RE3) : coffres d'équipement aléatoires et vente en argent réel de **RP Boosters** accélérant l'obtention de coffres d'équipements et de compétences en PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q66969026
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q66969026
+      - source_url: https://store.steampowered.com/app/952070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/952070/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q66969026 (Resident Evil : Resistance) [OBSERVED] : Mode multijoueur asymétrique (inclus avec RE3) : coffres d'équipement aléatoires et vente en argent réel de **RP Boosters** accélérant l'obtention de coffres d'équipements et de compétences en PvP."
   - id: wikidata-q66969026:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-b2
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q66969026
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q66969026
+      - source_url: https://store.steampowered.com/app/952070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/952070/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q66969026 (Resident Evil : Resistance) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q66969026:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-b2
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q66969026
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q66969026
+      - source_url: https://store.steampowered.com/app/952070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/952070/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q66969026 (Resident Evil : Resistance) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q66969026:obs-fausse-urgence-01
     author: audit-stream-3-horror-b2
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q66969026
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q66969026
+      - source_url: https://store.steampowered.com/app/952070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/952070/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q66969026 (Resident Evil : Resistance) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q66969026:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-b2
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode multijoueur asymétrique (inclus avec RE3) : coffres d'équipement aléatoires et vente en argent réel de **RP Boosters** accélérant l'obtention de coffres d'équipements et de compétences en PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q66969026
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q66969026
+      - source_url: https://store.steampowered.com/app/952070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/952070/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q66969026 (Resident Evil : Resistance) [OBSERVED] : Mode multijoueur asymétrique (inclus avec RE3) : coffres d'équipement aléatoires et vente en argent réel de **RP Boosters** accélérant l'obtention de coffres d'équipements et de compétences en PvP."
   - id: wikidata-q66969026:obs-systeme-energie-01
     author: audit-stream-3-horror-b2
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q66969026
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q66969026
+      - source_url: https://store.steampowered.com/app/952070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/952070/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q66969026 (Resident Evil : Resistance) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q66969026:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -115,6 +115,34 @@ observations:
       - source_url: https://store.steampowered.com/app/952070/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/952070/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q66969026 (Resident Evil : Resistance) : présence attestée de Denuvo Anti-Cheat sur la version PC."
+  - id: wikidata-q66969026:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Resident Evil: Resistance (PEGI 18 / ESRB M) met en scène des attaques sanglantes et exécutions graphiques."
+    evidence:
+      - source_url: https://store.steampowered.com/app/952070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/952070/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur wikidata-q66969026 (Resident Evil : Resistance) : Resident Evil: Resistance (PEGI 18 / ESRB M) met en scène des attaques sanglantes et exécutions graphiques."
+  - id: wikidata-q66969026:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Resident Evil: Resistance plonge les survivants dans des expériences d'horreur peuplées de zombies et d'armes biologiques."
+    evidence:
+      - source_url: https://store.steampowered.com/app/952070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/952070/
+        quote: "Audit Palier 2-3 [horreur -> observed] sur wikidata-q66969026 (Resident Evil : Resistance) : Resident Evil: Resistance plonge les survivants dans des expériences d'horreur peuplées de zombies et d'armes biologiques."
 ---
 
 # Resident Evil : Resistance

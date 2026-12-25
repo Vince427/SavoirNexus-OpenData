@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/481510/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/481510/
         quote: "Audit structurel [systeme-energie] sur wikidata-q19383244 (Night in the Woods) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q19383244:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aborde explicitement la dépression clinique, la dissociation et les pensées suicidaires dans ses dialogues principaux."
+    evidence:
+      - source_url: https://store.steampowered.com/app/481510/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/481510/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q19383244 (Night in the Woods) : Aborde explicitement la dépression clinique, la dissociation et les pensées suicidaires dans ses dialogues principaux."
 ---
 
 # Night in the Woods

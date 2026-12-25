@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu de chars multijoueur F2P avec Tankoins / Cristaux payants, Containers / Ultra Containers (loot boxes), Battle Pass (Challenges), améliorations directes de tourelles/coques et fournitures de combat pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4451202
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4451202
+      - source_url: https://store.steampowered.com/app/562010/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/562010/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q4451202 (Tanki Online) [OBSERVED] : Jeu de chars multijoueur F2P avec Tankoins / Cristaux payants, Containers / Ultra Containers (loot boxes), Battle Pass (Challenges), améliorations directes de tourelles/coques et fournitures de combat pay-to-win."
   - id: wikidata-q4451202:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de chars multijoueur F2P avec Tankoins / Cristaux payants, Containers / Ultra Containers (loot boxes), Battle Pass (Challenges), améliorations directes de tourelles/coques et fournitures de combat pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4451202
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4451202
+      - source_url: https://store.steampowered.com/app/562010/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/562010/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q4451202 (Tanki Online) [OBSERVED] : Jeu de chars multijoueur F2P avec Tankoins / Cristaux payants, Containers / Ultra Containers (loot boxes), Battle Pass (Challenges), améliorations directes de tourelles/coques et fournitures de combat pay-to-win."
   - id: wikidata-q4451202:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Jeu de chars multijoueur F2P avec Tankoins / Cristaux payants, Containers / Ultra Containers (loot boxes), Battle Pass (Challenges), améliorations directes de tourelles/coques et fournitures de combat pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4451202
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4451202
+      - source_url: https://store.steampowered.com/app/562010/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/562010/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q4451202 (Tanki Online) [OBSERVED] : Jeu de chars multijoueur F2P avec Tankoins / Cristaux payants, Containers / Ultra Containers (loot boxes), Battle Pass (Challenges), améliorations directes de tourelles/coques et fournitures de combat pay-to-win."
   - id: wikidata-q4451202:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu de chars multijoueur F2P avec Tankoins / Cristaux payants, Containers / Ultra Containers (loot boxes), Battle Pass (Challenges), améliorations directes de tourelles/coques et fournitures de combat pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4451202
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4451202
+      - source_url: https://store.steampowered.com/app/562010/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/562010/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q4451202 (Tanki Online) [OBSERVED] : Jeu de chars multijoueur F2P avec Tankoins / Cristaux payants, Containers / Ultra Containers (loot boxes), Battle Pass (Challenges), améliorations directes de tourelles/coques et fournitures de combat pay-to-win."
   - id: wikidata-q4451202:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de chars multijoueur F2P avec Tankoins / Cristaux payants, Containers / Ultra Containers (loot boxes), Battle Pass (Challenges), améliorations directes de tourelles/coques et fournitures de combat pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4451202
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4451202
+      - source_url: https://store.steampowered.com/app/562010/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/562010/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q4451202 (Tanki Online) [OBSERVED] : Jeu de chars multijoueur F2P avec Tankoins / Cristaux payants, Containers / Ultra Containers (loot boxes), Battle Pass (Challenges), améliorations directes de tourelles/coques et fournitures de combat pay-to-win."
   - id: wikidata-q4451202:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -98,9 +98,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4451202
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4451202
+      - source_url: https://store.steampowered.com/app/562010/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/562010/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q4451202 (Tanki Online) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q4451202:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Tanki Online intègre des récompenses quotidiennes de présence et bonus de série de connexion."
+    evidence:
+      - source_url: https://store.steampowered.com/app/562010/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/562010/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q4451202 (Tanki Online) : Tanki Online intègre des récompenses quotidiennes de présence et bonus de série de connexion."
 ---
 
 # Tanki Online

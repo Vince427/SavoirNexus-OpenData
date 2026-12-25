@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Action-RPG mobile (Ubisoft) intégrant des Pièces de Héros (Hero Coins, monnaie premium vendue jusqu'à 99 €), des coffres mystères aléatoires d'équipement et des boosters d'attributs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18711530
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18711530
+      - source_url: https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q18711530 (Assassin's Creed Identity) [OBSERVED] : Action-RPG mobile (Ubisoft) intégrant des Pièces de Héros (Hero Coins, monnaie premium vendue jusqu'à 99 €), des coffres mystères aléatoires d'équipement et des boosters d'attributs."
   - id: wikidata-q18711530:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Action-RPG mobile (Ubisoft) intégrant des Pièces de Héros (Hero Coins, monnaie premium vendue jusqu'à 99 €), des coffres mystères aléatoires d'équipement et des boosters d'attributs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18711530
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18711530
+      - source_url: https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q18711530 (Assassin's Creed Identity) [OBSERVED] : Action-RPG mobile (Ubisoft) intégrant des Pièces de Héros (Hero Coins, monnaie premium vendue jusqu'à 99 €), des coffres mystères aléatoires d'équipement et des boosters d'attributs."
   - id: wikidata-q18711530:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18711530
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18711530
+      - source_url: https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q18711530 (Assassin's Creed Identity) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q18711530:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18711530
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18711530
+      - source_url: https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q18711530 (Assassin's Creed Identity) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q18711530:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Action-RPG mobile (Ubisoft) intégrant des Pièces de Héros (Hero Coins, monnaie premium vendue jusqu'à 99 €), des coffres mystères aléatoires d'équipement et des boosters d'attributs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18711530
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18711530
+      - source_url: https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q18711530 (Assassin's Creed Identity) [OBSERVED] : Action-RPG mobile (Ubisoft) intégrant des Pièces de Héros (Hero Coins, monnaie premium vendue jusqu'à 99 €), des coffres mystères aléatoires d'équipement et des boosters d'attributs."
   - id: wikidata-q18711530:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18711530
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18711530
+      - source_url: https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ubisoft.com/en-gb/game/assassins-creed-identity/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18711530 (Assassin's Creed Identity) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q18711530:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial

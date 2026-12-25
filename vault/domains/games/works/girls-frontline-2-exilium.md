@@ -145,6 +145,34 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Girls%27_Frontline_2:_Exilium
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Girls%27_Frontline_2:_Exilium
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur girls-frontline-2-exilium : divulgation des probabilités de tirage."
+  - id: girls-frontline-2-exilium:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La montée de niveau de commandant et le farm de modules d'armes sont bridés par l'Intelligence Puzzles quotidienne, rechargeable en Collapse Pieces payantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3308670/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3308670/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur girls-frontline-2-exilium (Girls' Frontline 2: Exilium) : La montée de niveau de commandant et le farm de modules d'armes sont bridés par l'Intelligence Puzzles quotidienne, rechargeable en Collapse Pieces payantes."
+  - id: girls-frontline-2-exilium:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique propose dès le lancement des packs de tirages affichant des pourcentages de remise (« -60 % / -80 % ») sur des prix jamais pratiqués."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3308670/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3308670/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur girls-frontline-2-exilium (Girls' Frontline 2: Exilium) : La boutique propose dès le lancement des packs de tirages affichant des pourcentages de remise (« -60 % / -80 % ») sur des prix jamais pratiqués."
 ---
 
 # Girls' Frontline 2: Exilium

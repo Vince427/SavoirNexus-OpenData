@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q568408
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q568408
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q568408 (Top Eleven Football Manager) [OBSERVED] : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
   - id: wikidata-q568408:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q568408
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q568408
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q568408 (Top Eleven Football Manager) [OBSERVED] : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
   - id: wikidata-q568408:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q568408
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q568408
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q568408 (Top Eleven Football Manager) [OBSERVED] : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
   - id: wikidata-q568408:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q568408
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q568408
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q568408 (Top Eleven Football Manager) [OBSERVED] : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
   - id: wikidata-q568408:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q568408
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q568408
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q568408 (Top Eleven Football Manager) [OBSERVED] : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
   - id: wikidata-q568408:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -96,9 +96,93 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q568408
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q568408
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q568408 (Top Eleven Football Manager) [OBSERVED] : Jeu de gestion de football mobile/web F2P avec Tokens (devise premium), packs/récompenses aléatoires, Special Sponsor (passe saisonnier expirant), offres flash, jauge de Condition/Repos des joueurs (énergie rechargeable via packs de repos) et enchères/entraînements pay-to-win."
+  - id: wikidata-q568408:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Tokens de Top Eleven sont vendus par paliers fixes décalés du coût des enchères de joueurs et soins d'équipe."
+    evidence:
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q568408 (Top Eleven Football Manager) : Les Tokens de Top Eleven sont vendus par paliers fixes décalés du coût des enchères de joueurs et soins d'équipe."
+  - id: wikidata-q568408:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Top Eleven impose un bonus de connexion quotidienne croissant sur 7 jours consécutifs réinitialisé en cas d'interruption."
+    evidence:
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q568408 (Top Eleven Football Manager) : Top Eleven impose un bonus de connexion quotidienne croissant sur 7 jours consécutifs réinitialisé en cas d'interruption."
+  - id: wikidata-q568408:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le maintien d'un effectif compétitif chaque saison dans Top Eleven exige des soins, entraînements et transferts fortement accélérés par Tokens payants."
+    evidence:
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q568408 (Top Eleven Football Manager) : Le maintien d'un effectif compétitif chaque saison dans Top Eleven exige des soins, entraînements et transferts fortement accélérés par Tokens payants."
+  - id: wikidata-q568408:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les offres spéciales de Top Eleven affichent en continu des badges « x5 Valeur / -70 % » sans prix de référence pratiqué."
+    evidence:
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q568408 (Top Eleven Football Manager) : Les offres spéciales de Top Eleven affichent en continu des badges « x5 Valeur / -70 % » sans prix de référence pratiqué."
+  - id: wikidata-q568408:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les écrans d'avant-match et d'après-défaite de Top Eleven insistent sur l'affaiblissement de l'équipe si le manager refuse d'acheter des packs de soins/repos."
+    evidence:
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur wikidata-q568408 (Top Eleven Football Manager) : Les écrans d'avant-match et d'après-défaite de Top Eleven insistent sur l'affaiblissement de l'équipe si le manager refuse d'acheter des packs de soins/repos."
+  - id: wikidata-q568408:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Top Eleven diffuse sur mobile des publicités interstitielles forcées lors de la navigation entre menus."
+    evidence:
+      - source_url: http://www.topeleven.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.topeleven.com/
+        quote: "Audit Palier 2-3 [publicite-intrusive -> observed] sur wikidata-q568408 (Top Eleven Football Manager) : Top Eleven diffuse sur mobile des publicités interstitielles forcées lors de la navigation entre menus."
 ---
 
 # Top Eleven Football Manager

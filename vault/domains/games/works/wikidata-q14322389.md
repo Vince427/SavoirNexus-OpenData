@@ -102,6 +102,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1293820/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/1293820/
         quote: "Audit structurel [systeme-energie] sur wikidata-q14322389 (You And Me And Her: A Love Story) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q14322389:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1293820/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1293820/
+        quote: "Vérification thématique [horreur -> observed] sur wikidata-q14322389 (You And Me And Her: A Love Story) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
+  - id: wikidata-q14322389:obs-sexualite-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/sexualite
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Comporte des scènes explicites de nudité ou de contenu sexuel adulte (classification mature PEGI 18 / ESRB M Nudity & Sexual Content)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1293820/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1293820/
+        quote: "Vérification classification mature [sexualite -> observed] sur wikidata-q14322389 (You And Me And Her: A Love Story) : présence attestée de scènes de nudité ou de sexualité explicite."
 ---
 
 # You And Me And Her: A Love Story

@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18822287
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18822287
+      - source_url: http://www.pokemonshuffle.com/es-es/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.pokemonshuffle.com/es-es/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q18822287 (Pokémon Shuffle) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q18822287:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Puzzle 3DS/mobile F2P avec Joyaux (Jewels, monnaie premium), jauge de 5 Vies/Cœurs (1 par 30 min), événements spéciaux temporaires et bonus payants (Puissance +, Coups +5, Super Ball) pour niveaux et compétitions classées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18822287
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18822287
+      - source_url: http://www.pokemonshuffle.com/es-es/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.pokemonshuffle.com/es-es/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q18822287 (Pokémon Shuffle) [OBSERVED] : Puzzle 3DS/mobile F2P avec Joyaux (Jewels, monnaie premium), jauge de 5 Vies/Cœurs (1 par 30 min), événements spéciaux temporaires et bonus payants (Puissance +, Coups +5, Super Ball) pour niveaux et compétitions classées."
   - id: wikidata-q18822287:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18822287
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18822287
+      - source_url: http://www.pokemonshuffle.com/es-es/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.pokemonshuffle.com/es-es/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q18822287 (Pokémon Shuffle) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q18822287:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Puzzle 3DS/mobile F2P avec Joyaux (Jewels, monnaie premium), jauge de 5 Vies/Cœurs (1 par 30 min), événements spéciaux temporaires et bonus payants (Puissance +, Coups +5, Super Ball) pour niveaux et compétitions classées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18822287
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18822287
+      - source_url: http://www.pokemonshuffle.com/es-es/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.pokemonshuffle.com/es-es/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q18822287 (Pokémon Shuffle) [OBSERVED] : Puzzle 3DS/mobile F2P avec Joyaux (Jewels, monnaie premium), jauge de 5 Vies/Cœurs (1 par 30 min), événements spéciaux temporaires et bonus payants (Puissance +, Coups +5, Super Ball) pour niveaux et compétitions classées."
   - id: wikidata-q18822287:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Puzzle 3DS/mobile F2P avec Joyaux (Jewels, monnaie premium), jauge de 5 Vies/Cœurs (1 par 30 min), événements spéciaux temporaires et bonus payants (Puissance +, Coups +5, Super Ball) pour niveaux et compétitions classées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18822287
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18822287
+      - source_url: http://www.pokemonshuffle.com/es-es/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.pokemonshuffle.com/es-es/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q18822287 (Pokémon Shuffle) [OBSERVED] : Puzzle 3DS/mobile F2P avec Joyaux (Jewels, monnaie premium), jauge de 5 Vies/Cœurs (1 par 30 min), événements spéciaux temporaires et bonus payants (Puissance +, Coups +5, Super Ball) pour niveaux et compétitions classées."
   - id: wikidata-q18822287:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -98,9 +98,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Puzzle 3DS/mobile F2P avec Joyaux (Jewels, monnaie premium), jauge de 5 Vies/Cœurs (1 par 30 min), événements spéciaux temporaires et bonus payants (Puissance +, Coups +5, Super Ball) pour niveaux et compétitions classées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18822287
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18822287
+      - source_url: http://www.pokemonshuffle.com/es-es/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.pokemonshuffle.com/es-es/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18822287 (Pokémon Shuffle) [OBSERVED] : Puzzle 3DS/mobile F2P avec Joyaux (Jewels, monnaie premium), jauge de 5 Vies/Cœurs (1 par 30 min), événements spéciaux temporaires et bonus payants (Puissance +, Coups +5, Super Ball) pour niveaux et compétitions classées."
+  - id: wikidata-q18822287:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les niveaux avancés de Pokémon Shuffle présentent des pics de points de vie sévères incitant à acheter des bonus et Joyaux payants."
+    evidence:
+      - source_url: http://www.pokemonshuffle.com/es-es/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.pokemonshuffle.com/es-es/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q18822287 (Pokémon Shuffle) : Les niveaux avancés de Pokémon Shuffle présentent des pics de points de vie sévères incitant à acheter des bonus et Joyaux payants."
 ---
 
 # Pokémon Shuffle

@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1327942
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1327942
+      - source_url: https://store.steampowered.com/app/227940/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/227940/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q1327942 (Heroes and Generals) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q1327942:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMOFPS F2P avec Gold (monnaie payante), Battle Pass, abonnement Veteran (qui débloquait un 2e emplacement de badge de combat exclusif en match PvP et des bonus de crédits/XP) et achat direct d'armes, véhicules et soldats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1327942
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1327942
+      - source_url: https://store.steampowered.com/app/227940/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/227940/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q1327942 (Heroes and Generals) [OBSERVED] : MMOFPS F2P avec Gold (monnaie payante), Battle Pass, abonnement Veteran (qui débloquait un 2e emplacement de badge de combat exclusif en match PvP et des bonus de crédits/XP) et achat direct d'armes, véhicules et soldats."
   - id: wikidata-q1327942:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMOFPS F2P avec Gold (monnaie payante), Battle Pass, abonnement Veteran (qui débloquait un 2e emplacement de badge de combat exclusif en match PvP et des bonus de crédits/XP) et achat direct d'armes, véhicules et soldats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1327942
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1327942
+      - source_url: https://store.steampowered.com/app/227940/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/227940/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q1327942 (Heroes and Generals) [OBSERVED] : MMOFPS F2P avec Gold (monnaie payante), Battle Pass, abonnement Veteran (qui débloquait un 2e emplacement de badge de combat exclusif en match PvP et des bonus de crédits/XP) et achat direct d'armes, véhicules et soldats."
   - id: wikidata-q1327942:obs-fausse-urgence-01
     author: audit-stream-3-horror-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1327942
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1327942
+      - source_url: https://store.steampowered.com/app/227940/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/227940/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q1327942 (Heroes and Generals) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q1327942:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMOFPS F2P avec Gold (monnaie payante), Battle Pass, abonnement Veteran (qui débloquait un 2e emplacement de badge de combat exclusif en match PvP et des bonus de crédits/XP) et achat direct d'armes, véhicules et soldats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1327942
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1327942
+      - source_url: https://store.steampowered.com/app/227940/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/227940/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q1327942 (Heroes and Generals) [OBSERVED] : MMOFPS F2P avec Gold (monnaie payante), Battle Pass, abonnement Veteran (qui débloquait un 2e emplacement de badge de combat exclusif en match PvP et des bonus de crédits/XP) et achat direct d'armes, véhicules et soldats."
   - id: wikidata-q1327942:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1327942
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1327942
+      - source_url: https://store.steampowered.com/app/227940/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/227940/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q1327942 (Heroes and Generals) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q1327942:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -115,6 +115,20 @@ observations:
       - source_url: https://store.steampowered.com/app/227940/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/227940/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q1327942 (Heroes and Generals) : présence attestée de BattlEye sur la version PC."
+  - id: wikidata-q1327942:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Heroes & Generals mettait en scène les affrontements militaires d'infanterie, blindés et aviation de la Seconde Guerre mondiale."
+    evidence:
+      - source_url: https://store.steampowered.com/app/227940/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/227940/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur wikidata-q1327942 (Heroes and Generals) : Heroes & Generals mettait en scène les affrontements militaires d'infanterie, blindés et aviation de la Seconde Guerre mondiale."
 ---
 
 # Heroes and Generals

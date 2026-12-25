@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMO de combat de véhicules F2P avec Golden Eagles et Gaijin Coins, Battle Pass saisonnier, trophées de butin aléatoire (loot boxes), véhicules premium/entraînement d'équipage payant et offres limitées en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4052939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4052939
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q4052939 (War Thunder) [OBSERVED] : MMO de combat de véhicules F2P avec Golden Eagles et Gaijin Coins, Battle Pass saisonnier, trophées de butin aléatoire (loot boxes), véhicules premium/entraînement d'équipage payant et offres limitées en boutique."
   - id: wikidata-q4052939:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO de combat de véhicules F2P avec Golden Eagles et Gaijin Coins, Battle Pass saisonnier, trophées de butin aléatoire (loot boxes), véhicules premium/entraînement d'équipage payant et offres limitées en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4052939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4052939
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q4052939 (War Thunder) [OBSERVED] : MMO de combat de véhicules F2P avec Golden Eagles et Gaijin Coins, Battle Pass saisonnier, trophées de butin aléatoire (loot boxes), véhicules premium/entraînement d'équipage payant et offres limitées en boutique."
   - id: wikidata-q4052939:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMO de combat de véhicules F2P avec Golden Eagles et Gaijin Coins, Battle Pass saisonnier, trophées de butin aléatoire (loot boxes), véhicules premium/entraînement d'équipage payant et offres limitées en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4052939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4052939
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q4052939 (War Thunder) [OBSERVED] : MMO de combat de véhicules F2P avec Golden Eagles et Gaijin Coins, Battle Pass saisonnier, trophées de butin aléatoire (loot boxes), véhicules premium/entraînement d'équipage payant et offres limitées en boutique."
   - id: wikidata-q4052939:obs-fausse-urgence-01
     author: audit-stream-4-indie
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMO de combat de véhicules F2P avec Golden Eagles et Gaijin Coins, Battle Pass saisonnier, trophées de butin aléatoire (loot boxes), véhicules premium/entraînement d'équipage payant et offres limitées en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4052939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4052939
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q4052939 (War Thunder) [OBSERVED] : MMO de combat de véhicules F2P avec Golden Eagles et Gaijin Coins, Battle Pass saisonnier, trophées de butin aléatoire (loot boxes), véhicules premium/entraînement d'équipage payant et offres limitées en boutique."
   - id: wikidata-q4052939:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO de combat de véhicules F2P avec Golden Eagles et Gaijin Coins, Battle Pass saisonnier, trophées de butin aléatoire (loot boxes), véhicules premium/entraînement d'équipage payant et offres limitées en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4052939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4052939
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q4052939 (War Thunder) [OBSERVED] : MMO de combat de véhicules F2P avec Golden Eagles et Gaijin Coins, Battle Pass saisonnier, trophées de butin aléatoire (loot boxes), véhicules premium/entraînement d'équipage payant et offres limitées en boutique."
   - id: wikidata-q4052939:obs-systeme-energie-01
     author: audit-stream-4-indie
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4052939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4052939
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q4052939 (War Thunder) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q4052939:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -157,6 +157,90 @@ observations:
       - source_url: https://store.steampowered.com/app/236390/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
         quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q4052939 : L'obtention des véhicules des rangs VI à VIII exige des centaines de milliers de points de recherche et Silver Lions, ralentissant fortement"
+  - id: wikidata-q4052939:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les trophées de bataille et caisses achetables en Golden Eagles dans War Thunder n'affichent aucune table chiffrée complète des probabilités individuelles en jeu."
+    evidence:
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q4052939 (War Thunder) : Les trophées de bataille et caisses achetables en Golden Eagles dans War Thunder n'affichent aucune table chiffrée complète des probabilités individuelles en jeu."
+  - id: wikidata-q4052939:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique Gaijin de War Thunder affiche régulièrement des lots groupés de véhicules avec prix barrés permanents (« -30 % / -50 % »)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q4052939 (War Thunder) : La boutique Gaijin de War Thunder affiche régulièrement des lots groupés de véhicules avec prix barrés permanents (« -30 % / -50 % »)."
+  - id: wikidata-q4052939:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "War Thunder place les boutons d'achat instantané de modifications et d'expérience en Golden Eagles directement sur les fenêtres de recherche après bataille."
+    evidence:
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wikidata-q4052939 (War Thunder) : War Thunder place les boutons d'achat instantané de modifications et d'expérience en Golden Eagles directement sur les fenêtres de recherche après bataille."
+  - id: wikidata-q4052939:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les véhicules d'escadron de War Thunder exigent une activité constante de tous les membres tous les 3 jours : l'inactivité de coéquipiers ralentit directement le déblocage pour tout l'escadron."
+    evidence:
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q4052939 (War Thunder) : Les véhicules d'escadron de War Thunder exigent une activité constante de tous les membres tous les 3 jours : l'inactivité de coéquipiers ralentit directement le déblocage pour tout l'escadron."
+  - id: wikidata-q4052939:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "War Thunder distribue des coupons de réduction personnels (-10 % à -75 %) ciblés sur des véhicules spécifiques et variables selon chaque compte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur wikidata-q4052939 (War Thunder) : War Thunder distribue des coupons de réduction personnels (-10 % à -75 %) ciblés sur des véhicules spécifiques et variables selon chaque compte."
+  - id: wikidata-q4052939:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "War Thunder simule des affrontements militaires historiques et modernes réunissant chars de combat, aviation militaire et navires de guerre."
+    evidence:
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur wikidata-q4052939 (War Thunder) : War Thunder simule des affrontements militaires historiques et modernes réunissant chars de combat, aviation militaire et navires de guerre."
 ---
 
 # War Thunder

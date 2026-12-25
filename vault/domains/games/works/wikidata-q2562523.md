@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Vente de Booster Packs aléatoires (Classic, Elite, New Bloods) achetés en Credits pour tirer de nouvelles cartes de clans."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2562523
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2562523
+      - source_url: https://store.steampowered.com/app/715310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/715310/
         quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q2562523 : ouverture payante de paquets de cartes au contenu probabiliste."
   - id: wikidata-q2562523:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Monnaie premium Credits achetée contre argent réel, distincte des Clintz utilisés sur le marché entre joueurs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2562523
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2562523
+      - source_url: https://store.steampowered.com/app/715310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/715310/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q2562523 : conversion en Credits pour acquérir boosters et packs boutique."
   - id: wikidata-q2562523:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Le Clint City Pass est un parcours d'initiation permanent pour nouveaux joueurs, pas un battle pass payant expirant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2562523
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2562523
+      - source_url: https://store.steampowered.com/app/715310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/715310/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q2562523 : absence de passe saisonnier payant traditionnel à paliers."
   - id: wikidata-q2562523:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Retrait périodique de cartes passant en statut Collector (Cr) hors tirage, lots limités et loteries événementielles temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2562523
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2562523
+      - source_url: https://store.steampowered.com/app/715310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/715310/
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q2562523 : rareté programmée des Collector et fenêtres d'achat événementielles."
   - id: wikidata-q2562523:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "L'achat de Credits accélère l'obtention de cartes rares et Collector performantes dans les tournois et classements PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2562523
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2562523
+      - source_url: https://store.steampowered.com/app/715310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/715310/
         quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q2562523 : accès payant plus rapide aux cartes compétitives de haut rang."
   - id: wikidata-q2562523:obs-systeme-energie-01
     criterion: systeme-energie
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Aucune jauge d'énergie limitant le nombre de duels PvP consécutifs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2562523
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2562523
+      - source_url: https://store.steampowered.com/app/715310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/715310/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q2562523 : enchaînement libre des matchs en EFC, Tourney et Survivor."
 ---
 

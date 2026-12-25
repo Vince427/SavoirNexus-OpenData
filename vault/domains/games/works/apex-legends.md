@@ -155,6 +155,62 @@ observations:
       - source_url: https://store.steampowered.com/app/1172470/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172470/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur apex-legends (Apex Legends) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: apex-legends:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique d'Apex Legends commercialise de façon récurrente des lots inédits affichant dès leur sortie un prix barré (-25 % à -33 %) qui n'a jamais été pratiqué séparément."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1172470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172470/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur apex-legends (Apex Legends) : La boutique d'Apex Legends commercialise de façon récurrente des lots inédits affichant dès leur sortie un prix barré (-25 % à -33 %) qui n'a jamais été pratiqué séparément."
+  - id: apex-legends:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'achat d'articles en boutique et le saut de paliers du Passe de combat en Pièces Apex reposent sur une commande directe exposée aux appuis accidentels à la manette."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1172470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172470/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur apex-legends (Apex Legends) : L'achat d'articles en boutique et le saut de paliers du Passe de combat en Pièces Apex reposent sur une commande directe exposée aux appuis accidentels à la manette."
+  - id: apex-legends:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les journaux d'activité de Club, les paliers classés d'escouade et la visibilité des badges/Héritages entretiennent une pression sociale de groupe."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1172470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172470/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur apex-legends (Apex Legends) : Les journaux d'activité de Club, les paliers classés d'escouade et la visibilité des badges/Héritages entretiennent une pression sociale de groupe."
+  - id: apex-legends:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique Hot Drops propose des remises individualisées générées algorithmiquement selon les Légendes les plus jouées par chaque compte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1172470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172470/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur apex-legends (Apex Legends) : La boutique Hot Drops propose des remises individualisées générées algorithmiquement selon les Légendes les plus jouées par chaque compte."
 ---
 
 # Apex Legends

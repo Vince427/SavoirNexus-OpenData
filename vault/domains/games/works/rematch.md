@@ -118,6 +118,34 @@ observations:
       - source_url: https://store.steampowered.com/app/2138720/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2138720/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur rematch (REMATCH) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: rematch:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La monnaie virtuelle de REMATCH est vendue en paquets fixes décalés du prix unitaire du passe saisonnier et des ensembles cosmétiques."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2138720/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2138720/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur rematch (REMATCH) : La monnaie virtuelle de REMATCH est vendue en paquets fixes décalés du prix unitaire du passe saisonnier et des ensembles cosmétiques."
+  - id: rematch:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de REMATCH commercialise des objets cosmétiques et passes au contenu défini sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2138720/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2138720/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur rematch (REMATCH) : La boutique de REMATCH commercialise des objets cosmétiques et passes au contenu défini sans coffres aléatoires payants."
 ---
 
 # REMATCH

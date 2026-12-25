@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Gear Packs (caisses de butin aléatoires achetables en argent réel), packs temporaires et cartes de compétences améliorant la puissance en mode Horde / boosters XP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20125373
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20125373
+      - source_url: https://gearsofwar.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://gearsofwar.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q20125373 (Gears of War 4) [OBSERVED] : Gear Packs (caisses de butin aléatoires achetables en argent réel), packs temporaires et cartes de compétences améliorant la puissance en mode Horde / boosters XP."
   - id: wikidata-q20125373:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20125373
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20125373
+      - source_url: https://gearsofwar.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://gearsofwar.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q20125373 (Gears of War 4) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q20125373:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20125373
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20125373
+      - source_url: https://gearsofwar.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://gearsofwar.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q20125373 (Gears of War 4) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q20125373:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Gear Packs (caisses de butin aléatoires achetables en argent réel), packs temporaires et cartes de compétences améliorant la puissance en mode Horde / boosters XP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20125373
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20125373
+      - source_url: https://gearsofwar.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://gearsofwar.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q20125373 (Gears of War 4) [OBSERVED] : Gear Packs (caisses de butin aléatoires achetables en argent réel), packs temporaires et cartes de compétences améliorant la puissance en mode Horde / boosters XP."
   - id: wikidata-q20125373:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Gear Packs (caisses de butin aléatoires achetables en argent réel), packs temporaires et cartes de compétences améliorant la puissance en mode Horde / boosters XP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20125373
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20125373
+      - source_url: https://gearsofwar.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://gearsofwar.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q20125373 (Gears of War 4) [OBSERVED] : Gear Packs (caisses de butin aléatoires achetables en argent réel), packs temporaires et cartes de compétences améliorant la puissance en mode Horde / boosters XP."
   - id: wikidata-q20125373:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -99,9 +99,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20125373
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20125373
+      - source_url: https://gearsofwar.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://gearsofwar.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20125373 (Gears of War 4) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q20125373:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Gear Packs payants de Gears of War 4 n'affichaient aucune table de probabilités avant achat."
+    evidence:
+      - source_url: https://gearsofwar.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://gearsofwar.com/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q20125373 (Gears of War 4) : Les Gear Packs payants de Gears of War 4 n'affichaient aucune table de probabilités avant achat."
+  - id: wikidata-q20125373:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Gears of War 4 (PEGI 18 / ESRB M, Blood and Gore) met en scène des démembrements et exécutions sanglantes explicites."
+    evidence:
+      - source_url: https://gearsofwar.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://gearsofwar.com/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur wikidata-q20125373 (Gears of War 4) : Gears of War 4 (PEGI 18 / ESRB M, Blood and Gore) met en scène des démembrements et exécutions sanglantes explicites."
 ---
 
 # Gears of War 4

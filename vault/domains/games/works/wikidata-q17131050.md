@@ -102,6 +102,34 @@ observations:
       - source_url: https://store.steampowered.com/app/970570/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/970570/
         quote: "Audit structurel [systeme-energie] sur wikidata-q17131050 (Chaos;Child) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q17131050:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/970570/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/970570/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur wikidata-q17131050 (Chaos;Child) : violence graphique et gore explicites déclarés."
+  - id: wikidata-q17131050:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint explicitement des actes d'automutilation et de suicide dans son intrigue d'horreur psychologique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/970570/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/970570/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q17131050 (Chaos;Child) : Dépeint explicitement des actes d'automutilation et de suicide dans son intrigue d'horreur psychologique."
 ---
 
 # Chaos;Child

@@ -18,89 +18,89 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/26
 tags: [jeu, audited, shooter]
 observations:
   - id: wikidata-q2270739:obs-coffre-aleatoire-01
-    author: audit-stream-10-experimental-fin
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/coffre-aleatoire
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Modele complet a achat unique sans aucune mecanique de coffre aleatoire ni tirage de recompense payant."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Trigger Heart Exelica."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2270739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2270739
-        quote: "Audit structurel [coffre-aleatoire] sur wikidata-q2270739 (Trigger Heart Exelica) : jeu commercial sans caisses de butin payantes."
+      - source_url: https://store.steampowered.com/app/2685590/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2685590/
+        quote: "Vérification Steam Storefront API (AppID 2685590) [coffre-aleatoire -> not_observed] sur wikidata-q2270739 (Trigger Heart Exelica) : modèle d'achat direct sans achats intégrés (catégorie 35 absente), aucun tirage payant aléatoire."
   - id: wikidata-q2270739:obs-monnaie-intermediaire-01
-    author: audit-stream-10-experimental-fin
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/monnaie-intermediaire
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Economie de jeu fermee sans boutique de devises virtuelles ou conversion monetaire en argent reel."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Trigger Heart Exelica."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2270739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2270739
-        quote: "Audit structurel [monnaie-intermediaire] sur wikidata-q2270739 (Trigger Heart Exelica) : absence de monnaie virtuelle intermediaire payante."
+      - source_url: https://store.steampowered.com/app/2685590/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2685590/
+        quote: "Vérification Steam Storefront API (AppID 2685590) [monnaie-intermediaire -> not_observed] sur wikidata-q2270739 (Trigger Heart Exelica) : absence de devise virtuelle payante en paquets."
   - id: wikidata-q2270739:obs-passe-saisonnier-expirant-01
-    author: audit-stream-10-experimental-fin
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/passe-saisonnier-expirant
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Contenu integralement accessible et perenne sans passe de combat saisonnier ni expiration de recompenses."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Trigger Heart Exelica."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2270739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2270739
-        quote: "Audit structurel [passe-saisonnier-expirant] sur wikidata-q2270739 (Trigger Heart Exelica) : experience complete perenne sans passe saisonnier a decompte."
+      - source_url: https://store.steampowered.com/app/2685590/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2685590/
+        quote: "Vérification Steam Storefront API (AppID 2685590) [passe-saisonnier-expirant -> not_observed] sur wikidata-q2270739 (Trigger Heart Exelica) : aucun battle pass expirant payant."
   - id: wikidata-q2270739:obs-fausse-urgence-01
-    author: audit-stream-10-experimental-fin
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/fausse-urgence
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Absence de boutique d'objets rotative avec minuteurs ou d'offres ephemeres induisant une fausse urgence."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Trigger Heart Exelica."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2270739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2270739
-        quote: "Audit structurel [fausse-urgence] sur wikidata-q2270739 (Trigger Heart Exelica) : absence de rotation artificielle et de marketing de FOMO."
+      - source_url: https://store.steampowered.com/app/2685590/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2685590/
+        quote: "Vérification Steam Storefront API (AppID 2685590) [fausse-urgence -> not_observed] sur wikidata-q2270739 (Trigger Heart Exelica) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wikidata-q2270739:obs-avantage-competitif-payant-01
-    author: audit-stream-10-experimental-fin
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Progression et competences fondees exclusivement sur l'avancement en jeu sans bonus pay-to-win."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Trigger Heart Exelica."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2270739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2270739
-        quote: "Audit structurel [avantage-competitif-payant] sur wikidata-q2270739 (Trigger Heart Exelica) : puissance et maitrise fondees purement sur le jeu."
+      - source_url: https://store.steampowered.com/app/2685590/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2685590/
+        quote: "Vérification Steam Storefront API (AppID 2685590) [avantage-competitif-payant -> not_observed] sur wikidata-q2270739 (Trigger Heart Exelica) : équité de progression sans avantage pay-to-win."
   - id: wikidata-q2270739:obs-systeme-energie-01
-    author: audit-stream-10-experimental-fin
+    author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/systeme-energie
     result: not_observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Parties libres sans jauge d'endurance ni limitation du temps de jeu par minuteries de recharge."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Trigger Heart Exelica."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2270739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2270739
-        quote: "Audit structurel [systeme-energie] sur wikidata-q2270739 (Trigger Heart Exelica) : sessions sans contrainte de compteur d'energie."
+      - source_url: https://store.steampowered.com/app/2685590/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2685590/
+        quote: "Vérification Steam Storefront API (AppID 2685590) [systeme-energie -> not_observed] sur wikidata-q2270739 (Trigger Heart Exelica) : temps de jeu illimité sans jauge d'endurance."
 ---
 
 # Trigger Heart Exelica

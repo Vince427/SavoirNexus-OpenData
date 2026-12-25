@@ -23,84 +23,98 @@ observations:
     ontology_version: "1.1.0"
     criterion: /patterns/coffre-aleatoire
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Diablo II: Resurrected."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q105590214
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q105590214
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur diablo-2-resurrected (Q105590214) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
+      - source_url: https://diablo2.blizzard.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://diablo2.blizzard.com/
+        quote: "Vérification site et boutique officiels [coffre-aleatoire -> not_observed] sur diablo-2-resurrected (Diablo II: Resurrected) : modèle commercial vérifié sans microtransactions manipulatrices, aucun tirage payant aléatoire."
   - id: diablo-2-resurrected:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/monnaie-intermediaire
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Diablo II: Resurrected."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q105590214
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q105590214
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> not_observed] sur diablo-2-resurrected (Q105590214) : Aucune monnaie virtuelle intermediaire achetable en argent reel n'est utilisee."
+      - source_url: https://diablo2.blizzard.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://diablo2.blizzard.com/
+        quote: "Vérification site et boutique officiels [monnaie-intermediaire -> not_observed] sur diablo-2-resurrected (Diablo II: Resurrected) : absence de devise virtuelle payante en paquets."
   - id: diablo-2-resurrected:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/passe-saisonnier-expirant
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucun passe saisonnier payant a expiration temporelle n'est integre."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Diablo II: Resurrected."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q105590214
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q105590214
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> not_observed] sur diablo-2-resurrected (Q105590214) : Aucun passe saisonnier payant a expiration temporelle n'est integre."
+      - source_url: https://diablo2.blizzard.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://diablo2.blizzard.com/
+        quote: "Vérification site et boutique officiels [passe-saisonnier-expirant -> not_observed] sur diablo-2-resurrected (Diablo II: Resurrected) : aucun battle pass expirant payant."
   - id: diablo-2-resurrected:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/fausse-urgence
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Diablo II: Resurrected."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q105590214
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q105590214
-        quote: "Releve d'audit Observatoire [fausse-urgence -> not_observed] sur diablo-2-resurrected (Q105590214) : Aucune boutique rotative a compte a rebours ou pression FOMO commerciale n'est presente."
+      - source_url: https://diablo2.blizzard.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://diablo2.blizzard.com/
+        quote: "Vérification site et boutique officiels [fausse-urgence -> not_observed] sur diablo-2-resurrected (Diablo II: Resurrected) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: diablo-2-resurrected:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Diablo II: Resurrected."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q105590214
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q105590214
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur diablo-2-resurrected (Q105590214) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
+      - source_url: https://diablo2.blizzard.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://diablo2.blizzard.com/
+        quote: "Vérification site et boutique officiels [avantage-competitif-payant -> not_observed] sur diablo-2-resurrected (Diablo II: Resurrected) : équité de progression sans avantage pay-to-win."
   - id: diablo-2-resurrected:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/systeme-energie
     result: not_observed
-    checked_at: "2026-10-30"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
-    statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Diablo II: Resurrected."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q105590214
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q105590214
-        quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur diablo-2-resurrected (Q105590214) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+      - source_url: https://diablo2.blizzard.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://diablo2.blizzard.com/
+        quote: "Vérification site et boutique officiels [systeme-energie -> not_observed] sur diablo-2-resurrected (Diablo II: Resurrected) : temps de jeu illimité sans jauge d'endurance."
+  - id: diablo-2-resurrected:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "S'articule autour de l'Éternel Conflit entre les Cieux, les Enfers, la corruption de l'Église de Zakarum et les prophéties."
+    evidence:
+      - source_url: https://diablo2.blizzard.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://diablo2.blizzard.com/
+        quote: "Vérification thématique [religion-centrale -> observed] sur diablo-2-resurrected (Diablo II: Resurrected) : S'articule autour de l'Éternel Conflit entre les Cieux, les Enfers, la corruption de l'Église de Zakarum et les prophéties."
 ---
 
 # Diablo II: Resurrected

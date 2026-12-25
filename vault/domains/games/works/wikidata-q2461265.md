@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu de cartes PS3 nécessitant l'achat de boosters physiques aléatoires de cartes à scanner pour construire des decks compétitifs en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2461265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2461265
+      - source_url: http://www.eyeofjudgment.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.eyeofjudgment.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2461265 (The Eye of Judgment) [OBSERVED] : Jeu de cartes PS3 nécessitant l'achat de boosters physiques aléatoires de cartes à scanner pour construire des decks compétitifs en ligne."
   - id: wikidata-q2461265:obs-monnaie-intermediaire-01
     author: audit-stream-9-tactics-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2461265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2461265
+      - source_url: http://www.eyeofjudgment.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.eyeofjudgment.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2461265 (The Eye of Judgment) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q2461265:obs-passe-saisonnier-expirant-01
     author: audit-stream-9-tactics-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2461265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2461265
+      - source_url: http://www.eyeofjudgment.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.eyeofjudgment.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2461265 (The Eye of Judgment) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q2461265:obs-fausse-urgence-01
     author: audit-stream-9-tactics-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2461265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2461265
+      - source_url: http://www.eyeofjudgment.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.eyeofjudgment.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2461265 (The Eye of Judgment) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q2461265:obs-avantage-competitif-payant-01
     author: audit-stream-9-tactics-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de cartes PS3 nécessitant l'achat de boosters physiques aléatoires de cartes à scanner pour construire des decks compétitifs en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2461265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2461265
+      - source_url: http://www.eyeofjudgment.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.eyeofjudgment.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2461265 (The Eye of Judgment) [OBSERVED] : Jeu de cartes PS3 nécessitant l'achat de boosters physiques aléatoires de cartes à scanner pour construire des decks compétitifs en ligne."
   - id: wikidata-q2461265:obs-systeme-energie-01
     author: audit-stream-9-tactics-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2461265
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2461265
+      - source_url: http://www.eyeofjudgment.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.eyeofjudgment.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2461265 (The Eye of Judgment) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
 ---
 

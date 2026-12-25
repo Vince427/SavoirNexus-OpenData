@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG F2P de Sega avec monnaie premium (AC / ARKS Cash et Star Gems), tickets de loterie gacha temporaires (AC Scratch Tickets), Mission Pass saisonnier, et boosters/extensions d'inventaire/Premium Set."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2709892
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2709892
+      - source_url: https://store.steampowered.com/app/1056640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056640/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2709892 (Phantasy Star Online 2) [OBSERVED] : MMORPG F2P de Sega avec monnaie premium (AC / ARKS Cash et Star Gems), tickets de loterie gacha temporaires (AC Scratch Tickets), Mission Pass saisonnier, et boosters/extensions d'inventaire/Premium Set."
   - id: wikidata-q2709892:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG F2P de Sega avec monnaie premium (AC / ARKS Cash et Star Gems), tickets de loterie gacha temporaires (AC Scratch Tickets), Mission Pass saisonnier, et boosters/extensions d'inventaire/Premium Set."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2709892
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2709892
+      - source_url: https://store.steampowered.com/app/1056640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056640/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2709892 (Phantasy Star Online 2) [OBSERVED] : MMORPG F2P de Sega avec monnaie premium (AC / ARKS Cash et Star Gems), tickets de loterie gacha temporaires (AC Scratch Tickets), Mission Pass saisonnier, et boosters/extensions d'inventaire/Premium Set."
   - id: wikidata-q2709892:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMORPG F2P de Sega avec monnaie premium (AC / ARKS Cash et Star Gems), tickets de loterie gacha temporaires (AC Scratch Tickets), Mission Pass saisonnier, et boosters/extensions d'inventaire/Premium Set."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2709892
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2709892
+      - source_url: https://store.steampowered.com/app/1056640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056640/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2709892 (Phantasy Star Online 2) [OBSERVED] : MMORPG F2P de Sega avec monnaie premium (AC / ARKS Cash et Star Gems), tickets de loterie gacha temporaires (AC Scratch Tickets), Mission Pass saisonnier, et boosters/extensions d'inventaire/Premium Set."
   - id: wikidata-q2709892:obs-fausse-urgence-01
     author: audit-stream-1-action-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG F2P de Sega avec monnaie premium (AC / ARKS Cash et Star Gems), tickets de loterie gacha temporaires (AC Scratch Tickets), Mission Pass saisonnier, et boosters/extensions d'inventaire/Premium Set."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2709892
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2709892
+      - source_url: https://store.steampowered.com/app/1056640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056640/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2709892 (Phantasy Star Online 2) [OBSERVED] : MMORPG F2P de Sega avec monnaie premium (AC / ARKS Cash et Star Gems), tickets de loterie gacha temporaires (AC Scratch Tickets), Mission Pass saisonnier, et boosters/extensions d'inventaire/Premium Set."
   - id: wikidata-q2709892:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG F2P de Sega avec monnaie premium (AC / ARKS Cash et Star Gems), tickets de loterie gacha temporaires (AC Scratch Tickets), Mission Pass saisonnier, et boosters/extensions d'inventaire/Premium Set."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2709892
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2709892
+      - source_url: https://store.steampowered.com/app/1056640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056640/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2709892 (Phantasy Star Online 2) [OBSERVED] : MMORPG F2P de Sega avec monnaie premium (AC / ARKS Cash et Star Gems), tickets de loterie gacha temporaires (AC Scratch Tickets), Mission Pass saisonnier, et boosters/extensions d'inventaire/Premium Set."
   - id: wikidata-q2709892:obs-systeme-energie-01
     author: audit-stream-1-action-b2
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2709892
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2709892
+      - source_url: https://store.steampowered.com/app/1056640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056640/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2709892 (Phantasy Star Online 2) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q2709892:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -116,6 +116,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1056640/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056640/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q2709892 (Phantasy Star Online 2) : présence attestée de XIGNCODE3 sur la version PC."
+  - id: wikidata-q2709892:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'Arks Cash (AC) de Phantasy Star Online 2 est vendu par paliers fixes (500, 1 000, 2 200) décalés des tickets AC Scratch (200 ou 2 200) et lots."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1056640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056640/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q2709892 (Phantasy Star Online 2) : L'Arks Cash (AC) de Phantasy Star Online 2 est vendu par paliers fixes (500, 1 000, 2 200) décalés des tickets AC Scratch (200 ou 2 200) et lots."
+  - id: wikidata-q2709892:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Phantasy Star Online 2 intègre des tampons de connexion quotidienne croissants et un calendrier d'assiduité."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1056640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1056640/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q2709892 (Phantasy Star Online 2) : Phantasy Star Online 2 intègre des tampons de connexion quotidienne croissants et un calendrier d'assiduité."
 ---
 
 # Phantasy Star Online 2

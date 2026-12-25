@@ -101,6 +101,20 @@ observations:
       - source_url: https://store.steampowered.com/app/113200/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/113200/
         quote: "Audit structurel [systeme-energie] sur wikidata-q1041427 (The Binding of Isaac) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q1041427:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur l'allégorie biblique du sacrifice d'Isaac et critique le fondamentalisme religieux familial."
+    evidence:
+      - source_url: https://store.steampowered.com/app/113200/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/113200/
+        quote: "Vérification thématique [religion-centrale -> observed] sur wikidata-q1041427 (The Binding of Isaac) : Repose sur l'allégorie biblique du sacrifice d'Isaac et critique le fondamentalisme religieux familial."
 ---
 
 # The Binding of Isaac

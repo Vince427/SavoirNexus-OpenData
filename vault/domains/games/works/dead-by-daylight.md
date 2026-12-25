@@ -177,6 +177,62 @@ observations:
       - source_url: https://store.steampowered.com/app/381210/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381210/
         quote: "Audit Palier 2 [paquet-force -> observed] sur dead-by-daylight : Les Cellules d'Ora sont vendues par paquets fixes (500, 1 100, 2 250, 4 025, 6 000, 12 500) décalés des prix de nombreux ensembles cosmétiqu"
+  - id: dead-by-daylight:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les tueurs, survivants et tenues de Dead by Daylight s'achètent directement à contenu déterminé sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur dead-by-daylight (Dead by Daylight) : Les tueurs, survivants et tenues de Dead by Daylight s'achètent directement à contenu déterminé sans coffres aléatoires payants."
+  - id: dead-by-daylight:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les collections et packs de tenues de Dead by Daylight affichent en permanence un prix barré par rapport au coût unitaire additionné."
+    evidence:
+      - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur dead-by-daylight (Dead by Daylight) : Les collections et packs de tenues de Dead by Daylight affichent en permanence un prix barré par rapport au coût unitaire additionné."
+  - id: dead-by-daylight:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Classé PEGI 18 / ESRB M (Blood and Gore) : empalements sur crochets, saignements abondants et exécutions Mori graphiques."
+    evidence:
+      - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur dead-by-daylight (Dead by Daylight) : Classé PEGI 18 / ESRB M (Blood and Gore) : empalements sur crochets, saignements abondants et exécutions Mori graphiques."
+  - id: dead-by-daylight:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Jeu d'horreur asymétrique soutenu centré sur la traque par des tueurs en série, l'angoisse permanente et les sursauts."
+    evidence:
+      - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        quote: "Audit Palier 2-3 [horreur -> observed] sur dead-by-daylight (Dead by Daylight) : Jeu d'horreur asymétrique soutenu centré sur la traque par des tueurs en série, l'angoisse permanente et les sursauts."
 ---
 
 # Dead by Daylight

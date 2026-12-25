@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : FPS F2P asiatique (Nexon) intégrant Nexon Cash, caisses/décodeurs aléatoires, armes à statistiques améliorées pour certains modes et promotions temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4036613
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4036613
+      - source_url: http://csonline2.nexon.com/main/index.aspx
+        archive_url: https://web.archive.org/web/20261224000000/http://csonline2.nexon.com/main/index.aspx
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q4036613 (Counter-Strike Online 2) [OBSERVED] : FPS F2P asiatique (Nexon) intégrant Nexon Cash, caisses/décodeurs aléatoires, armes à statistiques améliorées pour certains modes et promotions temporaires."
   - id: wikidata-q4036613:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : FPS F2P asiatique (Nexon) intégrant Nexon Cash, caisses/décodeurs aléatoires, armes à statistiques améliorées pour certains modes et promotions temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4036613
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4036613
+      - source_url: http://csonline2.nexon.com/main/index.aspx
+        archive_url: https://web.archive.org/web/20261224000000/http://csonline2.nexon.com/main/index.aspx
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q4036613 (Counter-Strike Online 2) [OBSERVED] : FPS F2P asiatique (Nexon) intégrant Nexon Cash, caisses/décodeurs aléatoires, armes à statistiques améliorées pour certains modes et promotions temporaires."
   - id: wikidata-q4036613:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4036613
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4036613
+      - source_url: http://csonline2.nexon.com/main/index.aspx
+        archive_url: https://web.archive.org/web/20261224000000/http://csonline2.nexon.com/main/index.aspx
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q4036613 (Counter-Strike Online 2) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q4036613:obs-fausse-urgence-01
     author: audit-stream-3-horror-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : FPS F2P asiatique (Nexon) intégrant Nexon Cash, caisses/décodeurs aléatoires, armes à statistiques améliorées pour certains modes et promotions temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4036613
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4036613
+      - source_url: http://csonline2.nexon.com/main/index.aspx
+        archive_url: https://web.archive.org/web/20261224000000/http://csonline2.nexon.com/main/index.aspx
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q4036613 (Counter-Strike Online 2) [OBSERVED] : FPS F2P asiatique (Nexon) intégrant Nexon Cash, caisses/décodeurs aléatoires, armes à statistiques améliorées pour certains modes et promotions temporaires."
   - id: wikidata-q4036613:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : FPS F2P asiatique (Nexon) intégrant Nexon Cash, caisses/décodeurs aléatoires, armes à statistiques améliorées pour certains modes et promotions temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4036613
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4036613
+      - source_url: http://csonline2.nexon.com/main/index.aspx
+        archive_url: https://web.archive.org/web/20261224000000/http://csonline2.nexon.com/main/index.aspx
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q4036613 (Counter-Strike Online 2) [OBSERVED] : FPS F2P asiatique (Nexon) intégrant Nexon Cash, caisses/décodeurs aléatoires, armes à statistiques améliorées pour certains modes et promotions temporaires."
   - id: wikidata-q4036613:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4036613
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4036613
+      - source_url: http://csonline2.nexon.com/main/index.aspx
+        archive_url: https://web.archive.org/web/20261224000000/http://csonline2.nexon.com/main/index.aspx
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q4036613 (Counter-Strike Online 2) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q4036613:obs-anti-triche-noyau-01
     author: savoirnexus-editorial

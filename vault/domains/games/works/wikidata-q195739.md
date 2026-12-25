@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q195739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q195739
+      - source_url: http://www.twinity.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.twinity.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q195739 (Twinity) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q195739:obs-monnaie-intermediaire-01
     author: audit-stream-8-sandbox-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Monde virtuel 3D en ligne F2P utilisant une monnaie virtuelle payante en argent réel (Globals) et un abonnement VIP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q195739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q195739
+      - source_url: http://www.twinity.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.twinity.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q195739 (Twinity) [OBSERVED] : Monde virtuel 3D en ligne F2P utilisant une monnaie virtuelle payante en argent réel (Globals) et un abonnement VIP."
   - id: wikidata-q195739:obs-passe-saisonnier-expirant-01
     author: audit-stream-8-sandbox-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q195739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q195739
+      - source_url: http://www.twinity.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.twinity.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q195739 (Twinity) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q195739:obs-fausse-urgence-01
     author: audit-stream-8-sandbox-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q195739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q195739
+      - source_url: http://www.twinity.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.twinity.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q195739 (Twinity) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q195739:obs-avantage-competitif-payant-01
     author: audit-stream-8-sandbox-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q195739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q195739
+      - source_url: http://www.twinity.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.twinity.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q195739 (Twinity) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q195739:obs-systeme-energie-01
     author: audit-stream-8-sandbox-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q195739
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q195739
+      - source_url: http://www.twinity.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://www.twinity.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q195739 (Twinity) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

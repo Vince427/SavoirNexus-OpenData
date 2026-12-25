@@ -145,6 +145,34 @@ observations:
       - source_url: https://store.steampowered.com/app/2668080/
         archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2668080/
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur snowbreak-containment-zone : affichage explicite des probabilités."
+  - id: snowbreak-containment-zone:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La montée des manifestations et matériaux de logistique est bridée par la Présence quotidienne, rechargeable en monnaie payante."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2668080/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2668080/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur snowbreak-containment-zone (Snowbreak: Containment Zone) : La montée des manifestations et matériaux de logistique est bridée par la Présence quotidienne, rechargeable en monnaie payante."
+  - id: snowbreak-containment-zone:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les lots d'approvisionnement en boutique affichent des pourcentages de réduction permanents dès leur mise en vente."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2668080/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2668080/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur snowbreak-containment-zone (Snowbreak: Containment Zone) : Les lots d'approvisionnement en boutique affichent des pourcentages de réduction permanents dès leur mise en vente."
 ---
 
 # Snowbreak: Containment Zone

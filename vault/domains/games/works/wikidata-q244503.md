@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q244503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q244503
+      - source_url: https://www.erepublik.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.erepublik.com
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q244503 (ERepublik) [OBSERVED] : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
   - id: wikidata-q244503:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q244503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q244503
+      - source_url: https://www.erepublik.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.erepublik.com
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q244503 (ERepublik) [OBSERVED] : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
   - id: wikidata-q244503:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q244503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q244503
+      - source_url: https://www.erepublik.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.erepublik.com
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q244503 (ERepublik) [OBSERVED] : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
   - id: wikidata-q244503:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q244503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q244503
+      - source_url: https://www.erepublik.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.erepublik.com
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q244503 (ERepublik) [OBSERVED] : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
   - id: wikidata-q244503:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q244503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q244503
+      - source_url: https://www.erepublik.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.erepublik.com
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q244503 (ERepublik) [OBSERVED] : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
   - id: wikidata-q244503:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q244503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q244503
+      - source_url: https://www.erepublik.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.erepublik.com
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q244503 (ERepublik) [OBSERVED] : MMO stratégique par navigateur F2P : Gold, packs/coffres aléatoires, passes d'événements, offres limitées, barres d'énergie et achat direct de puissance militaire/économique."
 ---
 

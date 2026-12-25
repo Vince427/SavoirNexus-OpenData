@@ -215,6 +215,62 @@ observations:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
         archive_url: https://web.archive.org/web/20261224000000/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Vérification [connexion-permanente-solo -> observed] sur diablo-immortal : campagne solo inaccessible sans connexion permanente aux serveurs Blizzard."
+  - id: diablo-immortal:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les boutons de dépense d'Orbes éternels et d'achat rapide d'Emblèmes légendaires sont intégrés directement dans le flux de lancement des Failles ancestrales et d'amélioration d'équipement."
+    evidence:
+      - source_url: https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur diablo-immortal (Diablo Immortal) : Les boutons de dépense d'Orbes éternels et d'achat rapide d'Emblèmes légendaires sont intégrés directement dans le flux de lancement des Failles ancestrales et d'amélioration d'équipement."
+  - id: diablo-immortal:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le Cycle du Conflit et les Guerres des Ombres affichent nominativement la participation quotidienne de chaque membre du clan ; l'absence d'un joueur pénalise directement le classement collectif."
+    evidence:
+      - source_url: https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur diablo-immortal (Diablo Immortal) : Le Cycle du Conflit et les Guerres des Ombres affichent nominativement la participation quotidienne de chaque membre du clan ; l'absence d'un joueur pénalise directement le classement collectif."
+  - id: diablo-immortal:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique déclenche des lots personnalisés liés aux paliers de progression ou de blocage et des offres segmentées variant d'un compte à l'autre."
+    evidence:
+      - source_url: https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur diablo-immortal (Diablo Immortal) : La boutique déclenche des lots personnalisés liés aux paliers de progression ou de blocage et des offres segmentées variant d'un compte à l'autre."
+  - id: diablo-immortal:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Combats sanglants comportant éclaboussures de sang, corps mutilés et violence démoniaque explicite (PEGI 16+ / ESRB M)."
+    evidence:
+      - source_url: https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur diablo-immortal (Diablo Immortal) : Combats sanglants comportant éclaboussures de sang, corps mutilés et violence démoniaque explicite (PEGI 16+ / ESRB M)."
 ---
 
 # Diablo Immortal

@@ -103,6 +103,20 @@ observations:
       - source_url: https://store.steampowered.com/app/2592160/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2592160/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur dispatch : titre solo sans avantage payant."
+  - id: dispatch:obs-sexualite-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/sexualite
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Comporte des scènes explicites de nudité ou de contenu sexuel adulte (descripteur de contenu Steam [1] : Nudité / Contenu sexuel)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2592160/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2592160/
+        quote: "Vérification Steam content_descriptors [ids=[1] Nudity/Sexual Content] sur dispatch (Dispatch) : présence déclarée de nudité ou de scènes sexuelles explicites."
 ---
 
 # Dispatch

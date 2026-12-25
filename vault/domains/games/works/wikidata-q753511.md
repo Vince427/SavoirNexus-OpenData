@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Pionnier des loot boxes sur console/PC dans son mode multijoueur coopératif : vente de **Reinforcement Packs** aléatoires (Recruit, Veteran, Spectre, Premium Spectre Packs) contre de l'argent réel / **BioWare Points**, contenant armes (niveaux I à X), classes et consommables."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q753511
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q753511
+      - source_url: https://store.steampowered.com/app/1238020/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238020/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q753511 (Mass Effect 3) [OBSERVED] : Pionnier des loot boxes sur console/PC dans son mode multijoueur coopératif : vente de **Reinforcement Packs** aléatoires (Recruit, Veteran, Spectre, Premium Spectre Packs) contre de l'argent réel / **BioWare Points**, contenant armes (niveaux I à X), classes et consommables."
   - id: wikidata-q753511:obs-monnaie-intermediaire-01
     author: audit-stream-1-action
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Pionnier des loot boxes sur console/PC dans son mode multijoueur coopératif : vente de **Reinforcement Packs** aléatoires (Recruit, Veteran, Spectre, Premium Spectre Packs) contre de l'argent réel / **BioWare Points**, contenant armes (niveaux I à X), classes et consommables."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q753511
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q753511
+      - source_url: https://store.steampowered.com/app/1238020/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238020/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q753511 (Mass Effect 3) [OBSERVED] : Pionnier des loot boxes sur console/PC dans son mode multijoueur coopératif : vente de **Reinforcement Packs** aléatoires (Recruit, Veteran, Spectre, Premium Spectre Packs) contre de l'argent réel / **BioWare Points**, contenant armes (niveaux I à X), classes et consommables."
   - id: wikidata-q753511:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q753511
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q753511
+      - source_url: https://store.steampowered.com/app/1238020/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238020/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q753511 (Mass Effect 3) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q753511:obs-fausse-urgence-01
     author: audit-stream-1-action
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q753511
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q753511
+      - source_url: https://store.steampowered.com/app/1238020/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238020/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q753511 (Mass Effect 3) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q753511:obs-avantage-competitif-payant-01
     author: audit-stream-1-action
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Pionnier des loot boxes sur console/PC dans son mode multijoueur coopératif : vente de **Reinforcement Packs** aléatoires (Recruit, Veteran, Spectre, Premium Spectre Packs) contre de l'argent réel / **BioWare Points**, contenant armes (niveaux I à X), classes et consommables."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q753511
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q753511
+      - source_url: https://store.steampowered.com/app/1238020/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238020/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q753511 (Mass Effect 3) [OBSERVED] : Pionnier des loot boxes sur console/PC dans son mode multijoueur coopératif : vente de **Reinforcement Packs** aléatoires (Recruit, Veteran, Spectre, Premium Spectre Packs) contre de l'argent réel / **BioWare Points**, contenant armes (niveaux I à X), classes et consommables."
   - id: wikidata-q753511:obs-systeme-energie-01
     author: audit-stream-1-action
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q753511
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q753511
+      - source_url: https://store.steampowered.com/app/1238020/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238020/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q753511 (Mass Effect 3) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q753511:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs de renfort multijoueur payants de Mass Effect 3 ne divulguaient aucun taux de tirage."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1238020/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238020/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q753511 (Mass Effect 3) : Les packs de renfort multijoueur payants de Mass Effect 3 ne divulguaient aucun taux de tirage."
 ---
 
 # Mass Effect 3

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3041679
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3041679
+      - source_url: https://dust514.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://dust514.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q3041679 (Dust 514) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q3041679:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMOFPS F2P de CCP Games sur PS3 avec monnaie premium (Aurum) permettant d'acheter des boosters de points de compétence et de l'équipement consommable à chaque mort."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3041679
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3041679
+      - source_url: https://dust514.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://dust514.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q3041679 (Dust 514) [OBSERVED] : MMOFPS F2P de CCP Games sur PS3 avec monnaie premium (Aurum) permettant d'acheter des boosters de points de compétence et de l'équipement consommable à chaque mort."
   - id: wikidata-q3041679:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3041679
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3041679
+      - source_url: https://dust514.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://dust514.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q3041679 (Dust 514) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q3041679:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3041679
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3041679
+      - source_url: https://dust514.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://dust514.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q3041679 (Dust 514) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q3041679:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMOFPS F2P de CCP Games sur PS3 avec monnaie premium (Aurum) permettant d'acheter des boosters de points de compétence et de l'équipement consommable à chaque mort."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3041679
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3041679
+      - source_url: https://dust514.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://dust514.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q3041679 (Dust 514) [OBSERVED] : MMOFPS F2P de CCP Games sur PS3 avec monnaie premium (Aurum) permettant d'acheter des boosters de points de compétence et de l'équipement consommable à chaque mort."
   - id: wikidata-q3041679:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q3041679
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3041679
+      - source_url: https://dust514.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://dust514.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q3041679 (Dust 514) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

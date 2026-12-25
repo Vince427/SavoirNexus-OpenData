@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/413410/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/413410/
         quote: "Audit structurel [systeme-energie] sur wikidata-q1035512 (Danganronpa : Trigger Happy Havoc) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q1035512:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Inclut une enquête centrale portant explicitement sur le suicide d'un élève (Sakura Ogami)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/413410/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/413410/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q1035512 (Danganronpa : Trigger Happy Havoc) : Inclut une enquête centrale portant explicitement sur le suicide d'un élève (Sakura Ogami)."
 ---
 
 # Danganronpa : Trigger Happy Havoc

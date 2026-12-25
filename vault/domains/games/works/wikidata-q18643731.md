@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Cristaux de héros aléatoires (Grandmaster, Cavalier, Paragon, Valiant) ouverts contre Units ou argent réel pour tirer des champions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18643731
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18643731
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
         quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q18643731 : tirages gacha de champions par cristaux payants à probabilités faibles."
   - id: wikidata-q18643731:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Vente de packs d'Units contre argent réel servant de monnaie centrale pour les cristaux, réanimations et recharges d'énergie."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18643731
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18643731
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q18643731 : monnaie premium Units achetée en paquets sur mobile et Steam."
   - id: wikidata-q18643731:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Double Track / Platinum Track saisonnier payant et Summoner's Sigil à paliers ou bénéfices expirant à l'issue du cycle."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18643731
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18643731
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q18643731 : passe payant Platinum Track et abonnement temporisé à récompenses expirantes."
   - id: wikidata-q18643731:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Offres flash événementielles (Cyber Weekend, Banquet), cristaux éphémères et expirations dans la réserve Stash."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18643731
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18643731
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q18643731 : promotions temporaires limitées et minuteurs d'expiration des récompenses."
   - id: wikidata-q18643731:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Champions 6/7 étoiles tirés, maîtrises, éveils et objets de réanimation décisifs en Battlegrounds PvP, Arènes et Alliance War."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18643731
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18643731
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
         quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q18643731 : puissance directe des champions et objets en Battlegrounds et Alliance War PvP."
   - id: wikidata-q18643731:obs-systeme-energie-01
     criterion: systeme-energie
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2013-2014-batch-audit.md
     statement: "Jauge de Quest Energy limitant l'avancée sur les nœuds de quêtes scénarisées et événementielles, rechargeable contre Units."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18643731
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18643731
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q18643731 : consommation de Quest Energy par déplacement et recharges payantes en Units."
   - id: wikidata-q18643731:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -170,6 +170,76 @@ observations:
       - source_url: https://store.steampowered.com/app/3127280/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
         quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wikidata-q18643731 : Les cristaux payants de Marvel : Tournoi des champions publient des taux agrégés par nombre d'étoiles sans pondération détaillée par champio"
+  - id: wikidata-q18643731:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Unités de Marvel : Tournoi des champions sont vendues en paliers fixes (135, 275, 850, 1 450, 3 100) décalés des offres à 1 000, 3 000 ou 5 000 Unités."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q18643731 (Marvel : Tournoi des champions) : Les Unités de Marvel : Tournoi des champions sont vendues en paliers fixes (135, 275, 850, 1 450, 3 100) décalés des offres à 1 000, 3 000 ou 5 000 Unités."
+  - id: wikidata-q18643731:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Marvel : Tournoi des champions affiche des pop-ups d'offres en Unités entre les combats et des boutons de réanimation directe sans confirmation renforcée."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wikidata-q18643731 (Marvel : Tournoi des champions) : Marvel : Tournoi des champions affiche des pop-ups d'offres en Unités entre les combats et des boutons de réanimation directe sans confirmation renforcée."
+  - id: wikidata-q18643731:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "En cas de défaite en quête, Marvel : Tournoi des champions met en avant l'abandon de toutes les récompenses accumulées face au bouton de réanimation en Unités."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur wikidata-q18643731 (Marvel : Tournoi des champions) : En cas de défaite en quête, Marvel : Tournoi des champions met en avant l'abandon de toutes les récompenses accumulées face au bouton de réanimation en Unités."
+  - id: wikidata-q18643731:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dans les Quêtes et Guerres d'Alliance de Marvel : Tournoi des champions, les nœuds liés bloquent physiquement la progression des coéquipiers lorsqu'un membre ne se connecte pas à temps."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q18643731 (Marvel : Tournoi des champions) : Dans les Quêtes et Guerres d'Alliance de Marvel : Tournoi des champions, les nœuds liés bloquent physiquement la progression des coéquipiers lorsqu'un membre ne se connecte pas à temps."
+  - id: wikidata-q18643731:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Marvel : Tournoi des champions propose des offres d'Unités et de cristaux fortement segmentées selon le titre de progression et l'historique d'achats."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur wikidata-q18643731 (Marvel : Tournoi des champions) : Marvel : Tournoi des champions propose des offres d'Unités et de cristaux fortement segmentées selon le titre de progression et l'historique d'achats."
 ---
 
 # Marvel : Tournoi des champions

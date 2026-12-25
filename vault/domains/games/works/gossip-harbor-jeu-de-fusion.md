@@ -168,6 +168,48 @@ observations:
       - source_url: https://www.microfun.com/
         archive_url: https://web.archive.org/web/20261224000000/https://www.microfun.com/
         quote: "Audit Palier 2 [tarification-dynamique -> observed] sur gossip-harbor-jeu-de-fusion : Adapte dynamiquement les montants et compositions des offres pop-up d'énergie et de gemmes en fonction du comportement d'achat antérieur du"
+  - id: gossip-harbor-jeu-de-fusion:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les achats de Gemmes, énergie et packs de Gossip Harbor portent sur des lots déterministes sans loot boxes aléatoires payantes."
+    evidence:
+      - source_url: https://www.microfun.com/
+        archive_url: https://web.archive.org/web/20261117000000/https://www.microfun.com/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur gossip-harbor-jeu-de-fusion (Gossip Harbor : jeu de fusion) : Les achats de Gemmes, énergie et packs de Gossip Harbor portent sur des lots déterministes sans loot boxes aléatoires payantes."
+  - id: gossip-harbor-jeu-de-fusion:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les bulles payantes en Gemmes apparaissent directement sur le plateau de fusion de Gossip Harbor, provoquant des dépenses involontaires lors des glisser-déposer."
+    evidence:
+      - source_url: https://www.microfun.com/
+        archive_url: https://web.archive.org/web/20261117000000/https://www.microfun.com/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur gossip-harbor-jeu-de-fusion (Gossip Harbor : jeu de fusion) : Les bulles payantes en Gemmes apparaissent directement sur le plateau de fusion de Gossip Harbor, provoquant des dépenses involontaires lors des glisser-déposer."
+  - id: gossip-harbor-jeu-de-fusion:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les boîtes de dialogue de refus mettent en scène des personnages en détresse et cadrent la fermeture d'offres comme un renoncement aux récompenses accumulées."
+    evidence:
+      - source_url: https://www.microfun.com/
+        archive_url: https://web.archive.org/web/20261117000000/https://www.microfun.com/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur gossip-harbor-jeu-de-fusion (Gossip Harbor : jeu de fusion) : Les boîtes de dialogue de refus mettent en scène des personnages en détresse et cadrent la fermeture d'offres comme un renoncement aux récompenses accumulées."
 ---
 
 # Gossip Harbor : jeu de fusion

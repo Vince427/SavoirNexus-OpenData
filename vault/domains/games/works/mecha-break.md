@@ -117,6 +117,34 @@ observations:
       - source_url: https://store.steampowered.com/app/2452280/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2452280/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur mecha-break (Mecha BREAK) : présence attestée de Anti-Cheat Expert sur la version PC."
+  - id: mecha-break:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La devise payante de Mecha BREAK est vendue par lots forfaitaires fixes laissant un reliquat après l'achat de cosmétiques et pilotes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2452280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2452280/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur mecha-break (Mecha BREAK) : La devise payante de Mecha BREAK est vendue par lots forfaitaires fixes laissant un reliquat après l'achat de cosmétiques et pilotes."
+  - id: mecha-break:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Mecha BREAK commercialise des cosmétiques et pilotes identifiés sans mécanisme de loot box payante."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2452280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2452280/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur mecha-break (Mecha BREAK) : La boutique de Mecha BREAK commercialise des cosmétiques et pilotes identifiés sans mécanisme de loot box payante."
 ---
 
 # Mecha BREAK

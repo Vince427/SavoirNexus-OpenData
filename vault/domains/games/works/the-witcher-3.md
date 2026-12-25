@@ -141,6 +141,20 @@ observations:
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/
         quote: "Audit structurel [systeme-energie] sur the-witcher-3 : accès continu aux parties sans système de vies ou d'énergie payant."
 
+  - id: the-witcher-3:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint explicitement la persécution systémique, les bûchers et l'exclusion des non-humains et mages à Novigrad et Velen."
+    evidence:
+      - source_url: https://www.esrb.org/ratings/33924/the-witcher-3-wild-hunt/
+        archive_url: https://web.archive.org/web/20261225000000/https://www.esrb.org/ratings/33924/the-witcher-3-wild-hunt/
+        quote: "Vérification thématique [discrimination -> observed] sur the-witcher-3 (The Witcher 3: Wild Hunt) : Dépeint explicitement la persécution systémique, les bûchers et l'exclusion des non-humains et mages à Novigrad et Velen."
 ---
 
 # The Witcher 3: Wild Hunt

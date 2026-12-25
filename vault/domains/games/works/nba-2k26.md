@@ -174,6 +174,62 @@ observations:
       - source_url: https://store.steampowered.com/app/3472040/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
         quote: "Audit Palier 2 [probabilites-opaques -> observed] sur nba-2k26 : Les packs MyTEAM publient uniquement des tranches agrégées (« < 2 % ») par niveau de rareté sans détailler la probabilité exacte de chaque c"
+  - id: nba-2k26:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Mode MyTEAM incluant une série de connexions quotidiennes sur 7 jours à valeur croissante réinitialisée au premier jour manqué."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3472040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur nba-2k26 (NBA 2K26) : Mode MyTEAM incluant une série de connexions quotidiennes sur 7 jours à valeur croissante réinitialisée au premier jour manqué."
+  - id: nba-2k26:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les menus MyPLAYER et MyTEAM de NBA 2K26 permettent une dépense rapide de VC sans mécanisme de maintien ni annulation."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3472040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur nba-2k26 (NBA 2K26) : Les menus MyPLAYER et MyTEAM de NBA 2K26 permettent une dépense rapide de VC sans mécanisme de maintien ni annulation."
+  - id: nba-2k26:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'affichage public de la note globale OVR et des tenues dans La Ville alimente l'exclusion sociale des joueurs n'ayant pas accéléré leur progression en VC."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3472040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur nba-2k26 (NBA 2K26) : L'affichage public de la note globale OVR et des tenues dans La Ville alimente l'exclusion sociale des joueurs n'ayant pas accéléré leur progression en VC."
+  - id: nba-2k26:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "NBA 2K26 présente des offres ciblées en jeu variant selon le profil d'activité et l'historique d'achats."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3472040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur nba-2k26 (NBA 2K26) : NBA 2K26 présente des offres ciblées en jeu variant selon le profil d'activité et l'historique d'achats."
 ---
 
 # NBA 2K26

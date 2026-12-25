@@ -172,6 +172,34 @@ observations:
       - source_url: https://store.steampowered.com/app/3513350/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3513350/
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur wuthering-waves : L'écran Détails de chaque bannière Convene publie explicitement avant tirage les probabilités exactes (0,8 % de base 5 étoiles, 1,8 % consol"
+  - id: wuthering-waves:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le farm des Échos et matériaux de compétence est bridé par les Plaques d'ondes quotidiennes, rechargeables par Astrites payantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3513350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3513350/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wuthering-waves (Wuthering Waves) : Le farm des Échos et matériaux de compétence est bridé par les Plaques d'ondes quotidiennes, rechargeables par Astrites payantes."
+  - id: wuthering-waves:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'écran de Convene déclenche la conversion immédiate d'Astrites en Marées par simple validation sans étape de verrouillage distincte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3513350/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3513350/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wuthering-waves (Wuthering Waves) : L'écran de Convene déclenche la conversion immédiate d'Astrites en Marées par simple validation sans étape de verrouillage distincte."
 ---
 
 # Wuthering Waves

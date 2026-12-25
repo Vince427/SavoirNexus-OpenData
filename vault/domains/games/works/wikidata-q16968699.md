@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Battlepacks (Or, Argent, Bronze) achetables en argent réel contenant aléatoirement des bons d'accessoires, camouflages et boosts d'XP, ainsi que des packs « Raccourcis » (Shortcut Kits) débloquant les armes du multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16968699
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16968699
+      - source_url: https://store.steampowered.com/app/1238880/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238880/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q16968699 (Battlefield Hardline) [OBSERVED] : Battlepacks (Or, Argent, Bronze) achetables en argent réel contenant aléatoirement des bons d'accessoires, camouflages et boosts d'XP, ainsi que des packs « Raccourcis » (Shortcut Kits) débloquant les armes du multijoueur."
   - id: wikidata-q16968699:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16968699
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16968699
+      - source_url: https://store.steampowered.com/app/1238880/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238880/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q16968699 (Battlefield Hardline) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q16968699:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16968699
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16968699
+      - source_url: https://store.steampowered.com/app/1238880/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238880/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q16968699 (Battlefield Hardline) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q16968699:obs-fausse-urgence-01
     author: audit-stream-4-indie
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16968699
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16968699
+      - source_url: https://store.steampowered.com/app/1238880/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238880/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q16968699 (Battlefield Hardline) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q16968699:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Battlepacks (Or, Argent, Bronze) achetables en argent réel contenant aléatoirement des bons d'accessoires, camouflages et boosts d'XP, ainsi que des packs « Raccourcis » (Shortcut Kits) débloquant les armes du multijoueur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16968699
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16968699
+      - source_url: https://store.steampowered.com/app/1238880/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238880/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q16968699 (Battlefield Hardline) [OBSERVED] : Battlepacks (Or, Argent, Bronze) achetables en argent réel contenant aléatoirement des bons d'accessoires, camouflages et boosts d'XP, ainsi que des packs « Raccourcis » (Shortcut Kits) débloquant les armes du multijoueur."
   - id: wikidata-q16968699:obs-systeme-energie-01
     author: audit-stream-4-indie
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q16968699
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q16968699
+      - source_url: https://store.steampowered.com/app/1238880/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238880/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q16968699 (Battlefield Hardline) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q16968699:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Battlepacks de Battlefield Hardline n'affichaient aucune probabilité chiffrée avant ouverture."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1238880/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238880/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q16968699 (Battlefield Hardline) : Les Battlepacks de Battlefield Hardline n'affichaient aucune probabilité chiffrée avant ouverture."
 ---
 
 # Battlefield Hardline

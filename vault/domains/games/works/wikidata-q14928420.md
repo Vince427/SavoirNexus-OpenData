@@ -101,6 +101,34 @@ observations:
       - source_url: https://store.steampowered.com/app/253110/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/253110/
         quote: "Audit structurel [systeme-energie] sur wikidata-q14928420 (The Cat Lady) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q14928420:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/253110/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/253110/
+        quote: "Vérification thématique [horreur -> observed] sur wikidata-q14928420 (The Cat Lady) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
+  - id: wikidata-q14928420:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "S'ouvre directement sur la tentative de suicide explicite de la protagoniste Susan Ashworth et explore la dépression suicidaire."
+    evidence:
+      - source_url: https://store.steampowered.com/app/253110/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/253110/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q14928420 (The Cat Lady) : S'ouvre directement sur la tentative de suicide explicite de la protagoniste Susan Ashworth et explore la dépression suicidaire."
 ---
 
 # The Cat Lady

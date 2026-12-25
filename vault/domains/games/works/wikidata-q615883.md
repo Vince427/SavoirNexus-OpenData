@@ -8,7 +8,7 @@ platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "post-apocalyptic video game", "science fiction video game", "climate fiction"]
-monetization_model: premium
+monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q615883
 published_by: /domains/games/orgs/bethesda

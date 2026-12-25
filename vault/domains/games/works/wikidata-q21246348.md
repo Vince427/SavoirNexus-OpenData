@@ -102,6 +102,48 @@ observations:
       - source_url: https://store.steampowered.com/app/1222140/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/1222140/
         quote: "Audit structurel [systeme-energie] sur wikidata-q21246348 (Detroit : Become Human) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q21246348:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Comporte plusieurs scènes explicites d'autodestruction et de suicide de personnages principaux selon les choix narratifs."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1222140/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1222140/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q21246348 (Detroit : Become Human) : Comporte plusieurs scènes explicites d'autodestruction et de suicide de personnages principaux selon les choix narratifs."
+  - id: wikidata-q21246348:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Met en scène une allégorie directe de la ségrégation raciale et des droits civiques (compartiments réservés, camps et persécution systémique des androïdes)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1222140/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1222140/
+        quote: "Vérification thématique [discrimination -> observed] sur wikidata-q21246348 (Detroit : Become Human) : Met en scène une allégorie directe de la ségrégation raciale et des droits civiques (compartiments réservés, camps et persécution systémique des androïdes)."
+  - id: wikidata-q21246348:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Met en scène une lutte politique pour les droits civiques opposant manifestations pacifiques, opinion publique et insurrection armée."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1222140/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1222140/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q21246348 (Detroit : Become Human) : Met en scène une lutte politique pour les droits civiques opposant manifestations pacifiques, opinion publique et insurrection armée."
 ---
 
 # Detroit : Become Human

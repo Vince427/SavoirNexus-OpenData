@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2641452
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2641452
+      - source_url: https://store.steampowered.com/app/226700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/226700/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2641452 (Infestation: Survivor Stories) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q2641452:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de survie PvP payant avec monnaie premium (Gold Credits) permettant d'acheter des munitions, soins, équipements et de payer pour ressusciter instantanément ses personnages morts."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2641452
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2641452
+      - source_url: https://store.steampowered.com/app/226700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/226700/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2641452 (Infestation: Survivor Stories) [OBSERVED] : Jeu de survie PvP payant avec monnaie premium (Gold Credits) permettant d'acheter des munitions, soins, équipements et de payer pour ressusciter instantanément ses personnages morts."
   - id: wikidata-q2641452:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2641452
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2641452
+      - source_url: https://store.steampowered.com/app/226700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/226700/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2641452 (Infestation: Survivor Stories) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q2641452:obs-fausse-urgence-01
     author: audit-stream-3-horror-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2641452
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2641452
+      - source_url: https://store.steampowered.com/app/226700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/226700/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2641452 (Infestation: Survivor Stories) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q2641452:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de survie PvP payant avec monnaie premium (Gold Credits) permettant d'acheter des munitions, soins, équipements et de payer pour ressusciter instantanément ses personnages morts."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2641452
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2641452
+      - source_url: https://store.steampowered.com/app/226700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/226700/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2641452 (Infestation: Survivor Stories) [OBSERVED] : Jeu de survie PvP payant avec monnaie premium (Gold Credits) permettant d'acheter des munitions, soins, équipements et de payer pour ressusciter instantanément ses personnages morts."
   - id: wikidata-q2641452:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2641452
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2641452
+      - source_url: https://store.steampowered.com/app/226700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/226700/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2641452 (Infestation: Survivor Stories) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
 ---
 

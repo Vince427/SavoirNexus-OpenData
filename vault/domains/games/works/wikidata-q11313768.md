@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/413420/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/413420/
         quote: "Audit structurel [systeme-energie] sur wikidata-q11313768 (Danganronpa 2 : Goodbye Despair) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q11313768:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Comporte un cas d'automutilation sévère et de suicide planifié au cœur de l'affaire du chapitre 5."
+    evidence:
+      - source_url: https://store.steampowered.com/app/413420/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/413420/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q11313768 (Danganronpa 2 : Goodbye Despair) : Comporte un cas d'automutilation sévère et de suicide planifié au cœur de l'affaire du chapitre 5."
 ---
 
 # Danganronpa 2 : Goodbye Despair

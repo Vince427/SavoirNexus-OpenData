@@ -100,6 +100,34 @@ observations:
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1150690/OMORI/
         quote: "Audit structurel [systeme-energie] sur omori : accès continu aux parties sans système de vies ou d'énergie payant."
 
+  - id: omori:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1150690/OMORI/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1150690/OMORI/
+        quote: "Vérification thématique [horreur -> observed] sur omori (OMORI) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
+  - id: omori:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Le récit central aborde explicitement le suicide, l'automutilation et la dépression sévère avec avertissement de contenu officiel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1150690/OMORI/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1150690/OMORI/
+        quote: "Vérification thématique [suicide -> observed] sur omori (OMORI) : Le récit central aborde explicitement le suicide, l'automutilation et la dépression sévère avec avertissement de contenu officiel."
 ---
 
 # OMORI

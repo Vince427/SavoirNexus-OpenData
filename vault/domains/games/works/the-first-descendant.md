@@ -142,6 +142,48 @@ observations:
       - source_url: https://store.steampowered.com/app/2074920/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2074920/
         quote: "Audit Palier 2 [paquet-force -> observed] sur the-first-descendant : Le Calibre est vendu par paliers forfaitaires (250, 520, 1 060, 2 750, 5 750) décalés des prix de nombreux personnages et ensembles (300, 90"
+  - id: the-first-descendant:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Événements réguliers d'assiduité quotidienne (Daily Login Check-In) à récompenses croissantes dont les jours manqués empêchent d'atteindre les récompenses finales."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2074920/
+        archive_url: https://web.archive.org/web/20261107000000/https://store.steampowered.com/app/2074920/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur the-first-descendant (The First Descendant) : Événements réguliers d'assiduité quotidienne (Daily Login Check-In) à récompenses croissantes dont les jours manqués empêchent d'atteindre les récompenses finales."
+  - id: the-first-descendant:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de The First Descendant vend des personnages, cosmétiques et matériaux déterministes et publie les taux des objets de gameplay gratuits."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2074920/
+        archive_url: https://web.archive.org/web/20261107000000/https://store.steampowered.com/app/2074920/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur the-first-descendant (The First Descendant) : La boutique de The First Descendant vend des personnages, cosmétiques et matériaux déterministes et publie les taux des objets de gameplay gratuits."
+  - id: the-first-descendant:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La recherche des nouveaux Descendants et Catalyseurs impose des délais de fabrication de 16 à 36 heures réelles contournables instantanément par achat de Calibre."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2074920/
+        archive_url: https://web.archive.org/web/20261107000000/https://store.steampowered.com/app/2074920/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur the-first-descendant (The First Descendant) : La recherche des nouveaux Descendants et Catalyseurs impose des délais de fabrication de 16 à 36 heures réelles contournables instantanément par achat de Calibre."
 ---
 
 # The First Descendant

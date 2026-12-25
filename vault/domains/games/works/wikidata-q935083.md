@@ -9,99 +9,14 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game"]
 monetization_model: premium
-coverage_status: audited
+coverage_status: cataloged
 wikidata_id: Q935083
 published_by: /domains/games/orgs/d3-publisher
 developer: "Papaya Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a0/Ben_10_Ultimate_Alien_-_Cosmic_Destruction.png
-tags: [jeu, audited, action, adventure]
-observations:
-  - id: wikidata-q935083:obs-coffre-aleatoire-01
-    author: audit-stream-3-horror-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/coffre-aleatoire
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Modele complet a achat unique sans aucune mecanique de coffre aleatoire ni tirage de recompense payant."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q935083
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q935083
-        quote: "Audit structurel [coffre-aleatoire] sur wikidata-q935083 (Ben 10 Ultimate Alien: Cosmic Destruction) : jeu commercial sans caisses de butin payantes."
-  - id: wikidata-q935083:obs-monnaie-intermediaire-01
-    author: audit-stream-3-horror-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/monnaie-intermediaire
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Economie de jeu fermee sans boutique de devises virtuelles ou conversion monetaire en argent reel."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q935083
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q935083
-        quote: "Audit structurel [monnaie-intermediaire] sur wikidata-q935083 (Ben 10 Ultimate Alien: Cosmic Destruction) : absence de monnaie virtuelle intermediaire payante."
-  - id: wikidata-q935083:obs-passe-saisonnier-expirant-01
-    author: audit-stream-3-horror-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/passe-saisonnier-expirant
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Contenu integralement accessible et perenne sans passe de combat saisonnier ni expiration de recompenses."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q935083
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q935083
-        quote: "Audit structurel [passe-saisonnier-expirant] sur wikidata-q935083 (Ben 10 Ultimate Alien: Cosmic Destruction) : experience complete perenne sans passe saisonnier a decompte."
-  - id: wikidata-q935083:obs-fausse-urgence-01
-    author: audit-stream-3-horror-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/fausse-urgence
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Absence de boutique d'objets rotative avec minuteurs ou d'offres ephemeres induisant une fausse urgence."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q935083
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q935083
-        quote: "Audit structurel [fausse-urgence] sur wikidata-q935083 (Ben 10 Ultimate Alien: Cosmic Destruction) : absence de rotation artificielle et de marketing de FOMO."
-  - id: wikidata-q935083:obs-avantage-competitif-payant-01
-    author: audit-stream-3-horror-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/avantage-competitif-payant
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Progression et competences fondees exclusivement sur l'avancement en jeu sans bonus pay-to-win."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q935083
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q935083
-        quote: "Audit structurel [avantage-competitif-payant] sur wikidata-q935083 (Ben 10 Ultimate Alien: Cosmic Destruction) : puissance et maitrise fondees purement sur le jeu."
-  - id: wikidata-q935083:obs-systeme-energie-01
-    author: audit-stream-3-horror-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/systeme-energie
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Parties libres sans jauge d'endurance ni limitation du temps de jeu par minuteries de recharge."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q935083
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q935083
-        quote: "Audit structurel [systeme-energie] sur wikidata-q935083 (Ben 10 Ultimate Alien: Cosmic Destruction) : sessions sans contrainte de compteur d'energie."
+tags: [jeu, cataloged, action, adventure]
 ---
 
 # Ben 10 Ultimate Alien: Cosmic Destruction

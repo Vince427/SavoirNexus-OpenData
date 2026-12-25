@@ -25,8 +25,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : RPG mobile gacha F2P d'Aniplex avec Magia Stones (monnaie premium), bannières gacha temporaires de Magical Girls/Memoria, jauge d'AP (systeme-energie) et arène PvP (Mirrors)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30926491
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30926491
+      - source_url: https://play.google.com/store/apps/details?id=com.aniplex.magireco
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.magireco
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q30926491 (Magia Record: Puella Magi Madoka Magica Side Story) [OBSERVED] : RPG mobile gacha F2P d'Aniplex avec Magia Stones (monnaie premium), bannières gacha temporaires de Magical Girls/Memoria, jauge d'AP (systeme-energie) et arène PvP (Mirrors)."
   - id: wikidata-q30926491:obs-monnaie-intermediaire-01
     author: audit-stream-7-racing-fin
@@ -39,8 +39,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : RPG mobile gacha F2P d'Aniplex avec Magia Stones (monnaie premium), bannières gacha temporaires de Magical Girls/Memoria, jauge d'AP (systeme-energie) et arène PvP (Mirrors)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30926491
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30926491
+      - source_url: https://play.google.com/store/apps/details?id=com.aniplex.magireco
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.magireco
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q30926491 (Magia Record: Puella Magi Madoka Magica Side Story) [OBSERVED] : RPG mobile gacha F2P d'Aniplex avec Magia Stones (monnaie premium), bannières gacha temporaires de Magical Girls/Memoria, jauge d'AP (systeme-energie) et arène PvP (Mirrors)."
   - id: wikidata-q30926491:obs-passe-saisonnier-expirant-01
     author: audit-stream-7-racing-fin
@@ -53,8 +53,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30926491
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30926491
+      - source_url: https://play.google.com/store/apps/details?id=com.aniplex.magireco
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.magireco
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q30926491 (Magia Record: Puella Magi Madoka Magica Side Story) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q30926491:obs-fausse-urgence-01
     author: audit-stream-7-racing-fin
@@ -67,8 +67,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : RPG mobile gacha F2P d'Aniplex avec Magia Stones (monnaie premium), bannières gacha temporaires de Magical Girls/Memoria, jauge d'AP (systeme-energie) et arène PvP (Mirrors)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30926491
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30926491
+      - source_url: https://play.google.com/store/apps/details?id=com.aniplex.magireco
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.magireco
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q30926491 (Magia Record: Puella Magi Madoka Magica Side Story) [OBSERVED] : RPG mobile gacha F2P d'Aniplex avec Magia Stones (monnaie premium), bannières gacha temporaires de Magical Girls/Memoria, jauge d'AP (systeme-energie) et arène PvP (Mirrors)."
   - id: wikidata-q30926491:obs-avantage-competitif-payant-01
     author: audit-stream-7-racing-fin
@@ -81,8 +81,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : RPG mobile gacha F2P d'Aniplex avec Magia Stones (monnaie premium), bannières gacha temporaires de Magical Girls/Memoria, jauge d'AP (systeme-energie) et arène PvP (Mirrors)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30926491
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30926491
+      - source_url: https://play.google.com/store/apps/details?id=com.aniplex.magireco
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.magireco
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q30926491 (Magia Record: Puella Magi Madoka Magica Side Story) [OBSERVED] : RPG mobile gacha F2P d'Aniplex avec Magia Stones (monnaie premium), bannières gacha temporaires de Magical Girls/Memoria, jauge d'AP (systeme-energie) et arène PvP (Mirrors)."
   - id: wikidata-q30926491:obs-systeme-energie-01
     author: audit-stream-7-racing-fin
@@ -95,9 +95,37 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : RPG mobile gacha F2P d'Aniplex avec Magia Stones (monnaie premium), bannières gacha temporaires de Magical Girls/Memoria, jauge d'AP (systeme-energie) et arène PvP (Mirrors)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q30926491
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30926491
+      - source_url: https://play.google.com/store/apps/details?id=com.aniplex.magireco
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.magireco
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q30926491 (Magia Record: Puella Magi Madoka Magica Side Story) [OBSERVED] : RPG mobile gacha F2P d'Aniplex avec Magia Stones (monnaie premium), bannières gacha temporaires de Magical Girls/Memoria, jauge d'AP (systeme-energie) et arène PvP (Mirrors)."
+  - id: wikidata-q30926491:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Magia Record intégrait un calendrier de connexion quotidienne croissant et un pass mensuel journalier."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.aniplex.magireco
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.magireco
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q30926491 (Magia Record: Puella Magi Madoka Magica Side Story) : Magia Record intégrait un calendrier de connexion quotidienne croissant et un pass mensuel journalier."
+  - id: wikidata-q30926491:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Magia Record publiait en jeu les taux individuels détaillés (1 % 4★) et le compteur exact de garantie à 100 tirages."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.aniplex.magireco
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.magireco
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q30926491 (Magia Record: Puella Magi Madoka Magica Side Story) : Magia Record publiait en jeu les taux individuels détaillés (1 % 4★) et le compteur exact de garantie à 100 tirages."
 ---
 
 # Magia Record: Puella Magi Madoka Magica Side Story

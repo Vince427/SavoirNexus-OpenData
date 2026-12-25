@@ -100,6 +100,34 @@ observations:
       - source_url: https://store.steampowered.com/app/475550/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/475550/
         quote: "Audit structurel [systeme-energie] sur wikidata-q27773357 (Beholder) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q27773357:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint la persécution systémique des dissidents et minorités ciblées par décrets dans un État totalitaire."
+    evidence:
+      - source_url: https://store.steampowered.com/app/475550/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/475550/
+        quote: "Vérification thématique [discrimination -> observed] sur wikidata-q27773357 (Beholder) : Dépeint la persécution systémique des dissidents et minorités ciblées par décrets dans un État totalitaire."
+  - id: wikidata-q27773357:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place le joueur dans le rôle d'un concierge informateur d'un État totalitaire appliquant des directives politiques répressives."
+    evidence:
+      - source_url: https://store.steampowered.com/app/475550/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/475550/
+        quote: "Vérification thématique [politique-centrale -> observed] sur wikidata-q27773357 (Beholder) : Place le joueur dans le rôle d'un concierge informateur d'un État totalitaire appliquant des directives politiques répressives."
 ---
 
 # Beholder

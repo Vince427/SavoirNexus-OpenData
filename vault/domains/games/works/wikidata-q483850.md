@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : FPS F2P célèbre pour son Capsule Shop (gacha d'armes à statistiques supérieures), sa monnaie premium (Gcoin / A.V.A Cash), ses passes saisonniers et ses armes pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483850
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483850
+      - source_url: https://store.steampowered.com/app/102700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/102700/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q483850 (Alliance of Valiant Arms) [OBSERVED] : FPS F2P célèbre pour son Capsule Shop (gacha d'armes à statistiques supérieures), sa monnaie premium (Gcoin / A.V.A Cash), ses passes saisonniers et ses armes pay-to-win."
   - id: wikidata-q483850:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : FPS F2P célèbre pour son Capsule Shop (gacha d'armes à statistiques supérieures), sa monnaie premium (Gcoin / A.V.A Cash), ses passes saisonniers et ses armes pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483850
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483850
+      - source_url: https://store.steampowered.com/app/102700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/102700/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q483850 (Alliance of Valiant Arms) [OBSERVED] : FPS F2P célèbre pour son Capsule Shop (gacha d'armes à statistiques supérieures), sa monnaie premium (Gcoin / A.V.A Cash), ses passes saisonniers et ses armes pay-to-win."
   - id: wikidata-q483850:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : FPS F2P célèbre pour son Capsule Shop (gacha d'armes à statistiques supérieures), sa monnaie premium (Gcoin / A.V.A Cash), ses passes saisonniers et ses armes pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483850
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483850
+      - source_url: https://store.steampowered.com/app/102700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/102700/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q483850 (Alliance of Valiant Arms) [OBSERVED] : FPS F2P célèbre pour son Capsule Shop (gacha d'armes à statistiques supérieures), sa monnaie premium (Gcoin / A.V.A Cash), ses passes saisonniers et ses armes pay-to-win."
   - id: wikidata-q483850:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : FPS F2P célèbre pour son Capsule Shop (gacha d'armes à statistiques supérieures), sa monnaie premium (Gcoin / A.V.A Cash), ses passes saisonniers et ses armes pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483850
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483850
+      - source_url: https://store.steampowered.com/app/102700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/102700/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q483850 (Alliance of Valiant Arms) [OBSERVED] : FPS F2P célèbre pour son Capsule Shop (gacha d'armes à statistiques supérieures), sa monnaie premium (Gcoin / A.V.A Cash), ses passes saisonniers et ses armes pay-to-win."
   - id: wikidata-q483850:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : FPS F2P célèbre pour son Capsule Shop (gacha d'armes à statistiques supérieures), sa monnaie premium (Gcoin / A.V.A Cash), ses passes saisonniers et ses armes pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483850
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483850
+      - source_url: https://store.steampowered.com/app/102700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/102700/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q483850 (Alliance of Valiant Arms) [OBSERVED] : FPS F2P célèbre pour son Capsule Shop (gacha d'armes à statistiques supérieures), sa monnaie premium (Gcoin / A.V.A Cash), ses passes saisonniers et ses armes pay-to-win."
   - id: wikidata-q483850:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -98,9 +98,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483850
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483850
+      - source_url: https://store.steampowered.com/app/102700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/102700/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q483850 (Alliance of Valiant Arms) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q483850:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Alliance of Valiant Arms dépeint un conflit militaire contemporain fictif avec combats d'infanterie armés."
+    evidence:
+      - source_url: https://store.steampowered.com/app/102700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/102700/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur wikidata-q483850 (Alliance of Valiant Arms) : Alliance of Valiant Arms dépeint un conflit militaire contemporain fictif avec combats d'infanterie armés."
 ---
 
 # Alliance of Valiant Arms

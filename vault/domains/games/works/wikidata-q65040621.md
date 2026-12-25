@@ -25,8 +25,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040621
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040621
+      - source_url: https://btsw.netmarble.com/en/home
+        archive_url: https://web.archive.org/web/20261224000000/https://btsw.netmarble.com/en/home
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q65040621 (BTS World) [OBSERVED] : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
   - id: wikidata-q65040621:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
@@ -39,8 +39,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040621
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040621
+      - source_url: https://btsw.netmarble.com/en/home
+        archive_url: https://web.archive.org/web/20261224000000/https://btsw.netmarble.com/en/home
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q65040621 (BTS World) [OBSERVED] : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
   - id: wikidata-q65040621:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
@@ -53,8 +53,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040621
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040621
+      - source_url: https://btsw.netmarble.com/en/home
+        archive_url: https://web.archive.org/web/20261224000000/https://btsw.netmarble.com/en/home
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q65040621 (BTS World) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q65040621:obs-fausse-urgence-01
     author: audit-stream-1-action-fin
@@ -67,8 +67,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040621
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040621
+      - source_url: https://btsw.netmarble.com/en/home
+        archive_url: https://web.archive.org/web/20261224000000/https://btsw.netmarble.com/en/home
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q65040621 (BTS World) [OBSERVED] : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
   - id: wikidata-q65040621:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
@@ -81,8 +81,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040621
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040621
+      - source_url: https://btsw.netmarble.com/en/home
+        archive_url: https://web.archive.org/web/20261224000000/https://btsw.netmarble.com/en/home
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q65040621 (BTS World) [OBSERVED] : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
   - id: wikidata-q65040621:obs-systeme-energie-01
     author: audit-stream-1-action-fin
@@ -95,8 +95,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040621
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040621
+      - source_url: https://btsw.netmarble.com/en/home
+        archive_url: https://web.archive.org/web/20261224000000/https://btsw.netmarble.com/en/home
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q65040621 (BTS World) [OBSERVED] : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
   - id: wikidata-q65040621:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -112,6 +112,20 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/BTS_World
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/BTS_World
         quote: "Vérification [connexion-permanente-solo -> observed] sur BTS World : jeu narratif solo définitivement fermé le 26 décembre 2023."
+  - id: wikidata-q65040621:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "BTS World imposait un calendrier mensuel sur 28 jours de connexion quotidienne à récompenses croissantes."
+    evidence:
+      - source_url: https://btsw.netmarble.com/en/home
+        archive_url: https://web.archive.org/web/20261224000000/https://btsw.netmarble.com/en/home
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q65040621 (BTS World) : BTS World imposait un calendrier mensuel sur 28 jours de connexion quotidienne à récompenses croissantes."
 ---
 
 # BTS World

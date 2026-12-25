@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34724503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34724503
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q34724503 (Lords Mobile) [OBSERVED] : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
   - id: wikidata-q34724503:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34724503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34724503
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q34724503 (Lords Mobile) [OBSERVED] : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
   - id: wikidata-q34724503:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34724503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34724503
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q34724503 (Lords Mobile) [OBSERVED] : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
   - id: wikidata-q34724503:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34724503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34724503
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q34724503 (Lords Mobile) [OBSERVED] : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
   - id: wikidata-q34724503:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34724503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34724503
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q34724503 (Lords Mobile) [OBSERVED] : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
   - id: wikidata-q34724503:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q34724503
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34724503
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q34724503 (Lords Mobile) [OBSERVED] : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
   - id: wikidata-q34724503:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
@@ -171,6 +171,62 @@ observations:
       - source_url: https://store.steampowered.com/app/1041320/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
         quote: "Audit Palier 2 [tarification-dynamique -> observed] sur wikidata-q34724503 : Propose des packs ciblés dynamiquement après des défaites ou pénuries de ressources en fonction du profil de dépense du compte."
+  - id: wikidata-q34724503:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Gemmes et Diamants de Lords Mobile sont vendus en paliers fixes décalés des coûts d'accélération et lots de héros."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q34724503 (Lords Mobile) : Les Gemmes et Diamants de Lords Mobile sont vendus en paliers fixes décalés des coûts d'accélération et lots de héros."
+  - id: wikidata-q34724503:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Lords Mobile empile des fenêtres promotionnelles au lancement et place des boutons d'achèvement instantané en Gemmes à l'emplacement des boutons gratuits."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wikidata-q34724503 (Lords Mobile) : Lords Mobile empile des fenêtres promotionnelles au lancement et place des boutons d'achèvement instantané en Gemmes à l'emplacement des boutons gratuits."
+  - id: wikidata-q34724503:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les écrans de fermeture d'offres et d'alerte de château dans Lords Mobile opposent un bouton d'achat vif à un rejet visuellement effacé mettant en avant la perte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur wikidata-q34724503 (Lords Mobile) : Les écrans de fermeture d'offres et d'alerte de château dans Lords Mobile opposent un bouton d'achat vif à un rejet visuellement effacé mettant en avant la perte."
+  - id: wikidata-q34724503:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le Festival de Guilde de Lords Mobile affiche nominativement les points de quêtes de chaque membre ; l'inaction d'un joueur prive toute la guilde des paliers supérieurs de récompenses."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q34724503 (Lords Mobile) : Le Festival de Guilde de Lords Mobile affiche nominativement les points de quêtes de chaque membre ; l'inaction d'un joueur prive toute la guilde des paliers supérieurs de récompenses."
 ---
 
 # Lords Mobile

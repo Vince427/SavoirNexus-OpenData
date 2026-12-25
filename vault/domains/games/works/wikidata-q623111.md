@@ -16,89 +16,89 @@ cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2
 tags: [jeu, audited, released, action]
 observations:
   - id: wikidata-q623111:obs-coffre-aleatoire-01
-    criterion: coffre-aleatoire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/coffre-aleatoire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
-    statement: "Jeu d'aventure sous-marin indépendant à achat unique sans coffre aléatoire."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Aquaria."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q623111
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q623111
-        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q623111 : exploration et pouvoirs débloqués sans tirage payant."
+      - source_url: https://store.steampowered.com/app/24420/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/24420/
+        quote: "Vérification Steam Storefront API (AppID 24420) [coffre-aleatoire -> not_observed] sur wikidata-q623111 (Aquaria) : modèle d'achat direct sans achats intégrés (catégorie 35 absente), aucun tirage payant aléatoire."
   - id: wikidata-q623111:obs-monnaie-intermediaire-01
-    criterion: monnaie-intermediaire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/monnaie-intermediaire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
-    statement: "Aucune devise virtuelle payante sur PC ou portages mobiles."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Aquaria."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q623111
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q623111
-        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q623111 : prix d'achat direct sans achats intégrés."
+      - source_url: https://store.steampowered.com/app/24420/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/24420/
+        quote: "Vérification Steam Storefront API (AppID 24420) [monnaie-intermediaire -> not_observed] sur wikidata-q623111 (Aquaria) : absence de devise virtuelle payante en paquets."
   - id: wikidata-q623111:obs-passe-saisonnier-expirant-01
-    criterion: passe-saisonnier-expirant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/passe-saisonnier-expirant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
-    statement: "Aucun passe de combat ni abonnement saisonnier."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Aquaria."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q623111
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q623111
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q623111 : aventure solo complète sans passe expirant."
+      - source_url: https://store.steampowered.com/app/24420/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/24420/
+        quote: "Vérification Steam Storefront API (AppID 24420) [passe-saisonnier-expirant -> not_observed] sur wikidata-q623111 (Aquaria) : aucun battle pass expirant payant."
   - id: wikidata-q623111:obs-fausse-urgence-01
-    criterion: fausse-urgence
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
-    statement: "Aucune offre limitée ni minuterie commerciale."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Aquaria."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q623111
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q623111
-        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q623111 : absence totale de boutique en jeu."
+      - source_url: https://store.steampowered.com/app/24420/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/24420/
+        quote: "Vérification Steam Storefront API (AppID 24420) [fausse-urgence -> not_observed] sur wikidata-q623111 (Aquaria) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: wikidata-q623111:obs-avantage-competitif-payant-01
-    criterion: avantage-competitif-payant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/avantage-competitif-payant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
-    statement: "Jeu solo dépourvu d'achats conférant un avantage de jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Aquaria."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q623111
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q623111
-        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q623111 : expérience narrative solo sans monétisation additionnelle."
+      - source_url: https://store.steampowered.com/app/24420/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/24420/
+        quote: "Vérification Steam Storefront API (AppID 24420) [avantage-competitif-payant -> not_observed] sur wikidata-q623111 (Aquaria) : équité de progression sans avantage pay-to-win."
   - id: wikidata-q623111:obs-systeme-energie-01
-    criterion: systeme-energie
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-27"
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
-    statement: "Exploration continue sans jauge d'endurance commerciale."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Aquaria."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q623111
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q623111
-        quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q623111 : accès illimité à la carte sous-marine."
+      - source_url: https://store.steampowered.com/app/24420/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/24420/
+        quote: "Vérification Steam Storefront API (AppID 24420) [systeme-energie -> not_observed] sur wikidata-q623111 (Aquaria) : temps de jeu illimité sans jauge d'endurance."
 ---
 
 # Aquaria

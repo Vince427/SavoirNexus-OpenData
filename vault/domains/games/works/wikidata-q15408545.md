@@ -102,6 +102,34 @@ observations:
       - source_url: https://store.steampowered.com/app/379430/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/379430/
         quote: "Audit structurel [systeme-energie] sur wikidata-q15408545 (Kingdom Come: Deliverance) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q15408545:obs-sexualite-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/sexualite
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Comporte des scènes explicites de nudité ou de contenu sexuel adulte (descripteur de contenu Steam [1] : Nudité / Contenu sexuel)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/379430/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/379430/
+        quote: "Vérification Steam content_descriptors [ids=[1] Nudity/Sexual Content] sur wikidata-q15408545 (Kingdom Come: Deliverance) : présence déclarée de nudité ou de scènes sexuelles explicites."
+  - id: wikidata-q15408545:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint en détail la vie monastique bénédictine, l'autorité de l'Église catholique et les tensions pré-hussites en Bohême en 1403."
+    evidence:
+      - source_url: https://store.steampowered.com/app/379430/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/379430/
+        quote: "Vérification thématique [religion-centrale -> observed] sur wikidata-q15408545 (Kingdom Come: Deliverance) : Dépeint en détail la vie monastique bénédictine, l'autorité de l'Église catholique et les tensions pré-hussites en Bohême en 1403."
 ---
 
 # Kingdom Come: Deliverance

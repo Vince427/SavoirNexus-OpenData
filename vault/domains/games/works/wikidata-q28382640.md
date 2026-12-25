@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28382640
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28382640
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaba
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaba
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q28382640 (Fire Emblem Heroes) [OBSERVED] : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
   - id: wikidata-q28382640:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28382640
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28382640
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaba
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaba
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q28382640 (Fire Emblem Heroes) [OBSERVED] : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
   - id: wikidata-q28382640:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28382640
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28382640
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaba
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaba
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q28382640 (Fire Emblem Heroes) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q28382640:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28382640
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28382640
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaba
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaba
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q28382640 (Fire Emblem Heroes) [OBSERVED] : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
   - id: wikidata-q28382640:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28382640
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28382640
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaba
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaba
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q28382640 (Fire Emblem Heroes) [OBSERVED] : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
   - id: wikidata-q28382640:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q28382640
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28382640
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaba
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaba
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q28382640 (Fire Emblem Heroes) [OBSERVED] : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
   - id: wikidata-q28382640:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -156,6 +156,34 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Fire_Emblem_Heroes
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fire_Emblem_Heroes
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur wikidata-q28382640 : Chaque bannière affiche dynamiquement en temps réel les taux exacts par catégorie et héros avant invocation, mis à jour après chaque session"
+  - id: wikidata-q28382640:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'optimisation +10 des héros et l'héritage de compétences rares dans Fire Emblem Heroes nécessitent de nombreux exemplaires obtenus par Orbes payants."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaba
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaba
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q28382640 (Fire Emblem Heroes) : L'optimisation +10 des héros et l'héritage de compétences rares dans Fire Emblem Heroes nécessitent de nombreux exemplaires obtenus par Orbes payants."
+  - id: wikidata-q28382640:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le Pass Feh mensuel à renouvellement automatique de Fire Emblem Heroes se souscrit dans l'application mais ne peut être résilié qu'en quittant le jeu vers les réglages d'abonnement App Store ou Google Play."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.nintendo.zaba
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.nintendo.zaba
+        quote: "Audit Palier 2-3 [resiliation-difficile -> observed] sur wikidata-q28382640 (Fire Emblem Heroes) : Le Pass Feh mensuel à renouvellement automatique de Fire Emblem Heroes se souscrit dans l'application mais ne peut être résilié qu'en quittant le jeu vers les réglages d'abonnement App Store ou Google Play."
 ---
 
 # Fire Emblem Heroes

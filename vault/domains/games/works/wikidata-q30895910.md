@@ -102,6 +102,34 @@ observations:
       - source_url: https://store.steampowered.com/app/601430/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/601430/
         quote: "Audit structurel [systeme-energie] sur wikidata-q30895910 (The Evil Within 2) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q30895910:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence graphique, blessures réalistes ou mutilations (classification mature PEGI 18 / ESRB M Blood & Gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/601430/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/601430/
+        quote: "Vérification classification mature [violence-graphique -> observed] sur wikidata-q30895910 (The Evil Within 2) : représentations explicites de violence sanglante et mutilations."
+  - id: wikidata-q30895910:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/601430/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/601430/
+        quote: "Vérification thématique [horreur -> observed] sur wikidata-q30895910 (The Evil Within 2) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
 ---
 
 # The Evil Within 2

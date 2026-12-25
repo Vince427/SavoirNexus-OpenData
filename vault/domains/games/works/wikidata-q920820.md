@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG sur navigateur F2P (InnoGames) : coffres de butin et tombolas d'événements aléatoires, devise payante (**Nuggets** / Pépites d'or), offres limitées de l'Union Pacific Shop, bonus Premium de personnage/automatisation/attributs en PvP et barre de **Repos** (Energy) rechargeable en Pépites."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q920820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q920820
+      - source_url: http://the-west.es/
+        archive_url: https://web.archive.org/web/20261224000000/http://the-west.es/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q920820 (The West) [OBSERVED] : MMORPG sur navigateur F2P (InnoGames) : coffres de butin et tombolas d'événements aléatoires, devise payante (**Nuggets** / Pépites d'or), offres limitées de l'Union Pacific Shop, bonus Premium de personnage/automatisation/attributs en PvP et barre de **Repos** (Energy) rechargeable en Pépites."
   - id: wikidata-q920820:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG sur navigateur F2P (InnoGames) : coffres de butin et tombolas d'événements aléatoires, devise payante (**Nuggets** / Pépites d'or), offres limitées de l'Union Pacific Shop, bonus Premium de personnage/automatisation/attributs en PvP et barre de **Repos** (Energy) rechargeable en Pépites."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q920820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q920820
+      - source_url: http://the-west.es/
+        archive_url: https://web.archive.org/web/20261224000000/http://the-west.es/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q920820 (The West) [OBSERVED] : MMORPG sur navigateur F2P (InnoGames) : coffres de butin et tombolas d'événements aléatoires, devise payante (**Nuggets** / Pépites d'or), offres limitées de l'Union Pacific Shop, bonus Premium de personnage/automatisation/attributs en PvP et barre de **Repos** (Energy) rechargeable en Pépites."
   - id: wikidata-q920820:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q920820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q920820
+      - source_url: http://the-west.es/
+        archive_url: https://web.archive.org/web/20261224000000/http://the-west.es/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q920820 (The West) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q920820:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG sur navigateur F2P (InnoGames) : coffres de butin et tombolas d'événements aléatoires, devise payante (**Nuggets** / Pépites d'or), offres limitées de l'Union Pacific Shop, bonus Premium de personnage/automatisation/attributs en PvP et barre de **Repos** (Energy) rechargeable en Pépites."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q920820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q920820
+      - source_url: http://the-west.es/
+        archive_url: https://web.archive.org/web/20261224000000/http://the-west.es/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q920820 (The West) [OBSERVED] : MMORPG sur navigateur F2P (InnoGames) : coffres de butin et tombolas d'événements aléatoires, devise payante (**Nuggets** / Pépites d'or), offres limitées de l'Union Pacific Shop, bonus Premium de personnage/automatisation/attributs en PvP et barre de **Repos** (Energy) rechargeable en Pépites."
   - id: wikidata-q920820:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG sur navigateur F2P (InnoGames) : coffres de butin et tombolas d'événements aléatoires, devise payante (**Nuggets** / Pépites d'or), offres limitées de l'Union Pacific Shop, bonus Premium de personnage/automatisation/attributs en PvP et barre de **Repos** (Energy) rechargeable en Pépites."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q920820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q920820
+      - source_url: http://the-west.es/
+        archive_url: https://web.archive.org/web/20261224000000/http://the-west.es/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q920820 (The West) [OBSERVED] : MMORPG sur navigateur F2P (InnoGames) : coffres de butin et tombolas d'événements aléatoires, devise payante (**Nuggets** / Pépites d'or), offres limitées de l'Union Pacific Shop, bonus Premium de personnage/automatisation/attributs en PvP et barre de **Repos** (Energy) rechargeable en Pépites."
   - id: wikidata-q920820:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -98,9 +98,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : MMORPG sur navigateur F2P (InnoGames) : coffres de butin et tombolas d'événements aléatoires, devise payante (**Nuggets** / Pépites d'or), offres limitées de l'Union Pacific Shop, bonus Premium de personnage/automatisation/attributs en PvP et barre de **Repos** (Energy) rechargeable en Pépites."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q920820
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q920820
+      - source_url: http://the-west.es/
+        archive_url: https://web.archive.org/web/20261224000000/http://the-west.es/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q920820 (The West) [OBSERVED] : MMORPG sur navigateur F2P (InnoGames) : coffres de butin et tombolas d'événements aléatoires, devise payante (**Nuggets** / Pépites d'or), offres limitées de l'Union Pacific Shop, bonus Premium de personnage/automatisation/attributs en PvP et barre de **Repos** (Energy) rechargeable en Pépites."
+  - id: wikidata-q920820:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "The West applique un bonus quotidien croissant sur 5 jours consécutifs réinitialisé dès la première journée d'absence."
+    evidence:
+      - source_url: http://the-west.es/
+        archive_url: https://web.archive.org/web/20261224000000/http://the-west.es/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q920820 (The West) : The West applique un bonus quotidien croissant sur 5 jours consécutifs réinitialisé dès la première journée d'absence."
 ---
 
 # The West

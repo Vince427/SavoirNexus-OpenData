@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun coffre aléatoire payant dans ce jeu narratif mobile."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27890262
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q27890262
+      - source_url: https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q27890262 : déblocages narratifs directs sans tirage."
   - id: wikidata-q27890262:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Utilisation des Hourglasses vendus en packs contre argent réel pour débloquer Deep Story, Another Story et rattraper les discussions."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27890262
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q27890262
+      - source_url: https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q27890262 : boutique de packs d'Hourglasses convertissant l'argent réel en accès aux routes et appels."
   - id: wikidata-q27890262:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun passe saisonnier payant à expiration périodique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27890262
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q27890262
+      - source_url: https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q27890262 : routes permanentes sans battle pass."
   - id: wikidata-q27890262:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Messagerie synchronisée sur l'horloge réelle 24h/24 pénalisant les créneaux manqués par une dépense payante d'Hourglasses."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27890262
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q27890262
+      - source_url: https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q27890262 : fenêtre horaire stricte incitant à payer des Hourglasses pour rattraper un chat."
   - id: wikidata-q27890262:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Jeu exclusivement solo dépourvu de compétition PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27890262
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q27890262
+      - source_url: https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q27890262 : absence de mode compétitif entre joueurs."
   - id: wikidata-q27890262:obs-systeme-energie-01
     criterion: systeme-energie
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Pas de jauge d'énergie rechargeable par action, la progression suit une horloge narrative temps réel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27890262
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q27890262
+      - source_url: https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q27890262 : accès basé sur les heures de scénario sans jauge d'endurance."
 ---
 

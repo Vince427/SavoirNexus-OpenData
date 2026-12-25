@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Aucune piñata ni coffre aléatoire payant dans le premier opus (mécaniques introduites dans Plants vs. Zombies 2)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q379128
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+      - source_url: https://store.steampowered.com/app/3590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3590/
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q379128 : absence de tirage aléatoire gacha dans Plants vs. Zombies (2009)."
   - id: wikidata-q379128:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Vente de packs de Coins (pièces) contre argent réel dans les versions mobiles et « Plants vs. Zombies FREE » pour débloquer mini-jeux et améliorations chez Crazy Dave (absente de l'édition PC originale)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q379128
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+      - source_url: https://store.steampowered.com/app/3590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3590/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q379128 : commercialisation de paquets de Coins en achats intégrés sur les ports mobiles."
   - id: wikidata-q379128:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Aucun passe saisonnier payant à durée limitée."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q379128
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+      - source_url: https://store.steampowered.com/app/3590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3590/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q379128 : absence de battle pass saisonnier dans Plants vs. Zombies."
   - id: wikidata-q379128:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Pas de boutique rotative sous compte à rebours punitif."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q379128
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+      - source_url: https://store.steampowered.com/app/3590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3590/
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q379128 : aucune bannière FOMO à expiration courte dans la boutique Crazy Dave."
   - id: wikidata-q379128:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Campagne principalement solo dépourvue de classement compétitif PvP en ligne lié aux achats intégrés mobiles."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q379128
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+      - source_url: https://store.steampowered.com/app/3590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3590/
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q379128 : absence de mode compétitif en ligne monétisé sur Plants vs. Zombies."
   - id: wikidata-q379128:obs-systeme-energie-01
     criterion: systeme-energie
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2008-2009-batch-audit.md
     statement: "Niveaux rejouables sans jauge d'énergie bloquante."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q379128
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
+      - source_url: https://store.steampowered.com/app/3590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3590/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q379128 : aucun compteur d'endurance limitant les parties."
   - id: wikidata-q379128:obs-publicite-intrusive-01
     author: savoirnexus-editorial

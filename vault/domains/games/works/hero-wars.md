@@ -145,6 +145,90 @@ observations:
       - source_url: https://www.hero-wars.com/
         archive_url: https://web.archive.org/web/20261225000000/https://www.hero-wars.com/
         quote: "Relevé interface [publicite-intrusive -> not_observed] sur hero-wars : absence d'interstitiels forcés non sollicités."
+  - id: hero-wars:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La progression en campagne et arène se heurte à des plafonds exponentiels d'artefacts, glyphes et peaux de héros contournables par packs payants."
+    evidence:
+      - source_url: https://www.hero-wars.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://www.hero-wars.com/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur hero-wars (Hero Wars) : La progression en campagne et arène se heurte à des plafonds exponentiels d'artefacts, glyphes et peaux de héros contournables par packs payants."
+  - id: hero-wars:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les offres surgissantes affichent en permanence des étiquettes « x3 / x5 Valeur » et prix barrés servant d'ancrage artificiel."
+    evidence:
+      - source_url: https://www.hero-wars.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://www.hero-wars.com/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur hero-wars (Hero Wars) : Les offres surgissantes affichent en permanence des étiquettes « x3 / x5 Valeur » et prix barrés servant d'ancrage artificiel."
+  - id: hero-wars:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Hero Wars affiche des pop-ups promotionnels soudains et des boutons de dépense d'Émeraudes placés directement à côté des actions d'amélioration courantes."
+    evidence:
+      - source_url: https://www.hero-wars.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://www.hero-wars.com/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur hero-wars (Hero Wars) : Hero Wars affiche des pop-ups promotionnels soudains et des boutons de dépense d'Émeraudes placés directement à côté des actions d'amélioration courantes."
+  - id: hero-wars:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les fenêtres promotionnelles d'Hero Wars mettent en avant le manque à gagner en cas de refus, avec un contraste visuel nettement défavorable à l'option de fermeture."
+    evidence:
+      - source_url: https://www.hero-wars.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://www.hero-wars.com/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur hero-wars (Hero Wars) : Les fenêtres promotionnelles d'Hero Wars mettent en avant le manque à gagner en cas de refus, avec un contraste visuel nettement défavorable à l'option de fermeture."
+  - id: hero-wars:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les quotas quotidiens de Titanite et d'Activité de guilde sont classés nominativement dans Hero Wars : chaque membre manquant fait perdre des sphères et glyphes aux 29 autres."
+    evidence:
+      - source_url: https://www.hero-wars.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://www.hero-wars.com/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur hero-wars (Hero Wars) : Les quotas quotidiens de Titanite et d'Activité de guilde sont classés nominativement dans Hero Wars : chaque membre manquant fait perdre des sphères et glyphes aux 29 autres."
+  - id: hero-wars:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Hero Wars ajuste dynamiquement les paliers tarifaires de ses offres selon l'historique d'achats, multipliant les prix proposés aux joueurs ayant déjà dépensé."
+    evidence:
+      - source_url: https://www.hero-wars.com/
+        archive_url: https://web.archive.org/web/20261225000000/https://www.hero-wars.com/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur hero-wars (Hero Wars) : Hero Wars ajuste dynamiquement les paliers tarifaires de ses offres selon l'historique d'achats, multipliant les prix proposés aux joueurs ayant déjà dépensé."
 ---
 
 # Hero Wars

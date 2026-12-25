@@ -129,6 +129,62 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Subway_Surfers
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Subway_Surfers
         quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur subway-surfers : Le défi de connexion quotidien progressif offre des récompenses croissantes sur 5 jours consécutifs, réinitialisées au jour 1 dès une journé"
+  - id: subway-surfers:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Clés et Pièces de Subway Surfers sont vendues par paliers fixes décalés du coût de déblocage des personnages et planches."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/subway-surfers/id512939461
+        archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/subway-surfers/id512939461
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur subway-surfers (Subway Surfers) : Les Clés et Pièces de Subway Surfers sont vendues par paliers fixes décalés du coût de déblocage des personnages et planches."
+  - id: subway-surfers:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les offres groupées de personnages et clés affichent en permanence des étiquettes « -50 % / -70 % » et prix barrés."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/subway-surfers/id512939461
+        archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/subway-surfers/id512939461
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur subway-surfers (Subway Surfers) : Les offres groupées de personnages et clés affichent en permanence des étiquettes « -50 % / -70 % » et prix barrés."
+  - id: subway-surfers:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "En cas de collision, le bouton « Sauve-moi » consommant des Clés payantes apparaît instantanément au centre de l'écran tactile en pleine séquence de réflexes."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/subway-surfers/id512939461
+        archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/subway-surfers/id512939461
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur subway-surfers (Subway Surfers) : En cas de collision, le bouton « Sauve-moi » consommant des Clés payantes apparaît instantanément au centre de l'écran tactile en pleine séquence de réflexes."
+  - id: subway-surfers:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'écran de collision met en scène le personnage attrapé avec un décompte « Sauve-moi ! » saillant face à un refus discret faisant abandonner le score."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/subway-surfers/id512939461
+        archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/subway-surfers/id512939461
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur subway-surfers (Subway Surfers) : L'écran de collision met en scène le personnage attrapé avec un décompte « Sauve-moi ! » saillant face à un refus discret faisant abandonner le score."
 ---
 
 # Subway Surfers

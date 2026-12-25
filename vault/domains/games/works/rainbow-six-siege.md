@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les collections d'evenements temporaires vendent des packs cosmetiques a tirage aleatoire."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17183996
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q17183996
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
         quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur rainbow-six-siege (Q17183996) : Les collections d'evenements temporaires vendent des packs cosmetiques a tirage aleatoire."
   - id: rainbow-six-siege:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Credits R6 constituent la monnaie intermediaire achetable en argent reel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17183996
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q17183996
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
         quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur rainbow-six-siege (Q17183996) : Les Credits R6 constituent la monnaie intermediaire achetable en argent reel."
   - id: rainbow-six-siege:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Le Battle Pass saisonnier expire a la fin de chaque operation."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17183996
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q17183996
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
         quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur rainbow-six-siege (Q17183996) : Le Battle Pass saisonnier expire a la fin de chaque operation."
   - id: rainbow-six-siege:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les evenements saisonniers proposent des packs disponibles uniquement pendant quelques semaines."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17183996
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q17183996
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
         quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur rainbow-six-siege (Q17183996) : Les evenements saisonniers proposent des packs disponibles uniquement pendant quelques semaines."
   - id: rainbow-six-siege:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Le Battle Pass et les Credits R6 permettent de debloquer instantanement les nouveaux agents."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17183996
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q17183996
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
         quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur rainbow-six-siege (Q17183996) : Le Battle Pass et les Credits R6 permettent de debloquer instantanement les nouveaux agents."
   - id: rainbow-six-siege:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17183996
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q17183996
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur rainbow-six-siege (Q17183996) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
   - id: rainbow-six-siege:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -130,6 +130,48 @@ observations:
       - source_url: https://store.steampowered.com/app/359550/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
         quote: "Audit Palier 2 [paquet-force -> observed] sur rainbow-six-siege : Les Crédits R6 sont commercialisés par paliers forfaitaires (600, 1 200, 2 670, 4 920, 7 560, 16 000) incommensurables avec le prix de nombr"
+  - id: rainbow-six-siege:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Packs Alpha standards et packs cosmétiques hors collections finies n'affichent pas la pondération individuelle chiffrée de chaque objet dans le client."
+    evidence:
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur rainbow-six-siege (Tom Clancy's Rainbow Six Siege) : Les Packs Alpha standards et packs cosmétiques hors collections finies n'affichent pas la pondération individuelle chiffrée de chaque objet dans le client."
+  - id: rainbow-six-siege:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les ensembles cosmétiques de la boutique Rainbow Six Siege affichent des remises barrées permanentes sur le prix agrégé."
+    evidence:
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur rainbow-six-siege (Tom Clancy's Rainbow Six Siege) : Les ensembles cosmétiques de la boutique Rainbow Six Siege affichent des remises barrées permanentes sur le prix agrégé."
+  - id: rainbow-six-siege:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Classé PEGI 18 / ESRB M (Blood / Intense Violence) : fusillades tactiques réalistes accompagnées d'éclaboussures de sang persistantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur rainbow-six-siege (Tom Clancy's Rainbow Six Siege) : Classé PEGI 18 / ESRB M (Blood / Intense Violence) : fusillades tactiques réalistes accompagnées d'éclaboussures de sang persistantes."
 ---
 
 # Tom Clancy's Rainbow Six Siege

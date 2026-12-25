@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Présence de Jetons (Tokens, monnaie virtuelle payante en argent réel) pour acheter des voitures et des Packs de Mods aléatoires (Mod Packs donnant des bonus de puissance/adhérence/crédits en course)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18811551
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18811551
+      - source_url: https://en.wikipedia.org/wiki/Forza_Motorsport_6
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Forza_Motorsport_6
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q18811551 (Forza Motorsport 6) [OBSERVED] : Présence de Jetons (Tokens, monnaie virtuelle payante en argent réel) pour acheter des voitures et des Packs de Mods aléatoires (Mod Packs donnant des bonus de puissance/adhérence/crédits en course)."
   - id: wikidata-q18811551:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Présence de Jetons (Tokens, monnaie virtuelle payante en argent réel) pour acheter des voitures et des Packs de Mods aléatoires (Mod Packs donnant des bonus de puissance/adhérence/crédits en course)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18811551
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18811551
+      - source_url: https://en.wikipedia.org/wiki/Forza_Motorsport_6
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Forza_Motorsport_6
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q18811551 (Forza Motorsport 6) [OBSERVED] : Présence de Jetons (Tokens, monnaie virtuelle payante en argent réel) pour acheter des voitures et des Packs de Mods aléatoires (Mod Packs donnant des bonus de puissance/adhérence/crédits en course)."
   - id: wikidata-q18811551:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18811551
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18811551
+      - source_url: https://en.wikipedia.org/wiki/Forza_Motorsport_6
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Forza_Motorsport_6
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q18811551 (Forza Motorsport 6) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q18811551:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18811551
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18811551
+      - source_url: https://en.wikipedia.org/wiki/Forza_Motorsport_6
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Forza_Motorsport_6
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q18811551 (Forza Motorsport 6) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q18811551:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Présence de Jetons (Tokens, monnaie virtuelle payante en argent réel) pour acheter des voitures et des Packs de Mods aléatoires (Mod Packs donnant des bonus de puissance/adhérence/crédits en course)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18811551
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18811551
+      - source_url: https://en.wikipedia.org/wiki/Forza_Motorsport_6
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Forza_Motorsport_6
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q18811551 (Forza Motorsport 6) [OBSERVED] : Présence de Jetons (Tokens, monnaie virtuelle payante en argent réel) pour acheter des voitures et des Packs de Mods aléatoires (Mod Packs donnant des bonus de puissance/adhérence/crédits en course)."
   - id: wikidata-q18811551:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18811551
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18811551
+      - source_url: https://en.wikipedia.org/wiki/Forza_Motorsport_6
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Forza_Motorsport_6
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18811551 (Forza Motorsport 6) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
 ---
 

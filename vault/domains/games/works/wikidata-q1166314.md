@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/50650/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/50650/
         quote: "Audit structurel [systeme-energie] sur wikidata-q1166314 (Darksiders II) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q1166314:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Poursuit le récit apocalyptique biblique mettant en scène Mort face aux conflits des Anges et des Démons."
+    evidence:
+      - source_url: https://store.steampowered.com/app/50650/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/50650/
+        quote: "Vérification thématique [religion-centrale -> observed] sur wikidata-q1166314 (Darksiders II) : Poursuit le récit apocalyptique biblique mettant en scène Mort face aux conflits des Anges et des Démons."
 ---
 
 # Darksiders II

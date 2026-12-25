@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/311240/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/311240/
         quote: "Audit structurel [systeme-energie] sur wikidata-q15845307 (Zero Time Dilemma) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q15845307:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Met en scène des décisions explicites de suicide et d'autosacrifice au sein des dilemmes mortels du jeu."
+    evidence:
+      - source_url: https://store.steampowered.com/app/311240/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/311240/
+        quote: "Vérification thématique [suicide -> observed] sur wikidata-q15845307 (Zero Time Dilemma) : Met en scène des décisions explicites de suicide et d'autosacrifice au sein des dilemmes mortels du jeu."
 ---
 
 # Zero Time Dilemma

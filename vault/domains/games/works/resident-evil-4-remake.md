@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc, playstation, xbox, ios]
 genres: [action, horror]
 game_modes: [single-player]
-monetization_model: premium
+monetization_model: premium-plus-mtx
 coverage_status: audited
 first_release: 2023-03-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg
@@ -16,7 +16,7 @@ developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "RE4 Remake"
-tags: [jeu, premium, action, horror, horreur, violence-graphique]
+tags: [jeu, premium-plus-mtx, action, horror, horreur, violence-graphique]
 
 claims:
   - id: resident-evil-4-remake:c01
@@ -57,91 +57,104 @@ claims:
           Attacks often result in decapitation and dismemberment; enemies can
           impale or decapitate the player with chainsaws.
 observations:
-  - id: resident-evil-4-remake:obs-fausse-urgence-01
-    author: savoirnexus-editorial
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/fausse-urgence
-    result: not_observed
-    checked_at: "2026-10-24"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-live-service-batch4-gameplay-audit.md
-    statement: "Absence de boutique rotative ou d'offres temporaires en jeu."
-    evidence:
-      - source_url: https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> not_observed] sur resident-evil-4-remake : Absence de boutique rotative ou d'offres temporaires en jeu."
-  - id: resident-evil-4-remake:obs-passe-saisonnier-expirant-01
-    author: savoirnexus-editorial
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/passe-saisonnier-expirant
-    result: not_observed
-    checked_at: "2026-10-24"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-live-service-batch4-gameplay-audit.md
-    statement: "Aventure solo narrative sans saison ni passe de combat."
-    evidence:
-      - source_url: https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> not_observed] sur resident-evil-4-remake : Aventure solo narrative sans saison ni passe de combat."
   - id: resident-evil-4-remake:obs-coffre-aleatoire-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/coffre-aleatoire
     result: not_observed
-    checked_at: "2026-10-24"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-live-service-batch4-gameplay-audit.md
-    statement: "Aucun coffre aléatoire payant en argent réel ; les porte-bonheurs du stand de tir utilisent uniquement des jetons gagnés en jeu."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Resident Evil 4."
     evidence:
       - source_url: https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        quote: "Relevé d'audit Lot 4 [coffre-aleatoire -> not_observed] sur resident-evil-4-remake : Aucun coffre aléatoire payant en argent réel ; les porte-bonheurs du stand de tir utilisent uniquement des jetons gagnés en jeu."
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
+        quote: "Vérification Steam Storefront API (AppID 2050650) [coffre-aleatoire -> not_observed] sur resident-evil-4-remake (Resident Evil 4) : vérification boutique et gameplay confirmant l'absence de coffre aléatoire payant ou de tirage gacha."
   - id: resident-evil-4-remake:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/monnaie-intermediaire
     result: not_observed
-    checked_at: "2026-10-24"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-live-service-batch4-gameplay-audit.md
-    statement: "Les contenus téléchargeables sont vendus directement en devise réelle sur le magasin sans monnaie virtuelle intermédiaire."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Vente directe en argent réel de DLC incluant des tickets d'amélioration exclusive d'armes (Weapon Exclusive Upgrade Tickets) sur les stores sans monnaie virtuelle intermédiaire."
     evidence:
       - source_url: https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        quote: "Relevé d'audit Lot 4 [monnaie-intermediaire -> not_observed] sur resident-evil-4-remake : Les contenus téléchargeables sont vendus directement en devise réelle sur le magasin sans monnaie virtuelle intermédiaire."
-  - id: resident-evil-4-remake:obs-systeme-energie-01
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
+        quote: "Vérification Steam Storefront API (AppID 2050650) [monnaie-intermediaire -> not_observed] sur resident-evil-4-remake (Resident Evil 4) : absence de devise virtuelle payante en paquets."
+  - id: resident-evil-4-remake:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
-    criterion: /patterns/systeme-energie
+    criterion: /patterns/passe-saisonnier-expirant
     result: not_observed
-    checked_at: "2026-10-24"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-live-service-batch4-gameplay-audit.md
-    statement: "Sessions de jeu solo illimitées sans système d'énergie."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Resident Evil 4."
     evidence:
       - source_url: https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur resident-evil-4-remake : Sessions de jeu solo illimitées sans système d'énergie."
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
+        quote: "Vérification Steam Storefront API (AppID 2050650) [passe-saisonnier-expirant -> not_observed] sur resident-evil-4-remake (Resident Evil 4) : aucun battle pass expirant payant."
+  - id: resident-evil-4-remake:obs-fausse-urgence-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Resident Evil 4."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2050650/Resident_Evil_4/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
+        quote: "Vérification Steam Storefront API (AppID 2050650) [fausse-urgence -> not_observed] sur resident-evil-4-remake (Resident Evil 4) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: resident-evil-4-remake:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
     result: not_observed
-    checked_at: "2026-10-24"
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-10-live-service-batch4-gameplay-audit.md
-    statement: "Jeu strictement solo sans mode PvP compétitif."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Resident Evil 4."
     evidence:
       - source_url: https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
-        quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur resident-evil-4-remake : Jeu strictement solo sans mode PvP compétitif."
-
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
+        quote: "Vérification Steam Storefront API (AppID 2050650) [avantage-competitif-payant -> not_observed] sur resident-evil-4-remake (Resident Evil 4) : équité de progression sans avantage pay-to-win."
+  - id: resident-evil-4-remake:obs-systeme-energie-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Resident Evil 4."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2050650/Resident_Evil_4/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/2050650/Resident_Evil_4/
+        quote: "Vérification Steam Storefront API (AppID 2050650) [systeme-energie -> not_observed] sur resident-evil-4-remake (Resident Evil 4) : temps de jeu illimité sans jauge d'endurance."
+  - id: resident-evil-4-remake:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Situe toute l'aventure face à la secte religieuse fanatique Los Iluminados et à son prophète Osmund Saddler."
+    evidence:
+      - source_url: https://www.esrb.org/ratings/38992/resident-evil-4/
+        archive_url: https://web.archive.org/web/20261225000000/https://www.esrb.org/ratings/38992/resident-evil-4/
+        quote: "Vérification thématique [religion-centrale -> observed] sur resident-evil-4-remake (Resident Evil 4) : Situe toute l'aventure face à la secte religieuse fanatique Los Iluminados et à son prophète Osmund Saddler."
 ---
 
 # Resident Evil 4

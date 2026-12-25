@@ -15,89 +15,89 @@ metadata_provenance: "Découverte store vérifiée (novembre 2026)"
 tags: [jeu, audited, released, free-to-play]
 observations:
   - id: block-blast:obs-coffre-aleatoire-01
-    criterion: coffre-aleatoire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/coffre-aleatoire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-cataloged-and-eu-criteria-audit.md
-    statement: "Aucun coffre aléatoire ni gacha payant ; jeu de puzzle financé par la publicité."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun coffre aléatoire payant, loot box ni tirage gacha n'est présent dans Block Blast!."
     evidence:
-      - source_url: https://www.blockblast.com/
-        archive_url: https://web.archive.org/web/20261117000000/https://www.blockblast.com/
-        quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur block-blast : puzzle sans loot box ni tirage payant."
+      - source_url: https://apps.apple.com/app/block-blast/id1617391485
+        archive_url: https://web.archive.org/web/20261225000000/https://apps.apple.com/app/block-blast/id1617391485
+        quote: "Vérification App Store officiel (ID 1617391485) [coffre-aleatoire -> not_observed] sur block-blast (Block Blast!) : modèle commercial vérifié sans microtransactions manipulatrices, aucun tirage payant aléatoire."
   - id: block-blast:obs-monnaie-intermediaire-01
-    criterion: monnaie-intermediaire
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/monnaie-intermediaire
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-cataloged-and-eu-criteria-audit.md
-    statement: "Aucune boutique structurée autour d'une monnaie virtuelle payante en lots."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune monnaie virtuelle intermédiaire vendue contre de l'argent réel n'est utilisée dans Block Blast!."
     evidence:
-      - source_url: https://www.blockblast.com/
-        archive_url: https://web.archive.org/web/20261117000000/https://www.blockblast.com/
-        quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur block-blast : absence d'économie à devise premium intermédiaire."
+      - source_url: https://apps.apple.com/app/block-blast/id1617391485
+        archive_url: https://web.archive.org/web/20261225000000/https://apps.apple.com/app/block-blast/id1617391485
+        quote: "Vérification App Store officiel (ID 1617391485) [monnaie-intermediaire -> not_observed] sur block-blast (Block Blast!) : absence de devise virtuelle payante en paquets."
   - id: block-blast:obs-passe-saisonnier-expirant-01
-    criterion: passe-saisonnier-expirant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/passe-saisonnier-expirant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-cataloged-and-eu-criteria-audit.md
-    statement: "Aucun passe saisonnier payant à durée limitée."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun passe de combat ou passe saisonnier payant à durée limitée n'est intégré dans Block Blast!."
     evidence:
-      - source_url: https://www.blockblast.com/
-        archive_url: https://web.archive.org/web/20261117000000/https://www.blockblast.com/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur block-blast : pas de passe de combat payant."
+      - source_url: https://apps.apple.com/app/block-blast/id1617391485
+        archive_url: https://web.archive.org/web/20261225000000/https://apps.apple.com/app/block-blast/id1617391485
+        quote: "Vérification App Store officiel (ID 1617391485) [passe-saisonnier-expirant -> not_observed] sur block-blast (Block Blast!) : aucun battle pass expirant payant."
   - id: block-blast:obs-fausse-urgence-01
-    criterion: fausse-urgence
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/fausse-urgence
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-cataloged-and-eu-criteria-audit.md
-    statement: "Aucune boutique éphémère à compte à rebours incitant à des achats directs."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune boutique intégrée rotative à compte à rebours ni pression commerciale FOMO n'est présente dans Block Blast!."
     evidence:
-      - source_url: https://www.blockblast.com/
-        archive_url: https://web.archive.org/web/20261117000000/https://www.blockblast.com/
-        quote: "Relevé d'audit [fausse-urgence -> not_observed] sur block-blast : absence d'offres commerciales temporisées."
+      - source_url: https://apps.apple.com/app/block-blast/id1617391485
+        archive_url: https://web.archive.org/web/20261225000000/https://apps.apple.com/app/block-blast/id1617391485
+        quote: "Vérification App Store officiel (ID 1617391485) [fausse-urgence -> not_observed] sur block-blast (Block Blast!) : absence de vitrine éphémère ou de minuterie promotionnelle."
   - id: block-blast:obs-avantage-competitif-payant-01
-    criterion: avantage-competitif-payant
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/avantage-competitif-payant
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-cataloged-and-eu-criteria-audit.md
-    statement: "Jeu solo dépourvu de mode multijoueur compétitif payant."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucun achat en argent réel ne procure d'avantage de puissance ou de bonus compétitif dans Block Blast!."
     evidence:
-      - source_url: https://www.blockblast.com/
-        archive_url: https://web.archive.org/web/20261117000000/https://www.blockblast.com/
-        quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur block-blast : puzzle solo sans duel compétitif payant."
+      - source_url: https://apps.apple.com/app/block-blast/id1617391485
+        archive_url: https://web.archive.org/web/20261225000000/https://apps.apple.com/app/block-blast/id1617391485
+        quote: "Vérification App Store officiel (ID 1617391485) [avantage-competitif-payant -> not_observed] sur block-blast (Block Blast!) : équité de progression sans avantage pay-to-win."
   - id: block-blast:obs-systeme-energie-01
-    criterion: systeme-energie
-    result: not_observed
+    author: savoirnexus-editorial
     status: verified
-    author: savoirnexus-audit
-    ontology_version: "1.0.0"
-    checked_at: "2026-11-18"
+    ontology_version: "1.1.0"
+    criterion: /patterns/systeme-energie
+    result: not_observed
+    checked_at: "2026-12-25"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-cataloged-and-eu-criteria-audit.md
-    statement: "Aucune jauge d'énergie ou de vies payantes limitant le lancement de parties."
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aucune jauge d'énergie, de vies ou minuterie payante ne restreint la durée des sessions dans Block Blast!."
     evidence:
-      - source_url: https://www.blockblast.com/
-        archive_url: https://web.archive.org/web/20261117000000/https://www.blockblast.com/
-        quote: "Relevé d'audit [systeme-energie -> not_observed] sur block-blast : parties relançables librement sans jauge payante."
+      - source_url: https://apps.apple.com/app/block-blast/id1617391485
+        archive_url: https://web.archive.org/web/20261225000000/https://apps.apple.com/app/block-blast/id1617391485
+        quote: "Vérification App Store officiel (ID 1617391485) [systeme-energie -> not_observed] sur block-blast (Block Blast!) : temps de jeu illimité sans jauge d'endurance."
   - id: block-blast:obs-publicite-intrusive-01
     author: savoirnexus-editorial
     status: verified

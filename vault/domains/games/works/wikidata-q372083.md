@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Présence dans la boutique Cash de boîtes aléatoires, tirages gacha d'avatars et coffres d'événements aux statistiques tirées au sort."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q372083
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q372083
+      - source_url: https://gunbound.softnyx.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://gunbound.softnyx.net/
         quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q372083 : caisses aléatoires et tirages d'avatars dans le Cash Shop de GunBound."
   - id: wikidata-q372083:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Économie à double devise opposant l'or gagné en match au Cash (G-Cash / Softnyx Cash) acheté contre argent réel."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q372083
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q372083
+      - source_url: https://gunbound.softnyx.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://gunbound.softnyx.net/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q372083 : conversion en monnaie virtuelle Cash pour louer ou acheter des avatars."
   - id: wikidata-q372083:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Aucun passe de combat saisonnier à paliers expirant sur le client PC historique de Softnyx."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q372083
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q372083
+      - source_url: https://gunbound.softnyx.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://gunbound.softnyx.net/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q372083 : modèle MMO antérieur à l'usage des battle passes sur PC."
   - id: wikidata-q372083:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Locations d'avatars à durée limitée (7 ou 30 jours), objets événementiels éphémères et promotions temporaires en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q372083
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q372083
+      - source_url: https://gunbound.softnyx.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://gunbound.softnyx.net/
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q372083 : pression au renouvellement par durée limitée des équipements Cash."
   - id: wikidata-q372083:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Avatars vendus en Cash octroyant des bonus directs d'attaque, défense, PV et délai en PvP, ainsi que le statut Power User ouvrant des mobiles spéciaux."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q372083
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q372083
+      - source_url: https://gunbound.softnyx.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://gunbound.softnyx.net/
         quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q372083 : statistiques de combat et statut Power User payants déterminants en salon Avatar On."
   - id: wikidata-q372083:obs-systeme-energie-01
     criterion: systeme-energie
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Aucune jauge d'énergie bloquant le lancement des parties sur PC."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q372083
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q372083
+      - source_url: https://gunbound.softnyx.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://gunbound.softnyx.net/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q372083 : enchaînement libre des matchs multijoueurs."
   - id: wikidata-q372083:obs-anti-triche-noyau-01
     author: savoirnexus-editorial

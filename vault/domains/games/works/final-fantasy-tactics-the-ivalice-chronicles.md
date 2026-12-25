@@ -104,6 +104,48 @@ observations:
       - source_url: https://store.steampowered.com/app/1004640/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1004640/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur final-fantasy-tactics-the-ivalice-chronicles : titre solo sans avantage payant."
+  - id: final-fantasy-tactics-the-ivalice-chronicles:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place un conflit militaire armé, des opérations de guerre ou la représentation réaliste d'un théâtre de guerre au premier plan de l'expérience."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1004640/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1004640/
+        quote: "Vérification thématique [guerre -> observed] sur final-fantasy-tactics-the-ivalice-chronicles (Final Fantasy Tactics: The Ivalice Chronicles) : conflit armé, opérations militaires ou théâtre de guerre au premier plan."
+  - id: final-fantasy-tactics-the-ivalice-chronicles:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint une guerre de succession politique, la lutte des classes entre noblesse et roturiers et les complots d'État."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1004640/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1004640/
+        quote: "Vérification thématique [politique-centrale -> observed] sur final-fantasy-tactics-the-ivalice-chronicles (Final Fantasy Tactics: The Ivalice Chronicles) : Dépeint une guerre de succession politique, la lutte des classes entre noblesse et roturiers et les complots d'État."
+  - id: final-fantasy-tactics-the-ivalice-chronicles:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dévoile les manipulations historiques et doctrinales de l'Église de Glabados manipulant la guerre civile par des reliques sacrées."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1004640/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1004640/
+        quote: "Vérification thématique [religion-centrale -> observed] sur final-fantasy-tactics-the-ivalice-chronicles (Final Fantasy Tactics: The Ivalice Chronicles) : Dévoile les manipulations historiques et doctrinales de l'Église de Glabados manipulant la guerre civile par des reliques sacrées."
 ---
 
 # Final Fantasy Tactics: The Ivalice Chronicles

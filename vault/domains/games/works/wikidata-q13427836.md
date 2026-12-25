@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13427836
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13427836
+      - source_url: https://store.steampowered.com/app/241560/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/241560/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q13427836 (The Crew) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q13427836:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO de course payant (Ubisoft) intégrant les Crew Credits (CC - monnaie premium payante) permettant d'acheter des voitures, des pièces de performance et des points de Perk améliorant les statistiques."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13427836
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13427836
+      - source_url: https://store.steampowered.com/app/241560/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/241560/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q13427836 (The Crew) [OBSERVED] : MMO de course payant (Ubisoft) intégrant les Crew Credits (CC - monnaie premium payante) permettant d'acheter des voitures, des pièces de performance et des points de Perk améliorant les statistiques."
   - id: wikidata-q13427836:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13427836
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13427836
+      - source_url: https://store.steampowered.com/app/241560/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/241560/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q13427836 (The Crew) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q13427836:obs-fausse-urgence-01
     author: audit-stream-3-horror-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13427836
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13427836
+      - source_url: https://store.steampowered.com/app/241560/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/241560/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q13427836 (The Crew) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q13427836:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO de course payant (Ubisoft) intégrant les Crew Credits (CC - monnaie premium payante) permettant d'acheter des voitures, des pièces de performance et des points de Perk améliorant les statistiques."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13427836
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13427836
+      - source_url: https://store.steampowered.com/app/241560/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/241560/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q13427836 (The Crew) [OBSERVED] : MMO de course payant (Ubisoft) intégrant les Crew Credits (CC - monnaie premium payante) permettant d'acheter des voitures, des pièces de performance et des points de Perk améliorant les statistiques."
   - id: wikidata-q13427836:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q13427836
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13427836
+      - source_url: https://store.steampowered.com/app/241560/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/241560/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q13427836 (The Crew) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q13427836:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -116,6 +116,20 @@ observations:
       - source_url: https://store.steampowered.com/app/241560/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/241560/
         quote: "Vérification [connexion-permanente-solo -> observed] sur The Crew : campagne solo liée aux serveurs Ubisoft, œuvre définitivement injouable depuis la fermeture du 31 mars 2024."
+  - id: wikidata-q13427836:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Crew Credits de The Crew étaient vendus en paliers fixes (45 000 à 440 000) décalés des tarifs exacts des voitures et pièces."
+    evidence:
+      - source_url: https://store.steampowered.com/app/241560/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/241560/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q13427836 (The Crew) : Les Crew Credits de The Crew étaient vendus en paliers fixes (45 000 à 440 000) décalés des tarifs exacts des voitures et pièces."
 ---
 
 # The Crew

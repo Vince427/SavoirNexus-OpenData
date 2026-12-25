@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Boîtes aléatoires *Mystery Box*, *Yearbook Mystery Box* et *Shattered Dreams Box* ouvertes contre Donuts ou jetons."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q768821
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q768821
+      - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q768821 : coffres aléatoires de personnages et bâtiments achetables en Donuts."
   - id: wikidata-q768821:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Packs de *Donuts* vendus contre argent réel pour acquérir personnages premium, boîtes mystères et accélérations."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q768821
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q768821
+      - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q768821 : monnaie intermédiaire Donuts commercialisée par paliers."
   - id: wikidata-q768821:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Les pistes de prix d'événements étaient intégralement accessibles gratuitement sans passe payant supplémentaire."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q768821
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q768821
+      - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q768821 : absence de palier payant de type battle pass."
   - id: wikidata-q768821:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Événements saisonniers limités et lots exclusifs retirés de la boutique à l'expiration du compte à rebours."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q768821
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q768821
+      - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q768821 : rotation d'offres temporaires sous compte à rebours en boutique."
   - id: wikidata-q768821:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Gestion de ville exclusivement solo avec simples visites d'amis sans PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q768821
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q768821
+      - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q768821 : aucune confrontation compétitive entre joueurs."
   - id: wikidata-q768821:obs-systeme-energie-01
     criterion: systeme-energie
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Aucune jauge d'énergie ne limite les actions ; les personnages suivent des minuteries de tâches accélérables en Donuts."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q768821
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q768821
+      - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q768821 : pas de barre d'énergie limitant l'ouverture de sessions."
   - id: wikidata-q768821:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -115,6 +115,48 @@ observations:
       - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         quote: "Vérification [connexion-permanente-solo -> observed] sur Les Simpson Springfield : jeu solo définitivement fermé le 24 janvier 2025 par EA sans mode hors-ligne."
+  - id: wikidata-q768821:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Donuts de Les Simpson : Springfield étaient vendus en paliers fixes (12 à 2 400) décalés du tarif des personnages premium (150 à 225 Donuts)."
+    evidence:
+      - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q768821 (Les Simpson : Springfield) : Les Donuts de Les Simpson : Springfield étaient vendus en paliers fixes (12 à 2 400) décalés du tarif des personnages premium (150 à 225 Donuts)."
+  - id: wikidata-q768821:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Simpson : Springfield appliquait une série de connexion quotidienne sur 5 jours consécutifs culminant par une boîte mystère, réinitialisée au jour manqué."
+    evidence:
+      - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q768821 (Les Simpson : Springfield) : Les Simpson : Springfield appliquait une série de connexion quotidienne sur 5 jours consécutifs culminant par une boîte mystère, réinitialisée au jour manqué."
+  - id: wikidata-q768821:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les constructions de bâtiments et quêtes dans Les Simpson : Springfield imposaient des attentes de 24 heures et plus, contournables instantanément en Donuts."
+    evidence:
+      - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q768821 (Les Simpson : Springfield) : Les constructions de bâtiments et quêtes dans Les Simpson : Springfield imposaient des attentes de 24 heures et plus, contournables instantanément en Donuts."
 ---
 
 # Les Simpson : Springfield

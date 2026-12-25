@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18119586
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18119586
+      - source_url: http://www.ageofempires.com/castlesiege
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ageofempires.com/castlesiege
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q18119586 (Age of Empires: Castle Siege) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q18119586:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO de stratégie mobile/PC F2P avec Or (Gold, monnaie premium) permettant d'accélérer constructions et troupes et d'acheter ressources et boucliers en JcJ."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18119586
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18119586
+      - source_url: http://www.ageofempires.com/castlesiege
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ageofempires.com/castlesiege
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q18119586 (Age of Empires: Castle Siege) [OBSERVED] : MMO de stratégie mobile/PC F2P avec Or (Gold, monnaie premium) permettant d'accélérer constructions et troupes et d'acheter ressources et boucliers en JcJ."
   - id: wikidata-q18119586:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18119586
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18119586
+      - source_url: http://www.ageofempires.com/castlesiege
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ageofempires.com/castlesiege
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q18119586 (Age of Empires: Castle Siege) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q18119586:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMO de stratégie mobile/PC F2P avec Or (Gold, monnaie premium) permettant d'accélérer constructions et troupes et d'acheter ressources et boucliers en JcJ."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18119586
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18119586
+      - source_url: http://www.ageofempires.com/castlesiege
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ageofempires.com/castlesiege
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q18119586 (Age of Empires: Castle Siege) [OBSERVED] : MMO de stratégie mobile/PC F2P avec Or (Gold, monnaie premium) permettant d'accélérer constructions et troupes et d'acheter ressources et boucliers en JcJ."
   - id: wikidata-q18119586:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO de stratégie mobile/PC F2P avec Or (Gold, monnaie premium) permettant d'accélérer constructions et troupes et d'acheter ressources et boucliers en JcJ."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18119586
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18119586
+      - source_url: http://www.ageofempires.com/castlesiege
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ageofempires.com/castlesiege
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q18119586 (Age of Empires: Castle Siege) [OBSERVED] : MMO de stratégie mobile/PC F2P avec Or (Gold, monnaie premium) permettant d'accélérer constructions et troupes et d'acheter ressources et boucliers en JcJ."
   - id: wikidata-q18119586:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q18119586
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18119586
+      - source_url: http://www.ageofempires.com/castlesiege
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ageofempires.com/castlesiege
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18119586 (Age of Empires: Castle Siege) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q18119586:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les temps d'amélioration des bâtiments d'Age of Empires: Castle Siege s'étiraient sur plusieurs jours aux âges avancés, contournables par achat d'Or."
+    evidence:
+      - source_url: http://www.ageofempires.com/castlesiege
+        archive_url: https://web.archive.org/web/20261224000000/http://www.ageofempires.com/castlesiege
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q18119586 (Age of Empires: Castle Siege) : Les temps d'amélioration des bâtiments d'Age of Empires: Castle Siege s'étiraient sur plusieurs jours aux âges avancés, contournables par achat d'Or."
 ---
 
 # Age of Empires: Castle Siege

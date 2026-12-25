@@ -170,6 +170,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Last_War:_Survival_Game
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Last_War:_Survival_Game
         quote: "Audit Palier 2 [tarification-dynamique -> observed] sur last-war-survival : Déclenche des packs promotionnels ciblés et différenciés selon le niveau d'activité, les pertes de troupes et l'historique de dépense du com"
+  - id: last-war-survival:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Last War: Survival déclenche des fenêtres d'offres en chaîne et place des boutons de dépense directe en Diamants sur les actions de base."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur last-war-survival (Last War: Survival) : Last War: Survival déclenche des fenêtres d'offres en chaîne et place des boutons de dépense directe en Diamants sur les actions de base."
+  - id: last-war-survival:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les fenêtres promotionnelles cadrent la fermeture de l'offre comme un abandon face à la menace zombie et une perte de bonus majeurs."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur last-war-survival (Last War: Survival) : Les fenêtres promotionnelles cadrent la fermeture de l'offre comme un abandon face à la menace zombie et une perte de bonus majeurs."
+  - id: last-war-survival:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le Duel d'Alliance VS affiche en temps réel le classement nominatif des points quotidiens de chaque membre : toute journée manquée affaiblit toute l'alliance."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur last-war-survival (Last War: Survival) : Le Duel d'Alliance VS affiche en temps réel le classement nominatif des points quotidiens de chaque membre : toute journée manquée affaiblit toute l'alliance."
 ---
 
 # Last War: Survival

@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Shooter tactique F2P (Hi-Rez) : **Supply Drops** aléatoires, devise payante (**Rogue Bucks**), **Battle Pass** saisonnier expirant, boutique rotative à minuteur et déblocage payant immédiat des personnages (**Rogues**) en PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q67201633
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q67201633
+      - source_url: https://store.steampowered.com/app/872200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/872200/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q67201633 (Rogue Company) [OBSERVED] : Shooter tactique F2P (Hi-Rez) : **Supply Drops** aléatoires, devise payante (**Rogue Bucks**), **Battle Pass** saisonnier expirant, boutique rotative à minuteur et déblocage payant immédiat des personnages (**Rogues**) en PvP."
   - id: wikidata-q67201633:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-b2
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Shooter tactique F2P (Hi-Rez) : **Supply Drops** aléatoires, devise payante (**Rogue Bucks**), **Battle Pass** saisonnier expirant, boutique rotative à minuteur et déblocage payant immédiat des personnages (**Rogues**) en PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q67201633
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q67201633
+      - source_url: https://store.steampowered.com/app/872200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/872200/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q67201633 (Rogue Company) [OBSERVED] : Shooter tactique F2P (Hi-Rez) : **Supply Drops** aléatoires, devise payante (**Rogue Bucks**), **Battle Pass** saisonnier expirant, boutique rotative à minuteur et déblocage payant immédiat des personnages (**Rogues**) en PvP."
   - id: wikidata-q67201633:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-b2
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Shooter tactique F2P (Hi-Rez) : **Supply Drops** aléatoires, devise payante (**Rogue Bucks**), **Battle Pass** saisonnier expirant, boutique rotative à minuteur et déblocage payant immédiat des personnages (**Rogues**) en PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q67201633
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q67201633
+      - source_url: https://store.steampowered.com/app/872200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/872200/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q67201633 (Rogue Company) [OBSERVED] : Shooter tactique F2P (Hi-Rez) : **Supply Drops** aléatoires, devise payante (**Rogue Bucks**), **Battle Pass** saisonnier expirant, boutique rotative à minuteur et déblocage payant immédiat des personnages (**Rogues**) en PvP."
   - id: wikidata-q67201633:obs-fausse-urgence-01
     author: audit-stream-3-horror-b2
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Shooter tactique F2P (Hi-Rez) : **Supply Drops** aléatoires, devise payante (**Rogue Bucks**), **Battle Pass** saisonnier expirant, boutique rotative à minuteur et déblocage payant immédiat des personnages (**Rogues**) en PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q67201633
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q67201633
+      - source_url: https://store.steampowered.com/app/872200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/872200/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q67201633 (Rogue Company) [OBSERVED] : Shooter tactique F2P (Hi-Rez) : **Supply Drops** aléatoires, devise payante (**Rogue Bucks**), **Battle Pass** saisonnier expirant, boutique rotative à minuteur et déblocage payant immédiat des personnages (**Rogues**) en PvP."
   - id: wikidata-q67201633:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-b2
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Shooter tactique F2P (Hi-Rez) : **Supply Drops** aléatoires, devise payante (**Rogue Bucks**), **Battle Pass** saisonnier expirant, boutique rotative à minuteur et déblocage payant immédiat des personnages (**Rogues**) en PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q67201633
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q67201633
+      - source_url: https://store.steampowered.com/app/872200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/872200/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q67201633 (Rogue Company) [OBSERVED] : Shooter tactique F2P (Hi-Rez) : **Supply Drops** aléatoires, devise payante (**Rogue Bucks**), **Battle Pass** saisonnier expirant, boutique rotative à minuteur et déblocage payant immédiat des personnages (**Rogues**) en PvP."
   - id: wikidata-q67201633:obs-systeme-energie-01
     author: audit-stream-3-horror-b2
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q67201633
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q67201633
+      - source_url: https://store.steampowered.com/app/872200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/872200/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q67201633 (Rogue Company) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q67201633:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -115,6 +115,34 @@ observations:
       - source_url: https://store.steampowered.com/app/872200/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/872200/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q67201633 (Rogue Company) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q67201633:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Rogue Bucks de Rogue Company sont vendus par paliers fixes (600, 1 000, 2 800) décalés du prix des skins (1 500 à 2 000 Rogue Bucks)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/872200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/872200/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q67201633 (Rogue Company) : Les Rogue Bucks de Rogue Company sont vendus par paliers fixes (600, 1 000, 2 800) décalés du prix des skins (1 500 à 2 000 Rogue Bucks)."
+  - id: wikidata-q67201633:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Rogue Company commercialisait des lots d'opérateurs avec prix barrés dès le premier jour."
+    evidence:
+      - source_url: https://store.steampowered.com/app/872200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/872200/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q67201633 (Rogue Company) : La boutique de Rogue Company commercialisait des lots d'opérateurs avec prix barrés dès le premier jour."
 ---
 
 # Rogue Company

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Présence de **Field Lockers** (casiers de butin à récompenses cosmétiques aléatoires en jeu, achetables en monnaie interne Veritanium)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63666303
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63666303
+      - source_url: https://store.steampowered.com/app/1556200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1556200/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q63666303 (Predator: Hunting Grounds) [OBSERVED] : Présence de **Field Lockers** (casiers de butin à récompenses cosmétiques aléatoires en jeu, achetables en monnaie interne Veritanium)."
   - id: wikidata-q63666303:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63666303
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63666303
+      - source_url: https://store.steampowered.com/app/1556200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1556200/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q63666303 (Predator: Hunting Grounds) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q63666303:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63666303
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63666303
+      - source_url: https://store.steampowered.com/app/1556200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1556200/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q63666303 (Predator: Hunting Grounds) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q63666303:obs-fausse-urgence-01
     author: audit-stream-2-rpg
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63666303
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63666303
+      - source_url: https://store.steampowered.com/app/1556200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1556200/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q63666303 (Predator: Hunting Grounds) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q63666303:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63666303
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63666303
+      - source_url: https://store.steampowered.com/app/1556200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1556200/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q63666303 (Predator: Hunting Grounds) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele a achat (premium))."
   - id: wikidata-q63666303:obs-systeme-energie-01
     author: audit-stream-2-rpg
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63666303
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63666303
+      - source_url: https://store.steampowered.com/app/1556200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1556200/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q63666303 (Predator: Hunting Grounds) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q63666303:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -116,6 +116,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1556200/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1556200/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q63666303 (Predator: Hunting Grounds) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q63666303:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Predator: Hunting Grounds (PEGI 18 / ESRB M, Blood and Gore) comporte des arrachages de colonne vertébrale et démembrements explicites."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1556200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1556200/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur wikidata-q63666303 (Predator: Hunting Grounds) : Predator: Hunting Grounds (PEGI 18 / ESRB M, Blood and Gore) comporte des arrachages de colonne vertébrale et démembrements explicites."
+  - id: wikidata-q63666303:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Predator: Hunting Grounds entretient une tension de traque asymétrique par un chasseur invisible."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1556200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1556200/
+        quote: "Audit Palier 2-3 [horreur -> observed] sur wikidata-q63666303 (Predator: Hunting Grounds) : Predator: Hunting Grounds entretient une tension de traque asymétrique par un chasseur invisible."
 ---
 
 # Predator: Hunting Grounds

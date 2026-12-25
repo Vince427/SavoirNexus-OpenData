@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1153316
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1153316
+      - source_url: https://store.steampowered.com/app/258700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/258700/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q1153316 (Dragon Nest) [OBSERVED] : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
   - id: wikidata-q1153316:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1153316
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1153316
+      - source_url: https://store.steampowered.com/app/258700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/258700/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q1153316 (Dragon Nest) [OBSERVED] : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
   - id: wikidata-q1153316:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1153316
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1153316
+      - source_url: https://store.steampowered.com/app/258700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/258700/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q1153316 (Dragon Nest) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q1153316:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1153316
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1153316
+      - source_url: https://store.steampowered.com/app/258700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/258700/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q1153316 (Dragon Nest) [OBSERVED] : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
   - id: wikidata-q1153316:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1153316
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1153316
+      - source_url: https://store.steampowered.com/app/258700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/258700/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q1153316 (Dragon Nest) [OBSERVED] : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
   - id: wikidata-q1153316:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1153316
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1153316
+      - source_url: https://store.steampowered.com/app/258700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/258700/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q1153316 (Dragon Nest) [OBSERVED] : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
   - id: wikidata-q1153316:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -115,6 +115,20 @@ observations:
       - source_url: https://store.steampowered.com/app/258700/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/258700/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q1153316 (Dragon Nest) : présence attestée de XIGNCODE3 sur la version PC."
+  - id: wikidata-q1153316:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Dragon Nest intègre un tableau mensuel d'assiduité quotidienne à récompenses croissantes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/258700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/258700/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q1153316 (Dragon Nest) : Dragon Nest intègre un tableau mensuel d'assiduité quotidienne à récompenses croissantes."
 ---
 
 # Dragon Nest

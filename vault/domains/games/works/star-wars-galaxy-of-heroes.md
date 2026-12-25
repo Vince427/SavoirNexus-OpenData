@@ -146,6 +146,90 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Star_Wars:_Galaxy_of_Heroes
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Star_Wars:_Galaxy_of_Heroes
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur star-wars-galaxy-of-heroes : publication officielle des taux de packs."
+  - id: star-wars-galaxy-of-heroes:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le déblocage des Légendes Galactiques exige des matériaux Kyrotech et Reliques 7–9 demandant des mois de farm, contournables par packs Hyperdrive et Lightspeed payants."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur star-wars-galaxy-of-heroes (Star Wars: Galaxy of Heroes) : Le déblocage des Légendes Galactiques exige des matériaux Kyrotech et Reliques 7–9 demandant des mois de farm, contournables par packs Hyperdrive et Lightspeed payants."
+  - id: star-wars-galaxy-of-heroes:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs promotionnels et lots Lightspeed/Hyperdrive affichent des multiplicateurs de valeur et remises d'ancrage sans tarif antérieur pratiqué."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur star-wars-galaxy-of-heroes (Star Wars: Galaxy of Heroes) : Les packs promotionnels et lots Lightspeed/Hyperdrive affichent des multiplicateurs de valeur et remises d'ancrage sans tarif antérieur pratiqué."
+  - id: star-wars-galaxy-of-heroes:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les boutiques de cargaisons de Star Wars: Galaxy of Heroes mélangent achats en Crédits gratuits et achats en Cristaux payants dans la même grille sans double confirmation."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur star-wars-galaxy-of-heroes (Star Wars: Galaxy of Heroes) : Les boutiques de cargaisons de Star Wars: Galaxy of Heroes mélangent achats en Crédits gratuits et achats en Cristaux payants dans la même grille sans double confirmation."
+  - id: star-wars-galaxy-of-heroes:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les fenêtres promotionnelles et de réinitialisation d'événements opposent un bouton d'achat saillant à un refus présenté comme un renoncement aux récompenses."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur star-wars-galaxy-of-heroes (Star Wars: Galaxy of Heroes) : Les fenêtres promotionnelles et de réinitialisation d'événements opposent un bouton d'achat saillant à un refus présenté comme un renoncement aux récompenses."
+  - id: star-wars-galaxy-of-heroes:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Le quota quotidien de 600 tickets de raid et les Batailles de Territoire affichent nominativement chaque absence, privant les 49 autres membres de la guilde d'étoiles et de récompenses."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur star-wars-galaxy-of-heroes (Star Wars: Galaxy of Heroes) : Le quota quotidien de 600 tickets de raid et les Batailles de Territoire affichent nominativement chaque absence, privant les 49 autres membres de la guilde d'étoiles et de récompenses."
+  - id: star-wars-galaxy-of-heroes:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique en jeu et le Web Store génèrent des offres personnalisées ciblant les goulots d'équipement spécifiques du roster de chaque compte."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur star-wars-galaxy-of-heroes (Star Wars: Galaxy of Heroes) : La boutique en jeu et le Web Store génèrent des offres personnalisées ciblant les goulots d'équipement spécifiques du roster de chaque compte."
 ---
 
 # Star Wars: Galaxy of Heroes

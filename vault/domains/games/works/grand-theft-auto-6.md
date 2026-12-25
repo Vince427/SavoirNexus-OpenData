@@ -104,6 +104,34 @@ observations:
       - source_url: https://www.rockstargames.com/VI
         archive_url: https://web.archive.org/web/20261119000000/https://www.rockstargames.com/VI
         quote: "Audit Palier 1 [systeme-energie -> not_observed] sur Grand Theft Auto VI : progression libre en monde ouvert sans barrière d'énergie payante."
+  - id: grand-theft-auto-6:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence graphique, blessures réalistes ou mutilations (classification mature PEGI 18 / ESRB M Blood & Gore)."
+    evidence:
+      - source_url: https://www.rockstargames.com/VI
+        archive_url: https://web.archive.org/web/20261225000000/https://www.rockstargames.com/VI
+        quote: "Vérification classification mature [violence-graphique -> observed] sur grand-theft-auto-6 (Grand Theft Auto VI) : représentations explicites de violence sanglante et mutilations."
+  - id: grand-theft-auto-6:obs-sexualite-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/sexualite
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Comporte des scènes explicites de nudité ou de contenu sexuel adulte (classification mature PEGI 18 / ESRB M Nudity & Sexual Content)."
+    evidence:
+      - source_url: https://www.rockstargames.com/VI
+        archive_url: https://web.archive.org/web/20261225000000/https://www.rockstargames.com/VI
+        quote: "Vérification classification mature [sexualite -> observed] sur grand-theft-auto-6 (Grand Theft Auto VI) : présence attestée de scènes de nudité ou de sexualité explicite."
 ---
 
 # Grand Theft Auto VI

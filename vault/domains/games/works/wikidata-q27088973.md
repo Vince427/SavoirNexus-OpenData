@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu de course F2P Gameloft (dans sa version originale 2016 avant reprise Netflix) avec caisses aléatoires de plans (Boxes), Jetons/Crédits, jauge de carburant/huile par véhicule (systeme-energie), boosters payants et offres limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27088973
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q27088973
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q27088973 (Asphalt Xtreme) [OBSERVED] : Jeu de course F2P Gameloft (dans sa version originale 2016 avant reprise Netflix) avec caisses aléatoires de plans (Boxes), Jetons/Crédits, jauge de carburant/huile par véhicule (systeme-energie), boosters payants et offres limitées."
   - id: wikidata-q27088973:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de course F2P Gameloft (dans sa version originale 2016 avant reprise Netflix) avec caisses aléatoires de plans (Boxes), Jetons/Crédits, jauge de carburant/huile par véhicule (systeme-energie), boosters payants et offres limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27088973
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q27088973
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q27088973 (Asphalt Xtreme) [OBSERVED] : Jeu de course F2P Gameloft (dans sa version originale 2016 avant reprise Netflix) avec caisses aléatoires de plans (Boxes), Jetons/Crédits, jauge de carburant/huile par véhicule (systeme-energie), boosters payants et offres limitées."
   - id: wikidata-q27088973:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27088973
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q27088973
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q27088973 (Asphalt Xtreme) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q27088973:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu de course F2P Gameloft (dans sa version originale 2016 avant reprise Netflix) avec caisses aléatoires de plans (Boxes), Jetons/Crédits, jauge de carburant/huile par véhicule (systeme-energie), boosters payants et offres limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27088973
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q27088973
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q27088973 (Asphalt Xtreme) [OBSERVED] : Jeu de course F2P Gameloft (dans sa version originale 2016 avant reprise Netflix) avec caisses aléatoires de plans (Boxes), Jetons/Crédits, jauge de carburant/huile par véhicule (systeme-energie), boosters payants et offres limitées."
   - id: wikidata-q27088973:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de course F2P Gameloft (dans sa version originale 2016 avant reprise Netflix) avec caisses aléatoires de plans (Boxes), Jetons/Crédits, jauge de carburant/huile par véhicule (systeme-energie), boosters payants et offres limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27088973
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q27088973
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q27088973 (Asphalt Xtreme) [OBSERVED] : Jeu de course F2P Gameloft (dans sa version originale 2016 avant reprise Netflix) avec caisses aléatoires de plans (Boxes), Jetons/Crédits, jauge de carburant/huile par véhicule (systeme-energie), boosters payants et offres limitées."
   - id: wikidata-q27088973:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -99,9 +99,51 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu de course F2P Gameloft (dans sa version originale 2016 avant reprise Netflix) avec caisses aléatoires de plans (Boxes), Jetons/Crédits, jauge de carburant/huile par véhicule (systeme-energie), boosters payants et offres limitées."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q27088973
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q27088973
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q27088973 (Asphalt Xtreme) [OBSERVED] : Jeu de course F2P Gameloft (dans sa version originale 2016 avant reprise Netflix) avec caisses aléatoires de plans (Boxes), Jetons/Crédits, jauge de carburant/huile par véhicule (systeme-energie), boosters payants et offres limitées."
+  - id: wikidata-q27088973:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Asphalt Xtreme intégrait un calendrier quotidien de présence à récompenses croissantes."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q27088973 (Asphalt Xtreme) : Asphalt Xtreme intégrait un calendrier quotidien de présence à récompenses croissantes."
+  - id: wikidata-q27088973:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les améliorations de voitures dans Asphalt Xtreme imposaient des plans rares et coûts croissants contournables par boîtes payantes."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q27088973 (Asphalt Xtreme) : Les améliorations de voitures dans Asphalt Xtreme imposaient des plans rares et coûts croissants contournables par boîtes payantes."
+  - id: wikidata-q27088973:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Asphalt Xtreme diffusait des vidéos interstitielles forcées entre les courses sur mobile, avec suppression conditionnée à un achat."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftMOHM
+        quote: "Audit Palier 2-3 [publicite-intrusive -> observed] sur wikidata-q27088973 (Asphalt Xtreme) : Asphalt Xtreme diffusait des vidéos interstitielles forcées entre les courses sur mobile, avec suppression conditionnée à un achat."
 ---
 
 # Asphalt Xtreme

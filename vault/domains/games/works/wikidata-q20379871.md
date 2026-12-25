@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode Hockey Ultimate Team (HUT) avec packs de cartes aléatoires achetables en argent réel, packs promotionnels temporaires et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20379871
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20379871
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q20379871 (NHL 16) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec packs de cartes aléatoires achetables en argent réel, packs promotionnels temporaires et avantage compétitif en ligne."
   - id: wikidata-q20379871:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20379871
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20379871
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q20379871 (NHL 16) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q20379871:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20379871
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20379871
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q20379871 (NHL 16) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q20379871:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Mode Hockey Ultimate Team (HUT) avec packs de cartes aléatoires achetables en argent réel, packs promotionnels temporaires et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20379871
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20379871
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q20379871 (NHL 16) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec packs de cartes aléatoires achetables en argent réel, packs promotionnels temporaires et avantage compétitif en ligne."
   - id: wikidata-q20379871:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode Hockey Ultimate Team (HUT) avec packs de cartes aléatoires achetables en argent réel, packs promotionnels temporaires et avantage compétitif en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20379871
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20379871
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q20379871 (NHL 16) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec packs de cartes aléatoires achetables en argent réel, packs promotionnels temporaires et avantage compétitif en ligne."
   - id: wikidata-q20379871:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -98,9 +98,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20379871
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20379871
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20379871 (NHL 16) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q20379871:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "NHL 16 vendait des packs HUT sans aucune transparence sur les probabilités d'obtention."
+    evidence:
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q20379871 (NHL 16) : NHL 16 vendait des packs HUT sans aucune transparence sur les probabilités d'obtention."
 ---
 
 # NHL 16

@@ -131,6 +131,20 @@ observations:
       - source_url: https://store.steampowered.com/app/1533390/
         archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1533390/
         quote: "Relevé Palier 2 [recompense-quotidienne -> observed] sur gorilla-tag : attribution journalière de Shiny Rocks conditionnée à la connexion quotidienne."
+  - id: gorilla-tag:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les objets cosmétiques achetés en Shiny Rocks dans Gorilla Tag sont à contenu fixe affiché sans tirage aléatoire payant."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1533390/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1533390/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur gorilla-tag (Gorilla Tag) : Les objets cosmétiques achetés en Shiny Rocks dans Gorilla Tag sont à contenu fixe affiché sans tirage aléatoire payant."
 ---
 
 # Gorilla Tag

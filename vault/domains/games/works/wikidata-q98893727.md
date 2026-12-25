@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98893727
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q98893727
+      - source_url: https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q98893727 (Super Mario Bros. 35) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a abonnement (subscription))."
   - id: wikidata-q98893727:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98893727
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q98893727
+      - source_url: https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q98893727 (Super Mario Bros. 35) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a abonnement (subscription))."
   - id: wikidata-q98893727:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98893727
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q98893727
+      - source_url: https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q98893727 (Super Mario Bros. 35) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a abonnement (subscription))."
   - id: wikidata-q98893727:obs-fausse-urgence-01
     author: audit-stream-3-horror-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Battle Royale de plateforme accessible exclusivement via l'abonnement **Nintendo Switch Online** et commercialisé sous forme d'événement temporaire FOMO (retiré définitivement le 31 mars 2021)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98893727
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q98893727
+      - source_url: https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q98893727 (Super Mario Bros. 35) [OBSERVED] : Battle Royale de plateforme accessible exclusivement via l'abonnement **Nintendo Switch Online** et commercialisé sous forme d'événement temporaire FOMO (retiré définitivement le 31 mars 2021)."
   - id: wikidata-q98893727:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98893727
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q98893727
+      - source_url: https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q98893727 (Super Mario Bros. 35) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele a abonnement (subscription))."
   - id: wikidata-q98893727:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a abonnement (subscription))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q98893727
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q98893727
+      - source_url: https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.nintendo.com/games/detail/super-mario-bros-35-switch/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q98893727 (Super Mario Bros. 35) [NOT_OBSERVED] : critere systeme-energie non observe (modele a abonnement (subscription))."
 ---
 

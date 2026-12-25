@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54463463
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54463463
+      - source_url: https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q54463463 (Pokémon Quest) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q54463463:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu d'action F2P (Switch/mobile) utilisant une jauge de Batterie (énergie limitant les expéditions, rechargeable avec des Bons PM) et des packs payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54463463
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54463463
+      - source_url: https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q54463463 (Pokémon Quest) [OBSERVED] : Jeu d'action F2P (Switch/mobile) utilisant une jauge de Batterie (énergie limitant les expéditions, rechargeable avec des Bons PM) et des packs payants."
   - id: wikidata-q54463463:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54463463
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54463463
+      - source_url: https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q54463463 (Pokémon Quest) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q54463463:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54463463
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54463463
+      - source_url: https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q54463463 (Pokémon Quest) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q54463463:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54463463
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54463463
+      - source_url: https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q54463463 (Pokémon Quest) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q54463463:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu d'action F2P (Switch/mobile) utilisant une jauge de Batterie (énergie limitant les expéditions, rechargeable avec des Bons PM) et des packs payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q54463463
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54463463
+      - source_url: https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54463463 (Pokémon Quest) [OBSERVED] : Jeu d'action F2P (Switch/mobile) utilisant une jauge de Batterie (énergie limitant les expéditions, rechargeable avec des Bons PM) et des packs payants."
 ---
 

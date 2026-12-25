@@ -101,6 +101,20 @@ observations:
       - source_url: https://store.steampowered.com/app/1041920/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/1041920/
         quote: "Audit structurel [systeme-energie] sur wikidata-q94778024 (If Found...) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q94778024:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aborde explicitement la transphobie, l'exclusion familiale et la quête d'identité en Irlande au début des années 1990."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1041920/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1041920/
+        quote: "Vérification thématique [discrimination -> observed] sur wikidata-q94778024 (If Found...) : Aborde explicitement la transphobie, l'exclusion familiale et la quête d'identité en Irlande au début des années 1990."
 ---
 
 # If Found...

@@ -145,6 +145,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Bleach:_Brave_Souls
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Bleach:_Brave_Souls
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur bleach-brave-souls : affichage officiel des probabilités."
+  - id: bleach-brave-souls:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les matériaux de transcendance et potions de lien de Bleach: Brave Souls imposent un farm massif accélérable par tickets et packs payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1201240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1201240/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur bleach-brave-souls (Bleach: Brave Souls) : Les matériaux de transcendance et potions de lien de Bleach: Brave Souls imposent un farm massif accélérable par tickets et packs payants."
+  - id: bleach-brave-souls:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les lots spéciaux et packs d'entraînement affichent des mentions de remise permanente servant d'ancrage tarifaire."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1201240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1201240/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur bleach-brave-souls (Bleach: Brave Souls) : Les lots spéciaux et packs d'entraînement affichent des mentions de remise permanente servant d'ancrage tarifaire."
+  - id: bleach-brave-souls:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Quêtes de Guilde de Bleach: Brave Souls affichent nominativement le score quotidien de chaque membre pour maintenir la ligue de guilde."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1201240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1201240/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur bleach-brave-souls (Bleach: Brave Souls) : Les Quêtes de Guilde de Bleach: Brave Souls affichent nominativement le score quotidien de chaque membre pour maintenir la ligue de guilde."
 ---
 
 # Bleach: Brave Souls

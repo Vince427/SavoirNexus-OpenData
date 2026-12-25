@@ -8,7 +8,7 @@ platforms_source: ["Microsoft Windows"]
 genres: [adventure]
 game_modes: [single-player]
 genres_source: ["adventure video game"]
-monetization_model: premium
+monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q75493248
 published_by: /domains/games/orgs/xbox-game-studios
@@ -102,6 +102,20 @@ observations:
       - source_url: https://store.steampowered.com/app/1180660/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/1180660/
         quote: "Audit structurel [systeme-energie] sur wikidata-q75493248 (Tell Me Why) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q75493248:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aborde explicitement la transphobie, l'identité de genre et les préjugés sociaux en milieu rural."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1180660/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1180660/
+        quote: "Vérification thématique [discrimination -> observed] sur wikidata-q75493248 (Tell Me Why) : Aborde explicitement la transphobie, l'identité de genre et les préjugés sociaux en milieu rural."
 ---
 
 # Tell Me Why

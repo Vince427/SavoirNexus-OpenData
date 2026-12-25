@@ -119,6 +119,20 @@ observations:
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur hearts-of-iron-iv : En multijoueur, l'hôte de la partie partage gratuitement toutes ses extensions DLC avec l'ensemble des participants."
 
+  - id: hearts-of-iron-iv:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place les arbres politiques nationaux, les régimes idéologiques (démocratie, fascisme, communisme) et la diplomatie de guerre au cœur du jeu."
+    evidence:
+      - source_url: https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/
+        quote: "Vérification thématique [politique-centrale -> observed] sur hearts-of-iron-iv (Hearts of Iron IV) : Place les arbres politiques nationaux, les régimes idéologiques (démocratie, fascisme, communisme) et la diplomatie de guerre au cœur du jeu."
 ---
 
 # Hearts of Iron IV

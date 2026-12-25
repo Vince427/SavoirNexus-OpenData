@@ -145,6 +145,90 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/AFK_Journey
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/AFK_Journey
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur afk-journey : taux d'invocation publiés dans le jeu."
+  - id: afk-journey:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les paliers d'étages AFK imposent des murs de résonance et d'essence de héros nécessitant des jours d'attente ou l'achat de packs de progression."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4195600/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4195600/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur afk-journey (AFK Journey) : Les paliers d'étages AFK imposent des murs de résonance et d'essence de héros nécessitant des jours d'attente ou l'achat de packs de progression."
+  - id: afk-journey:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs d'étape et lots boutique affichent dès leur apparition des mentions « 600 % à 1 200 % Valeur » reposant sur des valorisations théoriques non pratiquées."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4195600/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4195600/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur afk-journey (AFK Journey) : Les packs d'étape et lots boutique affichent dès leur apparition des mentions « 600 % à 1 200 % Valeur » reposant sur des valorisations théoriques non pratiquées."
+  - id: afk-journey:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Des fenêtres promotionnelles surgissent automatiquement après le franchissement d'étapes AFK sur la zone d'action principale."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4195600/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4195600/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur afk-journey (AFK Journey) : Des fenêtres promotionnelles surgissent automatiquement après le franchissement d'étapes AFK sur la zone d'action principale."
+  - id: afk-journey:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les offres limitées d'étapes présentent leur fermeture comme un renoncement définitif à une promotion unique, avec bouton de rejet visuellement effacé."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4195600/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4195600/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur afk-journey (AFK Journey) : Les offres limitées d'étapes présentent leur fermeture comme un renoncement définitif à une promotion unique, avec bouton de rejet visuellement effacé."
+  - id: afk-journey:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Exercices de combat et la Suprématie de guilde affichent nominativement la contribution hebdomadaire de chaque membre, pénalisant les récompenses du groupe en cas d'absence."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4195600/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4195600/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur afk-journey (AFK Journey) : Les Exercices de combat et la Suprématie de guilde affichent nominativement la contribution hebdomadaire de chaque membre, pénalisant les récompenses du groupe en cas d'absence."
+  - id: afk-journey:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Des packs dynamiques personnalisés surgissent selon la progression individuelle et les habitudes d'achat du compte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4195600/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4195600/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur afk-journey (AFK Journey) : Des packs dynamiques personnalisés surgissent selon la progression individuelle et les habitudes d'achat du compte."
 ---
 
 # AFK Journey

@@ -101,6 +101,20 @@ observations:
       - source_url: https://store.steampowered.com/app/232430/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/232430/
         quote: "Audit structurel [systeme-energie] sur wikidata-q5581572 (Gone Home) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q5581572:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aborde frontalement l'homophobie, le rejet familial et la stigmatisation des relations homosexuelles dans les années 1990."
+    evidence:
+      - source_url: https://store.steampowered.com/app/232430/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/232430/
+        quote: "Vérification thématique [discrimination -> observed] sur wikidata-q5581572 (Gone Home) : Aborde frontalement l'homophobie, le rejet familial et la stigmatisation des relations homosexuelles dans les années 1990."
 ---
 
 # Gone Home

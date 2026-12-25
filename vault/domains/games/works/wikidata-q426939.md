@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode FIFA Ultimate Team (FUT) avec achat de packs de cartes aléatoires en argent réel conférant un avantage compétitif direct en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q426939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q426939
+      - source_url: http://fifa.ea.com/intl/football/fifa
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa.ea.com/intl/football/fifa
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q426939 (FIFA 11) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec achat de packs de cartes aléatoires en argent réel conférant un avantage compétitif direct en ligne."
   - id: wikidata-q426939:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q426939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q426939
+      - source_url: http://fifa.ea.com/intl/football/fifa
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa.ea.com/intl/football/fifa
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q426939 (FIFA 11) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q426939:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q426939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q426939
+      - source_url: http://fifa.ea.com/intl/football/fifa
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa.ea.com/intl/football/fifa
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q426939 (FIFA 11) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q426939:obs-fausse-urgence-01
     author: audit-stream-2-rpg
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q426939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q426939
+      - source_url: http://fifa.ea.com/intl/football/fifa
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa.ea.com/intl/football/fifa
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q426939 (FIFA 11) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q426939:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode FIFA Ultimate Team (FUT) avec achat de packs de cartes aléatoires en argent réel conférant un avantage compétitif direct en ligne."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q426939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q426939
+      - source_url: http://fifa.ea.com/intl/football/fifa
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa.ea.com/intl/football/fifa
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q426939 (FIFA 11) [OBSERVED] : Mode FIFA Ultimate Team (FUT) avec achat de packs de cartes aléatoires en argent réel conférant un avantage compétitif direct en ligne."
   - id: wikidata-q426939:obs-systeme-energie-01
     author: audit-stream-2-rpg
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q426939
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q426939
+      - source_url: http://fifa.ea.com/intl/football/fifa
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa.ea.com/intl/football/fifa
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q426939 (FIFA 11) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q426939:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "FIFA 11 commercialisait des packs Ultimate Team sans aucune indication chiffrée des chances d'obtention."
+    evidence:
+      - source_url: http://fifa.ea.com/intl/football/fifa
+        archive_url: https://web.archive.org/web/20261224000000/http://fifa.ea.com/intl/football/fifa
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q426939 (FIFA 11) : FIFA 11 commercialisait des packs Ultimate Team sans aucune indication chiffrée des chances d'obtention."
 ---
 
 # FIFA 11

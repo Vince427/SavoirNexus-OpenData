@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4807956
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4807956
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_7:_Heat
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_7:_Heat
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q4807956 (Asphalt 7: Heat) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q4807956:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu mobile payant avec achats intégrés d'Asphalt Bucks et d'Étoiles (devises virtuelles) pour débloquer et améliorer instantanément les voitures de rang supérieur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4807956
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4807956
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_7:_Heat
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_7:_Heat
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q4807956 (Asphalt 7: Heat) [OBSERVED] : Jeu mobile payant avec achats intégrés d'Asphalt Bucks et d'Étoiles (devises virtuelles) pour débloquer et améliorer instantanément les voitures de rang supérieur."
   - id: wikidata-q4807956:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4807956
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4807956
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_7:_Heat
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_7:_Heat
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q4807956 (Asphalt 7: Heat) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q4807956:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4807956
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4807956
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_7:_Heat
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_7:_Heat
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q4807956 (Asphalt 7: Heat) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q4807956:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu mobile payant avec achats intégrés d'Asphalt Bucks et d'Étoiles (devises virtuelles) pour débloquer et améliorer instantanément les voitures de rang supérieur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4807956
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4807956
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_7:_Heat
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_7:_Heat
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q4807956 (Asphalt 7: Heat) [OBSERVED] : Jeu mobile payant avec achats intégrés d'Asphalt Bucks et d'Étoiles (devises virtuelles) pour débloquer et améliorer instantanément les voitures de rang supérieur."
   - id: wikidata-q4807956:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q4807956
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4807956
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_7:_Heat
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_7:_Heat
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q4807956 (Asphalt 7: Heat) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
 ---
 

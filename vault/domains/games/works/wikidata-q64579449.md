@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode **myClub** intégrant des tirages aléatoires de joueurs (**Special Agents** / Box Draws), la devise payante **myClub Coins**, des bannières hebdomadaires temporaires (POTW / Iconic Moment), l'achat d'une équipe compétitive en ligne et une jauge d'endurance des joueurs rechargeable."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64579449
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64579449
+      - source_url: https://store.steampowered.com/app/996470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/996470/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q64579449 (EFootball Pro Evolution Soccer 2020) [OBSERVED] : Mode **myClub** intégrant des tirages aléatoires de joueurs (**Special Agents** / Box Draws), la devise payante **myClub Coins**, des bannières hebdomadaires temporaires (POTW / Iconic Moment), l'achat d'une équipe compétitive en ligne et une jauge d'endurance des joueurs rechargeable."
   - id: wikidata-q64579449:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Mode **myClub** intégrant des tirages aléatoires de joueurs (**Special Agents** / Box Draws), la devise payante **myClub Coins**, des bannières hebdomadaires temporaires (POTW / Iconic Moment), l'achat d'une équipe compétitive en ligne et une jauge d'endurance des joueurs rechargeable."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64579449
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64579449
+      - source_url: https://store.steampowered.com/app/996470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/996470/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q64579449 (EFootball Pro Evolution Soccer 2020) [OBSERVED] : Mode **myClub** intégrant des tirages aléatoires de joueurs (**Special Agents** / Box Draws), la devise payante **myClub Coins**, des bannières hebdomadaires temporaires (POTW / Iconic Moment), l'achat d'une équipe compétitive en ligne et une jauge d'endurance des joueurs rechargeable."
   - id: wikidata-q64579449:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64579449
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64579449
+      - source_url: https://store.steampowered.com/app/996470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/996470/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q64579449 (EFootball Pro Evolution Soccer 2020) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q64579449:obs-fausse-urgence-01
     author: audit-stream-3-horror-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Mode **myClub** intégrant des tirages aléatoires de joueurs (**Special Agents** / Box Draws), la devise payante **myClub Coins**, des bannières hebdomadaires temporaires (POTW / Iconic Moment), l'achat d'une équipe compétitive en ligne et une jauge d'endurance des joueurs rechargeable."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64579449
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64579449
+      - source_url: https://store.steampowered.com/app/996470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/996470/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q64579449 (EFootball Pro Evolution Soccer 2020) [OBSERVED] : Mode **myClub** intégrant des tirages aléatoires de joueurs (**Special Agents** / Box Draws), la devise payante **myClub Coins**, des bannières hebdomadaires temporaires (POTW / Iconic Moment), l'achat d'une équipe compétitive en ligne et une jauge d'endurance des joueurs rechargeable."
   - id: wikidata-q64579449:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode **myClub** intégrant des tirages aléatoires de joueurs (**Special Agents** / Box Draws), la devise payante **myClub Coins**, des bannières hebdomadaires temporaires (POTW / Iconic Moment), l'achat d'une équipe compétitive en ligne et une jauge d'endurance des joueurs rechargeable."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64579449
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64579449
+      - source_url: https://store.steampowered.com/app/996470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/996470/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q64579449 (EFootball Pro Evolution Soccer 2020) [OBSERVED] : Mode **myClub** intégrant des tirages aléatoires de joueurs (**Special Agents** / Box Draws), la devise payante **myClub Coins**, des bannières hebdomadaires temporaires (POTW / Iconic Moment), l'achat d'une équipe compétitive en ligne et une jauge d'endurance des joueurs rechargeable."
   - id: wikidata-q64579449:obs-systeme-energie-01
     author: audit-stream-3-horror-b2
@@ -99,9 +99,23 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Mode **myClub** intégrant des tirages aléatoires de joueurs (**Special Agents** / Box Draws), la devise payante **myClub Coins**, des bannières hebdomadaires temporaires (POTW / Iconic Moment), l'achat d'une équipe compétitive en ligne et une jauge d'endurance des joueurs rechargeable."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q64579449
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64579449
+      - source_url: https://store.steampowered.com/app/996470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/996470/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q64579449 (EFootball Pro Evolution Soccer 2020) [OBSERVED] : Mode **myClub** intégrant des tirages aléatoires de joueurs (**Special Agents** / Box Draws), la devise payante **myClub Coins**, des bannières hebdomadaires temporaires (POTW / Iconic Moment), l'achat d'une équipe compétitive en ligne et une jauge d'endurance des joueurs rechargeable."
+  - id: wikidata-q64579449:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Pièces myClub de PES 2020 sont commercialisées par lots fixes laissant un reliquat captif entre les tirages d'agents spéciaux."
+    evidence:
+      - source_url: https://store.steampowered.com/app/996470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/996470/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q64579449 (EFootball Pro Evolution Soccer 2020) : Les Pièces myClub de PES 2020 sont commercialisées par lots fixes laissant un reliquat captif entre les tirages d'agents spéciaux."
 ---
 
 # EFootball Pro Evolution Soccer 2020

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63675773
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63675773
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q63675773:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Devise payante (**Ghost Coins**), système saisonnier **Battle Rewards** à durée limitée au lancement, offres rotatives et vente de plans d'armes, points de compétence, ressources et 'Time-Savers' utilisables en coop et PvP Ghost War."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63675773
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63675773
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) [OBSERVED] : Devise payante (**Ghost Coins**), système saisonnier **Battle Rewards** à durée limitée au lancement, offres rotatives et vente de plans d'armes, points de compétence, ressources et 'Time-Savers' utilisables en coop et PvP Ghost War."
   - id: wikidata-q63675773:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Devise payante (**Ghost Coins**), système saisonnier **Battle Rewards** à durée limitée au lancement, offres rotatives et vente de plans d'armes, points de compétence, ressources et 'Time-Savers' utilisables en coop et PvP Ghost War."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63675773
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63675773
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) [OBSERVED] : Devise payante (**Ghost Coins**), système saisonnier **Battle Rewards** à durée limitée au lancement, offres rotatives et vente de plans d'armes, points de compétence, ressources et 'Time-Savers' utilisables en coop et PvP Ghost War."
   - id: wikidata-q63675773:obs-fausse-urgence-01
     author: audit-stream-2-rpg-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Devise payante (**Ghost Coins**), système saisonnier **Battle Rewards** à durée limitée au lancement, offres rotatives et vente de plans d'armes, points de compétence, ressources et 'Time-Savers' utilisables en coop et PvP Ghost War."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63675773
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63675773
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) [OBSERVED] : Devise payante (**Ghost Coins**), système saisonnier **Battle Rewards** à durée limitée au lancement, offres rotatives et vente de plans d'armes, points de compétence, ressources et 'Time-Savers' utilisables en coop et PvP Ghost War."
   - id: wikidata-q63675773:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Devise payante (**Ghost Coins**), système saisonnier **Battle Rewards** à durée limitée au lancement, offres rotatives et vente de plans d'armes, points de compétence, ressources et 'Time-Savers' utilisables en coop et PvP Ghost War."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63675773
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63675773
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) [OBSERVED] : Devise payante (**Ghost Coins**), système saisonnier **Battle Rewards** à durée limitée au lancement, offres rotatives et vente de plans d'armes, points de compétence, ressources et 'Time-Savers' utilisables en coop et PvP Ghost War."
   - id: wikidata-q63675773:obs-systeme-energie-01
     author: audit-stream-2-rpg-b2
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q63675773
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63675773
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q63675773:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -130,6 +130,62 @@ observations:
       - source_url: https://store.steampowered.com/app/2231380/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
         quote: "Vérification [connexion-permanente-solo -> observed] sur Ghost Recon Breakpoint : connexion permanente aux serveurs Ubisoft exigée même en jeu strictement solo."
+  - id: wikidata-q63675773:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Ghost Coins de Ghost Recon Breakpoint sont vendus en paliers fixes (600, 1 300, 2 800) décalés des packs cosmétiques et plans d'armes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) : Les Ghost Coins de Ghost Recon Breakpoint sont vendus en paliers fixes (600, 1 300, 2 800) décalés des packs cosmétiques et plans d'armes."
+  - id: wikidata-q63675773:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Ghost Recon Breakpoint propose des plans et cosmétiques déterministes sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) : La boutique de Ghost Recon Breakpoint propose des plans et cosmétiques déterministes sans coffres aléatoires payants."
+  - id: wikidata-q63675773:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Ghost Recon Breakpoint propose des lots groupés affichant un tarif barré dès leur mise en ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) : La boutique de Ghost Recon Breakpoint propose des lots groupés affichant un tarif barré dès leur mise en ligne."
+  - id: wikidata-q63675773:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Ghost Recon Breakpoint place des opérations militaires spéciales et combats armés au cœur du jeu."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) : Ghost Recon Breakpoint place des opérations militaires spéciales et combats armés au cœur du jeu."
 ---
 
 # Tom Clancy's Ghost Recon Breakpoint

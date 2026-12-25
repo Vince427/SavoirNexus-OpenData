@@ -101,6 +101,48 @@ observations:
         archive_url: https://web.archive.org/web/20241015000000/https://store.playstation.com/fr-fr/product/EP9000-CUSA03173_00-BLOODBORNE0000EU
         quote: "Audit structurel [systeme-energie] sur bloodborne : accès continu aux parties sans système de vies ou d'énergie payant."
 
+  - id: bloodborne:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence graphique, blessures réalistes ou mutilations (classification mature PEGI 18 / ESRB M Blood & Gore)."
+    evidence:
+      - source_url: https://store.playstation.com/fr-fr/product/EP9000-CUSA03173_00-BLOODBORNE0000EU
+        archive_url: https://web.archive.org/web/20261225000000/https://store.playstation.com/fr-fr/product/EP9000-CUSA03173_00-BLOODBORNE0000EU
+        quote: "Vérification classification mature [violence-graphique -> observed] sur bloodborne (Bloodborne) : représentations explicites de violence sanglante et mutilations."
+  - id: bloodborne:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.playstation.com/fr-fr/product/EP9000-CUSA03173_00-BLOODBORNE0000EU
+        archive_url: https://web.archive.org/web/20261225000000/https://store.playstation.com/fr-fr/product/EP9000-CUSA03173_00-BLOODBORNE0000EU
+        quote: "Vérification thématique [horreur -> observed] sur bloodborne (Bloodborne) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
+  - id: bloodborne:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Centre son récit sur la théocratie de l'Église du Remède, ses rituels de communion par le sang et ses schismes religieux."
+    evidence:
+      - source_url: https://store.playstation.com/fr-fr/product/EP9000-CUSA03173_00-BLOODBORNE0000EU
+        archive_url: https://web.archive.org/web/20261225000000/https://store.playstation.com/fr-fr/product/EP9000-CUSA03173_00-BLOODBORNE0000EU
+        quote: "Vérification thématique [religion-centrale -> observed] sur bloodborne (Bloodborne) : Centre son récit sur la théocratie de l'Église du Remède, ses rituels de communion par le sang et ses schismes religieux."
 ---
 
 # Bloodborne

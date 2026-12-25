@@ -26,8 +26,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun coffre aléatoire payant structurant le catalogue musical."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29587263
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q29587263
+      - source_url: https://store.steampowered.com/app/4832310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4832310/
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q29587263 : déblocage direct de morceaux."
   - id: wikidata-q29587263:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -40,8 +40,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Vente de Diamonds et Coins en achats intégrés pour débloquer des chansons, continuer après erreur et recharger des cœurs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29587263
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q29587263
+      - source_url: https://store.steampowered.com/app/4832310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4832310/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q29587263 : boutique de Diamonds vendus contre argent réel."
   - id: wikidata-q29587263:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -54,8 +54,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun passe de combat saisonnier."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29587263
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q29587263
+      - source_url: https://store.steampowered.com/app/4832310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4832310/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q29587263 : progression par niveaux sans battle pass."
   - id: wikidata-q29587263:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -68,8 +68,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Pas de bannières FOMO à rebours dominant la boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29587263
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q29587263
+      - source_url: https://store.steampowered.com/app/4832310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4832310/
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q29587263 : catalogue permanent de morceaux."
   - id: wikidata-q29587263:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -82,8 +82,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Jeu d'adresse solo sans compétition directe PvP."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29587263
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q29587263
+      - source_url: https://store.steampowered.com/app/4832310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4832310/
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q29587263 : mode solo sans duel pay-to-win."
   - id: wikidata-q29587263:obs-systeme-energie-01
     criterion: systeme-energie
@@ -96,8 +96,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Système d'énergie par Cœurs limitant l'enchaînement des parties sans attente, publicité ou achat via Diamonds."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29587263
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q29587263
+      - source_url: https://store.steampowered.com/app/4832310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4832310/
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q29587263 : consommation d'un cœur par tentative sur mobile."
   - id: wikidata-q29587263:obs-publicite-intrusive-01
     author: savoirnexus-editorial

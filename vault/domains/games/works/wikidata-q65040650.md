@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040650
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q65040650 (RAID: Shadow Legends) [OBSERVED] : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
   - id: wikidata-q65040650:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-b2
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040650
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q65040650 (RAID: Shadow Legends) [OBSERVED] : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
   - id: wikidata-q65040650:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-b2
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040650
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q65040650 (RAID: Shadow Legends) [OBSERVED] : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
   - id: wikidata-q65040650:obs-fausse-urgence-01
     author: audit-stream-3-horror-b2
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040650
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q65040650 (RAID: Shadow Legends) [OBSERVED] : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
   - id: wikidata-q65040650:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-b2
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040650
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q65040650 (RAID: Shadow Legends) [OBSERVED] : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
   - id: wikidata-q65040650:obs-systeme-energie-01
     author: audit-stream-3-horror-b2
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040650
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q65040650 (RAID: Shadow Legends) [OBSERVED] : RPG gacha F2P (Plarium) réunissant les 6 critères : éclats d'invocation aléatoires (**Ancient / Void / Sacred / Primal Shards**), **Gems** et **Silver** payants, **Forge Pass** saisonnier expirant, pop-ups d'offres temporaires à compte à rebours, vente directe de puissance/livres/équipements pour le PvP, et jauge d'**Energy**."
   - id: wikidata-q65040650:obs-mur-de-progression-01
     author: audit-palier2-contextuel
@@ -112,8 +112,8 @@ observations:
     audit_trail: docs/audits/2026-11-palier2-contextual-indicators-audit.md
     statement: "Pics brutaux de difficulté en donjons avancés et arène classée rendant la progression prohibitive sans champions légendaires et tomes d'aptitudes achetés."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040650
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Relevé Palier 2 [mur-de-progression -> observed] sur RAID: Shadow Legends : grind gates massifs conçus pour bloquer le joueur sans microtransactions."
   - id: wikidata-q65040650:obs-recompense-quotidienne-01
     author: audit-palier2-contextuel
@@ -126,8 +126,8 @@ observations:
     audit_trail: docs/audits/2026-11-palier2-contextual-indicators-audit.md
     statement: "Calendrier de fidélité mensuel (30, 60, 90 jours) avec récompenses exponentielles conditionnées à une assiduité ininterrompue."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040650
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Relevé Palier 2 [recompense-quotidienne -> observed] sur RAID: Shadow Legends : bonus de connexion étalés sur plusieurs mois forçant la connexion quotidienne."
   - id: wikidata-q65040650:obs-pression-sociale-01
     author: audit-palier2-contextuel
@@ -140,8 +140,8 @@ observations:
     audit_trail: docs/audits/2026-11-palier2-contextual-indicators-audit.md
     statement: "Tournois Clan vs Clan (CvC) et boss de clan affichant publiquement le tableau des contributions de chaque membre, poussant à la dépense collective de ressources payantes."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040650
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Relevé Palier 2 [pression-sociale -> observed] sur RAID: Shadow Legends : mécanique de compétition de guilde exposant les scores individuels."
   - id: wikidata-q65040650:obs-paquet-force-01
     author: audit-palier2-contextuel
@@ -154,8 +154,8 @@ observations:
     audit_trail: docs/audits/2026-11-palier2-contextual-indicators-audit.md
     statement: "Salve de pop-ups publicitaires agressifs au démarrage et au retour au menu principal proposant des offres combinées d'énergie, de gemmes et d'éclats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q65040650
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Relevé Palier 2 [paquet-force -> observed] sur RAID: Shadow Legends : pop-ups d'achats groupés forçant la dépense par bundles multi-ressources."
   - id: wikidata-q65040650:obs-probabilites-opaques-01
     author: savoirnexus-editorial
@@ -185,6 +185,48 @@ observations:
       - source_url: https://store.steampowered.com/app/2333480/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
         quote: "Audit Palier 2 [tarification-dynamique -> observed] sur wikidata-q65040650 : La boutique de RAID: Shadow Legends ajuste dynamiquement les paliers tarifaires des packs (de 4,99 $ à 99,99 $) en fonction de l'historique"
+  - id: wikidata-q65040650:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les fenêtres surgissantes de RAID: Shadow Legends affichent en continu des badges « Meilleure offre / -80 % » et valorisations artificielles sans prix de référence pratiqué."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q65040650 (RAID: Shadow Legends) : Les fenêtres surgissantes de RAID: Shadow Legends affichent en continu des badges « Meilleure offre / -80 % » et valorisations artificielles sans prix de référence pratiqué."
+  - id: wikidata-q65040650:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "RAID: Shadow Legends empile jusqu'à cinq fenêtres promotionnelles d'achat plein écran à chaque retour au Bastion, directement sur la trajectoire des clics habituels."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur wikidata-q65040650 (RAID: Shadow Legends) : RAID: Shadow Legends empile jusqu'à cinq fenêtres promotionnelles d'achat plein écran à chaque retour au Bastion, directement sur la trajectoire des clics habituels."
+  - id: wikidata-q65040650:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La fermeture de certaines offres limitées de RAID: Shadow Legends déclenche une confirmation soulignant que l'offre disparaîtra à jamais, opposant un gros bouton d'achat coloré à un discret refus."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur wikidata-q65040650 (RAID: Shadow Legends) : La fermeture de certaines offres limitées de RAID: Shadow Legends déclenche une confirmation soulignant que l'offre disparaîtra à jamais, opposant un gros bouton d'achat coloré à un discret refus."
 ---
 
 # RAID: Shadow Legends

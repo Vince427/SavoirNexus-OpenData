@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Caisses d'œufs de Zombirds à 30 Diamonds et tickets à gratter délivrant des récompenses aléatoires de rareté variable."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17639992
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17639992
+      - source_url: https://en.wikipedia.org/wiki/Zombie_Tsunami
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Zombie_Tsunami
         quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q17639992 : tirages RNG sur caisses de Zombirds payables en Diamonds et tickets de loterie."
   - id: wikidata-q17639992:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Packs de *Diamonds* et *Coins* vendus contre argent réel sur boutiques mobiles pour financer améliorations, œufs et emplacements."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17639992
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17639992
+      - source_url: https://en.wikipedia.org/wiki/Zombie_Tsunami
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Zombie_Tsunami
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q17639992 : monnaies virtuelles Diamonds et Coins commercialisées en achats intégrés."
   - id: wikidata-q17639992:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Aucun passe saisonnier payant à paliers expirant à échéance."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17639992
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17639992
+      - source_url: https://en.wikipedia.org/wiki/Zombie_Tsunami
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Zombie_Tsunami
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q17639992 : absence de passe de combat périodique à perte sèche."
   - id: wikidata-q17639992:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Événements week-end du vendredi au dimanche à essais supplémentaires payants en Diamonds et campagnes saisonnières éphémères."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17639992
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17639992
+      - source_url: https://en.wikipedia.org/wiki/Zombie_Tsunami
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Zombie_Tsunami
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q17639992 : événements temporaires sous minuterie avec réentrées payantes."
   - id: wikidata-q17639992:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Runner arcade solo dépourvu de mode PvP compétitif direct entre joueurs."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17639992
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17639992
+      - source_url: https://en.wikipedia.org/wiki/Zombie_Tsunami
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Zombie_Tsunami
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q17639992 : jeu solo sans affrontement PvP classé."
   - id: wikidata-q17639992:obs-systeme-energie-01
     criterion: systeme-energie
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Nombre illimité de courses d'affilée sans jauge d'énergie ni attente obligatoire."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q17639992
-        archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17639992
+      - source_url: https://en.wikipedia.org/wiki/Zombie_Tsunami
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Zombie_Tsunami
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q17639992 : parties rejouables librement sans compteur d'endurance."
   - id: wikidata-q17639992:obs-publicite-intrusive-01
     author: savoirnexus-editorial

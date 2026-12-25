@@ -104,6 +104,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1373960/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1373960/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur indika : titre solo sans avantage payant."
+  - id: indika:obs-suicide-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/suicide
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Aborde explicitement le désespoir suicidaire, la culpabilité religieuse extrême et l'automutilation."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1373960/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1373960/
+        quote: "Vérification thématique [suicide -> observed] sur indika (INDIKA) : Aborde explicitement le désespoir suicidaire, la culpabilité religieuse extrême et l'automutilation."
+  - id: indika:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Met en scène la crise de foi d'une jeune religieuse orthodoxe russe dialoguant avec le diable, interrogeant dogmes, péché et obéissance."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1373960/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1373960/
+        quote: "Vérification thématique [religion-centrale -> observed] sur indika (INDIKA) : Met en scène la crise de foi d'une jeune religieuse orthodoxe russe dialoguant avec le diable, interrogeant dogmes, péché et obéissance."
 ---
 
 # INDIKA

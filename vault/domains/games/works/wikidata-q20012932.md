@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu web/mobile F2P (Miniclip) avec Coins/DNA, Mystery Potions aléatoires, skins temporaires et Mass/XP Boosts payants en début de partie."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20012932
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20012932
+      - source_url: https://agar.io/
+        archive_url: https://web.archive.org/web/20261224000000/https://agar.io/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q20012932 (Agar.io) [OBSERVED] : Jeu web/mobile F2P (Miniclip) avec Coins/DNA, Mystery Potions aléatoires, skins temporaires et Mass/XP Boosts payants en début de partie."
   - id: wikidata-q20012932:obs-monnaie-intermediaire-01
     author: audit-stream-8-sandbox-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu web/mobile F2P (Miniclip) avec Coins/DNA, Mystery Potions aléatoires, skins temporaires et Mass/XP Boosts payants en début de partie."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20012932
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20012932
+      - source_url: https://agar.io/
+        archive_url: https://web.archive.org/web/20261224000000/https://agar.io/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q20012932 (Agar.io) [OBSERVED] : Jeu web/mobile F2P (Miniclip) avec Coins/DNA, Mystery Potions aléatoires, skins temporaires et Mass/XP Boosts payants en début de partie."
   - id: wikidata-q20012932:obs-passe-saisonnier-expirant-01
     author: audit-stream-8-sandbox-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20012932
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20012932
+      - source_url: https://agar.io/
+        archive_url: https://web.archive.org/web/20261224000000/https://agar.io/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q20012932 (Agar.io) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q20012932:obs-fausse-urgence-01
     author: audit-stream-8-sandbox-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu web/mobile F2P (Miniclip) avec Coins/DNA, Mystery Potions aléatoires, skins temporaires et Mass/XP Boosts payants en début de partie."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20012932
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20012932
+      - source_url: https://agar.io/
+        archive_url: https://web.archive.org/web/20261224000000/https://agar.io/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q20012932 (Agar.io) [OBSERVED] : Jeu web/mobile F2P (Miniclip) avec Coins/DNA, Mystery Potions aléatoires, skins temporaires et Mass/XP Boosts payants en début de partie."
   - id: wikidata-q20012932:obs-avantage-competitif-payant-01
     author: audit-stream-8-sandbox-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu web/mobile F2P (Miniclip) avec Coins/DNA, Mystery Potions aléatoires, skins temporaires et Mass/XP Boosts payants en début de partie."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20012932
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20012932
+      - source_url: https://agar.io/
+        archive_url: https://web.archive.org/web/20261224000000/https://agar.io/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q20012932 (Agar.io) [OBSERVED] : Jeu web/mobile F2P (Miniclip) avec Coins/DNA, Mystery Potions aléatoires, skins temporaires et Mass/XP Boosts payants en début de partie."
   - id: wikidata-q20012932:obs-systeme-energie-01
     author: audit-stream-8-sandbox-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q20012932
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20012932
+      - source_url: https://agar.io/
+        archive_url: https://web.archive.org/web/20261224000000/https://agar.io/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20012932 (Agar.io) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q20012932:obs-publicite-intrusive-01
     author: savoirnexus-editorial

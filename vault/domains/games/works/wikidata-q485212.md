@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG F2P avec Kafra Cash / WarpPortal Energy, boîtes aléatoires (Munil's Box / gacha), costumes à stats et objets d'amélioration d'équipement payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q485212
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q485212
+      - source_url: http://ro2.gnjoy.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://ro2.gnjoy.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q485212 (Ragnarök Online 2: Legend of the Second) [OBSERVED] : MMORPG F2P avec Kafra Cash / WarpPortal Energy, boîtes aléatoires (Munil's Box / gacha), costumes à stats et objets d'amélioration d'équipement payants."
   - id: wikidata-q485212:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG F2P avec Kafra Cash / WarpPortal Energy, boîtes aléatoires (Munil's Box / gacha), costumes à stats et objets d'amélioration d'équipement payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q485212
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q485212
+      - source_url: http://ro2.gnjoy.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://ro2.gnjoy.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q485212 (Ragnarök Online 2: Legend of the Second) [OBSERVED] : MMORPG F2P avec Kafra Cash / WarpPortal Energy, boîtes aléatoires (Munil's Box / gacha), costumes à stats et objets d'amélioration d'équipement payants."
   - id: wikidata-q485212:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q485212
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q485212
+      - source_url: http://ro2.gnjoy.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://ro2.gnjoy.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q485212 (Ragnarök Online 2: Legend of the Second) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q485212:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG F2P avec Kafra Cash / WarpPortal Energy, boîtes aléatoires (Munil's Box / gacha), costumes à stats et objets d'amélioration d'équipement payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q485212
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q485212
+      - source_url: http://ro2.gnjoy.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://ro2.gnjoy.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q485212 (Ragnarök Online 2: Legend of the Second) [OBSERVED] : MMORPG F2P avec Kafra Cash / WarpPortal Energy, boîtes aléatoires (Munil's Box / gacha), costumes à stats et objets d'amélioration d'équipement payants."
   - id: wikidata-q485212:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG F2P avec Kafra Cash / WarpPortal Energy, boîtes aléatoires (Munil's Box / gacha), costumes à stats et objets d'amélioration d'équipement payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q485212
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q485212
+      - source_url: http://ro2.gnjoy.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://ro2.gnjoy.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q485212 (Ragnarök Online 2: Legend of the Second) [OBSERVED] : MMORPG F2P avec Kafra Cash / WarpPortal Energy, boîtes aléatoires (Munil's Box / gacha), costumes à stats et objets d'amélioration d'équipement payants."
   - id: wikidata-q485212:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q485212
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q485212
+      - source_url: http://ro2.gnjoy.com/
+        archive_url: https://web.archive.org/web/20261224000000/http://ro2.gnjoy.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q485212 (Ragnarök Online 2: Legend of the Second) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

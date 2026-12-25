@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu de course mobile F2P avec Gemmes (monnaie premium), système d'énergie par pilote rechargeable en gemmes, boîtes aléatoires de pièces de kart et boosts/améliorations payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15076529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15076529
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q15076529 (Angry Birds Go!) [OBSERVED] : Jeu de course mobile F2P avec Gemmes (monnaie premium), système d'énergie par pilote rechargeable en gemmes, boîtes aléatoires de pièces de kart et boosts/améliorations payants."
   - id: wikidata-q15076529:obs-monnaie-intermediaire-01
     author: audit-stream-5-strategy-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu de course mobile F2P avec Gemmes (monnaie premium), système d'énergie par pilote rechargeable en gemmes, boîtes aléatoires de pièces de kart et boosts/améliorations payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15076529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15076529
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q15076529 (Angry Birds Go!) [OBSERVED] : Jeu de course mobile F2P avec Gemmes (monnaie premium), système d'énergie par pilote rechargeable en gemmes, boîtes aléatoires de pièces de kart et boosts/améliorations payants."
   - id: wikidata-q15076529:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-strategy-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15076529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15076529
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q15076529 (Angry Birds Go!) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q15076529:obs-fausse-urgence-01
     author: audit-stream-5-strategy-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15076529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15076529
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q15076529 (Angry Birds Go!) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q15076529:obs-avantage-competitif-payant-01
     author: audit-stream-5-strategy-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu de course mobile F2P avec Gemmes (monnaie premium), système d'énergie par pilote rechargeable en gemmes, boîtes aléatoires de pièces de kart et boosts/améliorations payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15076529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15076529
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q15076529 (Angry Birds Go!) [OBSERVED] : Jeu de course mobile F2P avec Gemmes (monnaie premium), système d'énergie par pilote rechargeable en gemmes, boîtes aléatoires de pièces de kart et boosts/améliorations payants."
   - id: wikidata-q15076529:obs-systeme-energie-01
     author: audit-stream-5-strategy-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu de course mobile F2P avec Gemmes (monnaie premium), système d'énergie par pilote rechargeable en gemmes, boîtes aléatoires de pièces de kart et boosts/améliorations payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q15076529
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15076529
+      - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdsgo
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q15076529 (Angry Birds Go!) [OBSERVED] : Jeu de course mobile F2P avec Gemmes (monnaie premium), système d'énergie par pilote rechargeable en gemmes, boîtes aléatoires de pièces de kart et boosts/améliorations payants."
   - id: wikidata-q15076529:obs-publicite-intrusive-01
     author: savoirnexus-editorial

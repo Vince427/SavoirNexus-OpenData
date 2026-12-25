@@ -170,6 +170,48 @@ observations:
       - source_url: https://www.centurygames.com/
         archive_url: https://web.archive.org/web/20261224000000/https://www.centurygames.com/
         quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur whiteout-survival : Les packs de la boutique affichent en permanence des bandeaux « +2 000 % / +3 000 % Valeur » reposant sur une valorisation de référence jama"
+  - id: whiteout-survival:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Whiteout Survival empile des fenêtres promotionnelles de palier et affiche des boutons d'accélération immédiate en Gemmes directement sur les chantiers."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/whiteout-survival/id1661263267
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/whiteout-survival/id1661263267
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur whiteout-survival (Whiteout Survival) : Whiteout Survival empile des fenêtres promotionnelles de palier et affiche des boutons d'accélération immédiate en Gemmes directement sur les chantiers."
+  - id: whiteout-survival:obs-confirmshaming-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/confirmshaming
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les alertes et offres d'urgence mettent en scène les survivants frigorifiés pour charger émotionnellement le refus d'un pack d'accélération."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/whiteout-survival/id1661263267
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/whiteout-survival/id1661263267
+        quote: "Audit Palier 2-3 [confirmshaming -> observed] sur whiteout-survival (Whiteout Survival) : Les alertes et offres d'urgence mettent en scène les survivants frigorifiés pour charger émotionnellement le refus d'un pack d'accélération."
+  - id: whiteout-survival:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La Mobilisation d'alliance, la Chasse à l'ours et les Batailles de fonderie affichent le score nominatif de chaque membre, pénalisant les récompenses collectives en cas d'absence."
+    evidence:
+      - source_url: https://apps.apple.com/fr/app/whiteout-survival/id1661263267
+        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/whiteout-survival/id1661263267
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur whiteout-survival (Whiteout Survival) : La Mobilisation d'alliance, la Chasse à l'ours et les Batailles de fonderie affichent le score nominatif de chaque membre, pénalisant les récompenses collectives en cas d'absence."
 ---
 
 # Whiteout Survival

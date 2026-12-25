@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : RPG gacha mobile F2P (Cygames) avec Jewels (devise premium), bannières gacha limitées (PriFes / saisonnières), jauge de Stamina rechargeable en Jewels et modes compétitifs (Battle Arena, Princess Arena, Clan Battle) dépendant des unités tirées et de leurs étoiles."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61740575
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61740575
+      - source_url: https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q61740575 (Princess Connect! Re:Dive) [OBSERVED] : RPG gacha mobile F2P (Cygames) avec Jewels (devise premium), bannières gacha limitées (PriFes / saisonnières), jauge de Stamina rechargeable en Jewels et modes compétitifs (Battle Arena, Princess Arena, Clan Battle) dépendant des unités tirées et de leurs étoiles."
   - id: wikidata-q61740575:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : RPG gacha mobile F2P (Cygames) avec Jewels (devise premium), bannières gacha limitées (PriFes / saisonnières), jauge de Stamina rechargeable en Jewels et modes compétitifs (Battle Arena, Princess Arena, Clan Battle) dépendant des unités tirées et de leurs étoiles."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61740575
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61740575
+      - source_url: https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q61740575 (Princess Connect! Re:Dive) [OBSERVED] : RPG gacha mobile F2P (Cygames) avec Jewels (devise premium), bannières gacha limitées (PriFes / saisonnières), jauge de Stamina rechargeable en Jewels et modes compétitifs (Battle Arena, Princess Arena, Clan Battle) dépendant des unités tirées et de leurs étoiles."
   - id: wikidata-q61740575:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61740575
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61740575
+      - source_url: https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q61740575 (Princess Connect! Re:Dive) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q61740575:obs-fausse-urgence-01
     author: audit-stream-2-rpg-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : RPG gacha mobile F2P (Cygames) avec Jewels (devise premium), bannières gacha limitées (PriFes / saisonnières), jauge de Stamina rechargeable en Jewels et modes compétitifs (Battle Arena, Princess Arena, Clan Battle) dépendant des unités tirées et de leurs étoiles."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61740575
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61740575
+      - source_url: https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q61740575 (Princess Connect! Re:Dive) [OBSERVED] : RPG gacha mobile F2P (Cygames) avec Jewels (devise premium), bannières gacha limitées (PriFes / saisonnières), jauge de Stamina rechargeable en Jewels et modes compétitifs (Battle Arena, Princess Arena, Clan Battle) dépendant des unités tirées et de leurs étoiles."
   - id: wikidata-q61740575:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : RPG gacha mobile F2P (Cygames) avec Jewels (devise premium), bannières gacha limitées (PriFes / saisonnières), jauge de Stamina rechargeable en Jewels et modes compétitifs (Battle Arena, Princess Arena, Clan Battle) dépendant des unités tirées et de leurs étoiles."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61740575
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61740575
+      - source_url: https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q61740575 (Princess Connect! Re:Dive) [OBSERVED] : RPG gacha mobile F2P (Cygames) avec Jewels (devise premium), bannières gacha limitées (PriFes / saisonnières), jauge de Stamina rechargeable en Jewels et modes compétitifs (Battle Arena, Princess Arena, Clan Battle) dépendant des unités tirées et de leurs étoiles."
   - id: wikidata-q61740575:obs-systeme-energie-01
     author: audit-stream-2-rpg-fin
@@ -97,9 +97,51 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : RPG gacha mobile F2P (Cygames) avec Jewels (devise premium), bannières gacha limitées (PriFes / saisonnières), jauge de Stamina rechargeable en Jewels et modes compétitifs (Battle Arena, Princess Arena, Clan Battle) dépendant des unités tirées et de leurs étoiles."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q61740575
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61740575
+      - source_url: https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q61740575 (Princess Connect! Re:Dive) [OBSERVED] : RPG gacha mobile F2P (Cygames) avec Jewels (devise premium), bannières gacha limitées (PriFes / saisonnières), jauge de Stamina rechargeable en Jewels et modes compétitifs (Battle Arena, Princess Arena, Clan Battle) dépendant des unités tirées et de leurs étoiles."
+  - id: wikidata-q61740575:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Princess Connect! Re:Dive applique un tampon de connexion quotidienne sur 10 jours et une carte mensuelle à retrait journalier."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q61740575 (Princess Connect! Re:Dive) : Princess Connect! Re:Dive applique un tampon de connexion quotidienne sur 10 jours et une carte mensuelle à retrait journalier."
+  - id: wikidata-q61740575:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Princess Connect! Re:Dive publie en jeu la grille complète des probabilités individuelles par personnage (3 % 3★) et le seuil d'échange à 200 tirages."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q61740575 (Princess Connect! Re:Dive) : Princess Connect! Re:Dive publie en jeu la grille complète des probabilités individuelles par personnage (3 % 3★) et le seuil d'échange à 200 tirages."
+  - id: wikidata-q61740575:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Batailles de Clan de Princess Connect! Re:Dive affichent nominativement les 3 attaques quotidiennes et dégâts de chacun des 30 membres."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=tw.sonet.princessconnect
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q61740575 (Princess Connect! Re:Dive) : Les Batailles de Clan de Princess Connect! Re:Dive affichent nominativement les 3 attaques quotidiennes et dégâts de chacun des 30 membres."
 ---
 
 # Princess Connect! Re:Dive

@@ -9,97 +9,12 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["sim racing"]
 monetization_model: free-to-play
-coverage_status: audited
+coverage_status: cataloged
 wikidata_id: Q1188784
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-08-09
 cover_url: https://web.archive.org/web/20240501000000im_/http://www.racer.nl/images/ferrari_458_uc2.jpg
-tags: [jeu, audited, racing]
-observations:
-  - id: wikidata-q1188784:obs-coffre-aleatoire-01
-    author: audit-stream-6-platform-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/coffre-aleatoire
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1188784
-        quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q1188784 (Racer) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
-  - id: wikidata-q1188784:obs-monnaie-intermediaire-01
-    author: audit-stream-6-platform-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/monnaie-intermediaire
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele free-to-play)."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1188784
-        quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q1188784 (Racer) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele free-to-play)."
-  - id: wikidata-q1188784:obs-passe-saisonnier-expirant-01
-    author: audit-stream-6-platform-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/passe-saisonnier-expirant
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1188784
-        quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q1188784 (Racer) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
-  - id: wikidata-q1188784:obs-fausse-urgence-01
-    author: audit-stream-6-platform-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/fausse-urgence
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1188784
-        quote: "Verification contradictoire [fausse-urgence] sur wikidata-q1188784 (Racer) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
-  - id: wikidata-q1188784:obs-avantage-competitif-payant-01
-    author: audit-stream-6-platform-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/avantage-competitif-payant
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1188784
-        quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q1188784 (Racer) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
-  - id: wikidata-q1188784:obs-systeme-energie-01
-    author: audit-stream-6-platform-fin
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/systeme-energie
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q1188784
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1188784
-        quote: "Verification contradictoire [systeme-energie] sur wikidata-q1188784 (Racer) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+tags: [jeu, cataloged, racing]
 ---
 
 # Racer

@@ -132,6 +132,20 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Echoes_of_Mana
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Echoes_of_Mana
         quote: "Relevé Palier 2 [recompense-quotidienne -> observed] sur echoes-of-mana : récompenses quotidiennes de connexion."
+  - id: echoes-of-mana:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Echoes of Mana publiait dans l'écran de récolte les taux détaillés par personnage et mémoire ainsi que le seuil d'échange garanti."
+    evidence:
+      - source_url: https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.Seiken_EoMjp
+        archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.Seiken_EoMjp
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur echoes-of-mana (Echoes of Mana) : Echoes of Mana publiait dans l'écran de récolte les taux détaillés par personnage et mémoire ainsi que le seuil d'échange garanti."
 ---
 
 # Echoes of Mana

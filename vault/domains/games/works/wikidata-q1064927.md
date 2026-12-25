@@ -102,6 +102,62 @@ observations:
       - source_url: https://store.steampowered.com/app/1238040/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/1238040/
         quote: "Audit structurel [systeme-energie] sur wikidata-q1064927 (Dragon Age 2) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q1064927:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1238040/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1238040/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur wikidata-q1064927 (Dragon Age 2) : violence graphique et gore explicites déclarés."
+  - id: wikidata-q1064927:obs-sexualite-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/sexualite
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Comporte des scènes explicites de nudité ou de contenu sexuel adulte (descripteur de contenu Steam [1] : Nudité / Contenu sexuel)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1238040/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1238040/
+        quote: "Vérification Steam content_descriptors [ids=[1] Nudity/Sexual Content] sur wikidata-q1064927 (Dragon Age 2) : présence déclarée de nudité ou de scènes sexuelles explicites."
+  - id: wikidata-q1064927:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Place l'internement et la persécution systémique des mages ainsi que le racisme anti-elfique au centre de l'intrigue à Kirkwall."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1238040/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1238040/
+        quote: "Vérification thématique [discrimination -> observed] sur wikidata-q1064927 (Dragon Age 2) : Place l'internement et la persécution systémique des mages ainsi que le racisme anti-elfique au centre de l'intrigue à Kirkwall."
+  - id: wikidata-q1064927:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Centre son conflit final sur l'affrontement religieux entre l'orthodoxie de la Chantrie, les Qunaris et les mages rebelles."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1238040/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1238040/
+        quote: "Vérification thématique [religion-centrale -> observed] sur wikidata-q1064927 (Dragon Age 2) : Centre son conflit final sur l'affrontement religieux entre l'orthodoxie de la Chantrie, les Qunaris et les mages rebelles."
 ---
 
 # Dragon Age 2

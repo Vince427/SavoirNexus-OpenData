@@ -145,6 +145,48 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Guardian_Tales
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Guardian_Tales
         quote: "Relevé transparence [probabilites-opaques -> not_observed] sur guardian-tales : taux de tirage publiés avant dépense."
+  - id: guardian-tales:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les pics de difficulté des mondes 10 et 11 ainsi que le farm de pierres d'évolution ralentissent brutalement la progression sans achat de packs et café."
+    evidence:
+      - source_url: https://www.guardiantales.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.guardiantales.com/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur guardian-tales (Guardian Tales) : Les pics de difficulté des mondes 10 et 11 ainsi que le farm de pierres d'évolution ralentissent brutalement la progression sans achat de packs et café."
+  - id: guardian-tales:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les packs de progression affichent des badges de valeur multipliée et prix de référence non pratiqués."
+    evidence:
+      - source_url: https://www.guardiantales.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.guardiantales.com/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur guardian-tales (Guardian Tales) : Les packs de progression affichent des badges de valeur multipliée et prix de référence non pratiqués."
+  - id: guardian-tales:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Raids de Guilde de Guardian Tales affichent nominativement les 3 attaques quotidiennes manquées et les dégâts de chaque joueur."
+    evidence:
+      - source_url: https://www.guardiantales.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.guardiantales.com/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur guardian-tales (Guardian Tales) : Les Raids de Guilde de Guardian Tales affichent nominativement les 3 attaques quotidiennes manquées et les dégâts de chaque joueur."
 ---
 
 # Guardian Tales

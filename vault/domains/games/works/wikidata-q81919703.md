@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q81919703
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q81919703
+      - source_url: https://en.wikipedia.org/wiki/Super_Kirby_Clash
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Super_Kirby_Clash
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q81919703 (Super Kirby Clash) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q81919703:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Action-RPG 'free-to-start' sur Switch : devise payante (**Gem Apples** / Pommes-joyaux), offres temporaires, achat d'équipements puissants/résurrections/temps supplémentaire contre les boss, et double jauge d'énergie (**Vigor** / Vaillance)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q81919703
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q81919703
+      - source_url: https://en.wikipedia.org/wiki/Super_Kirby_Clash
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Super_Kirby_Clash
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q81919703 (Super Kirby Clash) [OBSERVED] : Action-RPG 'free-to-start' sur Switch : devise payante (**Gem Apples** / Pommes-joyaux), offres temporaires, achat d'équipements puissants/résurrections/temps supplémentaire contre les boss, et double jauge d'énergie (**Vigor** / Vaillance)."
   - id: wikidata-q81919703:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q81919703
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q81919703
+      - source_url: https://en.wikipedia.org/wiki/Super_Kirby_Clash
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Super_Kirby_Clash
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q81919703 (Super Kirby Clash) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q81919703:obs-fausse-urgence-01
     author: audit-stream-3-horror-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Action-RPG 'free-to-start' sur Switch : devise payante (**Gem Apples** / Pommes-joyaux), offres temporaires, achat d'équipements puissants/résurrections/temps supplémentaire contre les boss, et double jauge d'énergie (**Vigor** / Vaillance)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q81919703
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q81919703
+      - source_url: https://en.wikipedia.org/wiki/Super_Kirby_Clash
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Super_Kirby_Clash
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q81919703 (Super Kirby Clash) [OBSERVED] : Action-RPG 'free-to-start' sur Switch : devise payante (**Gem Apples** / Pommes-joyaux), offres temporaires, achat d'équipements puissants/résurrections/temps supplémentaire contre les boss, et double jauge d'énergie (**Vigor** / Vaillance)."
   - id: wikidata-q81919703:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Action-RPG 'free-to-start' sur Switch : devise payante (**Gem Apples** / Pommes-joyaux), offres temporaires, achat d'équipements puissants/résurrections/temps supplémentaire contre les boss, et double jauge d'énergie (**Vigor** / Vaillance)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q81919703
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q81919703
+      - source_url: https://en.wikipedia.org/wiki/Super_Kirby_Clash
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Super_Kirby_Clash
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q81919703 (Super Kirby Clash) [OBSERVED] : Action-RPG 'free-to-start' sur Switch : devise payante (**Gem Apples** / Pommes-joyaux), offres temporaires, achat d'équipements puissants/résurrections/temps supplémentaire contre les boss, et double jauge d'énergie (**Vigor** / Vaillance)."
   - id: wikidata-q81919703:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Action-RPG 'free-to-start' sur Switch : devise payante (**Gem Apples** / Pommes-joyaux), offres temporaires, achat d'équipements puissants/résurrections/temps supplémentaire contre les boss, et double jauge d'énergie (**Vigor** / Vaillance)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q81919703
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q81919703
+      - source_url: https://en.wikipedia.org/wiki/Super_Kirby_Clash
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Super_Kirby_Clash
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q81919703 (Super Kirby Clash) [OBSERVED] : Action-RPG 'free-to-start' sur Switch : devise payante (**Gem Apples** / Pommes-joyaux), offres temporaires, achat d'équipements puissants/résurrections/temps supplémentaire contre les boss, et double jauge d'énergie (**Vigor** / Vaillance)."
 ---
 

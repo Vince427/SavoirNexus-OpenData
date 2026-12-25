@@ -9,99 +9,14 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 monetization_model: premium
-coverage_status: audited
+coverage_status: cataloged
 wikidata_id: Q29344790
 published_by: /domains/games/orgs/warner-bros-games
 developer: "Avalanche Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/88/Cars_3_Driven_to_Win.jpg
-tags: [jeu, audited, racing]
-observations:
-  - id: wikidata-q29344790:obs-coffre-aleatoire-01
-    author: audit-stream-4-indie-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/coffre-aleatoire
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Modele complet a achat unique sans aucune mecanique de coffre aleatoire ni tirage de recompense payant."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29344790
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q29344790
-        quote: "Audit structurel [coffre-aleatoire] sur wikidata-q29344790 (Cars 3 : Course vers la victoire) : jeu commercial sans caisses de butin payantes."
-  - id: wikidata-q29344790:obs-monnaie-intermediaire-01
-    author: audit-stream-4-indie-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/monnaie-intermediaire
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Economie de jeu fermee sans boutique de devises virtuelles ou conversion monetaire en argent reel."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29344790
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q29344790
-        quote: "Audit structurel [monnaie-intermediaire] sur wikidata-q29344790 (Cars 3 : Course vers la victoire) : absence de monnaie virtuelle intermediaire payante."
-  - id: wikidata-q29344790:obs-passe-saisonnier-expirant-01
-    author: audit-stream-4-indie-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/passe-saisonnier-expirant
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Contenu integralement accessible et perenne sans passe de combat saisonnier ni expiration de recompenses."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29344790
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q29344790
-        quote: "Audit structurel [passe-saisonnier-expirant] sur wikidata-q29344790 (Cars 3 : Course vers la victoire) : experience complete perenne sans passe saisonnier a decompte."
-  - id: wikidata-q29344790:obs-fausse-urgence-01
-    author: audit-stream-4-indie-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/fausse-urgence
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Absence de boutique d'objets rotative avec minuteurs ou d'offres ephemeres induisant une fausse urgence."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29344790
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q29344790
-        quote: "Audit structurel [fausse-urgence] sur wikidata-q29344790 (Cars 3 : Course vers la victoire) : absence de rotation artificielle et de marketing de FOMO."
-  - id: wikidata-q29344790:obs-avantage-competitif-payant-01
-    author: audit-stream-4-indie-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/avantage-competitif-payant
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Progression et competences fondees exclusivement sur l'avancement en jeu sans bonus pay-to-win."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29344790
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q29344790
-        quote: "Audit structurel [avantage-competitif-payant] sur wikidata-q29344790 (Cars 3 : Course vers la victoire) : puissance et maitrise fondees purement sur le jeu."
-  - id: wikidata-q29344790:obs-systeme-energie-01
-    author: audit-stream-4-indie-b2
-    status: verified
-    ontology_version: "1.1.0"
-    criterion: /patterns/systeme-energie
-    result: not_observed
-    checked_at: "2026-11-05"
-    method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Parties libres sans jauge d'endurance ni limitation du temps de jeu par minuteries de recharge."
-    evidence:
-      - source_url: https://www.wikidata.org/wiki/Q29344790
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q29344790
-        quote: "Audit structurel [systeme-energie] sur wikidata-q29344790 (Cars 3 : Course vers la victoire) : sessions sans contrainte de compteur d'energie."
+tags: [jeu, cataloged, racing]
 ---
 
 # Cars 3 : Course vers la victoire

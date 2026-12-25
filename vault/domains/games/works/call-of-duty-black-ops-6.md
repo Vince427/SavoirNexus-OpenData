@@ -182,6 +182,104 @@ observations:
       - source_url: https://store.steampowered.com/app/2933620/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2933620/
         quote: "Audit Palier 2 [paquet-force -> observed] sur call-of-duty-black-ops-6 : Les Points COD (CP) sont vendus par paliers fixes (200, 500, 1 100, 2 400, 5 000) décalés de nombreux packs boutique (1 400, 1 800 ou 3 000"
+  - id: call-of-duty-black-ops-6:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique de Call of Duty: Black Ops 6 vend des packs d'opérateurs et d'armes au contenu intégralement visible avant achat, sans coffres aléatoires."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2933620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2933620/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur call-of-duty-black-ops-6 (Call of Duty: Black Ops 6) : La boutique de Call of Duty: Black Ops 6 vend des packs d'opérateurs et d'armes au contenu intégralement visible avant achat, sans coffres aléatoires."
+  - id: call-of-duty-black-ops-6:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les lots et packs Pro/BlackCell affichent des valeurs estimées supérieures en Points CP servant d'ancrage tarifaire dès leur mise en ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2933620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2933620/
+        quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur call-of-duty-black-ops-6 (Call of Duty: Black Ops 6) : Les lots et packs Pro/BlackCell affichent des valeurs estimées supérieures en Points CP servant d'ancrage tarifaire dès leur mise en ligne."
+  - id: call-of-duty-black-ops-6:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les écrans d'accueil, de Passe de combat et d'armurerie placent les boutons d'achat de packs et sauts de paliers en CP directement à côté des actions courantes d'équipement."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2933620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2933620/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur call-of-duty-black-ops-6 (Call of Duty: Black Ops 6) : Les écrans d'accueil, de Passe de combat et d'armurerie placent les boutons d'achat de packs et sauts de paliers en CP directement à côté des actions courantes d'équipement."
+  - id: call-of-duty-black-ops-6:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les récompenses d'escouade, le jeu classé en équipe et l'exposition en salon des packs BlackCell entretiennent une pression de groupe."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2933620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2933620/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur call-of-duty-black-ops-6 (Call of Duty: Black Ops 6) : Les récompenses d'escouade, le jeu classé en équipe et l'exposition en salon des packs BlackCell entretiennent une pression de groupe."
+  - id: call-of-duty-black-ops-6:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "L'onglet « Pour vous » de la boutique personnalise les bundles mis en avant selon les armes et opérateurs utilisés par le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2933620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2933620/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur call-of-duty-black-ops-6 (Call of Duty: Black Ops 6) : L'onglet « Pour vous » de la boutique personnalise les bundles mis en avant selon les armes et opérateurs utilisés par le joueur."
+  - id: call-of-duty-black-ops-6:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Opérations militaires contemporaines, combats armés et théâtre de guerre au premier plan de la campagne et du multijoueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2933620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2933620/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur call-of-duty-black-ops-6 (Call of Duty: Black Ops 6) : Opérations militaires contemporaines, combats armés et théâtre de guerre au premier plan de la campagne et du multijoueur."
+  - id: call-of-duty-black-ops-6:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Classé PEGI 18 / ESRB M (Blood and Gore) : tirs sanglants, exécutions rapprochées et démembrements par explosifs."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2933620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2933620/
+        quote: "Audit Palier 2-3 [violence-graphique -> observed] sur call-of-duty-black-ops-6 (Call of Duty: Black Ops 6) : Classé PEGI 18 / ESRB M (Blood and Gore) : tirs sanglants, exécutions rapprochées et démembrements par explosifs."
 ---
 
 # Call of Duty: Black Ops 6

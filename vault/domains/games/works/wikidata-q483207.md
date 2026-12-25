@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483207
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483207
+      - source_url: https://store.steampowered.com/app/212740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/212740/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q483207 (The Exiled Realm of Arborea) [OBSERVED] : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
   - id: wikidata-q483207:obs-monnaie-intermediaire-01
     author: audit-stream-5-sports-b2
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483207
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483207
+      - source_url: https://store.steampowered.com/app/212740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/212740/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q483207 (The Exiled Realm of Arborea) [OBSERVED] : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
   - id: wikidata-q483207:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-sports-b2
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483207
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483207
+      - source_url: https://store.steampowered.com/app/212740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/212740/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q483207 (The Exiled Realm of Arborea) [OBSERVED] : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
   - id: wikidata-q483207:obs-fausse-urgence-01
     author: audit-stream-5-sports-b2
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483207
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483207
+      - source_url: https://store.steampowered.com/app/212740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/212740/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q483207 (The Exiled Realm of Arborea) [OBSERVED] : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
   - id: wikidata-q483207:obs-avantage-competitif-payant-01
     author: audit-stream-5-sports-b2
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483207
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483207
+      - source_url: https://store.steampowered.com/app/212740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/212740/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q483207 (The Exiled Realm of Arborea) [OBSERVED] : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
   - id: wikidata-q483207:obs-systeme-energie-01
     author: audit-stream-5-sports-b2
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q483207
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483207
+      - source_url: https://store.steampowered.com/app/212740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/212740/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q483207 (The Exiled Realm of Arborea) [OBSERVED] : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
   - id: wikidata-q483207:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -115,6 +115,20 @@ observations:
       - source_url: https://store.steampowered.com/app/212740/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/212740/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q483207 (The Exiled Realm of Arborea) : présence attestée de XIGNCODE3 sur la version PC."
+  - id: wikidata-q483207:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "TERA intégrait un calendrier mensuel d'assiduité quotidienne à valeur croissante."
+    evidence:
+      - source_url: https://store.steampowered.com/app/212740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/212740/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q483207 (The Exiled Realm of Arborea) : TERA intégrait un calendrier mensuel d'assiduité quotidienne à valeur croissante."
 ---
 
 # The Exiled Realm of Arborea

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMO de combat aérien F2P de Wargaming avec monnaie premium (Or/Gold), caisses de ravitaillement aléatoires (Supply Crates), avions et consommables premium, et offres temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2754466
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2754466
+      - source_url: https://store.steampowered.com/app/790710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/790710/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2754466 (World of Warplanes) [OBSERVED] : MMO de combat aérien F2P de Wargaming avec monnaie premium (Or/Gold), caisses de ravitaillement aléatoires (Supply Crates), avions et consommables premium, et offres temporaires."
   - id: wikidata-q2754466:obs-monnaie-intermediaire-01
     author: audit-stream-3-horror-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO de combat aérien F2P de Wargaming avec monnaie premium (Or/Gold), caisses de ravitaillement aléatoires (Supply Crates), avions et consommables premium, et offres temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2754466
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2754466
+      - source_url: https://store.steampowered.com/app/790710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/790710/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2754466 (World of Warplanes) [OBSERVED] : MMO de combat aérien F2P de Wargaming avec monnaie premium (Or/Gold), caisses de ravitaillement aléatoires (Supply Crates), avions et consommables premium, et offres temporaires."
   - id: wikidata-q2754466:obs-passe-saisonnier-expirant-01
     author: audit-stream-3-horror-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2754466
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2754466
+      - source_url: https://store.steampowered.com/app/790710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/790710/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2754466 (World of Warplanes) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q2754466:obs-fausse-urgence-01
     author: audit-stream-3-horror-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMO de combat aérien F2P de Wargaming avec monnaie premium (Or/Gold), caisses de ravitaillement aléatoires (Supply Crates), avions et consommables premium, et offres temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2754466
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2754466
+      - source_url: https://store.steampowered.com/app/790710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/790710/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2754466 (World of Warplanes) [OBSERVED] : MMO de combat aérien F2P de Wargaming avec monnaie premium (Or/Gold), caisses de ravitaillement aléatoires (Supply Crates), avions et consommables premium, et offres temporaires."
   - id: wikidata-q2754466:obs-avantage-competitif-payant-01
     author: audit-stream-3-horror-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO de combat aérien F2P de Wargaming avec monnaie premium (Or/Gold), caisses de ravitaillement aléatoires (Supply Crates), avions et consommables premium, et offres temporaires."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2754466
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2754466
+      - source_url: https://store.steampowered.com/app/790710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/790710/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2754466 (World of Warplanes) [OBSERVED] : MMO de combat aérien F2P de Wargaming avec monnaie premium (Or/Gold), caisses de ravitaillement aléatoires (Supply Crates), avions et consommables premium, et offres temporaires."
   - id: wikidata-q2754466:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
@@ -99,9 +99,51 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q2754466
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2754466
+      - source_url: https://store.steampowered.com/app/790710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/790710/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2754466 (World of Warplanes) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q2754466:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "World of Warplanes intègre des récompenses de présence quotidienne et calendriers mensuels."
+    evidence:
+      - source_url: https://store.steampowered.com/app/790710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/790710/
+        quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q2754466 (World of Warplanes) : World of Warplanes intègre des récompenses de présence quotidienne et calendriers mensuels."
+  - id: wikidata-q2754466:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La progression vers les appareils de haut rang dans World of Warplanes repose sur un grind d'XP et de crédits contournable par Compte Premium."
+    evidence:
+      - source_url: https://store.steampowered.com/app/790710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/790710/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q2754466 (World of Warplanes) : La progression vers les appareils de haut rang dans World of Warplanes repose sur un grind d'XP et de crédits contournable par Compte Premium."
+  - id: wikidata-q2754466:obs-guerre-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/guerre
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "World of Warplanes met au premier plan des combats aériens militaires de la Seconde Guerre mondiale et de la guerre froide."
+    evidence:
+      - source_url: https://store.steampowered.com/app/790710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/790710/
+        quote: "Audit Palier 2-3 [guerre -> observed] sur wikidata-q2754466 (World of Warplanes) : World of Warplanes met au premier plan des combats aériens militaires de la Seconde Guerre mondiale et de la guerre froide."
 ---
 
 # World of Warplanes

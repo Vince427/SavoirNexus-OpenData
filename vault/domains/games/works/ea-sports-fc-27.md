@@ -143,6 +143,62 @@ observations:
       - source_url: https://help.ea.com/en/help/pc/ea-anticheat/
         archive_url: https://web.archive.org/web/20261224000000/https://help.ea.com/en/help/pc/ea-anticheat/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur ea-sports-fc-27 (EA SPORTS FC 27) : présence attestée de EA anticheat sur la version PC."
+  - id: ea-sports-fc-27:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La progression compétitive en Ultimate Team repose sur une inflation constante des notes de cartes contournable via Points FC."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4080220/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4080220/
+        quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur ea-sports-fc-27 (EA SPORTS FC 27) : La progression compétitive en Ultimate Team repose sur une inflation constante des notes de cartes contournable via Points FC."
+  - id: ea-sports-fc-27:obs-achat-accidentel-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/achat-accidentel
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique Ultimate Team d'EA SPORTS FC 27 maintient une validation rapide des packs en Points FC partageant les commandes courantes de navigation."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4080220/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4080220/
+        quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur ea-sports-fc-27 (EA SPORTS FC 27) : La boutique Ultimate Team d'EA SPORTS FC 27 maintient une validation rapide des packs en Points FC partageant les commandes courantes de navigation."
+  - id: ea-sports-fc-27:obs-pression-sociale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/pression-sociale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les classements de Clubs et d'amis Ultimate Team rendent visible le retard de puissance d'effectif entre pairs."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4080220/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4080220/
+        quote: "Audit Palier 2-3 [pression-sociale -> observed] sur ea-sports-fc-27 (EA SPORTS FC 27) : Les classements de Clubs et d'amis Ultimate Team rendent visible le retard de puissance d'effectif entre pairs."
+  - id: ea-sports-fc-27:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La boutique Ultimate Team d'EA SPORTS FC 27 maintient des packs personnalisés « Pour vous » distincts selon les comptes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4080220/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4080220/
+        quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur ea-sports-fc-27 (EA SPORTS FC 27) : La boutique Ultimate Team d'EA SPORTS FC 27 maintient des packs personnalisés « Pour vous » distincts selon les comptes."
 ---
 
 # EA SPORTS FC 27

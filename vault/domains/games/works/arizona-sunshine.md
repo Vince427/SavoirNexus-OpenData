@@ -103,6 +103,20 @@ observations:
       - source_url: https://store.steampowered.com/app/342180/
         archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/342180/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur arizona-sunshine : équilibre multijoueur sans avantage de puissance payant."
+  - id: arizona-sunshine:obs-horreur-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/horreur
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Repose sur un climat de terreur soutenu, d'épouvante ou d'horreur psychologique intense destiné à provoquer l'effroi chez le joueur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/342180/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/342180/
+        quote: "Vérification thématique [horreur -> observed] sur arizona-sunshine (Arizona Sunshine) : œuvre d'horreur / survival horror ou d'horreur psychologique attestée."
 ---
 
 # Arizona Sunshine

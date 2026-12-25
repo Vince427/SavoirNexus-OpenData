@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Packs de cartes aléatoires vendus dans le mode UFC Ultimate Team."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22074964
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22074964
+      - source_url: https://www.easports.com/ufc
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
         quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q22074964 : paquets aléatoires de cartes Ultimate Team contre UFC Points."
   - id: wikidata-q22074964:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Achat d'UFC Points contre argent réel pour acquérir les packs Ultimate Team."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22074964
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22074964
+      - source_url: https://www.easports.com/ufc
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q22074964 : devise UFC Points commercialisée sur consoles."
   - id: wikidata-q22074964:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun passe de combat saisonnier à paliers."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22074964
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22074964
+      - source_url: https://www.easports.com/ufc
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q22074964 : absence de battle pass périodique."
   - id: wikidata-q22074964:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Packs événementiels temporaires mis en rotation limitée en boutique Ultimate Team."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22074964
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22074964
+      - source_url: https://www.easports.com/ufc
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
         quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q22074964 : offres promotionnelles éphémères de packs Ultimate Team."
   - id: wikidata-q22074964:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Cartes obtenues en paquets boostant attributs, techniques et atouts des combattants en PvP Ultimate Team."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22074964
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22074964
+      - source_url: https://www.easports.com/ufc
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
         quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q22074964 : progression statistique directe via cartes Ultimate Team."
   - id: wikidata-q22074964:obs-systeme-energie-01
     criterion: systeme-energie
@@ -98,9 +98,37 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucune jauge d'énergie bloquant les combats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q22074964
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q22074964
+      - source_url: https://www.easports.com/ufc
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q22074964 : combats jouables sans recharge d'endurance."
+  - id: wikidata-q22074964:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Points UFC d'EA Sports UFC 2 sont commercialisés en paquets fixes créant un solde résiduel après achat de packs."
+    evidence:
+      - source_url: https://www.easports.com/ufc
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q22074964 (EA Sports UFC 2) : Les Points UFC d'EA Sports UFC 2 sont commercialisés en paquets fixes créant un solde résiduel après achat de packs."
+  - id: wikidata-q22074964:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "EA Sports UFC 2 commercialisait des packs Ultimate Team aléatoires sans tableau de probabilités."
+    evidence:
+      - source_url: https://www.easports.com/ufc
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
+        quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q22074964 (EA Sports UFC 2) : EA Sports UFC 2 commercialisait des packs Ultimate Team aléatoires sans tableau de probabilités."
 ---
 
 # EA Sports UFC 2

@@ -102,6 +102,48 @@ observations:
       - source_url: https://store.steampowered.com/app/752590/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/752590/
         quote: "Audit structurel [systeme-energie] sur wikidata-q54577668 (A Plague Tale: Innocence) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q54577668:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence sanglante, blessures graves ou démembrements (descripteur de contenu Steam n° 2 : Violence fréquente ou gore)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/752590/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/752590/
+        quote: "Vérification Steam content_descriptors [id=2 Frequent Violence or Gore] sur wikidata-q54577668 (A Plague Tale: Innocence) : violence graphique et gore explicites déclarés."
+  - id: wikidata-q54577668:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint la persécution brutale par l'Inquisition et les pogroms contre les marginaux durant la Peste noire."
+    evidence:
+      - source_url: https://store.steampowered.com/app/752590/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/752590/
+        quote: "Vérification thématique [discrimination -> observed] sur wikidata-q54577668 (A Plague Tale: Innocence) : Dépeint la persécution brutale par l'Inquisition et les pogroms contre les marginaux durant la Peste noire."
+  - id: wikidata-q54577668:obs-religion-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/religion-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Oppose directement les héros au Grand Inquisiteur Vitalis et au fanatisme religieux de l'Inquisition médiévale."
+    evidence:
+      - source_url: https://store.steampowered.com/app/752590/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/752590/
+        quote: "Vérification thématique [religion-centrale -> observed] sur wikidata-q54577668 (A Plague Tale: Innocence) : Oppose directement les héros au Grand Inquisiteur Vitalis et au fanatisme religieux de l'Inquisition médiévale."
 ---
 
 # A Plague Tale: Innocence

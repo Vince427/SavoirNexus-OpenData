@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96873691
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q96873691
+      - source_url: https://store.epicgames.com/en-US/p/hyper-scape
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/hyper-scape
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q96873691 (Hyper Scape) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q96873691:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Battle Royale F2P d'Ubisoft (fermé en 2022) : devise payante (**Bitcrowns**), **Battle Pass** saisonnier expirant de 100 paliers et boutique cosmétique quotidienne/hebdomadaire à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96873691
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q96873691
+      - source_url: https://store.epicgames.com/en-US/p/hyper-scape
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/hyper-scape
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q96873691 (Hyper Scape) [OBSERVED] : Battle Royale F2P d'Ubisoft (fermé en 2022) : devise payante (**Bitcrowns**), **Battle Pass** saisonnier expirant de 100 paliers et boutique cosmétique quotidienne/hebdomadaire à minuteur."
   - id: wikidata-q96873691:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : Battle Royale F2P d'Ubisoft (fermé en 2022) : devise payante (**Bitcrowns**), **Battle Pass** saisonnier expirant de 100 paliers et boutique cosmétique quotidienne/hebdomadaire à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96873691
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q96873691
+      - source_url: https://store.epicgames.com/en-US/p/hyper-scape
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/hyper-scape
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q96873691 (Hyper Scape) [OBSERVED] : Battle Royale F2P d'Ubisoft (fermé en 2022) : devise payante (**Bitcrowns**), **Battle Pass** saisonnier expirant de 100 paliers et boutique cosmétique quotidienne/hebdomadaire à minuteur."
   - id: wikidata-q96873691:obs-fausse-urgence-01
     author: audit-stream-1-action-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Battle Royale F2P d'Ubisoft (fermé en 2022) : devise payante (**Bitcrowns**), **Battle Pass** saisonnier expirant de 100 paliers et boutique cosmétique quotidienne/hebdomadaire à minuteur."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96873691
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q96873691
+      - source_url: https://store.epicgames.com/en-US/p/hyper-scape
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/hyper-scape
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q96873691 (Hyper Scape) [OBSERVED] : Battle Royale F2P d'Ubisoft (fermé en 2022) : devise payante (**Bitcrowns**), **Battle Pass** saisonnier expirant de 100 paliers et boutique cosmétique quotidienne/hebdomadaire à minuteur."
   - id: wikidata-q96873691:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96873691
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q96873691
+      - source_url: https://store.epicgames.com/en-US/p/hyper-scape
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/hyper-scape
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q96873691 (Hyper Scape) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q96873691:obs-systeme-energie-01
     author: audit-stream-1-action-b2
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q96873691
-        archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q96873691
+      - source_url: https://store.epicgames.com/en-US/p/hyper-scape
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/hyper-scape
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q96873691 (Hyper Scape) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q96873691:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -116,6 +116,20 @@ observations:
       - source_url: https://areweanticheatyet.com/game/hyper-scape
         archive_url: https://web.archive.org/web/20260902222947/https://areweanticheatyet.com/game/hyper-scape
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q96873691 (Hyper Scape) : présence attestée de BattlEye sur la version PC."
+  - id: wikidata-q96873691:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Bitcrowns d'Hyper Scape étaient vendus par paliers fixes (1 000, 2 875) décalés du tarif du passe (950) et des tenues boutique."
+    evidence:
+      - source_url: https://store.epicgames.com/en-US/p/hyper-scape
+        archive_url: https://web.archive.org/web/20261224000000/https://store.epicgames.com/en-US/p/hyper-scape
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q96873691 (Hyper Scape) : Les Bitcrowns d'Hyper Scape étaient vendus par paliers fixes (1 000, 2 875) décalés du tarif du passe (950) et des tenues boutique."
 ---
 
 # Hyper Scape

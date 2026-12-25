@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Machines à capsules gacha du mode Hero Colosseum consommant des TP/STP Medals pour tirer des figurines (N à UR)."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24084701
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q24084701
+      - source_url: https://store.steampowered.com/app/454650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
         quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q24084701 : distributeurs gacha de figurines Hero Colosseum alimentés par TP Medals."
   - id: wikidata-q24084701:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Vente contre argent réel de packs de TP Medals (à partir de novembre 2017) puis remplacement marchand par les STP Medals en 2024."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24084701
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q24084701
+      - source_url: https://store.steampowered.com/app/454650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
         quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q24084701 : achat direct de TP Medals puis STP Medals en boutique numérique."
   - id: wikidata-q24084701:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucun passe de combat à paliers expirant."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24084701
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q24084701
+      - source_url: https://store.steampowered.com/app/454650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q24084701 : extensions vendues en Season Pass et packs permanents."
   - id: wikidata-q24084701:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Pas de boutique à compte à rebours commercial agressif sur les médailles."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24084701
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q24084701
+      - source_url: https://store.steampowered.com/app/454650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q24084701 : rotations de boutique TP sans pression payante bloquante."
   - id: wikidata-q24084701:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "L'achat de TP/STP Medals accélère l'obtention de figurines UR pour le PvP en ligne Hero Colosseum ainsi que les montées de niveau et techniques."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24084701
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q24084701
+      - source_url: https://store.steampowered.com/app/454650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
         quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q24084701 : tirages de figurines méta PvP et achats de niveaux financés par TP/STP Medals."
   - id: wikidata-q24084701:obs-systeme-energie-01
     criterion: systeme-energie
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2015-2016-batch-audit.md
     statement: "Aucune jauge d'énergie limitant les quêtes ou combats."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q24084701
-        archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q24084701
+      - source_url: https://store.steampowered.com/app/454650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q24084701 : quêtes parallèles et combats accessibles sans stamina."
   - id: wikidata-q24084701:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
@@ -115,6 +115,20 @@ observations:
       - source_url: https://store.steampowered.com/app/454650/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
         quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q24084701 (Dragon Ball Xenoverse 2) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q24084701:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les Médailles TP payantes de Dragon Ball Xenoverse 2 sont vendues par paliers fixes décalés du tarif des techniques et costumes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/454650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q24084701 (Dragon Ball Xenoverse 2) : Les Médailles TP payantes de Dragon Ball Xenoverse 2 sont vendues par paliers fixes décalés du tarif des techniques et costumes."
 ---
 
 # Dragon Ball Xenoverse 2

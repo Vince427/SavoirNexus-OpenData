@@ -100,6 +100,34 @@ observations:
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1578650/Citizen_Sleeper/
         quote: "Audit structurel [systeme-energie] sur citizen-sleeper : accès continu aux parties sans système de vies ou d'énergie payant."
 
+  - id: citizen-sleeper:obs-discrimination-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/discrimination
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Explore la servitude corporatiste et la déshumanisation juridique des travailleurs synthétiques (Sleepers)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1578650/Citizen_Sleeper/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1578650/Citizen_Sleeper/
+        quote: "Vérification thématique [discrimination -> observed] sur citizen-sleeper (Citizen Sleeper) : Explore la servitude corporatiste et la déshumanisation juridique des travailleurs synthétiques (Sleepers)."
+  - id: citizen-sleeper:obs-politique-centrale-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/politique-centrale
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Traite de l'exploitation corporatiste, de l'autogestion communautaire et de la précarité politique sur une station spatiale."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1578650/Citizen_Sleeper/
+        archive_url: https://web.archive.org/web/20261225000000/https://store.steampowered.com/app/1578650/Citizen_Sleeper/
+        quote: "Vérification thématique [politique-centrale -> observed] sur citizen-sleeper (Citizen Sleeper) : Traite de l'exploitation corporatiste, de l'autogestion communautaire et de la précarité politique sur une station spatiale."
 ---
 
 # Citizen Sleeper

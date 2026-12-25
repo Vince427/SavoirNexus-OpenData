@@ -131,6 +131,34 @@ observations:
       - source_url: https://store.steampowered.com/app/3679080/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3679080/
         quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur the-seven-deadly-sins-origin : Intègre un calendrier de connexion quotidienne à récompenses progressives et un pass mensuel conditionné à une présence journalière."
+  - id: the-seven-deadly-sins-origin:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "La devise premium de The Seven Deadly Sins: Origin est vendue par paliers fixes décalés du prix des tirages multiples et tenues."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3679080/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3679080/
+        quote: "Audit Palier 2-3 [paquet-force -> observed] sur the-seven-deadly-sins-origin (The Seven Deadly Sins: Origin) : La devise premium de The Seven Deadly Sins: Origin est vendue par paliers fixes décalés du prix des tirages multiples et tenues."
+  - id: the-seven-deadly-sins-origin:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
+    statement: "Les bannières de tirage de The Seven Deadly Sins: Origin publient en jeu les taux chiffrés complets et les règles de garantie."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3679080/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3679080/
+        quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur the-seven-deadly-sins-origin (The Seven Deadly Sins: Origin) : Les bannières de tirage de The Seven Deadly Sins: Origin publient en jeu les taux chiffrés complets et les règles de garantie."
 ---
 
 # The Seven Deadly Sins: Origin
