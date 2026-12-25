@@ -4,6 +4,7 @@ id: wikidata-q1146147
 title: "Custer's Revenge"
 lang: fr
 platforms: [retro]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1146147
 developer: "Mystique"

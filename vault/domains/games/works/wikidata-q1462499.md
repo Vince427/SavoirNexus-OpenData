@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "DOS", "Commodore 64", "Sega Genesis"]
 genres: [rpg, strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game", "role-playing video game", "space opera video game", "space trading and combat game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1462499

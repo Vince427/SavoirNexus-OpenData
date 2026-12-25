@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter]
+game_modes: [multiplayer]
 genres_source: ["first-person shooter", "hero shooter"]
 coverage_status: heritage
 wikidata_id: Q2164966

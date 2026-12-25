@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, playstation, web]
 platforms_source: ["arcade video game", "PlayStation Vita", "web browser"]
 genres: [card-game, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["science fiction video game", "ship personification", "collectible card video game", "strategy video game"]
 monetization_model: free-to-play
 coverage_status: audited

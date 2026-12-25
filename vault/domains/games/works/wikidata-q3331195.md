@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [fighting, platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "fighting game"]
 coverage_status: heritage
 wikidata_id: Q3331195

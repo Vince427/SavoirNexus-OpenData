@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Game Boy Color", "Nintendo GameCube", "Mac operating system", "macOS", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q726167

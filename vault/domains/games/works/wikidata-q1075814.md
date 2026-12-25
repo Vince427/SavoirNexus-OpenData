@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "Nintendo Entertainment System", "DOS", "Famicom Disk System", "Commodore 64", "ZX Spectrum"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q1075814

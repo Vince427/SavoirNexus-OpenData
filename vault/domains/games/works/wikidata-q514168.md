@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [racing, shooter]
+game_modes: [single-player]
 genres_source: ["third-person shooter", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q514168

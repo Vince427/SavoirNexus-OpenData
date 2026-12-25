@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["MSX", "Atari ST", "Nintendo Entertainment System", "Amstrad CPC", "Commodore 64", "ZX Spectrum", "Acorn Archimedes", "Sega Genesis"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q785278

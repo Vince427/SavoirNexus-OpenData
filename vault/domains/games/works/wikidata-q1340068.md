@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Linux", "Microsoft Windows"]
 genres: [action, adventure, rpg, shooter]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "third-person shooter", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1340068

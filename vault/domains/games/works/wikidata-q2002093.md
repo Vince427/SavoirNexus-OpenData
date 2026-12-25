@@ -5,6 +5,7 @@ title: "Super Punch-Out!!"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [fighting]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2002093
 published_by: /domains/games/orgs/nintendo

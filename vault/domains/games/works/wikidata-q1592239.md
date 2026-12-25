@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Zilog Z80"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["maze video game", "arcade", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q1592239

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [fighting]
+game_modes: [multiplayer]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q484233

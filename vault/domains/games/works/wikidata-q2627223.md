@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System", "ZX Spectrum", "Commodore 64"]
 genres: [horror, survival]
+game_modes: [multiplayer]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q2627223

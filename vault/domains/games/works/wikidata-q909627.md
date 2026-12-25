@@ -5,6 +5,7 @@ title: "Solitaire"
 lang: fr
 platforms: [pc]
 genres: [card-game, board-game]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q909627
 published_by: /domains/games/orgs/xbox-game-studios

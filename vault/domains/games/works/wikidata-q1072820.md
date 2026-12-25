@@ -5,6 +5,7 @@ title: "Metal Slug X"
 lang: fr
 platforms: [pc, playstation]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 coverage_status: heritage
 wikidata_id: Q1072820
 published_by: /domains/games/orgs/snk

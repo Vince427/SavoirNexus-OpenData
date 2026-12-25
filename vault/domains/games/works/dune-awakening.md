@@ -99,6 +99,20 @@ observations:
       - source_url: https://duneawakening.com/
         archive_url: https://web.archive.org/web/20261117000000/https://duneawakening.com/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur dune-awakening : accès illimité sans recharge payante."
+  - id: dune-awakening:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1172710/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172710/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur dune-awakening (Dune: Awakening) : présence attestée de BattlEye sur la version PC."
 ---
 
 # Dune: Awakening

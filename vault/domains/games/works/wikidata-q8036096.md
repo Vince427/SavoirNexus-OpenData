@@ -5,6 +5,7 @@ title: "World Rally Championship"
 lang: fr
 platforms: [pc]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q8036096

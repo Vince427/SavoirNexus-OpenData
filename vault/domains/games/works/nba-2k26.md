@@ -104,6 +104,76 @@ observations:
       - source_url: https://store.steampowered.com/app/3472040/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
         quote: "Audit Palier 1 [avantage-competitif-payant -> observed] sur nba-2k26 : Dépense directe de VC pour accélérer les attributs de joueur et les effectifs compétitifs en modes PvP en ligne."
+  - id: nba-2k26:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre sur PC le DRM intrusif Denuvo Anti-Tamper (Denuvo Anti-tamper 5 Activations per 24 hours machine activation limit) avec limite d'activation matérielle quotidienne, exigeant une validation en ligne périodique et contrôlant l'environnement matériel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3472040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur nba-2k26 (NBA 2K26) : présence attestée de Denuvo Anti-Tamper sur la version PC."
+  - id: nba-2k26:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "NBA 2K26 exige une connexion permanente aux serveurs 2K pour jouer au mode carrière solo MyCAREER et conserver sa progression, avec arrêt programmé des serveurs environ deux ans après la sortie."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3472040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur nba-2k26 : mode solo MyCAREER verrouillé par une connexion continue aux serveurs 2K."
+  - id: nba-2k26:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La Virtual Currency (VC) est vendue exclusivement par paliers forfaitaires décalés du prix des packs MyTEAM et des améliorations d'attributs MyPLAYER."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3472040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur nba-2k26 : La Virtual Currency (VC) est vendue exclusivement par paliers forfaitaires décalés du prix des packs MyTEAM et des améliorations d'attributs"
+  - id: nba-2k26:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'amélioration des attributs MyPLAYER demeure structurée autour d'une courbe de coûts en VC très élevée rendant la progression gratuite longue face à l'achat direct de VC."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3472040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur nba-2k26 : L'amélioration des attributs MyPLAYER demeure structurée autour d'une courbe de coûts en VC très élevée rendant la progression gratuite long"
+  - id: nba-2k26:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les packs MyTEAM publient uniquement des tranches agrégées (« < 2 % ») par niveau de rareté sans détailler la probabilité exacte de chaque carte vedette."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3472040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3472040/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur nba-2k26 : Les packs MyTEAM publient uniquement des tranches agrégées (« < 2 % ») par niveau de rareté sans détailler la probabilité exacte de chaque c"
 ---
 
 # NBA 2K26

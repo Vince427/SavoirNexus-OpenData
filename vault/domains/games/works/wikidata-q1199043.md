@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["Neo Geo", "PlayStation Portable", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1199043

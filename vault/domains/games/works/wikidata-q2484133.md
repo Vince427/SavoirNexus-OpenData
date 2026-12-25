@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Wii U"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2484133

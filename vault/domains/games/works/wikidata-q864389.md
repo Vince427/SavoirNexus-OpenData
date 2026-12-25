@@ -4,6 +4,7 @@ id: wikidata-q864389
 title: "Nintendogs"
 lang: fr
 platforms: [nintendo-switch]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q864389
 published_by: /domains/games/orgs/nintendo

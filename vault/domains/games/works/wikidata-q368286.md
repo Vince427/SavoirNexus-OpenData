@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Atari ST", "Amiga 1200", "Super Nintendo Entertainment System", "DOS", "macOS", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["4X", "turn-based strategy video game", "computer wargame", "grand strategy wargame"]
 coverage_status: heritage
 wikidata_id: Q368286

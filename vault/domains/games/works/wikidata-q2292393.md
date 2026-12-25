@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["PlayStation Vita", "Nintendo 64", "PlayStation Portable", "Nintendo DS", "PlayStation 3", "Microsoft Windows"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["3D platform game"]
 coverage_status: heritage
 wikidata_id: Q2292393

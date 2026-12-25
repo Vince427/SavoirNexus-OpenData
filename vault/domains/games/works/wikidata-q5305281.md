@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["MSX 2", "Sharp X1", "MSX", "FM-7", "NEC PC-8800 series", "NEC PC-9800 series", "Microsoft Windows"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q5305281

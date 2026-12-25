@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari ST"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "side-scrolling video game"]
 coverage_status: heritage
 wikidata_id: Q1983421

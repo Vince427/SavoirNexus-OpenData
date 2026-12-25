@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["personal watercraft racing video game"]
 coverage_status: heritage
 wikidata_id: Q2164093

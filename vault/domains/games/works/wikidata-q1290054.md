@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["Atari Panther", "Atari Falcon", "Atari Jaguar", "arcade video game", "Atari Lynx", "TurboGrafx-16", "Super Nintendo Entertainment System", "DOS", "Sega Genesis"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1290054

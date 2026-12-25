@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Game Boy", "DOS", "Sega Genesis"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["winter sports video game", "olympic video game"]
 coverage_status: heritage
 wikidata_id: Q2404768

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo GameCube", "Java virtual machine", "Microsoft Windows"]
 genres: [platformer, shooter]
+game_modes: [single-player]
 genres_source: ["third-person shooter", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2670021

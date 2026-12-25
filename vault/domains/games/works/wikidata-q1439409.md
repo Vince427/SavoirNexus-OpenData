@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter, simulation]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "educational video game", "simulation video game", "newsgame"]
 coverage_status: heritage
 wikidata_id: Q1439409

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "Super Nintendo Entertainment System", "Nintendo Entertainment System", "Commodore 64", "DOS", "ZX Spectrum", "Sega Genesis"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2017774

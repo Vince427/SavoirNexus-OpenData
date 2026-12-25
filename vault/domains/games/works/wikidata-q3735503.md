@@ -5,6 +5,7 @@ title: "Everybody's Golf 3"
 lang: fr
 platforms: [pc]
 genres: [sports]
+game_modes: [single-player]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q3735503

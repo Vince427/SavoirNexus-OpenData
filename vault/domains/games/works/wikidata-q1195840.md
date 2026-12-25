@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Java virtual machine", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["visual novel", "harem", "romance anime and manga", "school anime and manga", "drama anime and manga", "fantasy anime and manga", "eroge"]
 coverage_status: heritage
 wikidata_id: Q1195840

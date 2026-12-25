@@ -5,6 +5,7 @@ title: "Track & Field II"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q581614
 published_by: /domains/games/orgs/konami

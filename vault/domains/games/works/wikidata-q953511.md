@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro, xbox]
 platforms_source: ["Xbox Series X and Series S", "WonderSwan", "Super Nintendo Entertainment System", "Wii U", "PlayStation Portable", "Microsoft Windows"]
 genres: [adventure, horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "psychological horror fiction", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q953511

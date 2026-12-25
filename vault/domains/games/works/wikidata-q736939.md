@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["N-Gage", "Nintendo DS"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q736939

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Neo Geo", "Microsoft Windows"]
 genres: [action, fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2601755

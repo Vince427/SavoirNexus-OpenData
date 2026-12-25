@@ -5,6 +5,7 @@ title: "Way of the Samurai"
 lang: fr
 platforms: [pc]
 genres: [action, adventure]
+game_modes: [single-player, multiplayer]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1356946

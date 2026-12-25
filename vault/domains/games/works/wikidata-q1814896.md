@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc]
 platforms_source: ["Microsoft Windows", "arcade video game"]
 genres: [shooter, simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["shooter game", "flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q1814896

@@ -100,6 +100,62 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q7969348
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q7969348
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur warframe (Q7969348) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: warframe:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Warframe comprend de nombreuses quêtes scénarisées strictement solo et un mode Solitaire qui exigent tous une connexion permanente aux serveurs Digital Extremes."
+    evidence:
+      - source_url: https://store.steampowered.com/app/230410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/230410/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur warframe : quêtes narratives solo et mode Solitaire dépendants d'une connexion permanente aux serveurs Digital Extremes."
+  - id: warframe:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le Platinum est vendu par paliers forfaitaires (75, 170, 370, 1 000, 2 100, 4 300) décalés du prix unitaire des Warframes (225 à 375) et packs d'équipement, laissant un reliquat."
+    evidence:
+      - source_url: https://store.steampowered.com/app/230410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/230410/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur warframe : Le Platinum est vendu par paliers forfaitaires (75, 170, 370, 1 000, 2 100, 4 300) décalés du prix unitaire des Warframes (225 à 375) et pac"
+  - id: warframe:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le système de Tribut quotidien (Daily Tribute) conditionne des armes et mods exclusifs à l'accumulation de centaines de connexions journalières."
+    evidence:
+      - source_url: https://store.steampowered.com/app/230410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/230410/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur warframe : Le système de Tribut quotidien (Daily Tribute) conditionne des armes et mods exclusifs à l'accumulation de centaines de connexions journaliè"
+  - id: warframe:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La Fonderie impose des délais d'attente de 12 à 72 heures pour fabriquer armes et Warframes après récolte des composants, contournables instantanément contre Platinum payant."
+    evidence:
+      - source_url: https://store.steampowered.com/app/230410/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/230410/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur warframe : La Fonderie impose des délais d'attente de 12 à 72 heures pour fabriquer armes et Warframes après récolte des composants, contournables inst"
 ---
 
 # Warframe

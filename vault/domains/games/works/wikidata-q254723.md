@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Amiga CD32", "Atari ST", "3DO", "Game Boy Color", "Super Nintendo Entertainment System", "DOS", "Acorn Archimedes", "Sega Genesis"]
 genres: [shooter, strategy]
+game_modes: [single-player]
 genres_source: ["shoot 'em up", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q254723

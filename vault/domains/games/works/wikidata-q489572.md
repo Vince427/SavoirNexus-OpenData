@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [mmo, strategy]
+game_modes: [multiplayer]
 genres_source: ["massively multiplayer online real-time strategy game"]
 coverage_status: heritage
 wikidata_id: Q489572

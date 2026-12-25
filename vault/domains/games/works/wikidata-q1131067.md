@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Atari ST", "Apple IIGS", "SAM Coupé", "Amstrad CPC", "Nintendo Entertainment System", "ZX Spectrum", "DOS", "Acorn Archimedes", "Commodore 64", "Microsoft Windows"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1131067

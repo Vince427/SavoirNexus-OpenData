@@ -5,6 +5,7 @@ title: "Shadow Hearts: Covenant"
 lang: fr
 platforms: [pc]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["video game with LGBT character", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2003195

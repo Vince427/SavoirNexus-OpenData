@@ -149,7 +149,34 @@ observations:
       - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
         quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur dead-by-daylight : Le Temple des Secrets effectue une rotation hebdomadaire de 4 compétences et la boutique affiche des promotions temporaires."
-
+  - id: dead-by-daylight:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/381210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381210/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur dead-by-daylight (Dead by Daylight) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: dead-by-daylight:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Cellules d'Ora sont vendues par paquets fixes (500, 1 100, 2 250, 4 025, 6 000, 12 500) décalés des prix de nombreux ensembles cosmétiques (1 080 ou 1 485 Cellules), laissant un solde résiduel captif."
+    evidence:
+      - source_url: https://store.steampowered.com/app/381210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381210/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur dead-by-daylight : Les Cellules d'Ora sont vendues par paquets fixes (500, 1 100, 2 250, 4 025, 6 000, 12 500) décalés des prix de nombreux ensembles cosmétiqu"
 ---
 
 # Dead by Daylight

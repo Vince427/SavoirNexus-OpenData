@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Vita", "PlayStation Portable", "Microsoft Windows"]
 genres: [adventure, rpg]
+game_modes: [single-player]
 genres_source: ["visual novel", "eroge", "tactical role-playing game", "fantasy anime and manga", "adventure anime and manga", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q773981

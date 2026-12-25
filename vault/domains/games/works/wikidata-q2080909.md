@@ -15,6 +15,7 @@ published_by: /domains/games/orgs/electronic-arts
 developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-19
+cover_url: https://upload.wikimedia.org/wikipedia/ru/f/f7/Pet_Stories.jpg
 tags: [jeu, audited, simulation]
 observations:
   - id: wikidata-q2080909:obs-coffre-aleatoire-01

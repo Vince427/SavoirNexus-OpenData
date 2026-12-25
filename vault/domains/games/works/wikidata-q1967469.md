@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["Amstrad CPC", "Motorola 68010", "Atari ST", "arcade video game", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum", "Sega Genesis"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q1967469

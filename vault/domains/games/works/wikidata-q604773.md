@@ -5,6 +5,7 @@ title: "Immortal Cities : Les Enfants du Nil"
 lang: fr
 platforms: [pc]
 genres: [strategy]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q604773
 published_by: /domains/games/orgs/sega

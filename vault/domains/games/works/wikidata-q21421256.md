@@ -101,6 +101,20 @@ observations:
       - source_url: https://store.steampowered.com/app/438740/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/438740/
         quote: "Audit structurel [systeme-energie] sur wikidata-q21421256 (Friday the 13th, le jeu) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q21421256:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/438740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/438740/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q21421256 (Friday the 13th, le jeu) : présence attestée de Easy Anti-Cheat sur la version PC."
 ---
 
 # Friday the 13th, le jeu

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["Apple IIGS", "arcade video game", "Classic Mac OS", "MSX", "Nintendo DS", "Atari 8-bit family", "Atari ST", "Amstrad CPC", "DOS", "Commodore 64", "ZX Spectrum", "macOS"]
 genres: [rpg]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q734758

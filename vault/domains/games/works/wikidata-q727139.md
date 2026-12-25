@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["Windows Phone", "Game Boy", "PlayStation Portable", "DOS", "Super Nintendo Entertainment System", "macOS", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q727139

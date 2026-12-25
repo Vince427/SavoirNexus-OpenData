@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "FM Towns Marty", "Atari ST", "DOS"]
 genres: [sports]
+game_modes: [single-player]
 genres_source: ["boxing video game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q2413273

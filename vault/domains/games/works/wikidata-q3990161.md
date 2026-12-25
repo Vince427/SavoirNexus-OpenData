@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q3990161
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q3990161
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q3990161 (Les Sims Freeplay) [OBSERVED] : Simulation mobile F2P reposant sur des attentes en temps réel (système d'énergie/timers d'actions), des Points de Mode de Vie (LP) et Points Sociaux (SP) payants, des boîtes mystères (Mystery Boxes) et des événements limités."
+  - id: wikidata-q3990161:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Sims FreePlay est un jeu de simulation solo imposant une connexion Internet permanente aux serveurs EA pour charger la ville et progresser."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/The_Sims_FreePlay
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/The_Sims_FreePlay
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Les Sims FreePlay : ville et progression solo inaccessibles hors connexion."
 ---
 
 # Les Sims Freeplay

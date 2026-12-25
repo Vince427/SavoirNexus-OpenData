@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Nintendo GameCube", "macOS", "Microsoft Windows", "Linux"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["life simulation game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q184816

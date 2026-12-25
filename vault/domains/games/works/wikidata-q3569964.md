@@ -5,6 +5,7 @@ title: "World Class Track Meet"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [sports, casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q3569964
 published_by: /domains/games/orgs/bandai-namco

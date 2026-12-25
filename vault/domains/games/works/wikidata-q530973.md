@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo 64", "Microsoft Windows"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q530973

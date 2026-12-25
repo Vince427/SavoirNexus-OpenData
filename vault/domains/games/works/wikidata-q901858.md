@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["4X", "real-time tactics", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q901858

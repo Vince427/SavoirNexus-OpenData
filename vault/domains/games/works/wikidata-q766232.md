@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [shooter]
+game_modes: [multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q766232

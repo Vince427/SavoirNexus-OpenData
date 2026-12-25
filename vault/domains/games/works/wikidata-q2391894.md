@@ -5,6 +5,7 @@ title: "Tails' Skypatrol"
 lang: fr
 platforms: [pc]
 genres: [adventure, platformer]
+game_modes: [single-player]
 genres_source: ["adventure video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2391894

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["Classic Mac OS", "PlayStation 3", "macOS", "Microsoft Windows"]
 genres: [horror, shooter]
+game_modes: [single-player]
 genres_source: ["psychological horror fiction", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q465689

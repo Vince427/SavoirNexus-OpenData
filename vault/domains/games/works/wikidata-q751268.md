@@ -5,6 +5,7 @@ title: "Astro Boy: Omega Factor"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q751268

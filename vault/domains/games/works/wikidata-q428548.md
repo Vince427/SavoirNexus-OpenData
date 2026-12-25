@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Microsoft Windows", "Sega Genesis"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q428548

@@ -187,7 +187,34 @@ observations:
       - source_url: https://www.fortnite.com/item-shop
         archive_url: https://web.archive.org/web/20261223013108/https://www.fortnite.com/item-shop
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur fortnite : boutique à contenu déterminé sans coffres aléatoires payants."
-
+  - id: fortnite:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://areweanticheatyet.com/game/fortnite
+        archive_url: https://web.archive.org/web/20261224000000/https://areweanticheatyet.com/game/fortnite
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur fortnite (Fortnite) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: fortnite:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'abonnement Club de Fortnite (Fortnite Crew) se souscrit en deux clics dans la boutique en jeu, mais sa résiliation est impossible dans le jeu sur la plupart des plateformes et exige un parcours externe sur le portail Epic, PlayStation, Xbox ou Nintendo avec avertissements de rétention."
+    evidence:
+      - source_url: https://www.epicgames.com/help/en-US/c-Category_BillingSupport/c-FortniteCrew/how-to-cancel-my-fortnite-crew-subscription-a000084752
+        archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/help/en-US/c-Category_BillingSupport/c-FortniteCrew/how-to-cancel-my-fortnite-crew-subscription-a000084752
+        quote: "Vérification [resiliation-difficile -> observed] sur fortnite : souscription in-game immédiate au Club de Fortnite contre résiliation déportée vers les portails de compte externes."
 ---
 
 # Fortnite

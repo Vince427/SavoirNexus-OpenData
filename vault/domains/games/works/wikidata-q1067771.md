@@ -5,6 +5,7 @@ title: "Shin Megami Tensei III: Nocturne"
 lang: fr
 platforms: [pc]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "crossover fiction", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1067771

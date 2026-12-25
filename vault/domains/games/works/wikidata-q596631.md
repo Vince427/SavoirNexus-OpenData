@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Sega Genesis", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q596631

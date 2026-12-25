@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable"]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2452892

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["third-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1129937

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["arcade video game", "Nintendo Entertainment System"]
 genres: [shooter]
+game_modes: [co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3047948

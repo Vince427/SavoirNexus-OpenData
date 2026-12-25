@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [action, shooter, strategy]
+game_modes: [single-player]
 genres_source: ["action game", "shoot 'em up", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2196086

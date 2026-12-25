@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "Game Boy Color", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum", "PlayStation 3"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q956303

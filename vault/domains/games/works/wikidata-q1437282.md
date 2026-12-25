@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q1437282
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1437282
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q1437282 (Forge of Empires) [OBSERVED] : Stratégie MMO F2P (InnoGames) avec Diamants (monnaie premium), Event Passes saisonniers, coffres d'événements aléatoires, offres à minuteur, jauge de Points Forge horaire et avantages militaires/économiques payants."
+  - id: wikidata-q1437282:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La progression à travers les ères avancées est bridée par la génération horaire de Points Forge et les ressources rares, accélérables contre Diamants."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Forge_of_Empires
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Forge_of_Empires
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q1437282 : La progression à travers les ères avancées est bridée par la génération horaire de Points Forge et les ressources rares, accélérables contre"
 ---
 
 # Forge of Empires

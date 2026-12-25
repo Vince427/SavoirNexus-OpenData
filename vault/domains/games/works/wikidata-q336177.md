@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows"]
 genres: [mmo, rpg, simulation]
+game_modes: [multiplayer, co-op]
 genres_source: ["massively multiplayer online role-playing game", "role-playing video game", "space opera", "massively multiplayer online game", "space flight simulation game", "space trading and combat game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q336177

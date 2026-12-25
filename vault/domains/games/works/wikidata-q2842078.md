@@ -5,6 +5,7 @@ title: "Sonic's Schoolhouse"
 lang: fr
 platforms: [pc]
 genres: [puzzle, party]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2842078
 developer: "Sega"

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari 8-bit family", "Thomson MO5", "Amstrad CPC", "MSX", "BBC Micro", "Commodore Plus/4", "Nintendo Entertainment System", "DOS", "Nintendo DS", "Famicom Disk System", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1514023

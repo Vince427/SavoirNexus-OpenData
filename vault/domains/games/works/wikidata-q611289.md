@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["Wii", "WonderSwan", "Atari 2600", "arcade video game", "Nintendo Entertainment System"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q611289

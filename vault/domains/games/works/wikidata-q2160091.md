@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "arcade video game", "Commodore 64", "macOS", "ZX Spectrum", "Sega Genesis", "Linux", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up", "science fiction video game", "shooting gallery game"]
 coverage_status: heritage
 wikidata_id: Q2160091

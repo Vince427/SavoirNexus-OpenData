@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "advergame"]
 coverage_status: heritage
 wikidata_id: Q842636

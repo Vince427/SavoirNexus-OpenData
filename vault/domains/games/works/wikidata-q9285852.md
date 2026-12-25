@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Microsoft Windows"]
 genres: [party]
+game_modes: [single-player, multiplayer]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q9285852

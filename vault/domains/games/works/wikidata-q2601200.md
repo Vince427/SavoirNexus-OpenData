@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [action, adventure]
+game_modes: [single-player, multiplayer]
 genres_source: ["action-adventure game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2601200

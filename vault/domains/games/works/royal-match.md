@@ -100,6 +100,48 @@ observations:
       - source_url: https://apps.apple.com/fr/app/royal-match/id1482155844
         archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/royal-match/id1482155844
         quote: "Une vie est déduite en cas d'échec sur un puzzle ; l'épuisement des 5 vies bloque toute partie sauf dépense de pièces d'or ou demande d'aide d'équipe."
+  - id: royal-match:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Pièces sont vendues par lots fixes (1 000, 5 000, 10 000, 25 000, 50 000) décalés du coût des prolongations de coups (900, 1 900 ou 2 900 Pièces), laissant un solde résiduel."
+    evidence:
+      - source_url: https://www.dreamgames.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.dreamgames.com/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur royal-match : Les Pièces sont vendues par lots fixes (1 000, 5 000, 10 000, 25 000, 50 000) décalés du coût des prolongations de coups (900, 1 900 ou 2 90"
+  - id: royal-match:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le bonus quotidien progressif récompense les connexions consécutives et se réinitialise en cas d'interruption de la série."
+    evidence:
+      - source_url: https://www.dreamgames.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.dreamgames.com/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur royal-match : Le bonus quotidien progressif récompense les connexions consécutives et se réinitialise en cas d'interruption de la série."
+  - id: royal-match:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'enchaînement de niveaux « Difficiles » et « Super Difficiles » à nombre de coups très serré ralentit brutalement l'avancée et incite à dépenser des pièces en coups supplémentaires et boosters."
+    evidence:
+      - source_url: https://www.dreamgames.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.dreamgames.com/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur royal-match : L'enchaînement de niveaux « Difficiles » et « Super Difficiles » à nombre de coups très serré ralentit brutalement l'avancée et incite à dép"
 ---
 
 # Royal Match

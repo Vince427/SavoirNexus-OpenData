@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["NEC PC-9800 series", "FM Towns", "DOS"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1758350

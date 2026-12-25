@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["PlayStation Vita", "PlayStation Portable", "Wii", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2629917

@@ -5,6 +5,7 @@ title: "Skate or Die!"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [sports, board-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1308649
 published_by: /domains/games/orgs/electronic-arts

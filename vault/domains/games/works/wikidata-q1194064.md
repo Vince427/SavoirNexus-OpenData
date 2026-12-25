@@ -99,6 +99,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q1194064
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q1194064
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q1194064 : enchaînement illimité des parties sur navigateur et mobile."
+  - id: wikidata-q1194064:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Impose des publicités vidéo interstitielles plein écran entre les parties ainsi que des bannières sur mobile/web, accompagnées d'un achat payant pour supprimer les publicités."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Akinator
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Akinator
+        quote: "Vérification [publicite-intrusive -> observed] sur Akinator : interstitiels vidéo non sollicités entre les manches et offre payante de suppression des publicités."
 ---
 
 # Akinator

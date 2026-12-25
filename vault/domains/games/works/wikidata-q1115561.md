@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["TurboGrafx-16", "Neo Geo", "arcade video game", "Microsoft Windows"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q1115561

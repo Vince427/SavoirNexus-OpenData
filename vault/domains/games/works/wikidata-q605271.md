@@ -5,6 +5,7 @@ title: "Capcom vs. SNK 2: Mark of the Millennium 2001"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q605271

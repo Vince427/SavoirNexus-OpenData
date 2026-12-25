@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["NEC PC-9801 series", "Super Cassette Vision", "PC-8000 series", "Sharp X1", "MSX", "FM-7", "NEC PC-8800 series", "Game Boy"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q5305280

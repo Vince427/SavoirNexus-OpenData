@@ -99,6 +99,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q29587263
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q29587263
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q29587263 : consommation d'un cœur par tentative sur mobile."
+  - id: wikidata-q29587263:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Impose des publicités vidéo interstitielles plein écran entre les morceaux et des bannières dans les menus, avec option payante pour retirer les publicités."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Piano_Tiles_2
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Piano_Tiles_2
+        quote: "Vérification [publicite-intrusive -> observed] sur Piano Tiles 2 : vidéos interstitielles forcées entre les chansons sur mobile."
 ---
 
 # Piano Tiles 2

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Apple II", "FM-7", "NEC PC-8800 series", "NEC PC-9800 series"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1751498

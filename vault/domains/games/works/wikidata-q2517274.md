@@ -5,6 +5,7 @@ title: "Metal Gear Acid 2"
 lang: fr
 platforms: [playstation]
 genres: [action]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2517274
 published_by: /domains/games/orgs/konami

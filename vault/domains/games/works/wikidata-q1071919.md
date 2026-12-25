@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["Neo Geo CD", "Neo Geo", "Virtual Console", "PlayStation 3", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1071919

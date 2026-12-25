@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation]
 platforms_source: ["Nintendo DS", "PlayStation Portable"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2907892

@@ -104,6 +104,20 @@ observations:
       - source_url: https://store.steampowered.com/app/2688950/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2688950/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur planet-coaster-2 : titre solo sans avantage payant."
+  - id: planet-coaster-2:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre sur PC le DRM intrusif Denuvo Anti-Tamper (Denuvo Anti-tamper), exigeant une validation en ligne périodique et contrôlant l'environnement matériel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2688950/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2688950/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur planet-coaster-2 (Planet Coaster 2) : présence attestée de Denuvo Anti-Tamper sur la version PC."
 ---
 
 # Planet Coaster 2

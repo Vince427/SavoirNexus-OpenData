@@ -5,6 +5,7 @@ title: "Godzilla: Save the Earth"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2639811

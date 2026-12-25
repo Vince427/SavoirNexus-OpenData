@@ -5,6 +5,7 @@ title: "EyeToy: Play"
 lang: fr
 platforms: [pc]
 genres: [party]
+game_modes: [single-player, multiplayer]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q2675054

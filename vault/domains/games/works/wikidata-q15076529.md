@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q15076529
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15076529
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q15076529 (Angry Birds Go!) [OBSERVED] : Jeu de course mobile F2P avec Gemmes (monnaie premium), système d'énergie par pilote rechargeable en gemmes, boîtes aléatoires de pièces de kart et boosts/améliorations payants."
+  - id: wikidata-q15076529:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffusait des publicités interstitielles plein écran forcées entre les courses sur la version gratuite mobile."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_Go!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_Go!
+        quote: "Vérification [publicite-intrusive -> observed] sur Angry Birds Go! : publicités interstitielles automatiques entre les courses."
 ---
 
 # Angry Birds Go!

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["turn-based strategy video game", "high fantasy"]
 coverage_status: heritage
 wikidata_id: Q2273623

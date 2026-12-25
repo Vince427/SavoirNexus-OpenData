@@ -5,6 +5,7 @@ title: "Kirby et le Labyrinthe des Miroirs"
 lang: fr
 platforms: [nintendo-switch]
 genres: [platformer]
+game_modes: [single-player, multiplayer, co-op]
 coverage_status: heritage
 wikidata_id: Q2306443
 published_by: /domains/games/orgs/nintendo

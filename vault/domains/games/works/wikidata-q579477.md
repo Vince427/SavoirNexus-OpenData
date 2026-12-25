@@ -5,6 +5,7 @@ title: "Rise to Honour"
 lang: fr
 platforms: [pc]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q579477

@@ -5,6 +5,7 @@ title: "Electroplankton"
 lang: fr
 platforms: [nintendo-switch]
 genres: [casual]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2703818
 published_by: /domains/games/orgs/nintendo

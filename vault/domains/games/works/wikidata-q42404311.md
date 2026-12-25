@@ -101,6 +101,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q42404311
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q42404311
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q42404311 (Azur Lane) [OBSERVED] : Shoot 'em up / RPG gacha mobile F2P avec Gemmes payantes, construction aléatoire de navires (Wisdom Cubes), Cruise Missions Pass (Battle Pass), bannières et skins à durée limitée, et système de Pétrole (Oil) servant d'énergie pour les sorties."
+  - id: wikidata-q42404311:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Azur Lane est un shoot'em up RPG principalement solo exigeant une connexion permanente aux serveurs Yostar/Manjuu."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Azur_Lane
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Azur_Lane
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Azur Lane : campagne solo requérant une liaison permanente aux serveurs."
+  - id: wikidata-q42404311:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Combine un calendrier mensuel de présence avec le pass payant Trade License distribuant des ressources quotidiennes sur connexion."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Azur_Lane
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Azur_Lane
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q42404311 : Combine un calendrier mensuel de présence avec le pass payant Trade License distribuant des ressources quotidiennes sur connexion."
 ---
 
 # Azur Lane

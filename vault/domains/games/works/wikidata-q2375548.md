@@ -5,6 +5,7 @@ title: "Namco x Capcom"
 lang: fr
 platforms: [pc]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["tactical role-playing game", "action role-playing game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2375548

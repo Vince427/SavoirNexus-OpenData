@@ -5,6 +5,7 @@ title: "Shin Megami Tensei: Nine"
 lang: fr
 platforms: [pc]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q686865

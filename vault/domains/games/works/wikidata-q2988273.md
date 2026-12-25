@@ -5,6 +5,7 @@ title: "Vigilante 8"
 lang: fr
 platforms: [retro, playstation]
 genres: [shooter, racing]
+game_modes: [single-player, multiplayer]
 monetization_model: premium
 publication_status: released
 coverage_status: heritage

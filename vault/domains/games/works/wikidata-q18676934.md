@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q18676934
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18676934
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18676934 (Mobius Final Fantasy) [OBSERVED] : RPG gacha mobile/PC F2P (Square Enix) avec Magicite (monnaie premium), invocations aléatoires de jobs et cartes « Supreme » sur bannières temporaires, jauge d'Endurance (Stamina) et Phoenix Downs payants."
+  - id: wikidata-q18676934:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Mobius Final Fantasy était un RPG solo dépendant des serveurs Square Enix, devenu définitivement injouable le 30 juin 2020 après l'arrêt du service sans patch hors-ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/536930/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/536930/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Mobius Final Fantasy : RPG solo définitivement injouable depuis le 30 juin 2020."
 ---
 
 # Mobius Final Fantasy

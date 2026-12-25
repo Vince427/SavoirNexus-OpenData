@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube", "Nintendo DS"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q180181

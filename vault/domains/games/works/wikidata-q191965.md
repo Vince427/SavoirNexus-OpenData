@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["TurboGrafx-16", "arcade video game", "macOS", "Sega Genesis", "Linux", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["shoot 'em up", "horizontally scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q191965

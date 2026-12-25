@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["ecchi", "harem", "visual novel", "eroge", "romance anime and manga", "romantic comedy anime and manga"]
 coverage_status: heritage
 wikidata_id: Q1065670

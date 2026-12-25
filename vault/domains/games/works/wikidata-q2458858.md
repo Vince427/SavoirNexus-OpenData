@@ -5,6 +5,7 @@ title: "Twisted Metal: Small Brawl"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2458858
 published_by: /domains/games/orgs/sony-interactive-entertainment

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, playstation, retro]
 platforms_source: ["Amazon Fire TV", "Apple TV", "Nintendo 3DS", "Nintendo GameCube", "Java Platform, Micro Edition", "arcade video game", "BlackBerry", "PlayStation Portable", "Nintendo DS", "mobile phone", "macOS", "PlayStation 3", "Sega Genesis", "Wii", "Linux", "Microsoft Windows"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q37123

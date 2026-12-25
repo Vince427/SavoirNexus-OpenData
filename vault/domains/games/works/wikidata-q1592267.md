@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["MSX", "Atari ST", "Amstrad CPC", "Commodore 64", "ZX Spectrum"]
 genres: [action, adventure, platformer]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q1592267

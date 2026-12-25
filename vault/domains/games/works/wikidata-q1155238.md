@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["visual novel", "eroge"]
 coverage_status: heritage
 wikidata_id: Q1155238

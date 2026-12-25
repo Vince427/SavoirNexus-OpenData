@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q514680

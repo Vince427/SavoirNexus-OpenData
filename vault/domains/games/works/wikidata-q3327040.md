@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["BBC Micro", "Amstrad CPC", "Commodore 64", "ZX Spectrum"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q3327040

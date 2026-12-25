@@ -5,6 +5,7 @@ title: "Ninja Gaiden"
 lang: fr
 platforms: [pc]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q976995

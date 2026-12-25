@@ -5,6 +5,7 @@ title: "Metal Slug 2"
 lang: fr
 platforms: [arcade, pc, retro]
 genres: [shooter]
+game_modes: [single-player, co-op]
 coverage_status: heritage
 wikidata_id: Q972627
 published_by: /domains/games/orgs/d4-enterprise

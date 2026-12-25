@@ -5,6 +5,7 @@ title: "64 Ōzumō"
 lang: fr
 platforms: [nintendo-switch]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2712783
 developer: "Bottom Up"

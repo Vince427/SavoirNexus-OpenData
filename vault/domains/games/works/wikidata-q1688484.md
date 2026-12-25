@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["MSX", "Atari ST", "Amstrad CPC", "Atari 8-bit family", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1688484

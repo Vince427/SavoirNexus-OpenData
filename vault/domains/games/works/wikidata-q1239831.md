@@ -5,6 +5,7 @@ title: "Donald Duck's Playground"
 lang: fr
 platforms: [pc, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1239831
 published_by: /domains/games/orgs/us-gold

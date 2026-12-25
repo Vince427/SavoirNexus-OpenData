@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Mac operating system", "macOS", "Microsoft Windows"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["LGBT-themed video game", "video game with LGBT character", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1143738

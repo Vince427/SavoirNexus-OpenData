@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q15838335
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q15838335
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q15838335 : consommation de LP par morceau avec recharge horaire ou en Love Gems."
+  - id: wikidata-q15838335:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Love Live! School Idol Festival était un jeu de rythme solo exigeant une connexion permanente ; la fermeture définitive des serveurs le 31 mars 2023 sans version hors-ligne a mis fin à son accès."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Love_Live!_School_Idol_Festival
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Love_Live!_School_Idol_Festival
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Love Live School Idol Festival : jeu de rythme solo définitivement fermé le 31 mars 2023."
 ---
 
 # Love Live! School Idol Festival

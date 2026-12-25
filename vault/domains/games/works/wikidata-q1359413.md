@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "Apple IIGS", "Amstrad CPC", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1359413

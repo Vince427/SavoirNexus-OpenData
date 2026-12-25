@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Wii U"]
 genres: [party]
+game_modes: [single-player, multiplayer]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q1206503

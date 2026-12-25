@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "Commodore 64", "Nintendo Entertainment System", "DOS", "ZX Spectrum", "Sega Genesis"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1837967

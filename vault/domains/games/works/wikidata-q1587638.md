@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Sharp X68000", "Apple IIGS", "Atari ST", "FM Towns", "Apple II series", "Super Nintendo Entertainment System", "NEC PC-9800 series", "DOS"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1587638

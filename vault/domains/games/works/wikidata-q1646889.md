@@ -4,6 +4,7 @@ id: wikidata-q1646889
 title: "Taito Legends"
 lang: fr
 platforms: [pc]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1646889
 published_by: /domains/games/orgs/empire-interactive

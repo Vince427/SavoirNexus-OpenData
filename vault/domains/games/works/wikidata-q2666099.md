@@ -5,6 +5,7 @@ title: "Duke Nukem: Time to Kill"
 lang: fr
 platforms: [pc]
 genres: [action, adventure, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["action-adventure game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2666099

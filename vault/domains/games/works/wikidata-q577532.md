@@ -5,6 +5,7 @@ title: "WWE SmackDown! vs. Raw 2006"
 lang: fr
 platforms: [playstation]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q577532
 published_by: /domains/games/orgs/thq

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["IBM PC compatible", "Microsoft Windows"]
 genres: [racing]
+game_modes: [multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q488178

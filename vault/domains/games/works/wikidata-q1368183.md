@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Philips CD-i"]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1368183

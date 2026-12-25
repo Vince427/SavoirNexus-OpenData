@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Amstrad CPC", "MSX", "Atari ST", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q100042

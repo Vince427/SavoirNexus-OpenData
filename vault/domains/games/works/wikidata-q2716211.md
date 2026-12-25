@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q2716211

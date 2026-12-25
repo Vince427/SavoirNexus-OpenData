@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3278829

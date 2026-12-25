@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["FM Towns", "Atari ST", "Super Nintendo Entertainment System", "DOS", "Microsoft Windows"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3038911

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q5423591

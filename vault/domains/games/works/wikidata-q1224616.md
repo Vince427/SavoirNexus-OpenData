@@ -5,6 +5,7 @@ title: "Digger"
 lang: fr
 platforms: [pc, retro]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1224616
 developer: "Windmill Software"

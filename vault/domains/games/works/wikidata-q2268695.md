@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2268695

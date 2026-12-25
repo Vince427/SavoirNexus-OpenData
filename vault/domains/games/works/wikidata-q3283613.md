@@ -5,6 +5,7 @@ title: "NBA 2K6"
 lang: fr
 platforms: [pc]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q3283613

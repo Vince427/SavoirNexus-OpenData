@@ -104,6 +104,48 @@ observations:
       - source_url: https://store.steampowered.com/app/3606480/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3606480/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur call-of-duty-black-ops-7 : Équilibrage multijoueur fondé sur des armes de base accessibles sans payer ; les lots payants portent sur l'apparence et les effets visuels."
+  - id: call-of-duty-black-ops-7:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau RICOCHET Anti-Cheat (pilote noyau Ring 0 randgrid.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3606480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3606480/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur call-of-duty-black-ops-7 (Call of Duty: Black Ops 7) : présence attestée de RICOCHET sur la version PC."
+  - id: call-of-duty-black-ops-7:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Call of Duty: Black Ops 7 exige une connexion Internet continue dans l'ensemble de ses modes, y compris la campagne solo, en raison du streaming de textures et de l'architecture Call of Duty HQ."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3606480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3606480/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur call-of-duty-black-ops-7 : connexion permanente requise pour la campagne solo via Call of Duty HQ."
+  - id: call-of-duty-black-ops-7:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Points COD (CP) demeurent commercialisés par lots forfaitaires décalés du prix de nombreux packs d'opérateurs (1 400 à 3 000 CP), entretenant un solde résiduel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3606480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3606480/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur call-of-duty-black-ops-7 : Les Points COD (CP) demeurent commercialisés par lots forfaitaires décalés du prix de nombreux packs d'opérateurs (1 400 à 3 000 CP), entret"
 ---
 
 # Call of Duty: Black Ops 7

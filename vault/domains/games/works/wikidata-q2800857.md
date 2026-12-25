@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari ST", "DOS", "Nintendo Entertainment System"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2800857

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["4X"]
 coverage_status: heritage
 wikidata_id: Q1454006

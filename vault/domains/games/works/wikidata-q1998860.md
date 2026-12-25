@@ -5,6 +5,7 @@ title: "Grabbed by the Ghoulies"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1998860

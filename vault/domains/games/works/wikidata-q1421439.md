@@ -5,6 +5,7 @@ title: "Bust a Groove"
 lang: fr
 platforms: [pc]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1421439
 published_by: /domains/games/orgs/square-enix

@@ -5,6 +5,7 @@ title: "Star Ocean: Till the End of Time"
 lang: fr
 platforms: [pc]
 genres: [action, rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["cyberpunk video game", "action role-playing game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q2310441

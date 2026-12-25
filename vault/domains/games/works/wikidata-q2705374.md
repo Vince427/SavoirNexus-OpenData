@@ -5,6 +5,7 @@ title: "Shadow of Rome"
 lang: fr
 platforms: [pc]
 genres: [action, adventure, fighting]
+game_modes: [single-player]
 genres_source: ["action game", "action-adventure game", "fighting game"]
 coverage_status: heritage
 wikidata_id: Q2705374

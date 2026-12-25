@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo 64", "Microsoft Windows"]
 genres: [action, shooter]
+game_modes: [single-player]
 genres_source: ["action game", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q54297

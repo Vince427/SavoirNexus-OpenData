@@ -5,6 +5,7 @@ title: "Resident Evil: Survivor 2 - Code Veronica"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q3282068

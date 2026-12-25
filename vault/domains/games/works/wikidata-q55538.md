@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["MSX", "BBC Micro", "Atari ST", "Amstrad CPC", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q55538

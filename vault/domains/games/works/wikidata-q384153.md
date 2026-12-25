@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy", "Commodore 64", "Acorn Archimedes"]
 genres: [sports]
+game_modes: [single-player]
 genres_source: ["sports video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q384153

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["DOS", "Super Nintendo Entertainment System", "Sega Genesis", "Microsoft Windows"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q633461

@@ -5,6 +5,7 @@ title: "Ski or Die"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2982608
 published_by: /domains/games/orgs/konami

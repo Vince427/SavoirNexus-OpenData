@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo 3DS", "Nintendo DS", "macOS", "Wii", "Microsoft Windows", "Linux"]
 genres: [platformer, shooter]
+game_modes: [single-player]
 genres_source: ["platformer", "shooter game", "Metroidvania", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1051853

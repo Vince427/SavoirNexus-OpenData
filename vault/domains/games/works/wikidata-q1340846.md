@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "BBC Micro", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["tube shooter"]
 coverage_status: heritage
 wikidata_id: Q1340846

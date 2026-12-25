@@ -98,6 +98,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q47461874
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47461874
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q47461874 (Zwift) [NOT_OBSERVED] : critere systeme-energie non observe (modele a abonnement (subscription))."
+  - id: wikidata-q47461874:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La souscription est immédiate dans l'application, tandis que la résiliation exige de passer par my.zwift.com à travers un tunnel multi-étapes intercalant une proposition de mise en pause et un questionnaire obligatoire avant confirmation."
+    evidence:
+      - source_url: https://support.zwift.com/en_us/canceling-your-membership-S1gT52S6H
+        archive_url: https://web.archive.org/web/20261224000000/https://support.zwift.com/en_us/canceling-your-membership-S1gT52S6H
+        quote: "Vérification [resiliation-difficile -> observed] sur Zwift : tunnel web externe multi-étapes avec offre de rétention par pause et sondage avant résiliation."
 ---
 
 # Zwift

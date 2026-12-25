@@ -5,6 +5,7 @@ title: "Gargoyle's Quest II"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q3098364
 published_by: /domains/games/orgs/capcom

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Vita", "PlayStation 3", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["visual novel", "romance adventure game", "science fiction video game", "eroge"]
 coverage_status: heritage
 wikidata_id: Q2759489

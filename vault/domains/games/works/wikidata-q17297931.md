@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q17297931
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17297931
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q17297931 : jauge de Batteries en événement et minuteurs de soin accélérés par Gems."
+  - id: wikidata-q17297931:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Affiche des publicités vidéo plein écran non sollicitées à l'issue des missions sur mobile."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_Transformers
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_Transformers
+        quote: "Vérification [publicite-intrusive -> observed] sur Angry Birds Transformers : vidéos interstitielles automatiques après les missions."
 ---
 
 # Angry Birds Transformers

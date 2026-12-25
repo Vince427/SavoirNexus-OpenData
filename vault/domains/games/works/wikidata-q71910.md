@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Acorn Electron", "Game Boy", "NEC PC-9800 series", "MOTO Gamme", "Apple IIGS", "Philips CD-i", "MSX", "Atari Falcon", "Atari ST", "Amstrad PCW", "Amstrad CPC", "Nintendo Entertainment System", "Commodore 64", "Mac operating system", "Sega Genesis", "ZX Spectrum"]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q71910

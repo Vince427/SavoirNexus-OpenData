@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "DOS", "Mac operating system", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "interactive film", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q2525826

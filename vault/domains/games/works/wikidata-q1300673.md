@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo 64", "Sega Genesis"]
 genres: [action, adventure, fighting, platformer]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "beat 'em up", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1300673

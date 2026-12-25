@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["space flight simulation game"]
 coverage_status: heritage
 wikidata_id: Q661880

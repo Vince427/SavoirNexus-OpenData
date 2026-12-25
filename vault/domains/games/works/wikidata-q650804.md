@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation, retro]
 platforms_source: ["TurboGrafx-16", "PlayStation Portable", "Sega Genesis"]
 genres: [action, hack-and-slash, rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game", "action role-playing game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q650804

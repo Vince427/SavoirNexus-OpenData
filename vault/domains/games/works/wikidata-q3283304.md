@@ -5,6 +5,7 @@ title: "Formula 1 98"
 lang: fr
 platforms: [pc]
 genres: [racing]
+game_modes: [multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3283304

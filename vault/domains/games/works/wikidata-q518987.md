@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super NES Classic Edition", "Game Boy Color", "Super Nintendo Entertainment System", "Wii U", "Wii"]
 genres: [platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q518987

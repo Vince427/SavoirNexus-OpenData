@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo GameCube", "Microsoft Windows"]
 genres: [action, adventure, platformer]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "collect-a-thon platformer", "3D platform game"]
 coverage_status: heritage
 wikidata_id: Q3288573

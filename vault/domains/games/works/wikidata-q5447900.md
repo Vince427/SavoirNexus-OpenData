@@ -5,6 +5,7 @@ title: "Fighting Force 2"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["cyberpunk video game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q5447900

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo GameCube", "Microsoft Windows"]
 genres: [action, adventure, fighting, shooter]
+game_modes: [single-player]
 genres_source: ["action game", "beat 'em up", "action-adventure game", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q736528

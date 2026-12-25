@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [puzzle, simulation]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "simulation video game", "virtual pet video game"]
 coverage_status: heritage
 wikidata_id: Q2707398

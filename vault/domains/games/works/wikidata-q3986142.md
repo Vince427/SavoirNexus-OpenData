@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "mind game"]
 coverage_status: heritage
 wikidata_id: Q3986142

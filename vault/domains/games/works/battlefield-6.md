@@ -113,6 +113,20 @@ observations:
       - source_url: https://www.ea.com/games/battlefield/battlefield-6
         archive_url: https://web.archive.org/web/20261117000000/https://www.ea.com/games/battlefield/battlefield-6
         quote: "Relevé UE [anti-triche-noyau -> observed] sur battlefield-6 : pilote noyau EA Javelin et Secure Boot exigés au lancement PC."
+  - id: battlefield-6:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Battlefield Coins (BFC) sont commercialisés par paliers forfaitaires décalés des prix des packs cosmétiques et sauts de paliers, imposant un achat supérieur au montant nécessaire."
+    evidence:
+      - source_url: https://www.ea.com/games/battlefield/battlefield-6
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/battlefield/battlefield-6
+        quote: "Audit Palier 2 [paquet-force -> observed] sur battlefield-6 : Les Battlefield Coins (BFC) sont commercialisés par paliers forfaitaires décalés des prix des packs cosmétiques et sauts de paliers, imposan"
 ---
 
 # Battlefield 6

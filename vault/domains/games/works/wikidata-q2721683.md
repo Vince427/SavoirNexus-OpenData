@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable"]
 genres: [action, adventure]
+game_modes: [single-player, multiplayer]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2721683

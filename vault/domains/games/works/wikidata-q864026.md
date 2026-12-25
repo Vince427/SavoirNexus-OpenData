@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo 64", "Microsoft Windows"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q864026

@@ -5,6 +5,7 @@ title: "Bertie the Brain"
 lang: fr
 platforms: [pc]
 genres: [board-game]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q19579878
 developer: "Josef Kates"

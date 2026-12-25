@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Portable", "PlayStation 3", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2626555

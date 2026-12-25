@@ -5,6 +5,7 @@ title: "Twisted Metal: Black"
 lang: fr
 platforms: [playstation]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2978434
 published_by: /domains/games/orgs/sony-interactive-entertainment

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["MSX", "Amstrad CPC", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [sports]
+game_modes: [single-player]
 genres_source: ["sports video game", "bowling video game"]
 coverage_status: heritage
 wikidata_id: Q55536

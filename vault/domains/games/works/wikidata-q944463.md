@@ -5,6 +5,7 @@ title: "MediEvil II"
 lang: fr
 platforms: [pc]
 genres: [action, adventure, hack-and-slash]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q944463

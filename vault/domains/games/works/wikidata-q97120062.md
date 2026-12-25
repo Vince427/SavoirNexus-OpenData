@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q97120062
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q97120062
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q97120062 (Far Cry 6) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q97120062:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre sur PC le DRM intrusif Denuvo Anti-Tamper (Denuvo Anti-Temper 5 a day machine activation limit) avec limite d'activation matérielle quotidienne, exigeant une validation en ligne périodique et contrôlant l'environnement matériel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2369390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2369390/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q97120062 (Far Cry 6) : présence attestée de Denuvo Anti-Tamper sur la version PC."
 ---
 
 # Far Cry 6

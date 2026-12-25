@@ -5,6 +5,7 @@ title: "Ape Escape 2"
 lang: fr
 platforms: [pc]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q618121

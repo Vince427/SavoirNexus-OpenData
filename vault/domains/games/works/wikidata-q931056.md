@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["BeOS", "macOS", "Mac operating system", "Microsoft Windows", "Linux"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["city-building game", "construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q931056

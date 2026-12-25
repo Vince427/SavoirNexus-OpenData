@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube", "Nintendo DS"]
 genres: [fighting]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2049867

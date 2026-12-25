@@ -5,6 +5,7 @@ title: "Sonic Drift 2"
 lang: fr
 platforms: [pc]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2656687

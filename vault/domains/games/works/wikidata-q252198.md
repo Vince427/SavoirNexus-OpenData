@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["stealth game", "action role-playing game", "immersive sim", "cyberpunk video game", "video game with LGBT character", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q252198

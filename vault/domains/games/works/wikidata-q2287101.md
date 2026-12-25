@@ -5,6 +5,7 @@ title: "QuackShot starring Donald Duck"
 lang: fr
 platforms: [retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2287101
 published_by: /domains/games/orgs/sega

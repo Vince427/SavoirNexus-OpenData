@@ -5,6 +5,7 @@ title: "Final Fantasy Tactics Advance"
 lang: fr
 platforms: [pc]
 genres: [rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1072868

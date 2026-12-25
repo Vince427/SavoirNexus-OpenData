@@ -6,6 +6,7 @@ lang: fr
 platforms: [web]
 platforms_source: ["web browser"]
 genres: [mmo, strategy]
+game_modes: [multiplayer]
 genres_source: ["massively multiplayer online game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q219743

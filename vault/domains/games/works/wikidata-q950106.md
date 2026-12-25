@@ -6,6 +6,7 @@ lang: fr
 platforms: [web]
 platforms_source: ["web browser"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q950106

@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q13515768
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13515768
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q13515768 (Angry Birds Friends) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q13515768:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffuse des publicités interstitielles plein écran non sollicitées entre les essais de tournois sur mobile."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_Friends
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_Friends
+        quote: "Vérification [publicite-intrusive -> observed] sur Angry Birds Friends : interstitiels plein écran imposés entre les essais de tournois."
 ---
 
 # Angry Birds Friends

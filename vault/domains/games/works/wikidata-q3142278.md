@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64", "Wii U"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["personal watercraft racing video game"]
 coverage_status: heritage
 wikidata_id: Q3142278

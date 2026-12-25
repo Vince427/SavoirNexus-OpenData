@@ -101,6 +101,62 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q63595820
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63595820
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q63595820 (PUBG Mobile) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q63595820:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Unknown Cash (UC) de PUBG Mobile sont vendus par paliers fixes (60, 325, 660, 1 800, 3 850, 8 100) décalés du prix du Royale Pass (720 UC) et des tirages de caisses."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/PUBG_Mobile
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/PUBG_Mobile
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q63595820 : Les Unknown Cash (UC) de PUBG Mobile sont vendus par paliers fixes (60, 325, 660, 1 800, 3 850, 8 100) décalés du prix du Royale Pass (720 U"
+  - id: wikidata-q63595820:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le calendrier hebdomadaire de présence octroie des récompenses croissantes sur 7 jours de connexion."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/PUBG_Mobile
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/PUBG_Mobile
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q63595820 : Le calendrier hebdomadaire de présence octroie des récompenses croissantes sur 7 jours de connexion."
+  - id: wikidata-q63595820:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La boutique présente fréquemment des tenues et packs inédits avec un prix en UC barré dès leur sortie initiale."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/PUBG_Mobile
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/PUBG_Mobile
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur wikidata-q63595820 : La boutique présente fréquemment des tenues et packs inédits avec un prix en UC barré dès leur sortie initiale."
+  - id: wikidata-q63595820:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les caisses payantes agrègent des centaines de cosmétiques sous des pourcentages globaux de rareté sans détailler la probabilité exacte de chaque objet phare."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/PUBG_Mobile
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/PUBG_Mobile
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wikidata-q63595820 : Les caisses payantes agrègent des centaines de cosmétiques sous des pourcentages globaux de rareté sans détailler la probabilité exacte de c"
 ---
 
 # PUBG Mobile

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, playstation, retro]
 platforms_source: ["Neo Geo", "TurboGrafx-16", "arcade video game", "Super Nintendo Entertainment System", "PlayStation Portable", "Sega Genesis"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1074369

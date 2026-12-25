@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q768821
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q768821
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q768821 : pas de barre d'énergie limitant l'ouverture de sessions."
+  - id: wikidata-q768821:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Simpson : Springfield était un jeu de gestion strictement solo exigeant une connexion permanente aux serveurs EA ; sa fermeture définitive le 24 janvier 2025 sans mode hors-ligne a détruit toutes les villes des joueurs."
+    evidence:
+      - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Les Simpson Springfield : jeu solo définitivement fermé le 24 janvier 2025 par EA sans mode hors-ligne."
 ---
 
 # Les Simpson : Springfield

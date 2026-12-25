@@ -5,6 +5,7 @@ title: "Core War"
 lang: fr
 platforms: [pc]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1132500
 metadata_provenance: "Wikidata (CC0)"

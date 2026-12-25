@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Wii"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1058903

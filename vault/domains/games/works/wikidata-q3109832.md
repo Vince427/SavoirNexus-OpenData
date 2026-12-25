@@ -5,6 +5,7 @@ title: "Goemon Mononoke Sugoroku"
 lang: fr
 platforms: [nintendo-switch]
 genres: [board-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q3109832
 published_by: /domains/games/orgs/konami

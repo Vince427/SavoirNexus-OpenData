@@ -101,6 +101,62 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q4052939
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4052939
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q4052939 (War Thunder) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q4052939:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q4052939 (War Thunder) : présence attestée de BattlEye sur la version PC."
+  - id: wikidata-q4052939:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Golden Eagles de War Thunder sont vendus par paliers fixes (150, 1 000, 2 500, 5 000, 10 000, 25 000) décalés des prix de nombreux véhicules premium (1 150 à 9 270 GE)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q4052939 : Les Golden Eagles de War Thunder sont vendus par paliers fixes (150, 1 000, 2 500, 5 000, 10 000, 25 000) décalés des prix de nombreux véhic"
+  - id: wikidata-q4052939:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La série de trophées de connexion quotidienne croît sur des centaines de jours consécutifs et régresse puis se réinitialise en cas d'absence."
+    evidence:
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q4052939 : La série de trophées de connexion quotidienne croît sur des centaines de jours consécutifs et régresse puis se réinitialise en cas d'absence"
+  - id: wikidata-q4052939:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'obtention des véhicules des rangs VI à VIII exige des centaines de milliers de points de recherche et Silver Lions, ralentissant fortement la progression sans compte ni véhicules Premium."
+    evidence:
+      - source_url: https://store.steampowered.com/app/236390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/236390/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q4052939 : L'obtention des véhicules des rangs VI à VIII exige des centaines de milliers de points de recherche et Silver Lions, ralentissant fortement"
 ---
 
 # War Thunder

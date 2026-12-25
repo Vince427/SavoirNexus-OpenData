@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Atari ST", "DOS", "Acorn Archimedes", "Sega Genesis"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1415817

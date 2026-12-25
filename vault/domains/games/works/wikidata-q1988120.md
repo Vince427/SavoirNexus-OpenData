@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo 3DS family", "Super Game Boy", "Game Boy Color", "Game Boy"]
 genres: [rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1988120

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "arcade video game", "Game Boy", "Sega Genesis"]
 genres: [fighting]
+game_modes: [single-player, co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q948387

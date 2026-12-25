@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["MSX 2", "Game Boy Color", "MSX", "Nintendo 3DS", "Super Nintendo Entertainment System", "Nintendo Entertainment System", "mobile phone", "Wii"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2313869

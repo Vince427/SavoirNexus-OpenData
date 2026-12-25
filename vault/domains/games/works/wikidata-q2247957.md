@@ -5,6 +5,7 @@ title: "Pac & Pal"
 lang: fr
 platforms: [arcade]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2247957
 published_by: /domains/games/orgs/bandai-namco

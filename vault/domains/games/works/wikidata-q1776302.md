@@ -5,6 +5,7 @@ title: "Dead or Alive Xtreme Beach Volleyball"
 lang: fr
 platforms: [pc]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1776302
 published_by: /domains/games/orgs/koei-tecmo

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["Amiga 1200", "3DO", "arcade video game", "Game Boy", "Super Nintendo Entertainment System", "DOS", "Sega Genesis"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q614287

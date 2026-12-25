@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo GameCube", "macOS", "Microsoft Windows"]
 genres: [action, adventure, hack-and-slash]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action-adventure game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q440046

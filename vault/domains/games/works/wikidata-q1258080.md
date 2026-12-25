@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [action, adventure, horror]
+game_modes: [single-player]
 genres_source: ["psychological horror fiction", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1258080

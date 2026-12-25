@@ -5,6 +5,7 @@ title: "Alex Kidd in Shinobi World"
 lang: fr
 platforms: [pc]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["crossover fiction", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1915791

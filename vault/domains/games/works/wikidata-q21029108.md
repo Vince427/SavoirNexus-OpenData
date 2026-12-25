@@ -102,6 +102,76 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q21029108
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21029108
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q21029108 (Lost Ark) [OBSERVED] : MMORPG F2P : Royal Crystals/Crystals, Yoz's Jar (gacha), Ark Pass, boutique rotative de Mari, achat d'or/matériaux de honing et Aura of Resonance/Life Energy."
+  - id: wikidata-q21029108:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q21029108 (Lost Ark) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q21029108:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Cristaux royaux de Lost Ark sont vendus par paliers fixes (1 000, 2 200, 5 750, 12 000) décalés des tarifs de nombreux ensembles cosmétiques et packs (1 100 à 2 400 Cristaux)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q21029108 : Les Cristaux royaux de Lost Ark sont vendus par paliers fixes (1 000, 2 200, 5 750, 12 000) décalés des tarifs de nombreux ensembles cosméti"
+  - id: wikidata-q21029108:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le calendrier mensuel Daily Login Rewards place les matériaux d'affinage majeurs en fin de cycle pour entretenir une connexion quotidienne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q21029108 : Le calendrier mensuel Daily Login Rewards place les matériaux d'affinage majeurs en fin de cycle pour entretenir une connexion quotidienne."
+  - id: wikidata-q21029108:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le système d'affinage (Honing) de fin de jeu fait chuter les chances de réussite à quelques pourcents avec des matériaux rares achetables via la conversion de Cristaux royaux."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q21029108 : Le système d'affinage (Honing) de fin de jeu fait chuter les chances de réussite à quelques pourcents avec des matériaux rares achetables vi"
+  - id: wikidata-q21029108:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les packs de cartes aléatoires payants de Lost Ark publient des taux agrégés par rareté sans détailler directement le poids individuel à l'écran d'achat."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1599340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1599340/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wikidata-q21029108 : Les packs de cartes aléatoires payants de Lost Ark publient des taux agrégés par rareté sans détailler directement le poids individuel à l'é"
 ---
 
 # Lost Ark

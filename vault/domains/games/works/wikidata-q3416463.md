@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc]
 platforms_source: ["arcade video game", "Microsoft Windows"]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game", "shoot 'em up", "science fiction video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q3416463

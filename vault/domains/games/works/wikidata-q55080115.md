@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q55080115
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q55080115
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q55080115 (Magic: The Gathering Arena) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q55080115:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Gemmes de Magic: The Gathering Arena sont vendues par paliers fixes (750, 1 600, 3 400, 9 200, 20 000) décalés des coûts d'inscription aux drafts (1 500 Gemmes) et des boosters (200 Gemmes)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2141910/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2141910/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q55080115 : Les Gemmes de Magic: The Gathering Arena sont vendues par paliers fixes (750, 1 600, 3 400, 9 200, 20 000) décalés des coûts d'inscription a"
 ---
 
 # Magic: The Gathering Arena

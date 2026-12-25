@@ -5,6 +5,7 @@ title: "Super Spy Hunter"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2022792
 published_by: /domains/games/orgs/sunsoft

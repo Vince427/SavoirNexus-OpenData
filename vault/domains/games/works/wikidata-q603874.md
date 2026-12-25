@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Famicom Disk System", "Nintendo Entertainment System"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["ice hockey video game"]
 coverage_status: heritage
 wikidata_id: Q603874

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q5800778

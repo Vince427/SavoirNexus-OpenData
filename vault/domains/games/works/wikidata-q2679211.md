@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Nintendo Entertainment System", "Microsoft Windows"]
 genres: [action, adventure, platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game", "adventure video game", "action-adventure game", "platformer", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2679211

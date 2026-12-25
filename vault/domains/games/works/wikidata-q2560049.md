@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy Color", "Nintendo 3DS"]
 genres: [card-game]
+game_modes: [single-player, multiplayer]
 genres_source: ["collectible card video game"]
 coverage_status: heritage
 wikidata_id: Q2560049

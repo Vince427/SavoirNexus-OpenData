@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["MSX", "Nintendo DS", "Atari 2600", "Nintendo Entertainment System", "Commodore 64", "PV-1000", "Wii U"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1199765

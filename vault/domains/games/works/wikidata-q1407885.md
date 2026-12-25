@@ -5,6 +5,7 @@ title: "Tenchu : La Colère divine"
 lang: fr
 platforms: [pc]
 genres: [action]
+game_modes: [single-player, multiplayer, co-op]
 coverage_status: heritage
 wikidata_id: Q1407885
 published_by: /domains/games/orgs/activision

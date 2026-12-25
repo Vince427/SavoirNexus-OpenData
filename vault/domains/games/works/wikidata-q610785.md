@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q610785
@@ -13,6 +14,7 @@ published_by: /domains/games/orgs/bandai-namco
 developer: "Bandai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/zh/e/e7/Dragon_Ball_Shenron_no_Nazo_Boxart.jpg
 tags: [jeu, heritage, action, adventure]
 ---
 

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch]
 platforms_source: ["Nintendo 3DS", "arcade video game", "Nintendo DS"]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q3089311

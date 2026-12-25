@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Vita", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["visual novel", "eroge", "psychological thriller video game", "Chuunige", "dark fantasy video game", "urban fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q857823

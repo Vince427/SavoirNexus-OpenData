@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo DS", "Wii U"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["social simulation game"]
 coverage_status: heritage
 wikidata_id: Q877501

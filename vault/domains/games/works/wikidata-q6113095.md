@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc]
 platforms_source: ["arcade video game", "mobile phone", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q6113095

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q2070837

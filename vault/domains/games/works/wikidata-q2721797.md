@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "DOS", "ZX Spectrum", "Commodore 64", "Sega Genesis"]
 genres: [fighting]
+game_modes: [single-player, co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2721797

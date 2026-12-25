@@ -5,6 +5,7 @@ title: "1080° Snowboarding"
 lang: fr
 platforms: [nintendo-switch]
 genres: [sports, board-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q168615
 published_by: /domains/games/orgs/nintendo

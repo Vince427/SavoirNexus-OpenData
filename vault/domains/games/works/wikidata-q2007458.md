@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch]
 platforms_source: ["arcade video game", "Nintendo 64"]
 genres: [hack-and-slash]
+game_modes: [co-op]
 genres_source: ["hack and slash"]
 coverage_status: heritage
 wikidata_id: Q2007458

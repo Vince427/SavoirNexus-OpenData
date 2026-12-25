@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["Classic Mac OS", "PlayStation Portable", "Microsoft Windows"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["driving video game"]
 coverage_status: heritage
 wikidata_id: Q2293778

@@ -5,6 +5,7 @@ title: "Extreme-G 2"
 lang: fr
 platforms: [nintendo-switch, pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q3062635
 published_by: /domains/games/orgs/acclaim-entertainment

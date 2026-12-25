@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["fantasy video game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q483131

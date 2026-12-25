@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["macOS", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "Metroidvania"]
 coverage_status: heritage
 wikidata_id: Q1584992

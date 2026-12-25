@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "FM Towns", "3DO", "DOS", "Acorn Archimedes", "Microsoft Windows"]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q5075219

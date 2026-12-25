@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q3570501

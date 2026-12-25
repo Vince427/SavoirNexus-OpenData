@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["Sharp X1", "FM-7", "NEC PC-8800 series", "PC-8000 series", "arcade video game", "Sharp MZ-2500", "Sharp MZ-2000", "MSX", "SG-1000", "macOS", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q593781

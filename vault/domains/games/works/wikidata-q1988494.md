@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["tactical role-playing game", "mecha video game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q1988494

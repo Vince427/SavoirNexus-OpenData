@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Atari 2600", "Atari 5200", "Super Cassette Vision", "ColecoVision", "Java virtual machine", "Game Boy", "Commodore 64"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q499021

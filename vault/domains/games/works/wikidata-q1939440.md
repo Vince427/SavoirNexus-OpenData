@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "DOS", "Microsoft Windows"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q1939440

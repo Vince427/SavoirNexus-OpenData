@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Nintendo Entertainment System", "Sega Genesis"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["American football video game"]
 coverage_status: heritage
 wikidata_id: Q2236540

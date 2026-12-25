@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["MSX", "Atari ST", "Amstrad CPC", "Acorn Electron", "Game Boy Color", "Game Boy", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [action, adventure, party]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "action-adventure game", "party video game"]
 coverage_status: heritage
 wikidata_id: Q945899

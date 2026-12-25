@@ -5,6 +5,7 @@ title: "Pinball"
 lang: fr
 platforms: [arcade, nintendo-switch, retro]
 genres: [board-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q511995
 published_by: /domains/games/orgs/nintendo

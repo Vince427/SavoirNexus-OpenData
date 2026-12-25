@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["music video game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2529692

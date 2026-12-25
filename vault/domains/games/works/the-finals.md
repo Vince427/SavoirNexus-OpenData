@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q113586393
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q113586393
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur the-finals (Q113586393) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: the-finals:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys) et Denuvo Anti-Cheat (pilote noyau Ring 0 denuvo-anti-cheat.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2073850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur the-finals (THE FINALS) : présence attestée de Easy Anti-Cheat+Denuvo Anti-Cheat sur la version PC."
+  - id: the-finals:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Multibucks sont vendus par paliers forfaitaires (500, 1 150, 2 400, 6 250, 13 000) ne coïncidant pas avec les prix de nombreux lots cosmétiques (1 600 ou 1 800 Multibucks), imposant l'achat d'un palier supérieur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2073850/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur the-finals : Les Multibucks sont vendus par paliers forfaitaires (500, 1 150, 2 400, 6 250, 13 000) ne coïncidant pas avec les prix de nombreux lots cosm"
 ---
 
 # THE FINALS

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Apple IIGS", "Atari 5200", "Game Boy", "Nintendo Entertainment System", "Commodore 64"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1953575

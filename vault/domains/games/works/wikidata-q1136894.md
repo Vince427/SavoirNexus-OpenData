@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["Neo Geo", "arcade video game", "Neo Geo CD"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1136894

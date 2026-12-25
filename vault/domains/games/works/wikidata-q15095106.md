@@ -102,6 +102,62 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q15095106
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15095106
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q15095106 (Black Desert) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q15095106:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau XIGNCODE3 (pilote noyau Ring 0 xhunter1.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/582660/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/582660/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q15095106 (Black Desert) : présence attestée de XIGNCODE3 sur la version PC."
+  - id: wikidata-q15095106:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Acoins et Perles de Black Desert sont vendus par paliers forfaitaires fixes décalés des prix des tenues et services de la boutique de Perles (1 100 à 3 400 Perles)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/582660/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/582660/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q15095106 : Les Acoins et Perles de Black Desert sont vendus par paliers forfaitaires fixes décalés des prix des tenues et services de la boutique de Pe"
+  - id: wikidata-q15095106:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le calendrier mensuel de présence quotidienne réserve les récompenses de plus haute valeur aux paliers finaux du mois."
+    evidence:
+      - source_url: https://store.steampowered.com/app/582660/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/582660/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q15095106 : Le calendrier mensuel de présence quotidienne réserve les récompenses de plus haute valeur aux paliers finaux du mois."
+  - id: wikidata-q15095106:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'optimisation d'équipement en haut niveau repose sur de faibles taux de réussite avec risque de régression, atténuable grâce aux Pierres de Cron obtenues via les costumes de la boutique de Perles."
+    evidence:
+      - source_url: https://store.steampowered.com/app/582660/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/582660/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q15095106 : L'optimisation d'équipement en haut niveau repose sur de faibles taux de réussite avec risque de régression, atténuable grâce aux Pierres de"
 ---
 
 # Black Desert

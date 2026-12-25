@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["grand strategy wargame", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q3440991

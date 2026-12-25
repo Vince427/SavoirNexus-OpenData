@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, playstation, retro]
 platforms_source: ["Game Boy", "Super Nintendo Entertainment System", "arcade video game", "DOS", "PlayStation Portable", "Sega Genesis", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q150294

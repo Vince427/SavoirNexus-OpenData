@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Atari ST", "arcade video game", "Nintendo Entertainment System", "Commodore 64", "macOS", "Sega Genesis", "Microsoft Windows"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2300687

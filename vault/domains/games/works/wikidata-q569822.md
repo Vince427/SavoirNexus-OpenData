@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable", "PlayStation 3"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["3D platform game"]
 coverage_status: heritage
 wikidata_id: Q569822

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["Commodore VIC-20", "Atari ST", "Atari 2600", "DOS", "PlayStation Portable", "Commodore 64", "ZX Spectrum"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["simulation video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q55616

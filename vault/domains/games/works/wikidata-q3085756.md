@@ -5,6 +5,7 @@ title: "Mars Matrix: Hyper Solid Shooting"
 lang: fr
 platforms: [arcade]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q3085756
 published_by: /domains/games/orgs/capcom

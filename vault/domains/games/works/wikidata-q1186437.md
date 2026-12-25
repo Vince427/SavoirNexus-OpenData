@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Philips Videopac+ G7400", "PC booter", "Intellivision", "TRS-80 Color Computer", "Commodore VIC-20", "Magnavox Odyssey 2", "TRS-80 Model I", "Texas Instruments TI-99/4A", "Atari 2600", "Atari 8-bit family", "Commodore 64"]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1186437

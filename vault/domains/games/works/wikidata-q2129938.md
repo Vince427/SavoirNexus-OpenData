@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Apple IIGS", "MSX", "Atari ST", "Amstrad CPC", "Commodore 64", "Nintendo Entertainment System", "DOS", "ZX Spectrum", "Acorn Archimedes"]
 genres: [action, shooter]
+game_modes: [single-player]
 genres_source: ["action game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2129938

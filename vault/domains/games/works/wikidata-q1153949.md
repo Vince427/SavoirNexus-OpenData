@@ -5,6 +5,7 @@ title: "Tomb Raider: The Prophecy"
 lang: fr
 platforms: [pc]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1153949

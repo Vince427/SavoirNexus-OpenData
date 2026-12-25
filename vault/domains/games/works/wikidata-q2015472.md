@@ -5,6 +5,7 @@ title: "WWE Road to WrestleMania X8"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2015472
 published_by: /domains/games/orgs/thq

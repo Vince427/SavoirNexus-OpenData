@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "self-reflexive video game", "parody video game", "satirical video game", "black comedy video game"]
 coverage_status: heritage
 wikidata_id: Q1974968

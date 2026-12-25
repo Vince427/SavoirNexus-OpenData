@@ -5,6 +5,7 @@ title: "Empereur : L'Empire du milieu"
 lang: fr
 platforms: [pc]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q510054
 published_by: /domains/games/orgs/sierra-entertainment

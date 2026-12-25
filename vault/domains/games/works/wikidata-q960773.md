@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q960773

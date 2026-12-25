@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["TurboGrafx-16", "arcade video game"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1491657

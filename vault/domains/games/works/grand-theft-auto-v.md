@@ -104,6 +104,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q17452
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q17452
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur grand-theft-auto-v (Q17452) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: grand-theft-auto-v:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/271590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/271590/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur grand-theft-auto-v (Grand Theft Auto V Version originale) : présence attestée de BattlEye sur la version PC."
 ---
 
 # Grand Theft Auto V Version originale

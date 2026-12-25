@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["PlayStation Portable", "Nintendo DS", "macOS", "Wii", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2458046

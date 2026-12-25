@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64", "Wii U"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["shoot 'em up", "rail shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q3099600

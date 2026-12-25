@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "Linux", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q522731

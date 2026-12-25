@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "Classic Mac OS", "Amstrad CPC", "mainframe computer", "Mac operating system", "Commodore 64", "ZX Spectrum", "Linux", "Microsoft Windows"]
 genres: [roguelike]
+game_modes: [single-player]
 genres_source: ["roguelike"]
 coverage_status: heritage
 wikidata_id: Q2140407

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo GameCube", "PlayStation Portable", "personal computer", "Nintendo DS", "PlayStation 3", "Microsoft Windows"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q220365

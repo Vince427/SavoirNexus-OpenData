@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["science fiction video game", "cabal shooter"]
 coverage_status: heritage
 wikidata_id: Q682463

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Portable", "Microsoft Windows"]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q1226632

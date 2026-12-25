@@ -104,6 +104,20 @@ observations:
       - source_url: https://store.steampowered.com/app/2878960/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878960/
         quote: "Audit Palier 1 [avantage-competitif-payant -> observed] sur wwe-2k25 : Avantage statistique direct achetable via les VC pour renforcer les cartes MyFACTION et les attributs PvP dans The Island."
+  - id: wwe-2k25:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les packs payants MyFACTION affichent uniquement des tranches agrégées (« < 2 % ») par palier de rareté sans indiquer le taux individuel des cartes phares."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2878960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878960/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wwe-2k25 : Les packs payants MyFACTION affichent uniquement des tranches agrégées (« < 2 % ») par palier de rareté sans indiquer le taux individuel des"
 ---
 
 # WWE 2K25

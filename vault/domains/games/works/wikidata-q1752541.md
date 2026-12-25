@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [shooter, strategy]
+game_modes: [multiplayer]
 genres_source: ["first-person shooter", "real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1752541

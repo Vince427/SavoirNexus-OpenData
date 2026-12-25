@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q29344710
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q29344710
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q29344710 (SINoALICE) [OBSERVED] : RPG mobile gacha F2P de Pokelabo/Square Enix avec Twilight Crystals (monnaie premium), bannières grimoires temporaires, jauge d'AP (systeme-energie) et guerres de guildes PvP (Colosseum) fortement pay-to-win."
+  - id: wikidata-q29344710:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "SINoALICE exigeait une connexion permanente pour son récit solo et a été définitivement fermé le 15 janvier 2024 sans mode hors-ligne complet de préservation."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/SINoALICE
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/SINoALICE
+        quote: "Vérification [connexion-permanente-solo -> observed] sur SINoALICE : fermeture définitive des serveurs le 15 janvier 2024 rendant l'œuvre injouable."
 ---
 
 # SINoALICE

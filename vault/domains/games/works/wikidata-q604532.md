@@ -5,6 +5,7 @@ title: "Soldat"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q604532
 developer: "Transhuman Design"

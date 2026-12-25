@@ -5,6 +5,7 @@ title: "Clash at Demonhead"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2933783
 published_by: /domains/games/orgs/vic-tokai

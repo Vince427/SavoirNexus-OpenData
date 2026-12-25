@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q20189954
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20189954
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20189954 (Battleborn) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q20189954:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Battleborn comportait une campagne scénarisée jouable en solo mais exigeait une connexion permanente aux serveurs Gearbox/2K ; leur fermeture le 31 janvier 2021 sans patch hors-ligne a rendu la campagne solo définitivement injouable."
+    evidence:
+      - source_url: https://store.steampowered.com/app/394230/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/394230/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Battleborn : campagne solo rendue définitivement injouable le 31 janvier 2021 après fermeture des serveurs 2K."
 ---
 
 # Battleborn

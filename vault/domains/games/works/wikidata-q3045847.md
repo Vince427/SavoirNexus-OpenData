@@ -5,6 +5,7 @@ title: "ECW Anarchy Rulz"
 lang: fr
 platforms: [pc]
 genres: [fighting, sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q3045847

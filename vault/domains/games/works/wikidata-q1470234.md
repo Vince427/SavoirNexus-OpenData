@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Amiga 1200", "Atari ST", "DOS"]
 genres: [action, simulation]
+game_modes: [single-player]
 genres_source: ["action game", "space flight simulation game", "space trading and combat game"]
 coverage_status: heritage
 wikidata_id: Q1470234

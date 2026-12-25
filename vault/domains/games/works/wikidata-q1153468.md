@@ -5,6 +5,7 @@ title: "Dune 2000"
 lang: fr
 platforms: [pc]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1153468

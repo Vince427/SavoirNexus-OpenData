@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super NES Classic Edition", "Super Nintendo Entertainment System", "Wii U", "Wii"]
 genres: [action, rpg, strategy]
+game_modes: [single-player]
 genres_source: ["action role-playing game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1063119

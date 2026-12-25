@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["Windows Phone", "Game Boy Color", "Wii U", "macOS", "PlayStation 3", "Wii", "Microsoft Windows", "Linux"]
 genres: [platformer, puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q914334

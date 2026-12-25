@@ -5,6 +5,7 @@ title: "The Simpsons Wrestling"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1987129
 published_by: /domains/games/orgs/electronic-arts

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [adventure, rpg]
+game_modes: [single-player]
 genres_source: ["adventure video game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q167330

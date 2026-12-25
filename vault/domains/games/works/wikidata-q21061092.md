@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q21061092
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q21061092
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q21061092 : jauge de crédits d'énergie contraignant les bonus sur mobile F2P."
+  - id: wikidata-q21061092:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffuse des publicités interstitielles plein écran non sollicitées entre les parties d'arcade dans la version gratuite mobile."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Pac-Man_256
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pac-Man_256
+        quote: "Vérification [publicite-intrusive -> observed] sur Pac-Man 256 : interstitiels plein écran forcés entre les sessions mobiles."
 ---
 
 # Pac-Man 256

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "personal computer", "Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["space flight simulation game"]
 coverage_status: heritage
 wikidata_id: Q5385821

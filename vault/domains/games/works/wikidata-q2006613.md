@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2006613

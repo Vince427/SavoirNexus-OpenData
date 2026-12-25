@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["TurboGrafx-16", "MSX", "Nintendo Entertainment System", "Sega Genesis", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "action-adventure game", "LGBT-themed video game"]
 coverage_status: heritage
 wikidata_id: Q3553822

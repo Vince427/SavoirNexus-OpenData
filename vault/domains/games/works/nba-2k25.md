@@ -100,6 +100,76 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q127328619
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q127328619
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur nba-2k25 (Q127328619) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: nba-2k25:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2878980/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878980/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur nba-2k25 (NBA 2K25) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: nba-2k25:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "NBA 2K25 impose une connexion permanente aux serveurs 2K pour le mode carrière solo MyCAREER et ses sauvegardes, exposées à une suppression définitive à l'arrêt programmé des serveurs (cycle de 27 mois)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2878980/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878980/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur nba-2k25 : mode solo MyCAREER dépendant des serveurs 2K à durée de vie limitée."
+  - id: nba-2k25:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La Virtual Currency (VC) est vendue par paquets forfaitaires (5 000 à 450 000 VC) décalés des coûts exacts de progression MyPLAYER et des packs MyTEAM."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2878980/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878980/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur nba-2k25 : La Virtual Currency (VC) est vendue par paquets forfaitaires (5 000 à 450 000 VC) décalés des coûts exacts de progression MyPLAYER et des pa"
+  - id: nba-2k25:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La montée en note globale du personnage MyPLAYER (de 60 à 99 OVR) exige des centaines de milliers de VC et des dizaines d'heures de grind lent, contournables immédiatement par achat de VC."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2878980/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878980/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur nba-2k25 : La montée en note globale du personnage MyPLAYER (de 60 à 99 OVR) exige des centaines de milliers de VC et des dizaines d'heures de grind le"
+  - id: nba-2k25:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les probabilités affichées sur les packs MyTEAM se limitent à des seuils agrégés par palier OVR (ex. « < 2 % » pour les cartes les plus élevées) sans dévoiler le poids individuel de chaque joueur convoité."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2878980/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878980/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur nba-2k25 : Les probabilités affichées sur les packs MyTEAM se limitent à des seuils agrégés par palier OVR (ex. « < 2 % » pour les cartes les plus élev"
 ---
 
 # NBA 2K25

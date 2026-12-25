@@ -5,6 +5,7 @@ title: "The X-Files: Resist or Serve"
 lang: fr
 platforms: [pc]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2569617

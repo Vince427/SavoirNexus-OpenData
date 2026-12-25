@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Commodore 64"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2306374

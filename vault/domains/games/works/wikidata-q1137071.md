@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation]
 platforms_source: ["PlayStation Portable", "Nintendo DS"]
 genres: [action, puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "action game"]
 coverage_status: heritage
 wikidata_id: Q1137071

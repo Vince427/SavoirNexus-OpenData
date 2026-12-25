@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Sega Genesis", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3053294

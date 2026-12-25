@@ -5,6 +5,7 @@ title: "Castlevania: Dawn of Sorrow"
 lang: fr
 platforms: [nintendo-switch]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2287853
 published_by: /domains/games/orgs/konami

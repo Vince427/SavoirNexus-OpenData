@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable"]
 genres: [party]
+game_modes: [single-player, multiplayer]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q597808

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["TurboGrafx-16", "Neo Geo", "Sharp X68000", "FM Towns", "NEC PC-9800 series", "Super Nintendo Entertainment System", "Wii U", "PlayStation Portable"]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["falling block puzzle game"]
 coverage_status: heritage
 wikidata_id: Q3362109

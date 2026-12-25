@@ -5,6 +5,7 @@ title: "Robin of the Wood"
 lang: fr
 platforms: [retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2159940
 metadata_provenance: "Wikidata (CC0)"

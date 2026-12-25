@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["3DO", "Amiga 1200", "DOS", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1909895

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["Classic Mac OS", "DOS", "PlayStation Portable", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q2995315

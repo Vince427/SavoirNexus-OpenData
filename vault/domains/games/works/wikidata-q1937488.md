@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["arcade video game", "Game Boy", "Atari ST", "Amstrad CPC", "DOS", "Commodore 64", "ZX Spectrum", "Sega Genesis"]
 genres: [fighting]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1937488

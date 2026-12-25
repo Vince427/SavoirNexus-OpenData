@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "DOS", "Microsoft Windows"]
 genres: [action, simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "combat flight simulator game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q476514

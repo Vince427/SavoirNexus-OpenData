@@ -5,6 +5,7 @@ title: "Space Ace"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [adventure]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1081894
 developer: "RDI Video Systems"

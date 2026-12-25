@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Amstrad CPC", "Atari 7800", "Atari 5200", "ZX Spectrum", "Commodore 64"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q366171

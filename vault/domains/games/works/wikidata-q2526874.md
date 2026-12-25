@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Sega Genesis"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["business simulation game"]
 coverage_status: heritage
 wikidata_id: Q2526874

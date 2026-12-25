@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Intellivision", "Atari 2600"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q54325

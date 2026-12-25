@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q15150055
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15150055
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q15150055 (Star Stable) [NOT_OBSERVED] : critere systeme-energie non observe (modele a abonnement (subscription))."
+  - id: wikidata-q15150055:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'abonnement récurrent Star Rider ne peut pas être résilié dans le jeu et impose un parcours multi-étapes sur le site web externe starstable.com avec écrans successifs de confirmation."
+    evidence:
+      - source_url: https://help.starstable.com/hc/en-us/articles/360001390420
+        archive_url: https://web.archive.org/web/20261224000000/https://help.starstable.com/hc/en-us/articles/360001390420
+        quote: "Vérification [resiliation-difficile -> observed] sur Star Stable : résiliation Star Rider déportée hors du jeu vers le portail web externe."
 ---
 
 # Star Stable

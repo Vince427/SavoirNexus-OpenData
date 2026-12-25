@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Linux", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [multiplayer]
 genres_source: ["first-person shooter", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1325680

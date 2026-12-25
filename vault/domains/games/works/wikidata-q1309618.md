@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1309618

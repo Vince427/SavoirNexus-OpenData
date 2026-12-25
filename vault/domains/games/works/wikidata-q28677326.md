@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q28677326
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28677326
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q28677326 (diep.io) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q28677326:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre des bannières publicitaires permanentes et des publicités vidéo interstitielles forcées entre les sessions sur navigateur et mobile."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Diep.io
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Diep.io
+        quote: "Vérification [publicite-intrusive -> observed] sur diep.io : bannières et coupures vidéo interstitielles imposées entre les parties."
 ---
 
 # diep.io

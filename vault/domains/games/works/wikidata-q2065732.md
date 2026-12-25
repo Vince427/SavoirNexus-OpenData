@@ -5,6 +5,7 @@ title: "Æon Flux"
 lang: fr
 platforms: [pc]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "science fiction video game", "post-apocalyptic video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2065732

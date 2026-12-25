@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 3DS"]
 genres: [rpg, strategy]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1948338

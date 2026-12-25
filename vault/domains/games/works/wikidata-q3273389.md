@@ -5,6 +5,7 @@ title: "Alien Syndrome"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [shooter]
+game_modes: [single-player, co-op]
 coverage_status: heritage
 wikidata_id: Q3273389
 published_by: /domains/games/orgs/sega

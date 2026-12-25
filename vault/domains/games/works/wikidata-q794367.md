@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo GameCube", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "stealth game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q794367

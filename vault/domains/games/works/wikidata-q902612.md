@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["AmigaOS", "Atari ST", "macOS", "ZX Spectrum", "DOS", "Microsoft Windows", "Linux"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q902612

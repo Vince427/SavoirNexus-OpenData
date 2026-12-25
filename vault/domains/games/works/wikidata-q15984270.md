@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q15984270
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15984270
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q15984270 (Hay Day) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q15984270:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les délais de production croissants et les plafonds de silo/grange freinent l'expansion de la ferme, contournables immédiatement contre Diamants payants."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Hay_Day
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Hay_Day
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q15984270 : Les délais de production croissants et les plafonds de silo/grange freinent l'expansion de la ferme, contournables immédiatement contre Diam"
 ---
 
 # Hay Day

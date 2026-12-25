@@ -5,6 +5,7 @@ title: "Osu! Tatakae! Ōendan"
 lang: fr
 platforms: [nintendo-switch]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1195945
 published_by: /domains/games/orgs/nintendo

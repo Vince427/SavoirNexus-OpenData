@@ -5,6 +5,7 @@ title: "Crazy Arcade"
 lang: fr
 platforms: [pc]
 genres: [mmo, puzzle]
+game_modes: [multiplayer]
 coverage_status: heritage
 wikidata_id: Q489918
 published_by: /domains/games/orgs/nexon

@@ -5,6 +5,7 @@ title: "Racing Lagoon"
 lang: fr
 platforms: [pc]
 genres: [racing, rpg]
+game_modes: [single-player]
 genres_source: ["racing video game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q907402

@@ -5,6 +5,7 @@ title: "Mega Man: The Power Battle"
 lang: fr
 platforms: [arcade, retro, pc]
 genres: [fighting, action]
+game_modes: [single-player, multiplayer]
 monetization_model: premium
 publication_status: released
 coverage_status: heritage

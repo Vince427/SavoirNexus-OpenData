@@ -6,6 +6,7 @@ lang: fr
 platforms: [web]
 platforms_source: ["web browser"]
 genres: [mmo, strategy]
+game_modes: [multiplayer]
 genres_source: ["real-time strategy", "strategy video game", "massively multiplayer online real-time strategy game"]
 coverage_status: heritage
 wikidata_id: Q170331

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Atari ST", "Nintendo Entertainment System", "Commodore 64"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q4299798

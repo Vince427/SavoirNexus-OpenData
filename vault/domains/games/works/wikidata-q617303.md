@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Sharp X68000"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q617303

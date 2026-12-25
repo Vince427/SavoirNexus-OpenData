@@ -5,6 +5,7 @@ title: "Jak X"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2336501
 published_by: /domains/games/orgs/sony-interactive-entertainment

@@ -5,6 +5,7 @@ title: "Galerians"
 lang: fr
 platforms: [pc]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "post-apocalyptic video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2055124

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["SG-1000", "MSX", "Atari ST", "Amstrad CPC", "Java virtual machine", "Game Boy", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q738698

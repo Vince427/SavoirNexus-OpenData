@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc]
 platforms_source: ["arcade video game", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player, multiplayer]
 genres_source: ["action-adventure game", "educational video game", "typing game"]
 coverage_status: heritage
 wikidata_id: Q3141916

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy"]
 genres: [sports]
+game_modes: [single-player]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2626638

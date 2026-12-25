@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q65056983
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65056983
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q65056983 (World of Warcraft Classique) [NOT_OBSERVED] : critere systeme-energie non observe (modele a abonnement (subscription))."
+  - id: wikidata-q65056983:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Partage le système d'abonnement Battle.net de World of Warcraft : résiliation impossible en jeu, nécessitant un parcours multi-étapes sur le portail web externe ponctué d'écrans de rétention et d'un questionnaire."
+    evidence:
+      - source_url: https://us.battle.net/support/en/article/30333
+        archive_url: https://web.archive.org/web/20261224000000/https://us.battle.net/support/en/article/30333
+        quote: "Vérification [resiliation-difficile -> observed] sur World of Warcraft Classique : parcours multi-étapes externe Battle.net avec écrans de rétention."
 ---
 
 # World of Warcraft Classique

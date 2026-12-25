@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super NES Classic Edition", "Super Nintendo Entertainment System", "Wii U", "Wii"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2565615

@@ -5,6 +5,7 @@ title: "Stronghold"
 lang: fr
 platforms: [pc]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["real-time strategy", "city-building game"]
 coverage_status: heritage
 wikidata_id: Q44896

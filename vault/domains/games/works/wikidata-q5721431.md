@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["vehicular combat game", "kart racing game"]
 coverage_status: heritage
 wikidata_id: Q5721431

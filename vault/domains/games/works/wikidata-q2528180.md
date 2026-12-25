@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, xbox]
 platforms_source: ["Xbox Series X and Series S", "Nintendo GameCube"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2528180

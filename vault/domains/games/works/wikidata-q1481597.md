@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["TurboGrafx-16", "Atari ST", "Amstrad CPC", "Super Nintendo Entertainment System", "ZX Spectrum", "Commodore 64", "Sega Genesis"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1481597

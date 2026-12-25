@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube", "Nintendo DS"]
 genres: [platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q7676936

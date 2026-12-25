@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q2106124

@@ -5,6 +5,7 @@ title: "Donkey Konga"
 lang: fr
 platforms: [nintendo-switch]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q593946
 published_by: /domains/games/orgs/nintendo

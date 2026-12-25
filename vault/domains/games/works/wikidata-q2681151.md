@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q2681151
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q2681151
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2681151 (Happy Wheels) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q2681151:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre des bannières publicitaires permanentes et des coupures publicitaires interstitielles entre les niveaux sur navigateur et mobile gratuit."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Happy_Wheels
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Happy_Wheels
+        quote: "Vérification [publicite-intrusive -> observed] sur Happy Wheels : bannières et interstitiels publicitaires imposés entre les niveaux."
 ---
 
 # Happy Wheels

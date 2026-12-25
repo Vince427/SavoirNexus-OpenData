@@ -102,6 +102,34 @@ observations:
       - source_url: https://store.steampowered.com/app/680420/
         archive_url: https://web.archive.org/web/20261001000000/https://store.steampowered.com/app/680420/
         quote: "Audit structurel [systeme-energie] sur wikidata-q86252643 (Outriders) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q86252643:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/680420/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/680420/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q86252643 (Outriders) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q86252643:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Outriders impose une connexion Internet permanente aux serveurs Square Enix / People Can Fly pour lancer et sauvegarder sa campagne narrative jouable en solo."
+    evidence:
+      - source_url: https://store.steampowered.com/app/680420/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/680420/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Outriders : campagne narrative solo dépendante d'une connexion permanente aux serveurs Square Enix."
 ---
 
 # Outriders

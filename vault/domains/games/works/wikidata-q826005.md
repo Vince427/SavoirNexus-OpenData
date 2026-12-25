@@ -5,6 +5,7 @@ title: "Evolution: The World of Sacred Device"
 lang: fr
 platforms: [pc]
 genres: [roguelike, rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "roguelike"]
 coverage_status: heritage
 wikidata_id: Q826005

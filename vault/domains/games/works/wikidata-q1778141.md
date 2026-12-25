@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "MSX", "Amstrad CPC", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["interactive fiction"]
 coverage_status: heritage
 wikidata_id: Q1778141

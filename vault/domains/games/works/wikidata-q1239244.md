@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Sharp X68000", "Atari ST", "TurboGrafx-16", "NEC PC-9800 series", "Game Boy", "Super Nintendo Entertainment System", "DOS", "Acorn Archimedes", "Mac operating system", "Nintendo DS", "Sega Genesis", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "god game"]
 coverage_status: heritage
 wikidata_id: Q1239244

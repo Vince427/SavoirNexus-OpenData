@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q17501827
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17501827
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q17501827 (Unturned) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q17501827:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/304930/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/304930/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q17501827 (Unturned) : présence attestée de BattlEye sur la version PC."
 ---
 
 # Unturned

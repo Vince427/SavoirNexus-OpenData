@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Zilog Z80"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up", "arcade"]
 coverage_status: heritage
 wikidata_id: Q666016

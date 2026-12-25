@@ -99,6 +99,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q55264442
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q55264442
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q55264442 (Trap Adventure 2) [OBSERVED] : Jeu mobile F2P avec système de vies limitées rechargeable via attente ou paiement pour supprimer les limites/publicités."
+  - id: wikidata-q55264442:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Affiche des bannières persistantes et des publicités vidéo interstitielles plein écran fréquentes après les morts répétées, avec achat intégré pour supprimer les pubs."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Trap_Adventure_2
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Trap_Adventure_2
+        quote: "Vérification [publicite-intrusive -> observed] sur Trap Adventure 2 : bannières permanentes et interstitiels vidéo forcés après les défaites."
 ---
 
 # Trap Adventure 2

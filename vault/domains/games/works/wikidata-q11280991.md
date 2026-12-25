@@ -99,6 +99,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q11280991
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q11280991
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q11280991 (Puzzle & Dragons) [OBSERVED] : Pionnier du RPG gacha mobile F2P : Magic Stones (monnaie payante), Rare Egg Machine (gacha aléatoire), bannières Godfest/collabs limitées dans le temps, Stamina rechargeable en Magic Stones, PAD Pass et tournois de classement (Ranking Dungeons)."
+  - id: wikidata-q11280991:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Puzzle & Dragons est un puzzle-RPG principalement solo exigeant une connexion permanente aux serveurs GungHo pour entrer en donjon et sauvegarder."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Puzzle_%26_Dragons
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Puzzle_%26_Dragons
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Puzzle & Dragons : donjons solo dépendants d'une connexion permanente aux serveurs GungHo."
 ---
 
 # Puzzle & Dragons

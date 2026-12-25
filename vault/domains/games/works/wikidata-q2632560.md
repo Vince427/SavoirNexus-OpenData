@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["3DO", "NEC PC-9800 series"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "visual novel"]
 coverage_status: heritage
 wikidata_id: Q2632560

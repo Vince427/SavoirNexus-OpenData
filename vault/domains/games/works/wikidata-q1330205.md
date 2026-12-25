@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Amstrad CPC", "Apple IIGS", "Atari ST", "Nintendo 64", "Game Boy Color", "Game Boy", "Nintendo Entertainment System", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1330205

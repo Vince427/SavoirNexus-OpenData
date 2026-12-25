@@ -5,6 +5,7 @@ title: "Sonic Gameworld"
 lang: fr
 platforms: [pc]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2302675
 published_by: /domains/games/orgs/sega

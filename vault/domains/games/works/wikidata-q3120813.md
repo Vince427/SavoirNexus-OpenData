@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, playstation, xbox]
 platforms_source: ["Xbox Series X and Series S", "arcade video game", "PlayStation Portable", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up", "video game with LGBT character", "vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q3120813

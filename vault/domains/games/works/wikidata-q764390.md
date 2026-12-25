@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Sega Genesis"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q764390

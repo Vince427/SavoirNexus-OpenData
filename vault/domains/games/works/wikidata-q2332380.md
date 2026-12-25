@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Sega Genesis"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2332380

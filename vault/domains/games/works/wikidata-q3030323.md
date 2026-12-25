@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q3030323

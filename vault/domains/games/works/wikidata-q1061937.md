@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["TurboGrafx-16", "Super Nintendo Entertainment System", "Sega Genesis"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "cyberpunk video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1061937

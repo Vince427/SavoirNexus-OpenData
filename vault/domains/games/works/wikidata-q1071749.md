@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Neo Geo"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1071749

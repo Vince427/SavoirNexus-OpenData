@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["arcade video game", "Super Nintendo Entertainment System"]
 genres: [fighting, hack-and-slash]
+game_modes: [single-player]
 genres_source: ["beat 'em up", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q3198012

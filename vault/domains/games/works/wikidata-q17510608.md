@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q17510608
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q17510608
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q17510608 (LawBreakers) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q17510608:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Nexon Game Security / BlackCipher (module noyau Ring 0), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/350280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/350280/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q17510608 (LawBreakers) : présence attestée de Nexon Game Security sur la version PC."
 ---
 
 # LawBreakers

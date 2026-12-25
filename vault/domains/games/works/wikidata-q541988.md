@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["MSX", "Atari ST", "Nintendo Entertainment System", "DOS", "Commodore 64"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q541988

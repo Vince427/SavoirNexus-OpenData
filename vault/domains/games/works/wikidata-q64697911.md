@@ -99,6 +99,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q64697911
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64697911
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q64697911 (Dr. Mario World) [OBSERVED] : Puzzle game mobile F2P (Nintendo/LINE, fermé en 2021) : recrutement gacha (**Staffing**) de Docteurs et Assistants, devise payante (**Diamonds**), offres limitées, avantages directs des Docteurs/Assistants et boosts en mode Versus PvP, et système d'énergie (**Hearts** / Cœurs)."
+  - id: wikidata-q64697911:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Dr. Mario World comportait une campagne de niveaux solo exigeant une connexion permanente aux serveurs Nintendo ; la coupure des serveurs le 1er novembre 2021 a rendu le jeu entièrement inutilisable."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Dr._Mario_World
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Dr._Mario_World
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Dr. Mario World : campagne solo définitivement injouable depuis l'arrêt des serveurs Nintendo le 1er novembre 2021."
 ---
 
 # Dr. Mario World

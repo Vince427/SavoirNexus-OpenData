@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Vita", "PlayStation 3"]
 genres: [platformer, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2292483

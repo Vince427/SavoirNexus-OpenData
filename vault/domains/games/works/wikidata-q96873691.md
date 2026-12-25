@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q96873691
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q96873691
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q96873691 (Hyper Scape) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q96873691:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://areweanticheatyet.com/game/hyper-scape
+        archive_url: https://web.archive.org/web/20260902222947/https://areweanticheatyet.com/game/hyper-scape
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q96873691 (Hyper Scape) : présence attestée de BattlEye sur la version PC."
 ---
 
 # Hyper Scape

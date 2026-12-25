@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation, retro]
 platforms_source: ["Super Nintendo Entertainment System", "PlayStation Portable"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q3043052

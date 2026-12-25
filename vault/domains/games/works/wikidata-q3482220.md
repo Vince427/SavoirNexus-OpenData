@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Sega Genesis"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q3482220

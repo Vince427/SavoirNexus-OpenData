@@ -13,6 +13,7 @@ coverage_status: audited
 wikidata_id: Q1188784
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-08-09
+cover_url: https://web.archive.org/web/20240501000000im_/http://www.racer.nl/images/ferrari_458_uc2.jpg
 tags: [jeu, audited, racing]
 observations:
   - id: wikidata-q1188784:obs-coffre-aleatoire-01

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [sports]
+game_modes: [single-player]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q3516985

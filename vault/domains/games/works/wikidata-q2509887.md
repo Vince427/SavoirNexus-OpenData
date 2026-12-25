@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game", "real-time tactics", "historical video game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2509887

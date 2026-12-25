@@ -99,6 +99,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q70600636
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q70600636
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q70600636 (Five Nights at Freddy's AR: Special Delivery) [OBSERVED] : Jeu mobile AR F2P (fermé en 2024) : packs de pièces aléatoires, devise payante (**Faz-Coins**), événements temporaires, achat de leurres/CPU/équipements et système d'énergie (**Battery** rechargeable en Faz-Coins)."
+  - id: wikidata-q70600636:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Five Nights at Freddy's AR: Special Delivery exigeait une liaison continue aux serveurs Illumix pour son gameplay solo ; leur fermeture le 14 mars 2024 a rendu le jeu totalement injouable."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s_AR:_Special_Delivery
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s_AR:_Special_Delivery
+        quote: "Vérification [connexion-permanente-solo -> observed] sur FNAF AR Special Delivery : jeu solo définitivement injouable depuis le 14 mars 2024."
 ---
 
 # Five Nights at Freddy's AR: Special Delivery

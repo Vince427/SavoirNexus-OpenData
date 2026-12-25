@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Amiga CD32", "Amiga 1200"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q979571

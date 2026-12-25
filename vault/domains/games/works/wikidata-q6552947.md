@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["MSX 2", "Nintendo GameCube", "Nintendo Entertainment System", "PlayStation Vita", "Commodore 64", "DOS", "PlayStation 3"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q6552947

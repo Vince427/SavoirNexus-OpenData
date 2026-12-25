@@ -5,6 +5,7 @@ title: "Monster World IV"
 lang: fr
 platforms: [playstation, retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2745596
 published_by: /domains/games/orgs/sega

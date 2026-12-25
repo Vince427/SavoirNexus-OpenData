@@ -4,6 +4,7 @@ id: wikidata-q4595885
 title: "1K ZX Chess"
 lang: fr
 platforms: [pc]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q4595885
 metadata_provenance: "Wikidata (CC0)"

@@ -5,6 +5,7 @@ title: "Ms. Pac-Man"
 lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2141683
 published_by: /domains/games/orgs/midway-games

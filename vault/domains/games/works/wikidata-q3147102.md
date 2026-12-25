@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "DOS", "macOS", "Microsoft Windows", "Linux"]
 genres: [adventure, horror]
+game_modes: [single-player]
 genres_source: ["psychological horror fiction", "graphic adventure game", "cyberpunk video game", "science fiction video game", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q3147102

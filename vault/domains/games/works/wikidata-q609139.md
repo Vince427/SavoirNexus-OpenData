@@ -5,6 +5,7 @@ title: "Shenmue II"
 lang: fr
 platforms: [pc]
 genres: [action, adventure, rpg]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q609139

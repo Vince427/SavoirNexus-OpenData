@@ -5,6 +5,7 @@ title: "Rally-X"
 lang: fr
 platforms: [arcade, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q3243804
 published_by: /domains/games/orgs/bandai-namco

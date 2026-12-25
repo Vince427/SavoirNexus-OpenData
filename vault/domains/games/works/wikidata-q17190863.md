@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Microsoft Windows", "FM-7", "Sharp X68000", "NEC PC-8800 series", "Sharp X1", "NEC PC-9800 series", "Nintendo Entertainment System", "DOS"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q17190863

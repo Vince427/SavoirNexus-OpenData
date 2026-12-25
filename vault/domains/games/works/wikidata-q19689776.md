@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q19689776
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19689776
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q19689776 : réserve de Vies consommée à l'échec et rechargeable contre monnaie virtuelle."
+  - id: wikidata-q19689776:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffuse des publicités vidéo interstitielles forcées entre les niveaux sur iOS et Android."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_POP!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_POP!
+        quote: "Vérification [publicite-intrusive -> observed] sur Angry Birds POP! : coupures publicitaires vidéo non sollicitées entre les niveaux."
 ---
 
 # Angry Birds POP!

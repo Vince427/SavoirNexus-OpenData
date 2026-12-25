@@ -5,6 +5,7 @@ title: "Dynasty Warriors 3"
 lang: fr
 platforms: [pc]
 genres: [hack-and-slash]
+game_modes: [single-player, multiplayer]
 genres_source: ["hack and slash", "crowd-combat video game"]
 coverage_status: heritage
 wikidata_id: Q3042081

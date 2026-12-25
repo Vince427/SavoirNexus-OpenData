@@ -5,6 +5,7 @@ title: "Teenage Mutant Hero Turtles III: Radical Rescue"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2704951
 published_by: /domains/games/orgs/konami

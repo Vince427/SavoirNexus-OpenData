@@ -5,6 +5,7 @@ title: "Castlevania"
 lang: fr
 platforms: [nintendo-switch]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2562228
 published_by: /domains/games/orgs/konami

@@ -5,6 +5,7 @@ title: "Afterlife: La Simulation Stratégique enfin Ressuscitée!"
 lang: fr
 platforms: [pc, retro]
 genres: [strategy]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q389215
 published_by: /domains/games/orgs/lucasarts

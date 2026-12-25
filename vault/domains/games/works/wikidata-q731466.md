@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Electronic Delay Storage Automatic Calculator"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q731466

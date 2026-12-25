@@ -5,6 +5,7 @@ title: "Metal Slug 3"
 lang: fr
 platforms: [pc, playstation, retro]
 genres: [shooter]
+game_modes: [single-player, co-op]
 coverage_status: heritage
 wikidata_id: Q1334705
 published_by: /domains/games/orgs/d4-enterprise

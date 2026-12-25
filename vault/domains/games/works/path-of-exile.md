@@ -102,6 +102,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q3790509
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q3790509
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur path-of-exile (Q3790509) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: path-of-exile:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Path of Exile propose un mode dédié Solo Self-Found et une campagne intégralement solo mais exige une connexion permanente aux serveurs Grinding Gear Games, sans mode hors-ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/238960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/238960/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur path-of-exile : campagne et mode Solo Self-Found soumis à une connexion continue aux serveurs GGG."
+  - id: path-of-exile:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Points de boutique sont vendus par tranches de 50, 100 ou 200 Points, décalés des ensembles d'armures à 420 Points ou onglets à 30/40/75 Points."
+    evidence:
+      - source_url: https://store.steampowered.com/app/238960/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/238960/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur path-of-exile : Les Points de boutique sont vendus par tranches de 50, 100 ou 200 Points, décalés des ensembles d'armures à 420 Points ou onglets à 30/40/75"
 ---
 
 # Path of Exile

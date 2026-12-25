@@ -5,6 +5,7 @@ title: "Amped: Freestyle Snowboarding"
 lang: fr
 platforms: [pc]
 genres: [sports, board-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2844157
 published_by: /domains/games/orgs/xbox-game-studios

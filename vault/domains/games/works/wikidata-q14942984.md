@@ -5,6 +5,7 @@ title: "Super Vehicle-001"
 lang: fr
 platforms: [arcade, pc, playstation, retro]
 genres: [shooter]
+game_modes: [single-player, co-op]
 coverage_status: heritage
 wikidata_id: Q14942984
 published_by: /domains/games/orgs/snk

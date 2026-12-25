@@ -5,6 +5,7 @@ title: "Gee Bee"
 lang: fr
 platforms: [arcade]
 genres: [board-game, puzzle]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q3283486
 published_by: /domains/games/orgs/bandai-namco

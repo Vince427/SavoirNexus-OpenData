@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari 8-bit family", "CP/M", "Epson QX-10", "Classic Mac OS", "Amstrad CPC", "Texas Instruments TI-99/4A", "Apple II", "Apricot PC", "Atari ST", "TRS-80 Model I", "Amstrad PCW", "DOS", "Commodore 64"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["interactive fiction", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q756513

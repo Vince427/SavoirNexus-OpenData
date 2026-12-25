@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Mac operating system", "Microsoft Windows", "Linux"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q717733

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo DS", "Microsoft Windows"]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q1248594

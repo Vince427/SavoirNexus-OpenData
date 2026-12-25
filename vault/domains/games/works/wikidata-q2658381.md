@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["TurboGrafx-16", "Java virtual machine", "Nintendo Entertainment System", "Super Nintendo Entertainment System", "Commodore 64"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2658381

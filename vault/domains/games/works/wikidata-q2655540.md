@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo GameCube", "macOS", "Microsoft Windows"]
 genres: [action, puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game", "action game"]
 coverage_status: heritage
 wikidata_id: Q2655540

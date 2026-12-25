@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "DOS"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["business simulation game"]
 coverage_status: heritage
 wikidata_id: Q2143206

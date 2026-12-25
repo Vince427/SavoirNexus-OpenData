@@ -5,6 +5,7 @@ title: "Super Dragon Ball Z"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3173980

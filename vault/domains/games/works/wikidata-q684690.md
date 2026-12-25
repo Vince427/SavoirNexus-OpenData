@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo GameCube", "Nintendo DS", "Microsoft Windows"]
 genres: [puzzle, strategy]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q684690

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Sega Genesis"]
 genres: [action, strategy]
+game_modes: [single-player]
 genres_source: ["real-time strategy", "action game", "turn-based strategy video game", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q2264526

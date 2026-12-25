@@ -5,6 +5,7 @@ title: "Computer Bismarck"
 lang: fr
 platforms: [pc]
 genres: [strategy]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q5157419
 published_by: /domains/games/orgs/strategic-simulations

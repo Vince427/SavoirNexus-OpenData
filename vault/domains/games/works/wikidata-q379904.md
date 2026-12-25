@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["PDP-10", "mainframe computer", "Unix-like operating system", "Commodore 64"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["interactive fiction", "text-based video game"]
 coverage_status: heritage
 wikidata_id: Q379904

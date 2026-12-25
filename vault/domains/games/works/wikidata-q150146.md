@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo 3DS", "Wii", "Wii U", "Nintendo Entertainment System"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q150146

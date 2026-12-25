@@ -5,6 +5,7 @@ title: "Pursuit Force"
 lang: fr
 platforms: [playstation]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q693067
 published_by: /domains/games/orgs/sony-interactive-entertainment

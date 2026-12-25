@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Linux", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2251404

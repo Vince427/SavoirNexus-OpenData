@@ -98,6 +98,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q59848119
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q59848119
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q59848119 (Tomb of the Mask) [OBSERVED] : Jeu d'arcade mobile F2P (Playgendary) avec jauge d'Énergie, Pièces/Gemmes payantes, masques donnant des bonus de gameplay, coffres aléatoires, passes et offres d'abonnement/boutique agressives."
+  - id: wikidata-q59848119:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Impose des publicités vidéo plein écran fréquentes après les défaites et transitions de niveaux ainsi que des bannières, incitant à acheter la suppression des pubs ou un abonnement VIP hebdomadaire."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Tomb_of_the_Mask
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Tomb_of_the_Mask
+        quote: "Vérification [publicite-intrusive -> observed] sur Tomb of the Mask : saturation d'interstitiels vidéo forcés après les défaites avec option payante sans publicité."
+  - id: wikidata-q59848119:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'abonnement hebdomadaire VIP est proposé via une fenêtre plein écran à souscription en un geste après un essai court de 3 jours, tandis que sa résiliation est impossible dans l'application et exige de naviguer dans les réglages d'abonnements système iOS ou Google Play."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Tomb_of_the_Mask
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Tomb_of_the_Mask
+        quote: "Vérification [resiliation-difficile -> observed] sur Tomb of the Mask : souscription VIP hebdomadaire en un geste dans l'app face à une résiliation uniquement externe via l'OS."
 ---
 
 # Tomb of the Mask

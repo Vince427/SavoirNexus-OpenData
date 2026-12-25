@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Portable", "PlayStation 3", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["harem", "visual novel", "romance adventure game"]
 coverage_status: heritage
 wikidata_id: Q110607

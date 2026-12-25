@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["TurboGrafx-16", "arcade video game", "macOS", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3569784

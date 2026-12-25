@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Sega Genesis"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q2713256

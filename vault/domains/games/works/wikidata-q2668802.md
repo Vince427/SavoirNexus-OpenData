@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2668802
 title: "SvenCoop"
@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows", "Linux"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2668802

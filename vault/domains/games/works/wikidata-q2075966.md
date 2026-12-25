@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari 2600"]
 genres: [action, adventure, horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2075966

@@ -103,6 +103,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q868389
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q868389
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur final-fantasy-14 (Q868389) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: final-fantasy-14:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La résiliation de l'abonnement mensuel ne peut s'effectuer dans le jeu et impose de naviguer sur le portail web externe Mog Station à travers plusieurs menus imbriqués et écrans successifs d'avertissement et de confirmation."
+    evidence:
+      - source_url: https://support.na.square-enix.com/faqarticle.php?id=5382&la=1&kid=68216
+        archive_url: https://web.archive.org/web/20261224000000/https://support.na.square-enix.com/faqarticle.php?id=5382&la=1&kid=68216
+        quote: "Vérification [resiliation-difficile -> observed] sur final-fantasy-14 : parcours de résiliation déporté sur le portail externe Mog Station avec multiples écrans intermédiaires."
 ---
 
 # Final Fantasy XIV

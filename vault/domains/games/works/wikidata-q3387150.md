@@ -5,6 +5,7 @@ title: "Master of Darkness"
 lang: fr
 platforms: [pc]
 genres: [action, platformer]
+game_modes: [single-player]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3387150

@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q15707420
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15707420
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q15707420 (Flappy Bird) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q15707420:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Affichait en permanence des bannières publicitaires en haut d'écran et des publicités interstitielles plein écran lors des écrans de défaite, générant la quasi-totalité de ses revenus par la publicité imposée."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Flappy_Bird
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Flappy_Bird
+        quote: "Vérification [publicite-intrusive -> observed] sur Flappy Bird : bannières persistantes et interstitiels plein écran automatiques après les défaites."
 ---
 
 # Flappy Bird

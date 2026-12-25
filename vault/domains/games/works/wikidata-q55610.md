@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["Amstrad CPC", "arcade video game", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q55610

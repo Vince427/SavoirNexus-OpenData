@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q337865

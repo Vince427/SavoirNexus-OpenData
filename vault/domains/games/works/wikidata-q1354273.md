@@ -5,6 +5,7 @@ title: "Alex Kidd in Miracle World"
 lang: fr
 platforms: [pc]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1354273

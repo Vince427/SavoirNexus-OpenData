@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Commodore 64", "Sega Genesis", "Wii"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1892615

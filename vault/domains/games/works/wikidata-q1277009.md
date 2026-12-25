@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["macOS", "PlayStation 3", "Microsoft Windows", "Linux"]
 genres: [adventure, platformer]
+game_modes: [single-player]
 genres_source: ["adventure video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1277009

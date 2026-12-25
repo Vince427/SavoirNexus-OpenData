@@ -179,7 +179,20 @@ observations:
       - source_url: https://www.callofduty.com/warzone
         archive_url: https://web.archive.org/web/20261217152457/https://www.callofduty.com/warzone
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur call-of-duty-warzone : absence de tirages aléatoires payants dans la boutique en jeu."
-
+  - id: call-of-duty-warzone:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau RICOCHET Anti-Cheat (pilote noyau Ring 0 randgrid.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1938090/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1938090/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur call-of-duty-warzone (Call of Duty: Warzone) : présence attestée de RICOCHET sur la version PC."
 ---
 
 # Call of Duty: Warzone

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [action, adventure, puzzle]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2319782

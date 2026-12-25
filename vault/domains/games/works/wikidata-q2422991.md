@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["MSX", "Amstrad CPC", "Nintendo Entertainment System", "Famicom Disk System", "ZX Spectrum"]
 genres: [action, adventure, platformer]
+game_modes: [single-player]
 genres_source: ["action game", "action-adventure game", "platformer", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q2422991

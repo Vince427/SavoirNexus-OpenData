@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q96622951
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96622951
         quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur pokemon-unite (Q96622951) : Le reservoir d'energie Eos hebdomadaire est plafonne et peut etre recharge contre des Gemmes."
+  - id: pokemon-unite:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Gemmes Aeos sont vendues par paquets forfaitaires (60, 245, 490, 1 220, 2 450, 3 050) décalés des prix des permis Unité (575 ou 790) et Holo-costumes (1 050 ou 2 199 Gemmes)."
+    evidence:
+      - source_url: https://unite.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur pokemon-unite : Les Gemmes Aeos sont vendues par paquets forfaitaires (60, 245, 490, 1 220, 2 450, 3 050) décalés des prix des permis Unité (575 ou 790) et"
+  - id: pokemon-unite:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Multiplie les calendriers de connexion sur 7 et 14 jours à valeur croissante encourageant une ouverture quotidienne du jeu."
+    evidence:
+      - source_url: https://unite.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur pokemon-unite : Multiplie les calendriers de connexion sur 7 et 14 jours à valeur croissante encourageant une ouverture quotidienne du jeu."
 ---
 
 # Pokémon UNITE

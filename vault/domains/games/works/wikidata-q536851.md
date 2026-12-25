@@ -5,6 +5,7 @@ title: "Tenchu 2: Birth of the Stealth Assassins"
 lang: fr
 platforms: [pc]
 genres: [action]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q536851
 published_by: /domains/games/orgs/activision

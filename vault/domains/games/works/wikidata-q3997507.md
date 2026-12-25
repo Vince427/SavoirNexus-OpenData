@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["ZX Spectrum", "Commodore 64"]
 genres: [platformer, shooter]
+game_modes: [single-player]
 genres_source: ["platformer", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3997507

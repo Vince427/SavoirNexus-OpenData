@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "personal computer"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q2799616

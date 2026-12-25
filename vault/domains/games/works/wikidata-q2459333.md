@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["Neo Geo", "arcade video game"]
 genres: [fighting]
+game_modes: [co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2459333

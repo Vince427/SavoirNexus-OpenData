@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Super Cassette Vision", "ColecoVision", "Windows Phone", "FM-7", "MSX", "Atari ST", "Amstrad CPC", "Atari 8-bit family", "Game Boy", "IBM Personal Computer", "Apple II series", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q55605

@@ -5,6 +5,7 @@ title: "Embodiment of Scarlet Devil"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1075123
 published_by: /domains/games/orgs/team-shanghai-alice

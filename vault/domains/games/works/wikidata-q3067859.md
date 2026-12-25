@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["3DO"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3067859

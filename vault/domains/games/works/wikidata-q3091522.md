@@ -5,6 +5,7 @@ title: "Mega Man Battle Network 4"
 lang: fr
 platforms: [pc]
 genres: [rpg, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["tactical role-playing game", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q3091522

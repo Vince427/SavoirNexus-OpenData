@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["space simulator", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q361644

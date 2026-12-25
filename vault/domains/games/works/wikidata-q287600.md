@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Amiga 1200", "FM Towns", "NEC PC-9800 series", "DOS", "macOS", "Microsoft Windows", "Linux"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q287600

@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q30247282
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30247282
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q30247282 (Anthem) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q30247282:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Anthem exige une connexion permanente aux serveurs EA y compris pour les missions scénarisées en solo, exposant l'intégralité du jeu à une obsolescence définitive lors de la fermeture des serveurs sans patch hors-ligne."
+    evidence:
+      - source_url: https://www.ea.com/games/anthem
+        archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/anthem
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Anthem : missions solo verrouillées derrière une connexion permanente aux serveurs EA sans mode hors-ligne."
 ---
 
 # Anthem

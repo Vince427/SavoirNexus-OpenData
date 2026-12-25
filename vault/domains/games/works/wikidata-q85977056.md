@@ -8,6 +8,7 @@ genres: [action, adventure]
 game_modes: [single-player]
 publication_status: announced
 coverage_status: cataloged
+cover_url: https://s1.playblackdesert.com/dokev/contents/img/meta/og_en.jpg
 wikidata_id: Q85977056
 published_by: /domains/games/orgs/pearl-abyss
 developer: "Pearl Abyss"

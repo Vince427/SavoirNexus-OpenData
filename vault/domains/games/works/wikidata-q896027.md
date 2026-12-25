@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["life simulation game"]
 coverage_status: heritage
 wikidata_id: Q896027

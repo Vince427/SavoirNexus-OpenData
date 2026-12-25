@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Nintendo 3DS", "Sega Genesis", "Microsoft Windows"]
 genres: [platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q856562

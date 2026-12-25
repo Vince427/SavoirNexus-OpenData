@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q88561716
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q88561716
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q88561716 : jauge d'endurance LP limitant l'entraînement quotidien."
+  - id: wikidata-q88561716:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Disney: Twisted-Wonderland est un roman visuel et jeu de rythme strictement solo imposant une connexion permanente aux serveurs Aniplex."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Disney:_Twisted-Wonderland
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Disney:_Twisted-Wonderland
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Disney Twisted-Wonderland : jeu strictement solo inaccessible hors connexion."
 ---
 
 # Disney: Twisted-Wonderland

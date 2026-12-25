@@ -4,6 +4,7 @@ id: wikidata-q1431716
 title: "jeu de la taupe"
 lang: fr
 platforms: [nintendo-switch]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1431716
 metadata_provenance: "Wikidata (CC0)"

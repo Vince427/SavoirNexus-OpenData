@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "DOS", "Acorn Archimedes"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1025077

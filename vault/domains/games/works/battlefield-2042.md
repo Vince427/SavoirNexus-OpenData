@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q106686950
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q106686950
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur battlefield-2042 (Q106686950) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: battlefield-2042:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau EA Javelin Anticheat (pilote noyau Ring 0 EAAntiCheat.sys), bloquant l'exécution sous Linux / SteamOS (Proton) ; ainsi que le DRM tiers Denuvo Anti-Tamper (EA online activation and EA app software installation and background use required. Denuvo Anti-tamper) avec limite d'activation matérielle quotidienne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1517290/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1517290/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur battlefield-2042 (Battlefield 2042) : présence attestée de EA anticheat+Denuvo Anti-Tamper sur la version PC."
+  - id: battlefield-2042:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Battlefield Coins (BFC) sont vendus en paquets fixes (500, 1 100, 2 400, 5 000) décalés des tarifs des ensembles cosmétiques (1 400 ou 1 750 BFC), laissant un solde résiduel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1517290/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1517290/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur battlefield-2042 : Les Battlefield Coins (BFC) sont vendus en paquets fixes (500, 1 100, 2 400, 5 000) décalés des tarifs des ensembles cosmétiques (1 400 ou 1"
 ---
 
 # Battlefield 2042

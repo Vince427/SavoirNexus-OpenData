@@ -13,6 +13,7 @@ coverage_status: audited
 wikidata_id: Q1134618
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-05-30
+cover_url: https://upload.wikimedia.org/wikipedia/ru/0/02/HMMO_Logo.png
 tags: [jeu, audited, mmo, rpg]
 observations:
   - id: wikidata-q1134618:obs-coffre-aleatoire-01

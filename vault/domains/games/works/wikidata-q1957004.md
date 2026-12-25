@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["N-Gage", "Nintendo GameCube"]
 genres: [action, rpg]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1957004

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["ColecoVision", "MSX", "Atari 2600", "arcade video game", "Commodore 64"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1151504

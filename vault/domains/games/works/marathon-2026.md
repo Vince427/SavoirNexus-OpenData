@@ -99,6 +99,20 @@ observations:
       - source_url: https://www.bungie.net/
         archive_url: https://web.archive.org/web/20261117000000/https://www.bungie.net/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur marathon-2026 : accès libre aux expéditions sans minuterie."
+  - id: marathon-2026:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3065800/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3065800/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur marathon-2026 (Marathon) : présence attestée de BattlEye sur la version PC."
 ---
 
 # Marathon

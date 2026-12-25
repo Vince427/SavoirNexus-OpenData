@@ -102,6 +102,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q590342
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q590342
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q590342 (World of Tanks) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q590342:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'Or de World of Tanks est commercialisé par paquets forfaitaires décalés du prix exact de nombreux chars premium et emplacements de garage."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q590342 : L'Or de World of Tanks est commercialisé par paquets forfaitaires décalés du prix exact de nombreux chars premium et emplacements de garage."
+  - id: wikidata-q590342:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les coûts d'expérience, d'achat et de réparation des chars de rangs VIII à X créent un fort ralentissement économique contournable par un compte Premium et des chars Premium."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q590342 : Les coûts d'expérience, d'achat et de réparation des chars de rangs VIII à X créent un fort ralentissement économique contournable par un co"
+  - id: wikidata-q590342:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les boîtes de butin saisonnières de World of Tanks agrègent les chars premium de haut rang par catégorie globale sans exposer le poids exact de chaque véhicule individuel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1407200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1407200/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wikidata-q590342 : Les boîtes de butin saisonnières de World of Tanks agrègent les chars premium de haut rang par catégorie globale sans exposer le poids exact"
 ---
 
 # World of Tanks

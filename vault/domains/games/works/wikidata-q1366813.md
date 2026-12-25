@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "macOS", "Microsoft Windows"]
 genres: [action, platformer]
+game_modes: [single-player]
 genres_source: ["action game", "side-scrolling video game", "platformer", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q1366813

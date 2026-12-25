@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["Atari Lynx", "Amstrad CPC", "Atari ST", "arcade video game", "DOS", "Commodore 64", "ZX Spectrum", "Sega Genesis"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q2333387

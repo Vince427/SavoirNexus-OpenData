@@ -5,6 +5,7 @@ title: "Blue Stinger"
 lang: fr
 platforms: [pc]
 genres: [action, adventure, horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "action-adventure game", "science fiction video game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q2742904

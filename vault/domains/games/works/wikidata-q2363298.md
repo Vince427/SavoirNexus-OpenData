@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Symbian", "webOS", "Bada", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "city-building game"]
 coverage_status: heritage
 wikidata_id: Q2363298

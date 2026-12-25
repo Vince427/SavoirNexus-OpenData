@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["MSX", "arcade video game", "Nintendo Entertainment System"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["American football video game"]
 coverage_status: heritage
 wikidata_id: Q2669580

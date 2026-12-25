@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Amstrad CPC", "FM Towns", "Atari ST", "Nintendo Entertainment System", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3038826

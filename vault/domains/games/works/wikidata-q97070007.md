@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q97070007
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q97070007
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q97070007 (Crash Bandicoot: On the Run) [OBSERVED] : Endless runner mobile F2P (King, fermé en 2023) : devise payante (**Purple Crystals**), **Bandicoot Pass** saisonnier expirant, offres limitées, achat de skins à bonus et skip de minuteurs de fabrication (**crafting timers**) bloquant l'accès aux boss."
+  - id: wikidata-q97070007:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Crash Bandicoot: On the Run! était un runner solo exigeant une connexion permanente aux serveurs King ; leur fermeture le 16 février 2023 sans patch hors-ligne a rendu l'application totalement injouable."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Crash_Bandicoot:_On_the_Run!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Crash_Bandicoot:_On_the_Run!
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Crash Bandicoot On the Run : jeu solo devenu définitivement injouable le 16 février 2023."
 ---
 
 # Crash Bandicoot: On the Run

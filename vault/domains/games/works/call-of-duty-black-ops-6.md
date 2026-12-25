@@ -168,7 +168,20 @@ observations:
       - source_url: https://www.callofduty.com/blackops6
         archive_url: https://web.archive.org/web/20261117000000/https://www.callofduty.com/blackops6
         quote: "Relevé UE [connexion-permanente-solo -> observed] sur call-of-duty-black-ops-6 : connexion Internet continue requise y compris pour la campagne solo."
-
+  - id: call-of-duty-black-ops-6:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Points COD (CP) sont vendus par paliers fixes (200, 500, 1 100, 2 400, 5 000) décalés de nombreux packs boutique (1 400, 1 800 ou 3 000 CP), imposant l'achat d'un surplus."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2933620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2933620/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur call-of-duty-black-ops-6 : Les Points COD (CP) sont vendus par paliers fixes (200, 500, 1 100, 2 400, 5 000) décalés de nombreux packs boutique (1 400, 1 800 ou 3 000"
 ---
 
 # Call of Duty: Black Ops 6

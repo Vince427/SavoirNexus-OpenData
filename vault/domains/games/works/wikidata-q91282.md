@@ -5,6 +5,7 @@ title: "Arkanoid"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q91282
 published_by: /domains/games/orgs/romstar

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["science fiction video game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1631643

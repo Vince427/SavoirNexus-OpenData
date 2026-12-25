@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Amiga 1200", "Nintendo 64", "DOS", "Microsoft Windows", "Linux"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1423930

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari ST", "DOS", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [platformer, shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3392005

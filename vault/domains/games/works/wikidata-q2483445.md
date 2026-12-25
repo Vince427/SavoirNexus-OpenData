@@ -5,6 +5,7 @@ title: "Vigilante 8: Second Offense"
 lang: fr
 platforms: [nintendo-switch]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2483445
 published_by: /domains/games/orgs/activision

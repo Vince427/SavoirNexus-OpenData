@@ -5,6 +5,7 @@ title: "International Track and Field: Summer Games"
 lang: fr
 platforms: [nintendo-switch]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1571727
 published_by: /domains/games/orgs/konami

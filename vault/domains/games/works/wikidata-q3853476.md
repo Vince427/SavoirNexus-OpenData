@@ -5,6 +5,7 @@ title: "MechAssault"
 lang: fr
 platforms: [pc]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q3853476

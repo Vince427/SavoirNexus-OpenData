@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "arcade video game", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [platformer, shooter]
+game_modes: [single-player]
 genres_source: ["platformer", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q2746198

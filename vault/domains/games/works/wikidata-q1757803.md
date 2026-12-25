@@ -5,6 +5,7 @@ title: "Vib-Ribbon"
 lang: fr
 platforms: [pc]
 genres: [casual]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1757803
 published_by: /domains/games/orgs/sony-interactive-entertainment

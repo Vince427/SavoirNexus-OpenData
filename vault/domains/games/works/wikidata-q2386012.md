@@ -5,6 +5,7 @@ title: "Oddworld : L'Exode d'Abe"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2386012
 published_by: /domains/games/orgs/atari

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["N-Gage", "Microsoft Windows"]
 genres: [racing, shooter]
+game_modes: [single-player]
 genres_source: ["shooter game", "driving video game"]
 coverage_status: heritage
 wikidata_id: Q1750961

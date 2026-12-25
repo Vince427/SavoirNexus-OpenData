@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["Classic Mac OS", "Apple IIGS", "Atari Lynx", "Atari ST", "NEC PC-9800 series", "arcade video game", "DOS", "Commodore 64", "Sega Genesis"]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q884654

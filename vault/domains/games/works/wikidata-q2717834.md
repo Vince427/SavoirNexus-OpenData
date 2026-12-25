@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Commodore 128", "MSX", "Game Boy Color", "Apple II series", "NEC PC-9800 series", "Nintendo Entertainment System", "DOS", "Commodore 64", "Classic Mac OS", "Sharp X1", "FM-7", "NEC PC-8800 series"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2717834

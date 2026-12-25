@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q24705346
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q24705346
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q24705346 (Steep) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q24705346:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Steep exige une connexion Internet permanente aux serveurs Ubisoft pour accéder aux descentes, défis et progression solo en monde ouvert."
+    evidence:
+      - source_url: https://store.steampowered.com/app/460920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/460920/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Steep : connexion permanente obligatoire aux serveurs Ubisoft pour toute session solo."
 ---
 
 # Steep

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["personal computer"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3543283

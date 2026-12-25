@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Amstrad CPC", "MSX", "Commodore 64", "ZX Spectrum"]
 genres: [adventure, shooter]
+game_modes: [single-player]
 genres_source: ["adventure video game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q493603

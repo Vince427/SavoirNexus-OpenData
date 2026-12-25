@@ -5,6 +5,7 @@ title: "R-Type II"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["science fiction video game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q622124

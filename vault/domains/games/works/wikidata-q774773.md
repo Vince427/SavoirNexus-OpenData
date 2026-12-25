@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64"]
 genres: [adventure, platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["adventure video game", "platformer", "collect-a-thon platformer"]
 coverage_status: heritage
 wikidata_id: Q774773

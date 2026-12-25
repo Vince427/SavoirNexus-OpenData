@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q281924

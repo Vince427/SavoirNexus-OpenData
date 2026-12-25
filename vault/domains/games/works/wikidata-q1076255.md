@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["SG-1000", "ColecoVision", "Commodore VIC-20", "MSX", "Atari 7800", "Atari 5200", "Nintendo Entertainment System", "Commodore 64"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1076255

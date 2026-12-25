@@ -5,6 +5,7 @@ title: "Panzer Front"
 lang: fr
 platforms: [pc]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["tank simulation game"]
 coverage_status: heritage
 wikidata_id: Q4046400

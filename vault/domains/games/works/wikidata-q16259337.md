@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo DS"]
 genres: [party]
+game_modes: [single-player]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q16259337

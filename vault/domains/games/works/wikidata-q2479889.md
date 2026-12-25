@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Mac operating system", "macOS", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2479889

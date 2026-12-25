@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "MSX", "DOS", "Commodore 64", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["interactive fiction"]
 coverage_status: heritage
 wikidata_id: Q2192105

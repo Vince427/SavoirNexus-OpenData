@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q19904265
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q19904265
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur ark-survival-evolved (Q19904265) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: ark-survival-evolved:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/346110/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/346110/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur ark-survival-evolved (ARK: Survival Evolved) : présence attestée de BattlEye sur la version PC."
 ---
 
 # ARK: Survival Evolved

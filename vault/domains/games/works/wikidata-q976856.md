@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [simulation, strategy]
+game_modes: [single-player]
 genres_source: ["real-time strategy", "god game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q976856

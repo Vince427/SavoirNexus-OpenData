@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["FM Towns", "3DO", "Classic Mac OS", "Amiga CD32", "Atari Jaguar", "Super Nintendo Entertainment System", "DOS", "Sega Genesis", "Acorn Archimedes", "Microsoft Windows"]
 genres: [shooter, strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game", "shoot 'em up", "real-time tactics", "cyberpunk video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1545458

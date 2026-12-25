@@ -104,6 +104,34 @@ observations:
       - source_url: https://store.steampowered.com/app/2139460/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2139460/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur once-human : Absence de vente directe de puissance de combat : plans d'armes et équipements obtenus par progression en jeu."
+  - id: once-human:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau NEAC Protect (pilote noyau Ring 0 NeacSafe64.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2139460/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2139460/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur once-human (Once Human) : présence attestée de NEAC Protect sur la version PC."
+  - id: once-human:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Crystgin sont vendus par paquets forfaitaires (60, 300, 980, 1 980, 3 280, 6 480) décalés des prix des ensembles cosmétiques (1 280 ou 2 580 Crystgin)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2139460/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2139460/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur once-human : Les Crystgin sont vendus par paquets forfaitaires (60, 300, 980, 1 980, 3 280, 6 480) décalés des prix des ensembles cosmétiques (1 280 ou 2"
 ---
 
 # Once Human

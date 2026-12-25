@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Vita", "macOS", "Microsoft Windows", "Linux"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["graphic adventure game", "neo-noir video game"]
 coverage_status: heritage
 wikidata_id: Q592507

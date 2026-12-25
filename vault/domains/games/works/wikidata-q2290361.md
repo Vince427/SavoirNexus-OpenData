@@ -5,6 +5,7 @@ title: "Project Rub"
 lang: fr
 platforms: [nintendo-switch]
 genres: [party]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2290361
 published_by: /domains/games/orgs/sega

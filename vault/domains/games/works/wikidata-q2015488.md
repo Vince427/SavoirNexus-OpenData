@@ -5,6 +5,7 @@ title: "WWF Road to WrestleMania"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2015488
 published_by: /domains/games/orgs/thq

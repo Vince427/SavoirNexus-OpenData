@@ -102,6 +102,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q17183996
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q17183996
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur rainbow-six-siege (Q17183996) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: rainbow-six-siege:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur rainbow-six-siege (Tom Clancy's Rainbow Six Siege) : présence attestée de BattlEye sur la version PC."
+  - id: rainbow-six-siege:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Crédits R6 sont commercialisés par paliers forfaitaires (600, 1 200, 2 670, 4 920, 7 560, 16 000) incommensurables avec le prix de nombreux packs Élite (1 800 ou 2 160 Crédits), imposant un surplus d'achat."
+    evidence:
+      - source_url: https://store.steampowered.com/app/359550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur rainbow-six-siege : Les Crédits R6 sont commercialisés par paliers forfaitaires (600, 1 200, 2 670, 4 920, 7 560, 16 000) incommensurables avec le prix de nombr"
 ---
 
 # Tom Clancy's Rainbow Six Siege

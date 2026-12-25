@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, platformer]
+game_modes: [single-player, co-op]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1141304

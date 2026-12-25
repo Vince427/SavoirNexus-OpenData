@@ -5,6 +5,7 @@ title: "Bible Adventures"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q856305
 developer: "Wisdom Tree"

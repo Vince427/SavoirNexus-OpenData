@@ -101,6 +101,21 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q379128
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q379128
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q379128 : aucun compteur d'endurance limitant les parties."
+  - id: wikidata-q379128:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    platform: ios
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'édition gratuite mobile (Plants vs. Zombies FREE) impose des publicités vidéo interstitielles plein écran entre les niveaux et une option payante pour les désactiver."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Plants_vs._Zombies
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Plants_vs._Zombies
+        quote: "Vérification [publicite-intrusive -> observed] sur Plantes contre Zombies (mobile FREE) : interstitiels vidéo forcés entre les niveaux avec option payante sans pub."
 ---
 
 # Plantes contre Zombies

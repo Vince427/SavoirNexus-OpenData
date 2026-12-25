@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Atari System 2", "Game Boy Color", "Amstrad CPC", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "skateboarding video game"]
 coverage_status: heritage
 wikidata_id: Q88240

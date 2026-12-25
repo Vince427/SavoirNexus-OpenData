@@ -102,6 +102,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q75135732
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q75135732
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur path-of-exile-2 (Q75135732) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: path-of-exile-2:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Path of Exile 2 impose une connexion permanente aux serveurs Grinding Gear Games y compris pour la campagne solo et le mode Solo Self-Found, sans aucun mode hors-ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2694490/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur path-of-exile-2 : campagne solo et SSF inaccessibles sans liaison permanente aux serveurs GGG."
+  - id: path-of-exile-2:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Points de boutique sont commercialisés par paliers forfaitaires (50, 100, 200 Points) ne coïncidant pas avec les prix de nombreux cosmétiques (420 Points) et onglets."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2694490/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur path-of-exile-2 : Les Points de boutique sont commercialisés par paliers forfaitaires (50, 100, 200 Points) ne coïncidant pas avec les prix de nombreux cosmét"
 ---
 
 # Path of Exile 2

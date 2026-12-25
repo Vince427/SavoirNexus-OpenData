@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "DOS", "Microsoft Windows"]
 genres: [adventure, horror]
+game_modes: [single-player]
 genres_source: ["interactive film", "gothic video game", "horror video game", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q588963

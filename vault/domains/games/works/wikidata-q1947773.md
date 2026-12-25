@@ -5,6 +5,7 @@ title: "Tails Adventure"
 lang: fr
 platforms: [nintendo-switch]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1947773
 published_by: /domains/games/orgs/sega

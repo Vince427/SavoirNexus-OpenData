@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Famicom Disk System", "Nintendo Entertainment System"]
 genres: [shooter]
+game_modes: [multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q677353

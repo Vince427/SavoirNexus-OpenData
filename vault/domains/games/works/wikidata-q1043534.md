@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Namco Galaga", "SG-1000", "Nintendo Entertainment System", "MSX", "Atari 7800", "Commodore 64", "Famicom Disk System", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1043534

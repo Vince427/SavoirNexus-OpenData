@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [racing, sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["sports video game", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q2377020

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo GameCube", "Nintendo DS", "PlayStation Portable", "Microsoft Windows"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["American football video game"]
 coverage_status: heritage
 wikidata_id: Q1158680

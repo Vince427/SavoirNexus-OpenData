@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q2648481
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q2648481
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q2648481 : accès continu aux courses sans compteur d'attente."
+  - id: wikidata-q2648481:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffuse des publicités vidéo plein écran non sollicitées entre les parties sur la version gratuite mobile, accompagnées d'une option payante pour les retirer."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Jetpack_Joyride
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Jetpack_Joyride
+        quote: "Vérification [publicite-intrusive -> observed] sur Jetpack Joyride : interstitiels forcés entre les essais sur mobile avec option payante sans publicité."
 ---
 
 # Jetpack Joyride

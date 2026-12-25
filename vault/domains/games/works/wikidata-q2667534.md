@@ -5,6 +5,7 @@ title: "Far Cry Instincts"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2667534

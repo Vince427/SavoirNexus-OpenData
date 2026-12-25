@@ -5,6 +5,7 @@ title: "Team Buddies"
 lang: fr
 platforms: [pc]
 genres: [action, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q960854

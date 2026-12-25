@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64", "Wii U"]
 genres: [platformer, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game", "platformer", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q2909714

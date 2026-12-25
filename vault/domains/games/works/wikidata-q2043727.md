@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Amiga 1200", "DOS", "Acorn Archimedes", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q2043727

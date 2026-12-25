@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q44695301
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q44695301
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q44695301 (Old School RuneScape) [NOT_OBSERVED] : critere systeme-energie non observe (modele a abonnement (subscription))."
+  - id: wikidata-q44695301:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La résiliation de l'abonnement récurrent Membership impose de quitter le client pour un parcours multi-étapes sur le portail web Jagex Billing (ou distinctement Apple/Google/Steam selon le canal d'achat) avec écrans de rétention."
+    evidence:
+      - source_url: https://support.runescape.com/hc/en-gb/articles/206853909-Cancellations
+        archive_url: https://web.archive.org/web/20261224000000/https://support.runescape.com/hc/en-gb/articles/206853909-Cancellations
+        quote: "Vérification [resiliation-difficile -> observed] sur Old School RuneScape : résiliation déportée hors client sur portails distincts selon le canal avec étapes de rétention."
 ---
 
 # Old School RuneScape

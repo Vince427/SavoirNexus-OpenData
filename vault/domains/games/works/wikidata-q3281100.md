@@ -5,6 +5,7 @@ title: "WWF King of the Ring"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q3281100
 published_by: /domains/games/orgs/ljn

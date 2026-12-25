@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy", "Super Nintendo Entertainment System", "Nintendo DS"]
 genres: [roguelike]
+game_modes: [single-player]
 genres_source: ["roguelike"]
 coverage_status: heritage
 wikidata_id: Q7723216

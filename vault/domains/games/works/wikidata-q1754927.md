@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc]
 platforms_source: ["arcade video game", "N-Gage", "Microsoft Windows"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1754927

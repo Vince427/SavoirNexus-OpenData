@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["DOS", "Classic Mac OS", "Apple IIGS", "MSX", "Nintendo Entertainment System", "PlayStation 3"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1353918

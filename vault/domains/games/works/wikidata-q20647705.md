@@ -100,6 +100,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q20647705
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q20647705
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q20647705 : consommation d'Énergie par mission avec recharges payantes."
+  - id: wikidata-q20647705:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Marvel: Future Fight exige une connexion permanente aux serveurs Netmarble pour l'ensemble de ses missions et campagnes solo."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Marvel:_Future_Fight
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Marvel:_Future_Fight
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Marvel Future Fight : missions solo dépendantes d'une connexion permanente aux serveurs Netmarble."
+  - id: wikidata-q20647705:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le calendrier de présence de 28 jours et les abonnements quotidiens de Biométries perdent définitivement chaque jour non réclamé."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Marvel:_Future_Fight
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Marvel:_Future_Fight
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q20647705 : Le calendrier de présence de 28 jours et les abonnements quotidiens de Biométries perdent définitivement chaque jour non réclamé."
+  - id: wikidata-q20647705:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La boutique affiche des prix barrés et bandeaux de valeur élevée sur des packs récurrents jamais vendus au prix fort."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Marvel:_Future_Fight
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Marvel:_Future_Fight
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur wikidata-q20647705 : La boutique affiche des prix barrés et bandeaux de valeur élevée sur des packs récurrents jamais vendus au prix fort."
 ---
 
 # Marvel: Future Fight

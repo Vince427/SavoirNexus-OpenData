@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Intellivision"]
 genres: [strategy]
+game_modes: [multiplayer]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2686690

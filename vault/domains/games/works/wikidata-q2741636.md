@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Virtual Boy"]
 genres: [sports]
+game_modes: [single-player]
 genres_source: ["baseball video game"]
 coverage_status: heritage
 wikidata_id: Q2741636

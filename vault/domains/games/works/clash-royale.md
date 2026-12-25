@@ -146,7 +146,48 @@ observations:
       - source_url: https://supercell.com/en/games/clashroyale/
         archive_url: https://web.archive.org/web/20261117000000/https://supercell.com/en/games/clashroyale/
         quote: "Relevé UE [tarification-dynamique -> observed] sur clash-royale : variation ciblée des prix et offres en boutique selon le profil de dépense du compte."
-
+  - id: clash-royale:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Gemmes sont commercialisées par paquets forfaitaires (80, 500, 1 200, 2 500, 6 500, 14 000) décalés des tarifs des coffres et émotes (250 ou 750 Gemmes)."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20261224000000/https://supercell.com/en/games/clashroyale/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur clash-royale : Les Gemmes sont commercialisées par paquets forfaitaires (80, 500, 1 200, 2 500, 6 500, 14 000) décalés des tarifs des coffres et émotes (25"
+  - id: clash-royale:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La série quotidienne Daily Streak augmente la qualité des récompenses journalières (Lucky Drops) au fil des jours consécutifs et se brise dès une journée manquée."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20261224000000/https://supercell.com/en/games/clashroyale/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur clash-royale : La série quotidienne Daily Streak augmente la qualité des récompenses journalières (Lucky Drops) au fil des jours consécutifs et se brise dè"
+  - id: clash-royale:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La boutique affiche régulièrement des étiquettes « x4 / x10 / x15 Valeur » sur des lots exclusifs sans qu'un tarif unitaire de référence équivalent n'ait été pratiqué."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20261224000000/https://supercell.com/en/games/clashroyale/
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur clash-royale : La boutique affiche régulièrement des étiquettes « x4 / x10 / x15 Valeur » sur des lots exclusifs sans qu'un tarif unitaire de référence équ"
 ---
 
 # Clash Royale

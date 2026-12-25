@@ -5,6 +5,7 @@ title: "Crash Bandicoot : Fusion"
 lang: fr
 platforms: [pc]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q1052116

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Sega Genesis", "Linux", "Microsoft Windows"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "run and gun"]
 coverage_status: heritage
 wikidata_id: Q577926

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["MSX", "Atari ST", "Amstrad CPC", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q612088

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["Hitachi 6309", "BlackBerry OS", "MSX", "Java Platform, Micro Edition", "arcade video game", "Nintendo Entertainment System", "Amstrad CPC", "IBM Personal Computer", "Commodore 64", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q849328

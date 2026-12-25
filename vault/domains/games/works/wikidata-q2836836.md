@@ -5,6 +5,7 @@ title: "Alien Resurrection"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2836836

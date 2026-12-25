@@ -117,6 +117,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q73154387
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q73154387
         quote: "Relevé UE [connexion-permanente-solo -> observed] sur diablo-4 (Q73154387) : connexion permanente obligatoire pour la campagne solo, aucun mode hors-ligne disponible."
+  - id: diablo-4:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le Platine est vendu par paliers fixes (200, 500, 1 000, 2 800, 5 700, 11 500) décalés de nombreux ensembles cosmétiques de la boutique de Tejal (1 600, 2 200 ou 2 500 Platine), laissant un reliquat captif."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2344520/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2344520/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur diablo-4 : Le Platine est vendu par paliers fixes (200, 500, 1 000, 2 800, 5 700, 11 500) décalés de nombreux ensembles cosmétiques de la boutique de T"
 ---
 
 # Diablo IV

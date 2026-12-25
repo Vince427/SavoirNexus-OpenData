@@ -98,6 +98,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q65040621
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040621
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q65040621 (BTS World) [OBSERVED] : Jeu mobile gacha F2P (Netmarble) : tirages payants de cartes (**Gem Draws**), devise payante (**Gems**), bannières à durée limitée, achat de cartes 5★ et matériaux nécessaires pour franchir les paliers de score, et système d'énergie (**Wings** / Ailes)."
+  - id: wikidata-q65040621:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "BTS World était un jeu narratif solo exigeant une connexion permanente aux serveurs Netmarble ; leur fermeture le 26 décembre 2023 sans mode hors-ligne a rendu l'application inutilisable."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/BTS_World
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/BTS_World
+        quote: "Vérification [connexion-permanente-solo -> observed] sur BTS World : jeu narratif solo définitivement fermé le 26 décembre 2023."
 ---
 
 # BTS World

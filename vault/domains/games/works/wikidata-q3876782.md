@@ -5,6 +5,7 @@ title: "L'Étrange Noël de monsieur Jack : La Revanche d'Oogie"
 lang: fr
 platforms: [pc]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "Christmas video game", "halloween video game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3876782

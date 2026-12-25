@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q14761493

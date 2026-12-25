@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["TurboGrafx-16", "Classic Mac OS", "arcade video game", "Super Nintendo Entertainment System", "Sega Genesis", "Microsoft Windows"]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q906679

@@ -5,6 +5,7 @@ title: "Dragon Force"
 lang: fr
 platforms: [pc]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["real-time strategy", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q3038744

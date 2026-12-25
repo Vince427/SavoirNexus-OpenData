@@ -104,6 +104,20 @@ observations:
       - source_url: https://store.steampowered.com/app/3564740/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3564740/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur where-winds-meet : Équilibrage wuxia sans vente de puissance de combat ni statistiques achetable en PvP."
+  - id: where-winds-meet:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Where Winds Meet intègre un vaste mode solo narratif qui exige une connexion permanente aux serveurs NetEase/Everstone sans mode hors-ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3564740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3564740/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur where-winds-meet : campagne solo requérant une connexion permanente aux serveurs NetEase."
 ---
 
 # Where Winds Meet

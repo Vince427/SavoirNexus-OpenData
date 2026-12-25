@@ -4,6 +4,7 @@ id: wikidata-q1809250
 title: "Mario Paint"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1809250
 published_by: /domains/games/orgs/nintendo

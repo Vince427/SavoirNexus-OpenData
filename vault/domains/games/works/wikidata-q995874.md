@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [rpg, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["real-time tactics", "tactical role-playing game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q995874

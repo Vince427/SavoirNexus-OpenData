@@ -6,6 +6,7 @@ lang: fr
 platforms: [web]
 platforms_source: ["cross-platform", "web browser"]
 genres: [rpg, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1061681

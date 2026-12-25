@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["macOS", "Microsoft Windows", "Wii"]
 genres: [action]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2634205

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["arcade video game", "Super Nintendo Entertainment System", "Sega Genesis"]
 genres: [fighting]
+game_modes: [co-op]
 genres_source: ["beat 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2568609

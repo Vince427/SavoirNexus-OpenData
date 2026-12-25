@@ -5,6 +5,7 @@ title: "Heavy Barrel"
 lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 genres: [shooter]
+game_modes: [single-player, co-op]
 coverage_status: heritage
 wikidata_id: Q3129137
 published_by: /domains/games/orgs/data-east

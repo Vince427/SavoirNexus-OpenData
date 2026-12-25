@@ -4,6 +4,7 @@ id: wikidata-q1139866
 title: "Dofus"
 lang: fr
 platforms: [pc]
+game_modes: [multiplayer, co-op]
 coverage_status: heritage
 wikidata_id: Q1139866
 developer: "Ankama"

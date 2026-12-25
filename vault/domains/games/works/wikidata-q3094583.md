@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "LGBT-themed video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q3094583

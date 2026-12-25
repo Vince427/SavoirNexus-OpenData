@@ -5,6 +5,7 @@ title: "Bomberman Max 2"
 lang: fr
 platforms: [pc]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q2909731

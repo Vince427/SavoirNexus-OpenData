@@ -5,6 +5,7 @@ title: "Kuon"
 lang: fr
 platforms: [pc]
 genres: [horror]
+game_modes: [single-player]
 genres_source: ["psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q2655757

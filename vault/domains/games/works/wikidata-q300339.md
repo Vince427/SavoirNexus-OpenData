@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "Metroidvania"]
 coverage_status: heritage
 wikidata_id: Q300339

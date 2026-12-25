@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo DS"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "visual novel"]
 coverage_status: heritage
 wikidata_id: Q567957

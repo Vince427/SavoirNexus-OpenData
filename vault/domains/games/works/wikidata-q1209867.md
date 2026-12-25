@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Sega Genesis", "Microsoft Windows", "Neo Geo", "3DO", "Game Boy", "Super Nintendo Entertainment System"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1209867

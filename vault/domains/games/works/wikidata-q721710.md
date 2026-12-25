@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Wii U", "Nintendo DS", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "visual novel"]
 coverage_status: heritage
 wikidata_id: Q721710

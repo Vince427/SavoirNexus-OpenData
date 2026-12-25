@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [rpg, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q4062662

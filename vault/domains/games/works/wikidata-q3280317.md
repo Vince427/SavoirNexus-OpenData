@@ -5,6 +5,7 @@ title: "Gradius Gaiden"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3280317

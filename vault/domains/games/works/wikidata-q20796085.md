@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q20796085
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q20796085
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q20796085 : consommation de War Energy en guerre de clubs et blocages par minuteries."
+  - id: wikidata-q20796085:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les chaînes de production multi-heures et le plafonnement étroit de l'entrepôt ralentissent fortement la croissance urbaine, contournables via les SimCash payants."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/SimCity_BuildIt
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/SimCity_BuildIt
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q20796085 : Les chaînes de production multi-heures et le plafonnement étroit de l'entrepôt ralentissent fortement la croissance urbaine, contournables v"
 ---
 
 # SimCity BuildIt

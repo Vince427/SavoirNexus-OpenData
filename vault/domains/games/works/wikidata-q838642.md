@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["mobile phone"]
 genres: [rpg, shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q838642

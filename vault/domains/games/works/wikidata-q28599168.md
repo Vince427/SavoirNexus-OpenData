@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q28599168
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28599168
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q28599168 (Yu-Gi-Oh! Duel Links) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q28599168:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les campagnes de connexion quotidienne progressives récompensent l'ouverture journalière par des tickets de cartes et Gemmes croissants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/601510/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/601510/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q28599168 : Les campagnes de connexion quotidienne progressives récompensent l'ouverture journalière par des tickets de cartes et Gemmes croissants."
 ---
 
 # Yu-Gi-Oh! Duel Links

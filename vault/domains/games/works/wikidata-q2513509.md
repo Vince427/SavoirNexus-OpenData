@@ -5,6 +5,7 @@ title: "Pro Wrestling"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2513509
 published_by: /domains/games/orgs/nintendo

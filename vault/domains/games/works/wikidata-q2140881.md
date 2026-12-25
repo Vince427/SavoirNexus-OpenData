@@ -5,6 +5,7 @@ title: "Vega Strike"
 lang: fr
 platforms: [pc]
 genres: [simulation, action]
+game_modes: [single-player, multiplayer]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: heritage

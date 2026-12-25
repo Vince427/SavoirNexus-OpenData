@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "DOS", "macOS", "Linux", "Microsoft Windows"]
 genres: [roguelike]
+game_modes: [single-player]
 genres_source: ["roguelike"]
 coverage_status: heritage
 wikidata_id: Q244140

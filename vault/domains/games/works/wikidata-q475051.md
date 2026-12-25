@@ -5,6 +5,7 @@ title: "The Activision Decathlon"
 lang: fr
 platforms: [retro]
 genres: [sports]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q475051
 published_by: /domains/games/orgs/activision

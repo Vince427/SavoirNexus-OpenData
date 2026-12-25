@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, playstation, retro]
 platforms_source: ["TurboGrafx-16", "Atari ST", "MSX", "arcade video game", "Amstrad CPC", "DOS", "PlayStation Portable", "Sega Genesis", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum", "macOS", "Microsoft Windows", "Linux"]
 genres: [fighting, platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["beat 'em up", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1355850

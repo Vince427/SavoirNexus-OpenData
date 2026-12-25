@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Atari Jaguar", "Sega Genesis"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1900111

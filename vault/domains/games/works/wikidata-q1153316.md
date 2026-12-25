@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q1153316
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q1153316
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q1153316 (Dragon Nest) [OBSERVED] : Action MMORPG F2P avec Dragon Coins / Eye Cash (monnaie payante), Pandora's Boxes (loot boxes), système de Fatigue (FTG) limitant les donjons quotidiens, et gelées de protection d'enchantement / costumes à statistiques pay-to-win."
+  - id: wikidata-q1153316:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau XIGNCODE3 (pilote noyau Ring 0 xhunter1.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/258700/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/258700/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q1153316 (Dragon Nest) : présence attestée de XIGNCODE3 sur la version PC."
 ---
 
 # Dragon Nest

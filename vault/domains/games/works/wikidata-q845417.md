@@ -5,6 +5,7 @@ title: "LSD"
 lang: fr
 platforms: [pc]
 genres: [action, adventure, simulation]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "walking simulator"]
 coverage_status: heritage
 wikidata_id: Q845417

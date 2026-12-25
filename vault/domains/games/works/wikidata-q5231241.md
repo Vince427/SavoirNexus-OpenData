@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["MSX", "arcade video game", "Nintendo Entertainment System", "Wii U"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["maze video game", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q5231241

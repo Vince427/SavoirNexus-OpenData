@@ -5,6 +5,7 @@ title: "Echo Night 2: The Lord of Nightmares"
 lang: fr
 platforms: [pc]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q20732394

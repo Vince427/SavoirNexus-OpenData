@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable"]
 genres: [hack-and-slash]
+game_modes: [single-player, multiplayer]
 genres_source: ["hack and slash", "crowd-combat video game"]
 coverage_status: heritage
 wikidata_id: Q1371574

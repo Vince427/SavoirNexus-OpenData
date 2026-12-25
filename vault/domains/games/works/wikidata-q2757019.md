@@ -5,6 +5,7 @@ title: "Volleyball"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2757019
 published_by: /domains/games/orgs/nintendo

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["macOS", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1979142

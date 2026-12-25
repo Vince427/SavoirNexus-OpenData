@@ -5,6 +5,7 @@ title: "Sonic Battle"
 lang: fr
 platforms: [pc]
 genres: [adventure, fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["adventure video game", "fighting game"]
 coverage_status: heritage
 wikidata_id: Q610923

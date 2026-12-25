@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Atari ST", "Apple IIGS", "Nintendo Entertainment System", "Amstrad CPC", "DOS", "Commodore 64", "macOS", "ZX Spectrum", "Microsoft Windows", "Linux"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "dungeon crawl", "urban crawl"]
 coverage_status: heritage
 wikidata_id: Q1415070

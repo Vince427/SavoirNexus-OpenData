@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Amstrad CPC", "Atari ST", "Super Nintendo Entertainment System", "DOS", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q508004

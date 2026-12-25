@@ -5,6 +5,7 @@ title: "PaRappa the Rapper"
 lang: fr
 platforms: [playstation]
 genres: [casual]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1340462
 published_by: /domains/games/orgs/sony-interactive-entertainment

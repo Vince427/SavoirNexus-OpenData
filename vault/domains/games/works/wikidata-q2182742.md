@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Atari ST", "Apple IIGS", "TurboGrafx-16", "Amstrad CPC", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2182742

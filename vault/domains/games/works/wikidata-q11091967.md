@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["NEC PC-8800 series", "TurboGrafx-16", "Super Nintendo Entertainment System", "MSX", "Sega Genesis"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q11091967

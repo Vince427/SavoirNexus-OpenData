@@ -5,6 +5,7 @@ title: "InuYasha: A Feudal Fairy Tale"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q761357

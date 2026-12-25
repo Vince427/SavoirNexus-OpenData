@@ -5,6 +5,7 @@ title: "Art Alive!"
 lang: fr
 platforms: [retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2864518
 published_by: /domains/games/orgs/tectoy

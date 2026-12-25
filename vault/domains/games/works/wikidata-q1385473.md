@@ -5,6 +5,7 @@ title: "Extreme-G"
 lang: fr
 platforms: [nintendo-switch]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1385473
 published_by: /domains/games/orgs/acclaim-entertainment

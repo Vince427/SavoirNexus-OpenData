@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["Sega Genesis", "Microsoft Windows", "Linux", "Classic Mac OS", "Amiga 1200", "Nintendo 64", "DOS", "macOS", "PlayStation 3"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "science fiction video game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q728061

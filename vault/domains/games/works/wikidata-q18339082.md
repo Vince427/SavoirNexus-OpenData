@@ -100,6 +100,62 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q18339082
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18339082
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18339082 (Fate/Grand Order) [OBSERVED] : RPG gacha mobile F2P (Aniplex) avec Saint Quartz (monnaie premium), invocations gacha aléatoires sur bannières temporaires FOMO, jauge d'AP (énergie) rechargeable et revives payants en Saint Quartz."
+  - id: wikidata-q18339082:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Fate/Grand Order est un RPG narratif strictement solo qui impose une connexion permanente aux serveurs Aniplex/Lasengle, sans aucun mode hors-ligne."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Fate/Grand_Order
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fate/Grand_Order
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Fate/Grand Order : RPG strictement solo dépendant d'une connexion permanente aux serveurs."
+  - id: wikidata-q18339082:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Saint Quartz de Fate/Grand Order sont vendus par paliers fixes (1, 5, 18, 41, 76, 167 SQ) incommensurables avec le coût de 30 SQ pour un tirage de 11."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Fate/Grand_Order
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fate/Grand_Order
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q18339082 : Les Saint Quartz de Fate/Grand Order sont vendus par paliers fixes (1, 5, 18, 41, 76, 167 SQ) incommensurables avec le coût de 30 SQ pour un"
+  - id: wikidata-q18339082:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le bonus de connexion hebdomadaire sur 7 jours croît jusqu'à un Ticket d'invocation au 7e jour et se réinitialise immédiatement au jour 1 dès une journée manquée."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Fate/Grand_Order
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fate/Grand_Order
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q18339082 : Le bonus de connexion hebdomadaire sur 7 jours croît jusqu'à un Ticket d'invocation au 7e jour et se réinitialise immédiatement au jour 1 dè"
+  - id: wikidata-q18339082:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Chaque bannière d'invocation affiche avant dépense le tableau complet des probabilités individuelles pour chaque Servant (1 % SSR) et Craft Essence ainsi que le seuil de garantie à 330 tirages."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Fate/Grand_Order
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fate/Grand_Order
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur wikidata-q18339082 : Chaque bannière d'invocation affiche avant dépense le tableau complet des probabilités individuelles pour chaque Servant (1 % SSR) et Craft"
 ---
 
 # Fate/Grand Order

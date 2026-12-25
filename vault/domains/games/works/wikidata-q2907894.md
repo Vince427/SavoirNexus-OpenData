@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube", "Nintendo DS"]
 genres: [action, adventure]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action-adventure game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2907894

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Portable", "Microsoft Windows"]
 genres: [adventure, horror]
+game_modes: [single-player]
 genres_source: ["visual novel", "hentai", "eroge", "horror anime and manga", "fantasy anime and manga"]
 coverage_status: heritage
 wikidata_id: Q856326

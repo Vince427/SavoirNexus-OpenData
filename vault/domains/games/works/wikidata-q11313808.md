@@ -5,6 +5,7 @@ title: "Super Puzzle Bobble 2"
 lang: fr
 platforms: [pc]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q11313808

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "macOS", "Microsoft Windows", "Linux"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["4X", "turn-based strategy video game", "hard science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q372412

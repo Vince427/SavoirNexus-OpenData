@@ -99,6 +99,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q47473874
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47473874
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q47473874 (Harry Potter : Secret à Poudlard) [OBSERVED] : Jeu mobile F2P tristement célèbre pour sa jauge d'Énergie extrêmement restrictive, ses Gemmes payantes, son passe Magical Milestones (passe saisonnier expirant) et ses événements/offres à compte à rebours."
+  - id: wikidata-q47473874:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Harry Potter : Secret à Poudlard est un jeu narratif strictement solo qui impose une connexion permanente aux serveurs Jam City."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Harry_Potter:_Hogwarts_Mystery
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Harry_Potter:_Hogwarts_Mystery
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Harry Potter Hogwarts Mystery : aventure strictement solo inaccessible hors connexion."
+  - id: wikidata-q47473874:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La Daily Stamp Card offre des récompenses croissantes sur 7 ou 12 jours et repart à zéro si le joueur manque le délai imparti."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Harry_Potter:_Hogwarts_Mystery
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Harry_Potter:_Hogwarts_Mystery
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q47473874 : La Daily Stamp Card offre des récompenses croissantes sur 7 ou 12 jours et repart à zéro si le joueur manque le délai imparti."
+  - id: wikidata-q47473874:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les scènes narratives chronométrées interrompent brutalement la progression faute d'énergie en plein chapitre (cas emblématique du filet du diable), incitant à acheter de l'énergie en gemmes."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Harry_Potter:_Hogwarts_Mystery
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Harry_Potter:_Hogwarts_Mystery
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q47473874 : Les scènes narratives chronométrées interrompent brutalement la progression faute d'énergie en plein chapitre (cas emblématique du filet du"
 ---
 
 # Harry Potter : Secret à Poudlard

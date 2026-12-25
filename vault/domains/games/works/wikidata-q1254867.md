@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Sharp X68000", "PC-FX", "NEC PC-9800 series", "Super Nintendo Entertainment System", "DOS", "Microsoft Windows"]
 genres: [adventure, rpg]
+game_modes: [single-player]
 genres_source: ["visual novel", "eroge", "tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1254867

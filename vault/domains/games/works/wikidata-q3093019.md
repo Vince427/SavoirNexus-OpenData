@@ -4,6 +4,7 @@ id: wikidata-q3093019
 title: "G-LOC: Air Battle"
 lang: fr
 platforms: [retro]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q3093019
 published_by: /domains/games/orgs/sega

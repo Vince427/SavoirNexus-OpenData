@@ -5,6 +5,7 @@ title: "Metroid Prime Pinball"
 lang: fr
 platforms: [nintendo-switch]
 genres: [board-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2553128
 published_by: /domains/games/orgs/nintendo

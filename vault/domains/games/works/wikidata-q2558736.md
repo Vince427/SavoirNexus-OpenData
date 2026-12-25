@@ -5,6 +5,7 @@ title: "Ace Combat: Distant Thunder"
 lang: fr
 platforms: [pc]
 genres: [action, simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "simulation video game", "flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2558736

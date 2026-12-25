@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["Classic Mac OS", "PlayStation Portable", "macOS", "Microsoft Windows"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["association football management game", "association football video game"]
 coverage_status: heritage
 wikidata_id: Q2726918

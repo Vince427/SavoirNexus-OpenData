@@ -5,6 +5,7 @@ title: "Deadly Skies"
 lang: fr
 platforms: [pc]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q2742856

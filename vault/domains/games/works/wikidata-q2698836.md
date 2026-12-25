@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, playstation]
 platforms_source: ["arcade video game", "PlayStation 3"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["rail shooter"]
 coverage_status: heritage
 wikidata_id: Q2698836

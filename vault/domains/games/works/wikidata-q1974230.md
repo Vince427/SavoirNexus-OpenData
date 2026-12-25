@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable"]
 genres: [action, adventure, fighting]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action-adventure game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1974230

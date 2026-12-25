@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["crossover fiction", "platform fighter"]
 coverage_status: heritage
 wikidata_id: Q870981

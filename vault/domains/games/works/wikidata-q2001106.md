@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "BeOS", "macOS", "Microsoft Windows", "Linux"]
 genres: [puzzle]
+game_modes: [multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2001106

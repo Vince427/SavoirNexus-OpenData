@@ -100,6 +100,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q1188904
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q1188904
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur the-elder-scrolls-online (Q1188904) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: the-elder-scrolls-online:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'abonnement ESO Plus se souscrit directement depuis la boutique en jeu, mais sa résiliation est impossible dans le jeu et exige de passer par le portail web externe account.elderscrollsonline.com (ou la facturation console) avec plusieurs étapes et alertes sur la perte du Sac d'artisanat."
+    evidence:
+      - source_url: https://help.elderscrollsonline.com/app/answers/detail/a_id/30715
+        archive_url: https://web.archive.org/web/20261224000000/https://help.elderscrollsonline.com/app/answers/detail/a_id/30715
+        quote: "Vérification [resiliation-difficile -> observed] sur the-elder-scrolls-online : résiliation d'ESO Plus impossible en jeu, déportée vers un portail externe avec écrans de rétention."
+  - id: the-elder-scrolls-online:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Couronnes sont vendues par lots fixes (750, 1 500, 3 000, 5 500, 14 000, 21 000) décalés des tarifs des montures, maisons et assistants (2 500, 4 000 ou 5 000 Couronnes)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/306130/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur the-elder-scrolls-online : Les Couronnes sont vendues par lots fixes (750, 1 500, 3 000, 5 500, 14 000, 21 000) décalés des tarifs des montures, maisons et assistants"
+  - id: the-elder-scrolls-online:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le calendrier mensuel de récompenses de connexion place les récompenses de plus forte valeur en fin de mois, rendant chaque jour manqué pénalisant pour atteindre le palier final."
+    evidence:
+      - source_url: https://store.steampowered.com/app/306130/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur the-elder-scrolls-online : Le calendrier mensuel de récompenses de connexion place les récompenses de plus forte valeur en fin de mois, rendant chaque jour manqué péna"
 ---
 
 # The Elder Scrolls Online

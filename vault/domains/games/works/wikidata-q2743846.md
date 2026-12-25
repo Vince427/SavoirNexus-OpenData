@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["feature phone", "arcade video game", "Sega Genesis", "Wii"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up", "vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q2743846

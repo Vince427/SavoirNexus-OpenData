@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1123896
 title: "True Love"
@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["NEC PC-9800 series", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["visual novel", "eroge", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q1123896

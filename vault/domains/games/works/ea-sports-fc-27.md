@@ -129,6 +129,20 @@ observations:
       - source_url: https://www.ea.com/games/ea-sports-fc/news/fc-pack-probabilities
         archive_url: https://web.archive.org/web/20260909091236/https://www.ea.com/games/ea-sports-fc/news/fc-pack-probabilities
         quote: "Audit Palier 2 [probabilites-opaques -> observed] sur ea-sports-fc-27 : probabilités Ultimate Team limitées à des tranches agrégées (< 1 %) sans pondération par carte."
+  - id: ea-sports-fc-27:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau EA Javelin Anticheat (pilote noyau Ring 0 EAAntiCheat.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://help.ea.com/en/help/pc/ea-anticheat/
+        archive_url: https://web.archive.org/web/20261224000000/https://help.ea.com/en/help/pc/ea-anticheat/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur ea-sports-fc-27 (EA SPORTS FC 27) : présence attestée de EA anticheat sur la version PC."
 ---
 
 # EA SPORTS FC 27

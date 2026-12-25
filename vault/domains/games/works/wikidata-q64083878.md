@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q64083878
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64083878
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q64083878 (Call of Duty : Modern Warfare) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q64083878:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Call of Duty: Modern Warfare (2019) impose sur PC (Battle.net / Steam) une connexion Internet permanente même pour jouer à sa campagne scénarisée solo."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2000950/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2000950/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Modern Warfare 2019 : connexion continue exigée sur PC y compris pour la campagne solo."
 ---
 
 # Call of Duty : Modern Warfare

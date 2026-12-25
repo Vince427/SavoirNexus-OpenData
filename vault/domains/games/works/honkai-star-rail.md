@@ -143,6 +143,34 @@ observations:
       - source_url: https://hsr.hoyoverse.com/en-us/home
         archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
         quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur honkai-star-rail : perte définitive des 90 Jades stellaires quotidiennes du Pass de ravitaillement en cas de journée sans connexion."
+  - id: honkai-star-rail:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau HoYoKProtect / mhyprot2 (pilote noyau Ring 0), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://areweanticheatyet.com/game/honkai-star-rail
+        archive_url: https://web.archive.org/web/20261219180413/https://areweanticheatyet.com/game/honkai-star-rail
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur honkai-star-rail (Honkai: Star Rail) : présence attestée de miHoYo Protect sur la version PC."
+  - id: honkai-star-rail:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Honkai: Star Rail est un RPG au tour par tour strictement solo qui impose une connexion Internet permanente aux serveurs HoYoverse pour lancer et jouer la moindre mission."
+    evidence:
+      - source_url: https://hsr.hoyoverse.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261224000000/https://hsr.hoyoverse.com/fr-fr/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur honkai-star-rail : RPG strictement solo imposant une connexion continue aux serveurs HoYoverse."
 ---
 
 # Honkai: Star Rail

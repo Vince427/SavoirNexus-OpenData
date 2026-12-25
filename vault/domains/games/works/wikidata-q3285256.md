@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["arcade video game", "Nintendo Entertainment System", "macOS", "Microsoft Windows", "Linux"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q3285256

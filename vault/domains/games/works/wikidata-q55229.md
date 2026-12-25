@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [action]
+game_modes: [single-player, co-op]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q55229

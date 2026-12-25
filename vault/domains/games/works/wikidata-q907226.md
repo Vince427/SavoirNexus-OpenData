@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Vita", "PlayStation 3", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "cyberpunk video game", "LGBT-themed video game", "video game with LGBT character", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q907226

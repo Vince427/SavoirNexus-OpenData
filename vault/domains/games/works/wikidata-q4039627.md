@@ -5,6 +5,7 @@ title: "Gotcha"
 lang: fr
 platforms: [arcade]
 genres: [puzzle]
+game_modes: [multiplayer]
 coverage_status: heritage
 wikidata_id: Q4039627
 published_by: /domains/games/orgs/atari

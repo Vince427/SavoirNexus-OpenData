@@ -4,6 +4,7 @@ id: wikidata-q4049259
 title: "Sega Superstars"
 lang: fr
 platforms: [pc]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q4049259
 published_by: /domains/games/orgs/sega

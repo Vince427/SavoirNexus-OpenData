@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["ZX Spectrum"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "arcade"]
 coverage_status: heritage
 wikidata_id: Q3503281

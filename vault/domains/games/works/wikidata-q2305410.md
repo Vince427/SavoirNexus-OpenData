@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo GameCube", "Nintendo DS", "PlayStation Portable", "macOS", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [co-op]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2305410

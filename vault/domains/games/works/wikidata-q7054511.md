@@ -5,6 +5,7 @@ title: "Soviet Strike"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shooter game"]
 coverage_status: heritage
 wikidata_id: Q7054511

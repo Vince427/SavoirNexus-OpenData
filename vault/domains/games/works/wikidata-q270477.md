@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["macOS", "Microsoft Windows", "PlayStation Portable"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "Puzz Loop clone"]
 coverage_status: heritage
 wikidata_id: Q270477

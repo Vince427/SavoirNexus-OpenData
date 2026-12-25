@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy", "Super Nintendo Entertainment System"]
 genres: [action]
+game_modes: [single-player, co-op]
 genres_source: ["action game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1368099

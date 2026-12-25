@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["IBM PC compatible", "arcade video game", "Game Boy", "Super Nintendo Entertainment System", "3DO", "TurboGrafx-16", "DOS", "Amiga CD32", "Commodore 64", "ZX Spectrum", "mobile phone", "Sega Genesis", "Wii"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["2D fighting game"]
 coverage_status: heritage
 wikidata_id: Q1133204

@@ -5,6 +5,7 @@ title: "Eternal Ring"
 lang: fr
 platforms: [pc]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q5402691

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy Color"]
 genres: [adventure, platformer]
+game_modes: [single-player]
 genres_source: ["adventure video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q4742157

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["OOParts", "DVD player", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["visual novel", "eroge", "drama anime and manga"]
 coverage_status: heritage
 wikidata_id: Q1817198

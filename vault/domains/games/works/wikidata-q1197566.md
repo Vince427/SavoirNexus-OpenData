@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Sharp X1", "SG-1000", "TurboGrafx-16", "Atari ST", "MSX", "Amstrad CPC", "Nintendo DS", "Famicom Disk System", "DOS", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [platformer, puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1197566

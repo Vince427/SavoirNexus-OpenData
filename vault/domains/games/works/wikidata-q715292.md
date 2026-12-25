@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo GameCube", "PlayStation 3", "mobile phone", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "action game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q715292

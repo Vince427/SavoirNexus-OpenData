@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Linux"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shooter game", "side-scrolling video game"]
 coverage_status: heritage
 wikidata_id: Q1412856

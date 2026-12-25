@@ -5,6 +5,7 @@ title: "W Wish"
 lang: fr
 platforms: [pc]
 genres: [casual]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2620632
 developer: "PrincessSoft"

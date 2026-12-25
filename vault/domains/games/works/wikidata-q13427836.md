@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q13427836
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13427836
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q13427836 (The Crew) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q13427836:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "The Crew imposait une connexion permanente aux serveurs Ubisoft même pour sa campagne solo ; la fermeture définitive des serveurs le 31 mars 2024 sans patch hors-ligne a rendu l'œuvre totalement injouable, déclenchant l'initiative européenne Stop Killing Games."
+    evidence:
+      - source_url: https://store.steampowered.com/app/241560/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/241560/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur The Crew : campagne solo liée aux serveurs Ubisoft, œuvre définitivement injouable depuis la fermeture du 31 mars 2024."
 ---
 
 # The Crew

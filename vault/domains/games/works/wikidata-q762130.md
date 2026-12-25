@@ -5,6 +5,7 @@ title: "The Chaos Engine"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q762130
 published_by: /domains/games/orgs/renegade-software

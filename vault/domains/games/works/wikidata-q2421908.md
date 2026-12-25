@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation, retro]
 platforms_source: ["TurboGrafx-16", "Super Nintendo Entertainment System", "PlayStation Portable", "Wii"]
 genres: [action, adventure, horror, platformer, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "action-adventure game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2421908

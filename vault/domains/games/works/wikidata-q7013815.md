@@ -5,6 +5,7 @@ title: "New York Nights: Success in the City"
 lang: fr
 platforms: [retro, ios]
 genres: [adventure, simulation]
+game_modes: [single-player]
 monetization_model: premium
 publication_status: released
 coverage_status: heritage

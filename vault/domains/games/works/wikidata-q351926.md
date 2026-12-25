@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Apple IIe", "MSX", "Commodore 64"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q351926

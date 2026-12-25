@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Oric Atmos", "Atari 7800", "Amstrad CPC", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q457957

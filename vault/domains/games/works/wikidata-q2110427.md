@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Amstrad CPC", "Commodore 64", "ZX Spectrum", "Sega Genesis"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2110427

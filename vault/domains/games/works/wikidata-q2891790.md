@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [fighting]
+game_modes: [multiplayer, co-op]
 genres_source: ["beat 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2891790

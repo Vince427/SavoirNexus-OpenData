@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["ZX Spectrum", "Commodore 64", "Classic Mac OS", "Amstrad CPC", "Apple IIGS", "DOS"]
 genres: [racing, sports]
+game_modes: [single-player]
 genres_source: ["racing video game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q2444507

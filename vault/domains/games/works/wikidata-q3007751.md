@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "Atari ST", "DOS", "Commodore 64", "Mac operating system", "Microsoft Windows"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "tactical role-playing game", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q3007751

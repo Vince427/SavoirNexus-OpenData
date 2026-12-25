@@ -5,6 +5,7 @@ title: "Yu-Gi-Oh! The Duelists of the Roses"
 lang: fr
 platforms: [pc]
 genres: [card-game]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2338382
 developer: "Konami"

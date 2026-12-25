@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari ST", "Amiga 1200", "Commodore 64", "Super Nintendo Entertainment System", "DOS", "Acorn Archimedes", "Sega Genesis"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q44346

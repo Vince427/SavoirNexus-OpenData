@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo GameCube", "Microsoft Windows"]
 genres: [adventure, platformer]
+game_modes: [single-player]
 genres_source: ["adventure video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q925748

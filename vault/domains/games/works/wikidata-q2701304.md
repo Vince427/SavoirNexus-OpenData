@@ -5,6 +5,7 @@ title: "Mario et la Machine à remonter le temps"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2701304
 published_by: /domains/games/orgs/mindscape

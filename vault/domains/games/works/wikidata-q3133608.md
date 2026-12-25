@@ -5,6 +5,7 @@ title: "Spider-Man 2 : La Revanche d'Electro"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q3133608

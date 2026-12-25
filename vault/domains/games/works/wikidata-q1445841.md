@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "Atari 7800", "DOS", "Commodore 64"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q1445841

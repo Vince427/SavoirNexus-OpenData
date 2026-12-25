@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["NEC PC-8800 series", "IBM Personal Computer", "Apple II series", "Famicom Disk System", "Commodore 64", "macOS", "Linux", "Microsoft Windows"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "sokoban video game"]
 coverage_status: heritage
 wikidata_id: Q605445

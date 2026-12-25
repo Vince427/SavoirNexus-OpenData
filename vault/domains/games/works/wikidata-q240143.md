@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Apple II series", "Atari ST", "Nintendo Entertainment System", "Commodore 64", "DOS", "macOS", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q240143

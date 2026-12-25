@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["personal computer", "Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["science fiction video game", "space flight simulation game", "space trading and combat game"]
 coverage_status: heritage
 wikidata_id: Q937066

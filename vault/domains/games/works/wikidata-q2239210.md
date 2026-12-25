@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Sega Genesis", "Microsoft Windows"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "pinball video game"]
 coverage_status: heritage
 wikidata_id: Q2239210

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [action, rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2734367

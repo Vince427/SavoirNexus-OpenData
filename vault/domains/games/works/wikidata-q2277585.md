@@ -5,6 +5,7 @@ title: "Drakengard 2"
 lang: fr
 platforms: [pc]
 genres: [action, rpg, simulation]
+game_modes: [single-player]
 genres_source: ["action role-playing game", "video game with LGBT character", "dark fantasy video game", "combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q2277585

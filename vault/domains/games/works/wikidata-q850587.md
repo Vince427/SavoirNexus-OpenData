@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["light-gun shooter", "vampire video game"]
 coverage_status: heritage
 wikidata_id: Q850587

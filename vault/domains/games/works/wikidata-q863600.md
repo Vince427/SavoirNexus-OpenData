@@ -5,6 +5,7 @@ title: "Metal Slug Advance"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q863600
 published_by: /domains/games/orgs/snk

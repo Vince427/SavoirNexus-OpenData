@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Nintendo 64", "DOS", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1300499

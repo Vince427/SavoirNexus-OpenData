@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Sega Genesis"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2712291

@@ -5,6 +5,7 @@ title: "Forza Motorsport"
 lang: fr
 platforms: [pc]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q1439326

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2022824
 title: "Saboteur"
@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Amstrad CPC", "macOS", "Commodore 64", "ZX Spectrum", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2022824

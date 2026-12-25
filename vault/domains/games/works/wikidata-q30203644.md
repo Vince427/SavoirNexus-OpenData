@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q30203644
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30203644
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q30203644 (NBA 2K18) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q30203644:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le mode carrière solo MyCAREER de NBA 2K18 dépendait de serveurs 2K permanents dont la fermeture le 18 janvier 2020 a rendu les sauvegardes solo définitivement inaccessibles."
+    evidence:
+      - source_url: https://support.2k.com/hc/en-us/articles/360039990773
+        archive_url: https://web.archive.org/web/20261224000000/https://support.2k.com/hc/en-us/articles/360039990773
+        quote: "Vérification [connexion-permanente-solo -> observed] sur NBA 2K18 : sauvegardes solo MyCAREER définitivement inaccessibles depuis janvier 2020."
 ---
 
 # NBA 2K18

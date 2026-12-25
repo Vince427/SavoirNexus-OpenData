@@ -6,6 +6,7 @@ lang: fr
 platforms: [web]
 platforms_source: ["web browser"]
 genres: [mmo]
+game_modes: [multiplayer]
 genres_source: ["massively multiplayer online game"]
 coverage_status: heritage
 wikidata_id: Q390223

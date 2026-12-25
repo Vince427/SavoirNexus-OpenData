@@ -5,6 +5,7 @@ title: "SimCity 2000"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [strategy]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1767176
 published_by: /domains/games/orgs/electronic-arts

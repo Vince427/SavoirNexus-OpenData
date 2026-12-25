@@ -5,6 +5,7 @@ title: "Microsoft FreeCell"
 lang: fr
 platforms: [pc]
 genres: [card-game]
+game_modes: [single-player]
 monetization_model: premium
 publication_status: released
 coverage_status: heritage

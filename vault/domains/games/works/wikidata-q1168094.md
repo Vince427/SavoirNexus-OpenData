@@ -5,6 +5,7 @@ title: "Tokimeki Memorial 3: Yakusoku no Ano Basho de"
 lang: fr
 platforms: [pc]
 genres: [adventure]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1168094
 published_by: /domains/games/orgs/konami

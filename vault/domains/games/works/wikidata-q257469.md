@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Apple IIGS", "Classic Mac OS", "Atari Jaguar", "Atari ST", "3DO", "Symbian", "Super Nintendo Entertainment System", "DOS", "Windows Mobile", "Sega Genesis", "macOS", "Microsoft Windows", "Linux"]
 genres: [action, adventure, platformer]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "science fiction video game", "cinematic platformer"]
 coverage_status: heritage
 wikidata_id: Q257469

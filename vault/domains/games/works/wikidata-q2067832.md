@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, playstation]
 platforms_source: ["arcade video game", "Nintendo GameCube", "PlayStation 3"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["3D fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2067832

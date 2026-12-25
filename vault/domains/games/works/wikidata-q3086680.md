@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q3086680

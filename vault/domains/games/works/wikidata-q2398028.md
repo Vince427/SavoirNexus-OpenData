@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["MSX", "Super Nintendo Entertainment System", "DOS", "Nintendo Entertainment System", "Sega Genesis"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["turn-based strategy video game", "turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q2398028

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["PowerPC 600"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q770585

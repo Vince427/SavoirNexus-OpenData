@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["OnLive", "Classic Mac OS", "macOS", "Microsoft Windows"]
 genres: [puzzle, strategy]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2736882

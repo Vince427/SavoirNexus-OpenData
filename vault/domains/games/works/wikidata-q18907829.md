@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Wii U", "Nintendo Entertainment System"]
 genres: [fighting]
+game_modes: [single-player, co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q18907829

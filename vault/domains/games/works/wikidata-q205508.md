@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Apple II", "Atari 7800", "Atari 5200", "Apple IIGS", "MSX", "Atari ST", "Amstrad CPC", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [action, sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "association football video game"]
 coverage_status: heritage
 wikidata_id: Q205508

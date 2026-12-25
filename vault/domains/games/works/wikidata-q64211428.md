@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q64211428
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q64211428
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q64211428 (Pokémon Masters EX) [OBSERVED] : RPG gacha mobile F2P (DeNA) : tirages gacha (**Sync Pair Scout** / Appel Duo), devise payante (**Gems** / Diamants payants), bannières Poké Fair / Master Fair temporaires, doublons augmentant le niveau de capacité (1/5 à 5/5) et jauge d'endurance (**Stamina**) rechargeable en Diamants."
+  - id: wikidata-q64211428:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Pokémon Masters EX est un RPG narratif principalement solo exigeant une connexion permanente aux serveurs DeNA / The Pokémon Company."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Pok%C3%A9mon_Masters_EX
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pok%C3%A9mon_Masters_EX
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Pokémon Masters EX : scénario solo dépendant en permanence des serveurs DeNA."
+  - id: wikidata-q64211428:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Propose des bonus de connexion quotidiens progressifs ainsi que des lots payants de Diamants délivrés quotidiennement sur 20 jours."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Pok%C3%A9mon_Masters_EX
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pok%C3%A9mon_Masters_EX
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q64211428 : Propose des bonus de connexion quotidiens progressifs ainsi que des lots payants de Diamants délivrés quotidiennement sur 20 jours."
 ---
 
 # Pokémon Masters EX

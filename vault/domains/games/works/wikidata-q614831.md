@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Amstrad CPC", "DOS", "ZX Spectrum", "Commodore 64", "macOS", "Microsoft Windows"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q614831

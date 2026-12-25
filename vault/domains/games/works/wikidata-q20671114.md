@@ -102,6 +102,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q20671114
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q20671114
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20671114 (For Honor) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q20671114:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/304390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/304390/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q20671114 (For Honor) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q20671114:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "For Honor exige une connexion Internet permanente aux serveurs Ubisoft y compris pour lancer et jouer sa campagne scénarisée strictement solo."
+    evidence:
+      - source_url: https://store.steampowered.com/app/304390/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/304390/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur For Honor : campagne histoire solo inaccessible hors connexion aux serveurs Ubisoft."
 ---
 
 # For Honor

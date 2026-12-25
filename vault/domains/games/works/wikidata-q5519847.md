@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Windows Phone", "Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q5519847

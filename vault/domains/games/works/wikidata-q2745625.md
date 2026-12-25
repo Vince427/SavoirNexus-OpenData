@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [action, strategy]
+game_modes: [single-player]
 genres_source: ["action game", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2745625

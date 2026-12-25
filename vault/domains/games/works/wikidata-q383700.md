@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, playstation]
 platforms_source: ["arcade video game", "PlayStation Portable", "PlayStation 3"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q383700

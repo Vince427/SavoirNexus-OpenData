@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "Microsoft Windows"]
 genres: [simulation, strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game", "educational video game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2291646

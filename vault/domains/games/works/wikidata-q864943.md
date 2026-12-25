@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Amiga 1200", "AmigaOS", "Classic Mac OS", "DOS", "macOS", "Microsoft Windows", "Linux"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q864943

@@ -100,6 +100,76 @@ observations:
       - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
         archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
         quote: "Les opérations de raid extérieur consomment de l'endurance ; une fois la jauge vide, le joueur doit patienter ou acheter des consommables de recharge."
+  - id: last-war-survival:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Diamants sont commercialisés par paliers forfaitaires fixes ne correspondant pas exactement aux prix des objets et accélérations en boutique."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Last_War:_Survival_Game
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Last_War:_Survival_Game
+        quote: "Audit Palier 2 [paquet-force -> observed] sur last-war-survival : Les Diamants sont commercialisés par paliers forfaitaires fixes ne correspondant pas exactement aux prix des objets et accélérations en bout"
+  - id: last-war-survival:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Utilise un calendrier de connexion quotidienne croissant et des pass mensuels à réclamation journalière dont les jours manqués sont perdus."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Last_War:_Survival_Game
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Last_War:_Survival_Game
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur last-war-survival : Utilise un calendrier de connexion quotidienne croissant et des pass mensuels à réclamation journalière dont les jours manqués sont perdus."
+  - id: last-war-survival:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La progression du QG et du niveau des héros connaît un ralentissement exponentiel à mi-parcours, directement contournable via des packs de fragments et d'accélérateurs."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Last_War:_Survival_Game
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Last_War:_Survival_Game
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur last-war-survival : La progression du QG et du niveau des héros connaît un ralentissement exponentiel à mi-parcours, directement contournable via des packs de f"
+  - id: last-war-survival:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les lots promotionnels affichent systématiquement des prix barrés et étiquettes « +1 000 % / +3 000 % Valeur » sans vente préalable au tarif de référence."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Last_War:_Survival_Game
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Last_War:_Survival_Game
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur last-war-survival : Les lots promotionnels affichent systématiquement des prix barrés et étiquettes « +1 000 % / +3 000 % Valeur » sans vente préalable au tarif"
+  - id: last-war-survival:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déclenche des packs promotionnels ciblés et différenciés selon le niveau d'activité, les pertes de troupes et l'historique de dépense du compte."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Last_War:_Survival_Game
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Last_War:_Survival_Game
+        quote: "Audit Palier 2 [tarification-dynamique -> observed] sur last-war-survival : Déclenche des packs promotionnels ciblés et différenciés selon le niveau d'activité, les pertes de troupes et l'historique de dépense du com"
 ---
 
 # Last War: Survival

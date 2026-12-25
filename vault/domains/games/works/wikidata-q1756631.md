@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["cross-platform"]
 genres: [roguelike]
+game_modes: [single-player]
 genres_source: ["roguelike"]
 coverage_status: heritage
 wikidata_id: Q1756631

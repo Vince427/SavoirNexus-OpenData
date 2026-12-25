@@ -5,6 +5,7 @@ title: "Google sur la piste du père Noël"
 lang: fr
 platforms: [web]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q22077991
 published_by: /domains/games/orgs/google

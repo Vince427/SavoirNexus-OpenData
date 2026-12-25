@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "computer wargame", "grand strategy wargame", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q1070633

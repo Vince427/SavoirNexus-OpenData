@@ -5,6 +5,7 @@ title: "PaRappa the Rapper 2"
 lang: fr
 platforms: [pc]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q3888350
 published_by: /domains/games/orgs/sony-interactive-entertainment

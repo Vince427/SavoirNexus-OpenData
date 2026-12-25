@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo 3DS", "Game Boy", "Nintendo Entertainment System", "Wii U"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q5182325

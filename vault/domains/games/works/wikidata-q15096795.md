@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q15096795
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q15096795
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q15096795 (Ace Combat Infinity) [OBSERVED] : Jeu PS3 F2P reposant sur des unités de Carburant (Stocked Fuel, jauge d'énergie vendue contre de l'argent réel pour jouer et multiplier les récompenses) et des contrats payants accélérant la recherche d'avions."
+  - id: wikidata-q15096795:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Ace Combat Infinity incluait une campagne solo scénarisée exigeant une connexion permanente aux serveurs Bandai Namco ; l'arrêt du service le 31 mars 2018 l'a rendu définitivement injouable."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Ace_Combat_Infinity
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Combat_Infinity
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Ace Combat Infinity : campagne solo rendue définitivement inaccessible par la coupure des serveurs le 31 mars 2018."
 ---
 
 # Ace Combat Infinity

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2491737

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q884761
 title: "Blockland"
@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [sandbox]
+game_modes: [single-player, multiplayer]
 genres_source: ["sandbox game"]
 coverage_status: heritage
 wikidata_id: Q884761

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Commodore International", "TurboGrafx-16", "CDTV", "Game Boy", "Atari ST", "Amstrad CPC", "Commodore 64", "ZX Spectrum", "Sega Genesis"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1929662

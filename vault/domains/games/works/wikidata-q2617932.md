@@ -5,6 +5,7 @@ title: "Duke Nukem Advance"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2617932

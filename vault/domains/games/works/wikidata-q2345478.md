@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["DOS", "Sega Genesis", "Microsoft Windows", "Sharp X68000", "TurboGrafx-16", "MSX", "Super Nintendo Entertainment System", "Nintendo Entertainment System"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2345478

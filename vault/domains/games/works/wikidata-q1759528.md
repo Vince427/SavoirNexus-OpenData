@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System", "Sega Genesis"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q1759528

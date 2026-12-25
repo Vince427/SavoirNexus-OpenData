@@ -98,6 +98,76 @@ observations:
       - source_url: https://www.microfun.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.microfun.com/
         quote: "Relevé d'audit [systeme-energie -> observed] sur gossip-harbor : jauge d'énergie bloquante contournable par achat de Gemmes."
+  - id: gossip-harbor-jeu-de-fusion:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Gemmes sont commercialisées par paquets forfaitaires fixes ne correspondant pas aux tarifs des recharges d'énergie et bulles d'objets, laissant un solde résiduel captif."
+    evidence:
+      - source_url: https://www.microfun.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.microfun.com/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur gossip-harbor-jeu-de-fusion : Les Gemmes sont commercialisées par paquets forfaitaires fixes ne correspondant pas aux tarifs des recharges d'énergie et bulles d'objets, l"
+  - id: gossip-harbor-jeu-de-fusion:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre des bonus de connexion quotidienne à paliers progressifs incitant à l'ouverture quotidienne de l'application."
+    evidence:
+      - source_url: https://www.microfun.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.microfun.com/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur gossip-harbor-jeu-de-fusion : Intègre des bonus de connexion quotidienne à paliers progressifs incitant à l'ouverture quotidienne de l'application."
+  - id: gossip-harbor-jeu-de-fusion:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les commandes avancées exigent des chaînes de fusion consommant plusieurs centaines d'unités d'énergie plafonnée à 100, poussant à l'achat de gemmes et recharges d'énergie."
+    evidence:
+      - source_url: https://www.microfun.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.microfun.com/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur gossip-harbor-jeu-de-fusion : Les commandes avancées exigent des chaînes de fusion consommant plusieurs centaines d'unités d'énergie plafonnée à 100, poussant à l'achat d"
+  - id: gossip-harbor-jeu-de-fusion:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les fenêtres promotionnelles affichent de façon récurrente des badges « x5 / x8 Valeur » et prix barrés sur des packs temporaires inédits."
+    evidence:
+      - source_url: https://www.microfun.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.microfun.com/
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur gossip-harbor-jeu-de-fusion : Les fenêtres promotionnelles affichent de façon récurrente des badges « x5 / x8 Valeur » et prix barrés sur des packs temporaires inédits."
+  - id: gossip-harbor-jeu-de-fusion:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Adapte dynamiquement les montants et compositions des offres pop-up d'énergie et de gemmes en fonction du comportement d'achat antérieur du compte."
+    evidence:
+      - source_url: https://www.microfun.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.microfun.com/
+        quote: "Audit Palier 2 [tarification-dynamique -> observed] sur gossip-harbor-jeu-de-fusion : Adapte dynamiquement les montants et compositions des offres pop-up d'énergie et de gemmes en fonction du comportement d'achat antérieur du"
 ---
 
 # Gossip Harbor : jeu de fusion

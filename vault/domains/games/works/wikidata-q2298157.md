@@ -5,6 +5,7 @@ title: "Harvest Moon: Back to Nature"
 lang: fr
 platforms: [pc]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["life simulation game"]
 coverage_status: heritage
 wikidata_id: Q2298157

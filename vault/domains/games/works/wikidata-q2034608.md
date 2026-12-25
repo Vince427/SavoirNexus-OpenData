@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Sega Genesis", "Microsoft Windows"]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2034608

@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q117716202
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q117716202
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur assassins-creed-shadows (Q117716202) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: assassins-creed-shadows:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre sur PC le DRM intrusif Denuvo Anti-Tamper (Denuvo Anti-tamper 5 a day machine activation limit) avec limite d'activation matérielle quotidienne, exigeant une validation en ligne périodique et contrôlant l'environnement matériel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3159330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3159330/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur assassins-creed-shadows (Assassin's Creed Shadows) : présence attestée de Denuvo Anti-Tamper sur la version PC."
+  - id: assassins-creed-shadows:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Crédits Helix sont commercialisés par paquets forfaitaires fixes décalés des prix des packs cosmétiques et d'équipement de la boutique Animus."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3159330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3159330/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur assassins-creed-shadows : Les Crédits Helix sont commercialisés par paquets forfaitaires fixes décalés des prix des packs cosmétiques et d'équipement de la boutique A"
 ---
 
 # Assassin's Creed Shadows

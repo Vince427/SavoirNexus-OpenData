@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "Mac operating system", "Microsoft Windows", "Linux"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q2517411

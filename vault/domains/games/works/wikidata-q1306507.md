@@ -15,6 +15,7 @@ published_by: /domains/games/orgs/innogames
 developer: "InnoGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-01
+cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/79/2a/d9792a7a-983b-8251-95e4-1f27435957fe/AppIcon-1x_U007epad-0-9-0-0-0-85-220-0.png/512x512bb.jpg
 tags: [jeu, audited, strategy]
 observations:
   - id: wikidata-q1306507:obs-coffre-aleatoire-01

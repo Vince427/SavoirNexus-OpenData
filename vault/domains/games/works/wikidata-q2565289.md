@@ -5,6 +5,7 @@ title: "DX-Ball"
 lang: fr
 platforms: [pc, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2565289
 metadata_provenance: "Wikidata (CC0)"

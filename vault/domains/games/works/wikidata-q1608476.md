@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation]
 platforms_source: ["Wii U", "PlayStation 3"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1608476

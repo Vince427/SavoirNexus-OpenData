@@ -99,6 +99,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q63789030
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63789030
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q63789030 (Arknights) [OBSERVED] : RPG tactique gacha mobile F2P : recrutement gacha (**Headhunting**), devises payantes (**Originite Prime** / **Orundum**), bannières limitées FOMO, doublons d'opérateurs (**Potentials**) et recharges payantes de la jauge d'énergie (**Sanity** / Santé mentale)."
+  - id: wikidata-q63789030:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Arknights est un jeu de tower defense RPG strictement solo exigeant une connexion permanente aux serveurs Hypergryph/Yostar."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Arknights
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Arknights
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Arknights : campagne solo inaccessible hors connexion aux serveurs Hypergryph/Yostar."
+  - id: wikidata-q63789030:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La Carte mensuelle payante octroie 200 Orundum par jour uniquement sur connexion quotidienne, chaque journée non réclamée étant définitivement perdue, en complément du calendrier mensuel."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Arknights
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Arknights
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q63789030 : La Carte mensuelle payante octroie 200 Orundum par jour uniquement sur connexion quotidienne, chaque journée non réclamée étant définitiveme"
+  - id: wikidata-q63789030:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les bannières Headhunting publient avant tirage les taux exacts (2 % 6 étoiles), la liste individuelle des opérateurs et la règle d'augmentation progressive après 50 tirages."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Arknights
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Arknights
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur wikidata-q63789030 : Les bannières Headhunting publient avant tirage les taux exacts (2 % 6 étoiles), la liste individuelle des opérateurs et la règle d'augmenta"
 ---
 
 # Arknights

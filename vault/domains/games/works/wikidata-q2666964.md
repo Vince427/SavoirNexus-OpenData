@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2666964
 title: "Gish"
@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [action, platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game", "platformer", "side-scrolling video game"]
 coverage_status: heritage
 wikidata_id: Q2666964

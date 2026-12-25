@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["interactive fiction"]
 coverage_status: heritage
 wikidata_id: Q3067738

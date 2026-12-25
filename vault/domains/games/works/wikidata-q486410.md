@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [mmo, rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["massively multiplayer online role-playing game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q486410

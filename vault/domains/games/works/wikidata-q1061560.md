@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Wii U"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["kart racing game"]
 coverage_status: heritage
 wikidata_id: Q1061560

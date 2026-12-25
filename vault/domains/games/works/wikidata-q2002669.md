@@ -5,6 +5,7 @@ title: "Rogue Trip: Vacation 2012"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2002669
 published_by: /domains/games/orgs/atari

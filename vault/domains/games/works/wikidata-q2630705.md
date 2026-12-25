@@ -5,6 +5,7 @@ title: "Conker: Live and Reloaded"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2630705

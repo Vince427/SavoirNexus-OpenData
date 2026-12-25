@@ -5,6 +5,7 @@ title: "Devil World"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q745044
 published_by: /domains/games/orgs/nintendo

@@ -5,6 +5,7 @@ title: "Akai Ito"
 lang: fr
 platforms: [pc]
 genres: [adventure, horror]
+game_modes: [single-player]
 genres_source: ["adventure video game", "yuri", "visual novel", "horror video game", "LGBT-themed video game", "yuri game"]
 coverage_status: heritage
 wikidata_id: Q994428

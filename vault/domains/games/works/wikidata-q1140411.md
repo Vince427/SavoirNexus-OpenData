@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation]
 platforms_source: ["Nintendo GameCube", "PlayStation 3"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["third-person shooter", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1140411

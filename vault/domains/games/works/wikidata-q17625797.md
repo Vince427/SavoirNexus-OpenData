@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q17625797
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q17625797
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q17625797 : jauge de Cœurs et Vies restreignant les tentatives sans recharge payante."
+  - id: wikidata-q17625797:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffuse des publicités vidéo plein écran de 15 à 30 secondes non sollicitées entre les questions et tours de roue, avec abonnement payant sans publicité."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Trivia_Crack
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Trivia_Crack
+        quote: "Vérification [publicite-intrusive -> observed] sur Trivia Crack : coupures vidéo plein écran imposées entre les manches et abonnement payant sans publicité."
 ---
 
 # Trivia Crack

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q811026

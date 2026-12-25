@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["BBC Micro", "Atari ST", "Amstrad CPC", "Commodore 64", "arcade video game", "DOS", "ZX Spectrum"]
 genres: [racing, shooter]
+game_modes: [single-player]
 genres_source: ["racing video game", "shoot 'em up", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q54334

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro, xbox]
 platforms_source: ["Xbox Series X and Series S", "Classic Mac OS", "Atari Jaguar CD", "Philips CD-i", "Nintendo 3DS", "Amiga 1200", "3DO", "Nintendo DS", "PlayStation Portable", "Pocket PC", "macOS", "Microsoft Windows"]
 genres: [adventure, puzzle]
+game_modes: [single-player]
 genres_source: ["adventure video game", "puzzle video game", "graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q6497116

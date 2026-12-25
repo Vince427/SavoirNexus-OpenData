@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["Atari 2600", "Amstrad CPC", "Atari 8-bit family", "arcade video game", "Atari Lynx", "Atari 7800", "Atari ST", "Nintendo Entertainment System", "DOS", "Commodore 64", "ZX Spectrum", "Wii"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer", "science fiction video game", "arcade"]
 coverage_status: heritage
 wikidata_id: Q1192318

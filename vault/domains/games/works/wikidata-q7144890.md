@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "macOS"]
 genres: [adventure, shooter]
+game_modes: [single-player]
 genres_source: ["adventure video game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q7144890

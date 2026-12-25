@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari Falcon", "Atari Jaguar", "Classic Mac OS", "Atari ST", "Amiga 1200", "3DO", "DOS", "Mac operating system"]
 genres: [simulation, survival]
+game_modes: [single-player]
 genres_source: ["survival game", "science fiction video game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q655376

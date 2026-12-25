@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Sega Genesis", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action game", "action-adventure game", "side-scrolling video game", "adventure video game"]
 coverage_status: heritage
 wikidata_id: Q599426

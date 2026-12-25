@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["CP System II", "arcade video game"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["video game with LGBT character", "gothic video game", "2D fighting game"]
 coverage_status: heritage
 wikidata_id: Q3341398

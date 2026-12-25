@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Apple Pippin", "Classic Mac OS", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["science fiction video game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2641836

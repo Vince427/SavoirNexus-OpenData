@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari 2600"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q17182655

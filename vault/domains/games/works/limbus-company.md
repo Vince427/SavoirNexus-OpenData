@@ -98,6 +98,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1973530
         archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
         quote: "Relevé d'audit [systeme-energie -> observed] sur limbus-company : jauge Enkephalin à régénération temporelle et recharge en Lunacy."
+  - id: limbus-company:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Limbus Company est un RPG tactique strictement solo dont l'accès au scénario et aux combats exige une connexion permanente aux serveurs Project Moon."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973530/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1973530/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur limbus-company : RPG strictement solo nécessitant une connexion permanente aux serveurs Project Moon."
+  - id: limbus-company:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les bannières d'Extraction publient avant tirage les probabilités exactes de chaque Identité (2,9 % 000) et E.G.O (1,3 %) ainsi que le système d'échange garanti."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1973530/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1973530/
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur limbus-company : Les bannières d'Extraction publient avant tirage les probabilités exactes de chaque Identité (2,9 % 000) et E.G.O (1,3 %) ainsi que le systè"
 ---
 
 # Limbus Company

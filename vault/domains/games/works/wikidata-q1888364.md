@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game", "Metroidvania"]
 coverage_status: heritage
 wikidata_id: Q1888364

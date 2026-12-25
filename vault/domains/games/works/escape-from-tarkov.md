@@ -137,7 +137,20 @@ observations:
       - source_url: https://www.escapefromtarkov.com/
         archive_url: https://web.archive.org/web/20241015000000/https://www.escapefromtarkov.com/
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> observed] sur escape-from-tarkov : Les éditions supérieures accordent dès le début de chaque wipe un conteneur sécurisé agrandi (Gamma 3x3), une réserve étendue et un équipement de départ supérieur en PvP."
-
+  - id: escape-from-tarkov:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3932890/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3932890/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur escape-from-tarkov (Escape from Tarkov) : présence attestée de BattlEye sur la version PC."
 ---
 
 # Escape from Tarkov

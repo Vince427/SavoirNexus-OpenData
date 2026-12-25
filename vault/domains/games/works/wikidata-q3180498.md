@@ -5,6 +5,7 @@ title: "Mega Man Battle Network 6"
 lang: fr
 platforms: [pc]
 genres: [rpg, strategy]
+game_modes: [single-player]
 genres_source: ["real-time tactics", "tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q3180498

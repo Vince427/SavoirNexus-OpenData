@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 3DS"]
 genres: [action, rpg]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q82050

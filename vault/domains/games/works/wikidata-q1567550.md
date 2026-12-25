@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Atari Lynx", "Atari 7800", "Atari 5200", "Atari 2600", "Nintendo Entertainment System", "DOS"]
 genres: [platformer]
+game_modes: [co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1567550

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["ColecoVision", "arcade video game"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1468720

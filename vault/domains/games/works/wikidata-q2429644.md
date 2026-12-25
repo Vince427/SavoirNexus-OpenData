@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, adventure, horror, survival]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "psychological horror fiction", "survival game"]
 coverage_status: heritage
 wikidata_id: Q2429644

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["MOTO Gamme", "Classic Mac OS", "Olivetti Prodest PC 128", "Apple IIGS", "Atari ST", "Amstrad CPC", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [adventure, simulation]
+game_modes: [single-player]
 genres_source: ["adventure video game", "simulation video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q88828

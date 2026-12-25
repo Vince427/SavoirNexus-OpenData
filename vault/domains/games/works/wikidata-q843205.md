@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [action, rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["action role-playing game", "crossover fiction", "card battle video game"]
 coverage_status: heritage
 wikidata_id: Q843205

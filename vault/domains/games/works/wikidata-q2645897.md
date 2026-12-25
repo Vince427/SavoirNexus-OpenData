@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Game Boy", "Nintendo Entertainment System", "Super Nintendo Entertainment System", "DOS", "Sega Genesis"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q2645897

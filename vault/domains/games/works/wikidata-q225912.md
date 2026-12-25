@@ -5,6 +5,7 @@ title: "Kingdom Hearts"
 lang: fr
 platforms: [pc]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "action role-playing game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q225912

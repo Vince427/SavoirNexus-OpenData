@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: mortal-kombat-11
 title: "Mortal Kombat 11"
@@ -97,6 +97,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q1
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q1
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur mortal-kombat-11 (Q1) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: mortal-kombat-11:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Mortal Kombat 11 verrouille ses principaux modes et progressions solo (la Krypte, les Tours du Temps, les récompenses de personnalisation et les monnaies gagnées en solo) derrière une connexion permanente aux serveurs Warner Bros."
+    evidence:
+      - source_url: https://store.steampowered.com/app/976310/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/976310/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur mortal-kombat-11 : Krypte, Tours du Temps et déblocages solo inaccessibles hors connexion."
 ---
 
 # Mortal Kombat 11

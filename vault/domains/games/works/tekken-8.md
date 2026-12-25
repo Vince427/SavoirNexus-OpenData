@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q105486599
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q105486599
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur tekken-8 (Q105486599) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: tekken-8:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Tekken Coins sont vendus par paliers forfaitaires à partir de 500 TC (500, 1 050, 2 120, 3 210, 5 350) alors que les costumes coûtent 400 TC, laissant systématiquement un solde résiduel de 100 TC."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1778820/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1778820/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur tekken-8 : Les Tekken Coins sont vendus par paliers forfaitaires à partir de 500 TC (500, 1 050, 2 120, 3 210, 5 350) alors que les costumes coûtent 40"
 ---
 
 # Tekken 8

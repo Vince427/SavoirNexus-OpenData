@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["TurboGrafx-16"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "Metroidvania"]
 coverage_status: heritage
 wikidata_id: Q627021

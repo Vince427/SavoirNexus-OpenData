@@ -5,6 +5,7 @@ title: "Kelly Slater's Pro Surfer"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2849654
 published_by: /domains/games/orgs/activision

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["ColecoVision", "Atari 7800", "Game & Watch series", "Atari 2600", "Nintendo Entertainment System", "Famicom Disk System", "Wii U", "Commodore 64"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2264301

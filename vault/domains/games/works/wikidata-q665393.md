@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["PC-FX", "Super Nintendo Entertainment System", "Sega Genesis", "Microsoft Windows"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q665393

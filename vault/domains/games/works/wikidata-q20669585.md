@@ -5,6 +5,7 @@ title: "Space Channel 5: Part 2"
 lang: fr
 platforms: [pc, playstation]
 genres: [casual]
+game_modes: [single-player, multiplayer, co-op]
 coverage_status: heritage
 wikidata_id: Q20669585
 published_by: /domains/games/orgs/sega

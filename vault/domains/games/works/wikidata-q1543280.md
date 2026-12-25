@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Amiga 1200", "3DO", "Classic Mac OS", "Amiga CD32", "Super Nintendo Entertainment System", "Nintendo DS", "DOS", "Mac operating system", "Sega Genesis", "Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q1543280

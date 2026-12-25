@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc]
 platforms_source: ["arcade video game", "Nintendo 64", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1873945

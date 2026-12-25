@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["WonderSwan"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1153454

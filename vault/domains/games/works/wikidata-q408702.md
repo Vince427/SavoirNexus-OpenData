@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q408702

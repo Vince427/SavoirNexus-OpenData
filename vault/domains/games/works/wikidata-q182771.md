@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo GameCube", "PlayStation Portable", "Nintendo DS", "macOS", "Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["life simulation game", "social simulation game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q182771

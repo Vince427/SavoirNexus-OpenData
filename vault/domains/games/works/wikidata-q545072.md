@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64", "Nintendo DS"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game", "vehicular combat game", "mascot racer", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q545072

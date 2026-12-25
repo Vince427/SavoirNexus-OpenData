@@ -5,6 +5,7 @@ title: "Ghost House"
 lang: fr
 platforms: [pc]
 genres: [action, platformer]
+game_modes: [single-player]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2350825

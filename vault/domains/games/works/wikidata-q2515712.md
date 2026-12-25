@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "DOS", "macOS", "Microsoft Windows"]
 genres: [adventure, puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2515712

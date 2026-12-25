@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari ST", "Atari 8-bit family", "Atari 5200", "Atari 2600"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["science fiction video game", "space simulator"]
 coverage_status: heritage
 wikidata_id: Q1136685

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Sega Genesis"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2741882

@@ -102,6 +102,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q17182512
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q17182512
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur hunt-showdown (Q17182512) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: hunt-showdown:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/594650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/594650/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur hunt-showdown (Hunt: Showdown 1896) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: hunt-showdown:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Blood Bonds sont vendus par paliers fixes (500, 1 150, 2 450, 4 000, 7 000) décalés des prix des chasseurs et équipements légendaires (700 à 1 000 Blood Bonds)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/594650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/594650/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur hunt-showdown : Les Blood Bonds sont vendus par paliers fixes (500, 1 150, 2 450, 4 000, 7 000) décalés des prix des chasseurs et équipements légendaires (7"
 ---
 
 # Hunt: Showdown 1896

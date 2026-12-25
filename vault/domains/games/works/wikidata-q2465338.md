@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [adventure, horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "psychological horror fiction", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q2465338

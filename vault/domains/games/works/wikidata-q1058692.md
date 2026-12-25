@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [hack-and-slash, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter", "hack and slash", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q1058692

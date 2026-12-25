@@ -5,6 +5,7 @@ title: "Omega Boost"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["science fiction video game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1648458

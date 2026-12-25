@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Atari ST", "Nintendo Entertainment System"]
 genres: [action, platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "action game"]
 coverage_status: heritage
 wikidata_id: Q2534019

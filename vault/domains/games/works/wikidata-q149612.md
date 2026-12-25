@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "Tron-like"]
 coverage_status: heritage
 wikidata_id: Q149612

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System"]
 genres: [fighting, platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["beat 'em up", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2016892

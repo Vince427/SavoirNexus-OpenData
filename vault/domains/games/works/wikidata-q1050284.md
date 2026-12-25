@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation]
 platforms_source: ["Nintendo GameCube", "PlayStation Portable", "PlayStation 3"]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q1050284

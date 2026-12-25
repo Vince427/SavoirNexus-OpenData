@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["Microsoft Windows", "Windows Phone", "Virtual Console", "Nintendo 3DS", "Nintendo GameCube", "arcade video game", "Nintendo DS", "mobile phone", "macOS", "Sega Genesis", "Linux"]
 genres: [adventure, platformer]
+game_modes: [single-player, co-op]
 genres_source: ["platformer", "adventure"]
 coverage_status: heritage
 wikidata_id: Q35627

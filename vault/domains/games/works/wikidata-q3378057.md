@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Microsoft Windows"]
 genres: [horror]
+game_modes: [single-player]
 genres_source: ["psychological horror fiction", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q3378057

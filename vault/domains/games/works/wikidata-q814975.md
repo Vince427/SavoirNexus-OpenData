@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro, web]
 platforms_source: ["Windows Phone", "Classic Mac OS", "Java Platform, Micro Edition", "macOS", "web browser", "Microsoft Windows", "Facebook"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q814975

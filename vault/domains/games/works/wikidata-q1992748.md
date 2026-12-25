@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Wii U", "Sega Genesis"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["cyberpunk video game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1992748

@@ -5,6 +5,7 @@ title: "Half-Life: Decay"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [multiplayer, co-op]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q796776

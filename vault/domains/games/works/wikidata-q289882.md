@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch]
 platforms_source: ["Nintendo GameCube", "arcade video game"]
 genres: [action, party, platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "platformer", "party video game", "arcade"]
 coverage_status: heritage
 wikidata_id: Q289882

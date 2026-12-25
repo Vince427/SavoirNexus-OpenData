@@ -5,6 +5,7 @@ title: "Neopets"
 lang: fr
 platforms: [web]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q569172
 published_by: /domains/games/orgs/viacom

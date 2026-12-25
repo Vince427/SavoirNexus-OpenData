@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, playstation]
 platforms_source: ["arcade video game", "PlayStation 3", "Microsoft Windows"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1326048

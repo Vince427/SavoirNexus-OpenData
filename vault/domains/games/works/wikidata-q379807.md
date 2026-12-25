@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["IBM PC compatible", "Microsoft Windows"]
 genres: [action, adventure, shooter]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "action game", "third-person shooter", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q379807

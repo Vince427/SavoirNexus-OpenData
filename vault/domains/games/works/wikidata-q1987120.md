@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q1987120
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q1987120
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q1987120 : sessions illimitées sans compteur d'attente."
+  - id: wikidata-q1987120:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'édition gratuite mobile diffuse des publicités vidéo interstitielles forcées entre les manches, supprimables uniquement par paiement ou abonnement Halfbrick+."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Fruit_Ninja
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fruit_Ninja
+        quote: "Vérification [publicite-intrusive -> observed] sur Fruit Ninja : coupures publicitaires vidéo automatiques entre les manches dans la version gratuite mobile."
 ---
 
 # Fruit Ninja

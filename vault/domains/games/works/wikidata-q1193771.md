@@ -15,6 +15,7 @@ published_by: /domains/games/orgs/bigpoint
 developer: "Bigpoint GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-18
+cover_url: https://cdn1.site-media.eu/images/976/26670312/seafight_teaser_1600x900-UVXqdwNdUWW8UUTn1SJD0w.jpg
 tags: [jeu, audited, mmo]
 observations:
   - id: wikidata-q1193771:obs-coffre-aleatoire-01

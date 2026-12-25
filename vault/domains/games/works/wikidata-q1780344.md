@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["TurboGrafx-16", "Amstrad CPC", "Atari ST", "arcade video game", "Commodore 64", "ZX Spectrum", "Sega Genesis", "Wii"]
 genres: [action, platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer", "action game", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1780344

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows", "Linux"]
 genres: [survival]
+game_modes: [multiplayer]
 genres_source: ["survival game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q20651107

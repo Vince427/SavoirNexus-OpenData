@@ -5,6 +5,7 @@ title: "Daredevil"
 lang: fr
 platforms: [pc]
 genres: [action, fighting]
+game_modes: [single-player]
 genres_source: ["action game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q26157664

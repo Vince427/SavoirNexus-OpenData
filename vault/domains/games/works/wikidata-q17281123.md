@@ -5,6 +5,7 @@ title: "La Dame de pique"
 lang: fr
 platforms: [pc]
 genres: [card-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q17281123
 published_by: /domains/games/orgs/xbox-game-studios

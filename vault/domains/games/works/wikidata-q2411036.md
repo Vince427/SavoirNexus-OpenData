@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "Commodore 64", "ZX Spectrum"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q2411036

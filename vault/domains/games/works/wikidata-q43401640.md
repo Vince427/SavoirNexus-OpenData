@@ -100,6 +100,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q43401640
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q43401640
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q43401640 (Gardenscapes) [OBSERVED] : Match-3 mobile F2P (Playrix) avec système de 5 vies (énergie), Pièces payantes, Golden Ticket (passe saisonnier), achat de boosters et coups supplémentaires, offres temporaires et coffres/roues aléatoires."
+  - id: wikidata-q43401640:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le bonus quotidien de connexion augmente au fil des jours consécutifs et se réinitialise en cas d'absence."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Gardenscapes:_New_Acres
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Gardenscapes:_New_Acres
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q43401640 : Le bonus quotidien de connexion augmente au fil des jours consécutifs et se réinitialise en cas d'absence."
+  - id: wikidata-q43401640:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Des pics de difficulté prononcés sur des niveaux à coups limités et jauge de 5 vies bloquent régulièrement l'avancée jusqu'à l'achat de coups supplémentaires et boosters."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Gardenscapes:_New_Acres
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Gardenscapes:_New_Acres
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q43401640 : Des pics de difficulté prononcés sur des niveaux à coups limités et jauge de 5 vies bloquent régulièrement l'avancée jusqu'à l'achat de coup"
+  - id: wikidata-q43401640:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les packs pop-up affichent des prix barrés et mentions « +300 % » sur des offres temporaires récurrentes sans tarif de référence durable."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Gardenscapes:_New_Acres
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Gardenscapes:_New_Acres
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur wikidata-q43401640 : Les packs pop-up affichent des prix barrés et mentions « +300 % » sur des offres temporaires récurrentes sans tarif de référence durable."
 ---
 
 # Gardenscapes

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["arcade video game", "Super Nintendo Entertainment System"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shooter game"]
 coverage_status: heritage
 wikidata_id: Q2534891

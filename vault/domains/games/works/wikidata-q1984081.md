@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Super Nintendo Entertainment System", "DOS", "Commodore 64", "Microsoft Windows"]
 genres: [action, adventure, platformer]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "adventure video game", "action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1984081

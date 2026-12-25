@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q5554520

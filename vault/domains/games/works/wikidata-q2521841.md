@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Sharp X68000", "Atari ST", "FM Towns", "NEC PC-9800 series", "Super Nintendo Entertainment System", "DOS", "Commodore 64"]
 genres: [rpg, strategy]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2521841

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["arcade video game", "Sega Genesis"]
 genres: [fighting, platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["beat 'em up", "platformer", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q3542597

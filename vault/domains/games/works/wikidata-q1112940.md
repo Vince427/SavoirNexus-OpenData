@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, playstation, retro]
 platforms_source: ["TurboGrafx-16", "MSX", "arcade video game", "Super Nintendo Entertainment System", "NEC PC-9800 series", "macOS", "PlayStation 3", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [puzzle]
+game_modes: [single-player, co-op]
 genres_source: ["falling block puzzle game", "match-three video game"]
 coverage_status: heritage
 wikidata_id: Q1112940

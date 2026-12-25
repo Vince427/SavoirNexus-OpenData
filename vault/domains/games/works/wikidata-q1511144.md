@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "TurboGrafx-16", "Super Nintendo Entertainment System", "DOS", "Wii", "Sega Genesis", "Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["life simulation game", "biological simulation video game"]
 coverage_status: heritage
 wikidata_id: Q1511144

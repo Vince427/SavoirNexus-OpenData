@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1688483

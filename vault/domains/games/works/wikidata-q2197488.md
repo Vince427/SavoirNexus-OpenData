@@ -5,6 +5,7 @@ title: "Sonic Labyrinth"
 lang: fr
 platforms: [pc]
 genres: [platformer, puzzle]
+game_modes: [single-player]
 genres_source: ["platformer", "puzzle-platformer", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q2197488

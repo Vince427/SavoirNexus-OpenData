@@ -5,6 +5,7 @@ title: "Spider Solitaire"
 lang: fr
 platforms: [pc]
 genres: [board-game, card-game]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2512977
 published_by: /domains/games/orgs/xbox-game-studios

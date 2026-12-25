@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["arcade video game", "Atari"]
 genres: [racing]
+game_modes: [multiplayer]
 genres_source: ["racing video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2006880

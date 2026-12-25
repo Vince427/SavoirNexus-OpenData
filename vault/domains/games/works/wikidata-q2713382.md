@@ -5,6 +5,7 @@ title: "Tron 2.0"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2713382
 published_by: /domains/games/orgs/disney-interactive-studios

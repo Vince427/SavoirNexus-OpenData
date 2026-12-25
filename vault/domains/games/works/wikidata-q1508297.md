@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [fighting]
+game_modes: [co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1508297

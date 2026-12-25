@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["ColecoVision", "Atari 2600"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3963055

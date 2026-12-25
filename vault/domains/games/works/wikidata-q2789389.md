@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Amiga CD32", "Amiga 1200", "Super Nintendo Entertainment System", "Commodore 64", "Sega Genesis"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2789389

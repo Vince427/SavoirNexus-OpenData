@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "Apple IIGS", "Apple II series", "DOS"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2787136

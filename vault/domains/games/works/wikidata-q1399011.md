@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation, retro]
 platforms_source: ["TurboGrafx-16", "Nintendo Entertainment System", "PlayStation Portable", "Wii U", "PlayStation 3", "Wii"]
 genres: [action, adventure, platformer]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1399011

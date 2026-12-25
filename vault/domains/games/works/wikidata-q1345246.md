@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [mmo, rpg, shooter]
+game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1345246

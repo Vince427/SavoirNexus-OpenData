@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Amstrad CPC", "MSX", "Atari ST", "Nintendo Entertainment System", "DOS", "Commodore 64", "ZX Spectrum", "Sega Genesis"]
 genres: [action, adventure, platformer]
+game_modes: [single-player]
 genres_source: ["adventure video game", "action-adventure game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2684056

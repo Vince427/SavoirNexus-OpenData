@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q623479
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q623479
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q623479 (Le Seigneur des anneaux Online) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q623479:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'abonnement récurrent VIP s'active facilement en boutique, tandis que son annulation impose un passage par le gestionnaire de compte externe à travers plusieurs étapes et écrans de rétention."
+    evidence:
+      - source_url: https://help.standingstonegames.com/hc/en-us/articles/115002036287
+        archive_url: https://web.archive.org/web/20261224000000/https://help.standingstonegames.com/hc/en-us/articles/115002036287
+        quote: "Vérification [resiliation-difficile -> observed] sur Le Seigneur des anneaux Online : résiliation VIP déportée vers un portail externe avec écrans de confirmation."
 ---
 
 # Le Seigneur des anneaux Online

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["Virtual Console", "Super Nintendo Entertainment System", "PlayStation Portable", "Microsoft Windows"]
 genres: [rpg, strategy]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q535940

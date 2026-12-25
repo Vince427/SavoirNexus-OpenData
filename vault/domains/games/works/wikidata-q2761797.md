@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Amstrad CPC", "Atari ST", "TurboGrafx-16", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [action, racing]
+game_modes: [single-player]
 genres_source: ["racing video game", "action game"]
 coverage_status: heritage
 wikidata_id: Q2761797

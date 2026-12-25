@@ -5,6 +5,7 @@ title: "Rocky"
 lang: fr
 platforms: [nintendo-switch]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q593897
 developer: "Rage Games"

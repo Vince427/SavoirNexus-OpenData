@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo DS"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2877093

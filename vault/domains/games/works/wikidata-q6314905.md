@@ -5,6 +5,7 @@ title: "Jurassic Park: Rampage Edition"
 lang: fr
 platforms: [retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q6314905
 published_by: /domains/games/orgs/sega

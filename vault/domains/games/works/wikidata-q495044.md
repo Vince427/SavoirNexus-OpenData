@@ -4,6 +4,7 @@ id: wikidata-q495044
 title: "Knight Online"
 lang: fr
 platforms: [pc]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q495044
 developer: "Noah System, Mgame"

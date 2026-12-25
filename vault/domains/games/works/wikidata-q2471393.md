@@ -5,6 +5,7 @@ title: "Crash Bandicoot 2: N-Tranced"
 lang: fr
 platforms: [pc]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2471393

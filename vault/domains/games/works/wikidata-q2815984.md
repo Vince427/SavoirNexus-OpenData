@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System", "Famicom Disk System"]
 genres: [platformer, shooter]
+game_modes: [single-player]
 genres_source: ["third-person shooter", "platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2815984

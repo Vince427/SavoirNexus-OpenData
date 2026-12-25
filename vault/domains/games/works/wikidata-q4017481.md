@@ -5,6 +5,7 @@ title: "WWE Survivor Series"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q4017481
 published_by: /domains/games/orgs/thq

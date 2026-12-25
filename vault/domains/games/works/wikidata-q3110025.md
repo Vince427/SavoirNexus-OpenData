@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [fighting, hack-and-slash]
+game_modes: [single-player, co-op]
 genres_source: ["side-scrolling beat 'em up", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q3110025

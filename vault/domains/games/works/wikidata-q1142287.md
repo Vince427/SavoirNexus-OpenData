@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["Amstrad CPC", "TurboGrafx-16", "MSX", "Atari ST", "arcade video game", "ZX Spectrum", "DOS", "Commodore 64", "Sega Genesis"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1142287

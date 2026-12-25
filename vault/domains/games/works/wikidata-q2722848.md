@@ -5,6 +5,7 @@ title: "Toy Commander"
 lang: fr
 platforms: [pc]
 genres: [action, adventure]
+game_modes: [single-player, multiplayer]
 genres_source: ["action-adventure game", "action game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q2722848

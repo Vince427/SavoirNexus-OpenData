@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["TurboGrafx-16", "arcade video game", "macOS", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["science fiction video game", "vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q2670750

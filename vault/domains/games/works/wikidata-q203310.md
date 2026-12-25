@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["Classic Mac OS", "macOS", "PlayStation 3", "Microsoft Windows", "Linux"]
 genres: [horror, shooter, survival]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "survival horror", "science fiction video game", "science fiction horror"]
 coverage_status: heritage
 wikidata_id: Q203310

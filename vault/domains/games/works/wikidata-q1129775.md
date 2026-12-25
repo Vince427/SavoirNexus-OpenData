@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1129775

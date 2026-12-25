@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari 800", "Apple II", "DOS", "Commodore 64"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2095418

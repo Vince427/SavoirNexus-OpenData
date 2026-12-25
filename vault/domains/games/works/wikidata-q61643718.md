@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q61643718
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q61643718
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q61643718 (New World) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q61643718:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1063730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1063730/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q61643718 (New World) : présence attestée de Easy Anti-Cheat sur la version PC."
 ---
 
 # New World

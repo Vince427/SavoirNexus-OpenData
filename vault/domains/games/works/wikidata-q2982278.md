@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation, retro]
 platforms_source: ["TurboGrafx-16", "PlayStation Portable", "Wii U", "Sega Genesis"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["pinball machine game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2982278

@@ -5,6 +5,7 @@ title: "ESPN NBA 2K5"
 lang: fr
 platforms: [pc]
 genres: [sports]
+game_modes: [single-player]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q2073648

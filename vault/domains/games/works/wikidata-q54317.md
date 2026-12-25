@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["ColecoVision", "BBC Micro", "Atari 5200", "Atari ST", "Amstrad CPC", "Acorn Electron", "Atari 2600", "Commodore 64", "arcade video game", "DOS", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q54317

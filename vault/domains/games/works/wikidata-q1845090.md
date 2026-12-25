@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64"]
 genres: [fighting, sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q1845090

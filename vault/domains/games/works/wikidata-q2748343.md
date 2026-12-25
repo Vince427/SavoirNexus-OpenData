@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy", "Super Nintendo Entertainment System", "Sega Genesis"]
 genres: [action, platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "action game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2748343

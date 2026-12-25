@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["N-Gage"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2081510

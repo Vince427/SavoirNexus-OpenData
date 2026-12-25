@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Amstrad CPC", "Atari 8-bit family", "Atari 7800", "Atari ST", "Apple II series", "Nintendo Entertainment System", "DOS", "ZX Spectrum", "Commodore 64", "Microsoft Windows"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2353348

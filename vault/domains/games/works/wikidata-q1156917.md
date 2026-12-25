@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube", "Wii"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["tennis video game"]
 coverage_status: heritage
 wikidata_id: Q1156917

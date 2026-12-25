@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro, xbox]
 platforms_source: ["Xbox Series X and Series S", "Nintendo Entertainment System", "Super Nintendo Entertainment System"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q81288

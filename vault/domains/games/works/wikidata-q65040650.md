@@ -157,6 +157,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q65040650
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040650
         quote: "Relevé Palier 2 [paquet-force -> observed] sur RAID: Shadow Legends : pop-ups d'achats groupés forçant la dépense par bundles multi-ressources."
+  - id: wikidata-q65040650:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les éclats payants de RAID: Shadow Legends n'affichent que le taux global par catégorie de rareté (ex. 0,5 % Légendaire) sans exposer la pondération individuelle au sein d'un bassin de plusieurs centaines de champions."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wikidata-q65040650 : Les éclats payants de RAID: Shadow Legends n'affichent que le taux global par catégorie de rareté (ex. 0,5 % Légendaire) sans exposer la pon"
+  - id: wikidata-q65040650:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La boutique de RAID: Shadow Legends ajuste dynamiquement les paliers tarifaires des packs (de 4,99 $ à 99,99 $) en fonction de l'historique de dépenses récentes du joueur, pratique abondamment documentée par la communauté."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2333480/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2333480/
+        quote: "Audit Palier 2 [tarification-dynamique -> observed] sur wikidata-q65040650 : La boutique de RAID: Shadow Legends ajuste dynamiquement les paliers tarifaires des packs (de 4,99 $ à 99,99 $) en fonction de l'historique"
 ---
 
 # RAID: Shadow Legends

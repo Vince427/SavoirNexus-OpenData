@@ -5,6 +5,7 @@ title: "Digimon Racing"
 lang: fr
 platforms: [pc]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q2712511

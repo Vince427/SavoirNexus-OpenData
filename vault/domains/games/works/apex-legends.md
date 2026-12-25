@@ -141,7 +141,20 @@ observations:
       - source_url: https://www.ea.com/games/apex-legends/about/frequently-asked-questions
         archive_url: https://web.archive.org/web/20261110221110/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur apex-legends : divulgation officielle des taux des Packs Apex (7,4 % Légendaire, 0,045 % Éclats Héritage) et garantie à 500 packs."
-
+  - id: apex-legends:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1172470/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172470/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur apex-legends (Apex Legends) : présence attestée de Easy Anti-Cheat sur la version PC."
 ---
 
 # Apex Legends

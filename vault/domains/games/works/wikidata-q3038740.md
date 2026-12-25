@@ -5,6 +5,7 @@ title: "Dragon Ball Z : L'Héritage de Goku 2"
 lang: fr
 platforms: [pc]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3038740

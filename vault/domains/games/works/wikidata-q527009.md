@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Linux", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [multiplayer]
 genres_source: ["4X"]
 coverage_status: heritage
 wikidata_id: Q527009

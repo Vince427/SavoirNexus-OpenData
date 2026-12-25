@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q19801811
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q19801811
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q19801811 : chaque morceau à la demande dans GHTV coûte un jeton Play achetable en Hero Cash."
+  - id: wikidata-q19801811:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Guitar Hero Live dépendait des serveurs GHTV pour près de 500 morceaux jouables en solo ; l'arrêt définitif de GHTV le 1er décembre 2018 sans alternative hors-ligne a amputé l'essentiel du catalogue solo acheté."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Guitar_Hero_Live
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Guitar_Hero_Live
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Guitar Hero Live : arrêt définitif du service GHTV le 1er décembre 2018 privant le jeu solo de l'essentiel de son catalogue."
 ---
 
 # Guitar Hero Live

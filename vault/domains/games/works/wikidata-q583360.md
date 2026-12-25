@@ -5,6 +5,7 @@ title: "Xenogears"
 lang: fr
 platforms: [pc]
 genres: [rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q583360

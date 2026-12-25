@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Sega Genesis"]
 genres: [racing]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["racing video game", "vehicular combat game", "crossover fiction", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2140297

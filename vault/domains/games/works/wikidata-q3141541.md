@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["TurboGrafx-16", "Wii U", "Sega Genesis"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q3141541

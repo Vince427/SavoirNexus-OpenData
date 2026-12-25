@@ -100,6 +100,48 @@ observations:
       - source_url: https://store.steampowered.com/app/2074920/
         archive_url: https://web.archive.org/web/20261107000000/https://store.steampowered.com/app/2074920/
         quote: "Les missions d'Infiltration et de Colosses sont accessibles sans restriction de jauge d'endurance horaire."
+  - id: the-first-descendant:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Nexon Game Security / BlackCipher (module noyau Ring 0) et Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2074920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2074920/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur the-first-descendant (The First Descendant) : présence attestée de Nexon Game Security+Easy Anti-Cheat sur la version PC."
+  - id: the-first-descendant:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "The First Descendant permet de jouer sa campagne et ses opérations en instance privée solo mais impose une connexion permanente aux serveurs Nexon."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2074920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2074920/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur the-first-descendant : instances privées solo dépendantes d'une connexion permanente aux serveurs Nexon."
+  - id: the-first-descendant:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le Calibre est vendu par paliers forfaitaires (250, 520, 1 060, 2 750, 5 750) décalés des prix de nombreux personnages et ensembles (300, 900, 1 050 ou 3 000 Calibre), forçant l'achat du lot supérieur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2074920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2074920/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur the-first-descendant : Le Calibre est vendu par paliers forfaitaires (250, 520, 1 060, 2 750, 5 750) décalés des prix de nombreux personnages et ensembles (300, 90"
 ---
 
 # The First Descendant

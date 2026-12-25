@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [racing, simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["vehicle simulation game", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q3016113

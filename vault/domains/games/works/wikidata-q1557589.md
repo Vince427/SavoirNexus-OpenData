@@ -5,6 +5,7 @@ title: "Mr. Do!"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1557589
 published_by: /domains/games/orgs/taito

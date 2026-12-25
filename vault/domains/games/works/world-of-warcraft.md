@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q131007
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q131007
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur world-of-warcraft (Q131007) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: world-of-warcraft:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Alors que la souscription s'effectue en deux clics depuis le lanceur Battle.net, la résiliation impose de passer par le portail web externe Gestion du compte, traversant plusieurs étapes incluant un questionnaire de départ et des écrans de rétention avant confirmation."
+    evidence:
+      - source_url: https://us.battle.net/support/en/article/30333
+        archive_url: https://web.archive.org/web/20261224000000/https://us.battle.net/support/en/article/30333
+        quote: "Vérification [resiliation-difficile -> observed] sur world-of-warcraft : asymétrie de parcours avec résiliation web externe, écrans de rétention et sondage obligatoire."
 ---
 
 # World of Warcraft

@@ -5,6 +5,7 @@ title: "Interstate '76"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1431368
 published_by: /domains/games/orgs/activision

@@ -143,6 +143,34 @@ observations:
       - source_url: https://zenless.hoyoverse.com/en-us/main
         archive_url: https://web.archive.org/web/20261222154028/https://zenless.hoyoverse.com/en-us/main
         quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur zenless-zone-zero : perte définitive des 90 Polychromes journaliers de l'Abonnement Inter-Nœud en cas de journée non connectée."
+  - id: zenless-zone-zero:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau HoYoKProtect / mhyprot2 (pilote noyau Ring 0)."
+    evidence:
+      - source_url: https://areweanticheatyet.com/game/zzz
+        archive_url: https://web.archive.org/web/20260519124038/https://areweanticheatyet.com/game/zzz
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur zenless-zone-zero (Zenless Zone Zero) : présence attestée de miHoYo Protect sur la version PC."
+  - id: zenless-zone-zero:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Zenless Zone Zero est un action-RPG principalement solo qui exige une liaison permanente aux serveurs HoYoverse, rendant toute session impossible hors connexion."
+    evidence:
+      - source_url: https://zenless.hoyoverse.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261224000000/https://zenless.hoyoverse.com/fr-fr/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur zenless-zone-zero : campagne solo impossible hors connexion aux serveurs HoYoverse."
 ---
 
 # Zenless Zone Zero

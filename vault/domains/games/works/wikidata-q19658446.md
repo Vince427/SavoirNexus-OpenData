@@ -101,6 +101,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q19658446
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q19658446
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q19658446 : réserve d'Énergie d'expédition et vies Match-3 rechargeables contre T-Cash."
+  - id: wikidata-q19658446:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La récompense quotidienne de connexion croît jusqu'au 5e jour (dont du T-Cash) et retombe au jour 1 dès une journée manquée."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Township_(video_game)
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Township_(video_game)
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q19658446 : La récompense quotidienne de connexion croît jusqu'au 5e jour (dont du T-Cash) et retombe au jour 1 dès une journée manquée."
+  - id: wikidata-q19658446:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les temps de fabrication, construction et les limites strictes de capacité de grange ralentissent nettement la progression en milieu de partie, contournables via le T-Cash payant."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Township_(video_game)
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Township_(video_game)
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q19658446 : Les temps de fabrication, construction et les limites strictes de capacité de grange ralentissent nettement la progression en milieu de part"
+  - id: wikidata-q19658446:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les remises sur les lots de T-Cash varient d'un compte à l'autre selon l'ancienneté et l'historique de dépenses récentes du joueur."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Township_(video_game)
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Township_(video_game)
+        quote: "Audit Palier 2 [tarification-dynamique -> observed] sur wikidata-q19658446 : Les remises sur les lots de T-Cash varient d'un compte à l'autre selon l'ancienneté et l'historique de dépenses récentes du joueur."
 ---
 
 # Township

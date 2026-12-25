@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [platformer]
+game_modes: [co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1108749

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [platformer, puzzle]
+game_modes: [single-player]
 genres_source: ["stealth game", "puzzle-platformer"]
 coverage_status: heritage
 wikidata_id: Q391468

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Apple II", "Amstrad CPC", "Atari ST", "Atari 2600", "ZX Spectrum", "Commodore 64", "Microsoft Windows"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q1142341

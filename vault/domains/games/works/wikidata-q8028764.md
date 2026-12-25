@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Sharp X1", "FM-7", "NEC PC-8800 series", "Apple II series", "NEC PC-9800 series", "DOS"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q8028764

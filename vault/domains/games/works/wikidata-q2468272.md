@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Linux", "Microsoft Windows"]
 genres: [adventure, puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "art game", "point-and-click adventure", "graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q2468272

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, playstation]
 platforms_source: ["Nintendo GameCube", "PlayStation Portable"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["vehicular combat game", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q869522

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Vita", "macOS", "PlayStation 3", "Microsoft Windows"]
 genres: [action, adventure, shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "third-person shooter", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2256398

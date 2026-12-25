@@ -114,6 +114,62 @@ observations:
       - source_url: https://apps.apple.com/fr/app/whiteout-survival/id1661263267
         archive_url: https://web.archive.org/web/20261117000000/https://apps.apple.com/fr/app/whiteout-survival/id1661263267
         quote: "Relevé UE [tarification-dynamique -> observed] sur whiteout-survival : packs contextuels personnalisés selon l'historique d'achats et les blocages de progression."
+  - id: whiteout-survival:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Gemmes et Étoiles de givre sont vendues par paliers forfaitaires décalés des prix des packs et améliorations VIP."
+    evidence:
+      - source_url: https://www.centurygames.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.centurygames.com/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur whiteout-survival : Les Gemmes et Étoiles de givre sont vendues par paliers forfaitaires décalés des prix des packs et améliorations VIP."
+  - id: whiteout-survival:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Combine un calendrier mensuel de présence croissante et une carte mensuelle VIP à réclamation quotidienne obligatoire."
+    evidence:
+      - source_url: https://www.centurygames.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.centurygames.com/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur whiteout-survival : Combine un calendrier mensuel de présence croissante et une carte mensuelle VIP à réclamation quotidienne obligatoire."
+  - id: whiteout-survival:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les temps de construction et recherche atteignent plusieurs jours puis semaines aux paliers avancés, contournables via des packs d'accélérateurs vendus en boutique."
+    evidence:
+      - source_url: https://www.centurygames.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.centurygames.com/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur whiteout-survival : Les temps de construction et recherche atteignent plusieurs jours puis semaines aux paliers avancés, contournables via des packs d'accélérat"
+  - id: whiteout-survival:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les packs de la boutique affichent en permanence des bandeaux « +2 000 % / +3 000 % Valeur » reposant sur une valorisation de référence jamais pratiquée séparément."
+    evidence:
+      - source_url: https://www.centurygames.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.centurygames.com/
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur whiteout-survival : Les packs de la boutique affichent en permanence des bandeaux « +2 000 % / +3 000 % Valeur » reposant sur une valorisation de référence jama"
 ---
 
 # Whiteout Survival

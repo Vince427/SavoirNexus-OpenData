@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "PDP-10", "Atari ST", "mainframe computer", "DOS", "Mac operating system", "Commodore 64", "Microsoft Windows", "Linux"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game", "computer wargame"]
 coverage_status: heritage
 wikidata_id: Q2669973

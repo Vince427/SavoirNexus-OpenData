@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube", "Wii U", "Wii"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1198484

@@ -104,6 +104,34 @@ observations:
       - source_url: https://store.steampowered.com/app/3061570/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3061570/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur persona-5-the-phantom-x : Contenu orienté solo et classements PvE sans duel joueur contre joueur en temps réel."
+  - id: persona-5-the-phantom-x:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Persona 5: The Phantom X est un JRPG solo imposant une connexion Internet permanente aux serveurs d'exploitation, sans aucun mode hors-ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3061570/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3061570/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur persona-5-the-phantom-x : JRPG solo requérant une connexion serveur permanente."
+  - id: persona-5-the-phantom-x:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Combine un calendrier de connexion quotidienne progressif et un pass mensuel à réclamation journalière dont les récompenses non collectées chaque jour sont perdues."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3061570/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3061570/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur persona-5-the-phantom-x : Combine un calendrier de connexion quotidienne progressif et un pass mensuel à réclamation journalière dont les récompenses non collectées c"
 ---
 
 # Persona 5: The Phantom X

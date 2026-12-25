@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q54913666
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q54913666
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur halo-infinite (Q54913666) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: halo-infinite:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1240440/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1240440/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur halo-infinite (Halo Infinite) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: halo-infinite:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Crédits Halo sont vendus par lots fixes (500, 1 000, 2 200, 5 600, 11 500) décalés des tarifs des ensembles d'armures (1 400, 1 600 ou 1 800 Crédits), créant un reliquat inutilisable."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1240440/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1240440/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur halo-infinite : Les Crédits Halo sont vendus par lots fixes (500, 1 000, 2 200, 5 600, 11 500) décalés des tarifs des ensembles d'armures (1 400, 1 600 ou 1"
 ---
 
 # Halo Infinite

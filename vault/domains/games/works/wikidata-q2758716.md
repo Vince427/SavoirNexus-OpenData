@@ -5,6 +5,7 @@ title: "Driver 2"
 lang: fr
 platforms: [pc]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["driving video game"]
 coverage_status: heritage
 wikidata_id: Q2758716

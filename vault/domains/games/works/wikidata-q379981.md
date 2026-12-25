@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Commodore VIC-20", "TRS-80 Model I", "Commodore 64", "ZX Spectrum"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q379981

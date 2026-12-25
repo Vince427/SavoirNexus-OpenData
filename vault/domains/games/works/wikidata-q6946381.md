@@ -101,6 +101,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q6946381
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q6946381
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q6946381 (My Singing Monsters) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q6946381:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "My Singing Monsters est un jeu musical de gestion d'îles strictement solo imposant une connexion permanente aux serveurs Big Blue Bubble."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1419170/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1419170/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur My Singing Monsters : gestion d'îles solo inaccessible sans connexion aux serveurs."
+  - id: wikidata-q6946381:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffuse sur mobile des publicités vidéo interstitielles forcées lors des changements d'îles tant que le joueur n'effectue aucun achat en argent réel."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/My_Singing_Monsters
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/My_Singing_Monsters
+        quote: "Vérification [publicite-intrusive -> observed] sur My Singing Monsters : interstitiels vidéo forcés lors de la navigation entre îles pour les comptes gratuits."
 ---
 
 # My Singing Monsters

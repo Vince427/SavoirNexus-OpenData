@@ -101,6 +101,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q10851671
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q10851671
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q10851671 : aucune jauge d'énergie limitant l'accès aux parties."
+  - id: wikidata-q10851671:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Microsoft Solitaire Collection requiert une connexion active aux serveurs Xbox/Microsoft pour accéder aux défis quotidiens, au Star Club et à la synchronisation de progression solo."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Microsoft_Solitaire_Collection
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Microsoft_Solitaire_Collection
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Microsoft Solitaire Collection : défis quotidiens et Star Club solo verrouillés hors connexion."
+  - id: wikidata-q10851671:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Impose dans sa version gratuite des coupures publicitaires vidéo obligatoires pouvant atteindre 30 secondes entre les parties de solitaire, supprimables uniquement via l'abonnement payant Premium Edition."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Microsoft_Solitaire_Collection
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Microsoft_Solitaire_Collection
+        quote: "Vérification [publicite-intrusive -> observed] sur Microsoft Solitaire Collection : publicités vidéo obligatoires entre les parties sans abonnement Premium."
+  - id: wikidata-q10851671:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'abonnement Microsoft Solitaire Premium Edition se souscrit directement depuis les écrans publicitaires du jeu, mais sa résiliation est absente du jeu et nécessite un passage sur le portail web externe account.microsoft.com/services."
+    evidence:
+      - source_url: https://support.microsoft.com/en-us/account-billing/cancel-a-microsoft-subscription-c2c6b021-35e2-377d-9312-907880222630
+        archive_url: https://web.archive.org/web/20261224000000/https://support.microsoft.com/en-us/account-billing/cancel-a-microsoft-subscription-c2c6b021-35e2-377d-9312-907880222630
+        quote: "Vérification [resiliation-difficile -> observed] sur Microsoft Solitaire Collection : résiliation de l'abonnement Premium absente du jeu et déportée vers le portail Microsoft."
 ---
 
 # Microsoft Solitaire Collection

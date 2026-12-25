@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["Siepen", "arcade video game", "N-Gage", "TurboGrafx-16", "MSX", "Super Nintendo Entertainment System", "Nintendo Entertainment System"]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q11286214

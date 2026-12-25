@@ -5,6 +5,7 @@ title: "Doshin the Giant"
 lang: fr
 platforms: [nintendo-switch]
 genres: [strategy]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2748216
 published_by: /domains/games/orgs/nintendo

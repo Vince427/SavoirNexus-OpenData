@@ -5,6 +5,7 @@ title: "Medal of Honor : Espionnage"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2547348

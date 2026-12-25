@@ -12,6 +12,7 @@ wikidata_id: Q1430264
 developer: "Mektek Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/en/d/d5/DP9-9996_Heavy_Gear_Blitz_Locked_%26_Loaded.png
 tags: [jeu, heritage, board-game, rpg, shooter]
 ---
 

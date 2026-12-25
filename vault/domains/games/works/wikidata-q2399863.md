@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Commodore 64", "Acorn Archimedes", "ZX Spectrum"]
 genres: [rpg, strategy]
+game_modes: [single-player]
 genres_source: ["dungeon crawl", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2399863

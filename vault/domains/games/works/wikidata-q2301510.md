@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2301510
 title: "Conquer Online"
@@ -11,6 +11,7 @@ coverage_status: heritage
 wikidata_id: Q2301510
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-14
+cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/b0/8f/7eb08fd0-8665-5914-b9cf-c3e8a9ab99e4/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
 tags: [jeu, heritage, mmo, rpg]
 ---
 

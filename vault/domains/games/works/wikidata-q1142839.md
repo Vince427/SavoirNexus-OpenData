@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["i-αppli", "S!Appli", "Sharp X1", "TurboGrafx-16", "FM-7", "Sharp X68000", "NEC PC-8800 series", "Apple IIGS", "MSX", "NEC PC-9800 series", "PlayStation Portable", "DOS", "Nintendo Entertainment System", "Nintendo DS", "Microsoft Windows"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1142839

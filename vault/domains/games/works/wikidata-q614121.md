@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Portable", "Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["visual novel", "kinetic novel", "post-apocalyptic video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q614121

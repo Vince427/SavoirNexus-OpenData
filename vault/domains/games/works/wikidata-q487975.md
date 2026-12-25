@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [fighting, mmo, platformer]
+game_modes: [multiplayer]
 genres_source: ["platformer", "fighting game", "side-scrolling video game", "massively multiplayer online game"]
 coverage_status: heritage
 wikidata_id: Q487975

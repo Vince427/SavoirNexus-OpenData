@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari ST", "Super Nintendo Entertainment System", "DOS", "Sega Genesis", "Acorn Archimedes", "macOS", "Microsoft Windows"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1486269

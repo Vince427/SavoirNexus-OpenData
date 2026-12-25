@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Nintendo DS"]
 genres: [rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["tactical role-playing game", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q2526022

@@ -5,6 +5,7 @@ title: "Black Belt"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2626447

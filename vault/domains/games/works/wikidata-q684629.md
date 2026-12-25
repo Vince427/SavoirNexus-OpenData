@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["MSX", "Amstrad CPC", "Atari ST", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q684629

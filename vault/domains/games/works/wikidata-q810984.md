@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["crossover fiction", "3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q810984

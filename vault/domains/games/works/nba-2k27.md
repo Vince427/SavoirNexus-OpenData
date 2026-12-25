@@ -104,6 +104,62 @@ observations:
       - source_url: https://store.steampowered.com/app/4356430/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4356430/
         quote: "Audit Palier 1 [avantage-competitif-payant -> observed] sur nba-2k27 : Dépense directe de VC pour accélérer les attributs de joueur et les effectifs compétitifs en modes PvP en ligne."
+  - id: nba-2k27:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "NBA 2K27 conditionne l'accès au mode carrière solo MyCAREER et à ses sauvegardes à une connexion permanente aux serveurs 2K soumis à une politique de fermeture périodique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4356430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4356430/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur nba-2k27 : progression solo MyCAREER entièrement dépendante des serveurs 2K."
+  - id: nba-2k27:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La Virtual Currency (VC) est vendue par lots forfaitaires fixes ne permettant pas de régler le montant exact d'un pack ou d'une amélioration MyPLAYER."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4356430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4356430/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur nba-2k27 : La Virtual Currency (VC) est vendue par lots forfaitaires fixes ne permettant pas de régler le montant exact d'un pack ou d'une amélioration"
+  - id: nba-2k27:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La courbe de coût en Virtual Currency pour faire progresser un personnage MyPLAYER de 60 à 99 OVR crée un mur de grind contournable par microtransactions de VC."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4356430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4356430/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur nba-2k27 : La courbe de coût en Virtual Currency pour faire progresser un personnage MyPLAYER de 60 à 99 OVR crée un mur de grind contournable par micr"
+  - id: nba-2k27:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les packs MyTEAM n'exposent que des probabilités agrégées par tranche de note globale (« < 2 % ») sans poids individuel par carte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/4356430/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4356430/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur nba-2k27 : Les packs MyTEAM n'exposent que des probabilités agrégées par tranche de note globale (« < 2 % ») sans poids individuel par carte."
 ---
 
 # NBA 2K27

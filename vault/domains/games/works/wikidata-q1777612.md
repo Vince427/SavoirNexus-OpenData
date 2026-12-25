@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["MSX", "TurboGrafx-16", "Amstrad CPC", "Commodore 64", "ZX Spectrum"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1777612

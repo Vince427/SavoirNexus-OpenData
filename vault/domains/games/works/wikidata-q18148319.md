@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q18148319
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18148319
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q18148319 : barre d'Énergie à 10 unités limitant les courses avec recharge payante."
+  - id: wikidata-q18148319:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffusait des publicités interstitielles plein écran forcées entre les courses sur la version gratuite mobile."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
+        quote: "Vérification [publicite-intrusive -> observed] sur Asphalt Overdrive : coupures publicitaires interstitielles forcées entre les manches."
 ---
 
 # Asphalt Overdrive

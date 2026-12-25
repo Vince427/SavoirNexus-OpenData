@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["macOS", "Sega Genesis", "Wii", "Microsoft Windows", "Linux"]
 genres: [action, platformer]
+game_modes: [single-player]
 genres_source: ["action game", "platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2378952

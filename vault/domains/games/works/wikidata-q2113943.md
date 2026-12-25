@@ -5,6 +5,7 @@ title: "Road Avenger"
 lang: fr
 platforms: [retro]
 genres: [adventure]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2113943
 published_by: /domains/games/orgs/data-east

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["TurboGrafx-16", "Atari ST", "Game Boy", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q374820

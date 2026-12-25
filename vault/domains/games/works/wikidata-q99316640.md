@@ -102,6 +102,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q99316640
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q99316640
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q99316640 (Riders Republic) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q99316640:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2290180/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2290180/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q99316640 (Riders Republic) : présence attestée de BattlEye sur la version PC."
+  - id: wikidata-q99316640:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Riders Republic verrouille la carrière solo, les événements et la sauvegarde de progression derrière une connexion permanente aux serveurs Ubisoft ; le mode hors-ligne Zen exclut la progression."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2290180/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2290180/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Riders Republic : carrière solo et progression inaccessibles sans liaison continue aux serveurs Ubisoft."
 ---
 
 # Riders Republic

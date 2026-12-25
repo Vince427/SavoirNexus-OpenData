@@ -5,6 +5,7 @@ title: "Montezuma's Revenge"
 lang: fr
 platforms: [pc, retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1946230
 metadata_provenance: "Wikidata (CC0)"

@@ -5,6 +5,7 @@ title: "Commandos : Le Sens du devoir"
 lang: fr
 platforms: [pc]
 genres: [action]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2568425
 published_by: /domains/games/orgs/eidos-interactive-corp

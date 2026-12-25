@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["TurboGrafx-16", "Atari ST", "Amstrad CPC", "Nintendo 3DS", "Nintendo Entertainment System", "arcade video game", "Commodore 64", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up", "rail shooter"]
 coverage_status: heritage
 wikidata_id: Q1707792

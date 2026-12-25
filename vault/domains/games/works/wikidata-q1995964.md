@@ -5,6 +5,7 @@ title: "MechWarrior"
 lang: fr
 platforms: [pc, retro]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1995964
 published_by: /domains/games/orgs/activision

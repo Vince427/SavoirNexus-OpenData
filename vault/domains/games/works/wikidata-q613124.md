@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q613124

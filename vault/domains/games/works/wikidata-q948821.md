@@ -15,6 +15,7 @@ published_by: /domains/games/orgs/electronic-arts
 developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-29
+cover_url: https://upload.wikimedia.org/wikipedia/ru/6/66/The_Sims_Castaway_Stories_%28%D0%BE%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0%29.jpg
 tags: [jeu, audited, simulation]
 observations:
   - id: wikidata-q948821:obs-coffre-aleatoire-01

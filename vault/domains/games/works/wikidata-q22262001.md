@@ -102,6 +102,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q22262001
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q22262001
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q22262001 (Brawlhalla) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q22262001:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/291550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/291550/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q22262001 (Brawlhalla) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q22262001:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Mammoth Coins de Brawlhalla sont vendus par paliers forfaitaires (140, 340, 540, 1 000, 1 600) décalés de nombreux skins et ensembles à 200 ou 300 Coins."
+    evidence:
+      - source_url: https://store.steampowered.com/app/291550/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/291550/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q22262001 : Les Mammoth Coins de Brawlhalla sont vendus par paliers forfaitaires (140, 340, 540, 1 000, 1 600) décalés de nombreux skins et ensembles à"
 ---
 
 # Brawlhalla

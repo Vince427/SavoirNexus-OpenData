@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["MSX", "Nintendo Entertainment System", "Famicom Disk System", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2001519

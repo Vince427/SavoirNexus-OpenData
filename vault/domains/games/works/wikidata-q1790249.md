@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari 7800", "Apple IIGS", "Atari ST", "MSX", "Atari 2600", "Amstrad CPC", "DOS", "Nintendo Entertainment System", "Famicom Disk System", "ZX Spectrum", "Commodore 64", "Sega Genesis"]
 genres: [sports]
+game_modes: [single-player]
 genres_source: ["winter sports video game"]
 coverage_status: heritage
 wikidata_id: Q1790249

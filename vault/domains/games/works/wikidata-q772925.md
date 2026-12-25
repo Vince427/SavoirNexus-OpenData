@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [adventure, rpg]
+game_modes: [single-player]
 genres_source: ["adventure video game", "role-playing video game", "dungeon crawl"]
 coverage_status: heritage
 wikidata_id: Q772925

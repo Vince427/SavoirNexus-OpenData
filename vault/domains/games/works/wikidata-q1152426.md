@@ -5,6 +5,7 @@ title: "Snake's Revenge"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [action]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1152426
 published_by: /domains/games/orgs/konami

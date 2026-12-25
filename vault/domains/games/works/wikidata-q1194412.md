@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Commodore 64", "TurboGrafx-16", "Nintendo Entertainment System"]
 genres: [fighting]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1194412

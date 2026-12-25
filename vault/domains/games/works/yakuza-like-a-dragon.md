@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q67201275
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q67201275
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur yakuza-like-a-dragon (Q67201275) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: yakuza-like-a-dragon:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre sur PC le DRM intrusif Denuvo Anti-Tamper (Denuvo Anti-Tamper), exigeant une validation en ligne périodique et contrôlant l'environnement matériel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1235140/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1235140/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur yakuza-like-a-dragon (Yakuza: Like a Dragon) : présence attestée de Denuvo Anti-Tamper sur la version PC."
 ---
 
 # Yakuza: Like a Dragon

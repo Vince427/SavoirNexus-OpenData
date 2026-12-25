@@ -5,6 +5,7 @@ title: "Blockade"
 lang: fr
 platforms: [arcade]
 genres: [puzzle]
+game_modes: [multiplayer]
 coverage_status: heritage
 wikidata_id: Q4927225
 developer: "Gremlin Industries"

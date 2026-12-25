@@ -5,6 +5,7 @@ title: "Alien Crush"
 lang: fr
 platforms: [playstation, retro]
 genres: [board-game]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q4726421
 published_by: /domains/games/orgs/nec

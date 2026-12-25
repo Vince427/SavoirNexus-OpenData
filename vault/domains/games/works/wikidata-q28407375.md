@@ -15,6 +15,7 @@ published_by: /domains/games/orgs/activision
 developer: "Faceroll Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-11-26
+cover_url: https://i.ytimg.com/vi/rjkVp8CqPuY/hqdefault.jpg
 tags: [jeu, audited, strategy]
 observations:
   - id: wikidata-q28407375:obs-coffre-aleatoire-01

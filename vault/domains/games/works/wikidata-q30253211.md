@@ -102,6 +102,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q30253211
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30253211
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q30253211 (Skull and Bones) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q30253211:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2853730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q30253211 (Skull and Bones) : présence attestée de BattlEye sur la version PC."
+  - id: wikidata-q30253211:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Skull and Bones impose une connexion Internet permanente aux serveurs Ubisoft même pour la navigation et les contrats joués en solitaire, sans mode hors-ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2853730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2853730/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Skull and Bones : connexion serveur permanente exigée même pour la progression en solo."
 ---
 
 # Skull and Bones

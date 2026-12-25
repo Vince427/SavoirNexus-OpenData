@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["PlayStation Portable", "Nintendo DS", "Microsoft Windows"]
 genres: [rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1639864

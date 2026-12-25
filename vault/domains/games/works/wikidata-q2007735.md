@@ -13,6 +13,7 @@ coverage_status: audited
 wikidata_id: Q2007735
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-18
+cover_url: https://upload.wikimedia.org/wikipedia/ru/f/f8/OMSI_%E2%80%93_Der_Omnibussimulator.png
 tags: [jeu, audited, simulation]
 observations:
   - id: wikidata-q2007735:obs-coffre-aleatoire-01

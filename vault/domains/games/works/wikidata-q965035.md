@@ -13,6 +13,7 @@ wikidata_id: Q965035
 developer: "Park ESM"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-01
+cover_url: https://upload.wikimedia.org/wikipedia/commons/2/2c/Logo_Operation7.png
 tags: [jeu, audited, shooter]
 observations:
   - id: wikidata-q965035:obs-coffre-aleatoire-01
@@ -99,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q965035
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q965035
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q965035 (Operation7) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q965035:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau X-Trap (pilote noyau Ring 0), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://areweanticheatyet.com/game/operation7
+        archive_url: https://web.archive.org/web/20250902072135/https://areweanticheatyet.com/game/operation7
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q965035 (Operation7) : présence attestée de X-Trap sur la version PC."
 ---
 
 # Operation7

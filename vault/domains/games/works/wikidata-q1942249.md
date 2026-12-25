@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [action, adventure, platformer, puzzle]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1942249

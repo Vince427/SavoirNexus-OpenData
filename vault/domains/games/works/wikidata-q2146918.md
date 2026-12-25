@@ -14,6 +14,7 @@ wikidata_id: Q2146918
 published_by: /domains/games/orgs/aeria-games
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/ru/7/72/Last_Chaos.jpg
 tags: [jeu, audited, mmo, rpg]
 observations:
   - id: wikidata-q2146918:obs-coffre-aleatoire-01

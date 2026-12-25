@@ -5,6 +5,7 @@ title: "Digger T. Rock"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q4397217
 developer: "Rare Ltd."

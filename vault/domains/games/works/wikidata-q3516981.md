@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["arcade video game", "Game Boy", "Nintendo Entertainment System"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["American football video game"]
 coverage_status: heritage
 wikidata_id: Q3516981

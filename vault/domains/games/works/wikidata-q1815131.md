@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["ColecoVision", "MSX", "Atari 5200", "Magnavox Odyssey 2", "Atari 2600", "PV-1000"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1815131

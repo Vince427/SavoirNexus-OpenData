@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q92464687
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q92464687
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur assassins-creed-valhalla (Q92464687) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: assassins-creed-valhalla:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre sur PC le DRM intrusif Denuvo Anti-Tamper (Denuvo Anti-tamper), exigeant une validation en ligne périodique et contrôlant l'environnement matériel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2208920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2208920/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur assassins-creed-valhalla (Assassin's Creed Valhalla) : présence attestée de Denuvo Anti-Tamper sur la version PC."
+  - id: assassins-creed-valhalla:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Crédits Helix sont vendus par paliers fixes (500, 1 050, 2 300, 4 200, 6 600) décalés des packs d'équipement à 1 500 ou 2 000 Crédits, laissant un reliquat captif."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2208920/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2208920/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur assassins-creed-valhalla : Les Crédits Helix sont vendus par paliers fixes (500, 1 050, 2 300, 4 200, 6 600) décalés des packs d'équipement à 1 500 ou 2 000 Crédits, l"
 ---
 
 # Assassin's Creed Valhalla

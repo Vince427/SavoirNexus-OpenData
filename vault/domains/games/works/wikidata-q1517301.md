@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["Atari 8-bit family", "Atari 5200", "ColecoVision", "Commodore VIC-20", "Atari 2600", "arcade video game", "Commodore 64"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1517301

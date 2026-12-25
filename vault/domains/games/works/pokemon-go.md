@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q20966579
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20966579
         quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur pokemon-go (Q20966579) : La participation aux raids est bridee a un passe gratuit par jour sans achat de passes premium."
+  - id: pokemon-go:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les PokéPièces sont vendues par paliers forfaitaires (100, 550, 1 200, 2 500, 5 200, 14 500) décalés des prix des boîtes promotionnelles (385, 999 ou 5 425 PokéPièces)."
+    evidence:
+      - source_url: https://pokemongolive.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://pokemongolive.com/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur pokemon-go : Les PokéPièces sont vendues par paliers forfaitaires (100, 550, 1 200, 2 500, 5 200, 14 500) décalés des prix des boîtes promotionnelles (38"
+  - id: pokemon-go:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les séries de 7 jours (Premier PokéStop et Première Capture du jour) croissent jusqu'au septième jour et se réinitialisent au jour 1 dès une journée manquée."
+    evidence:
+      - source_url: https://pokemongolive.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://pokemongolive.com/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur pokemon-go : Les séries de 7 jours (Premier PokéStop et Première Capture du jour) croissent jusqu'au septième jour et se réinitialisent au jour 1 dès une"
 ---
 
 # Pokémon GO

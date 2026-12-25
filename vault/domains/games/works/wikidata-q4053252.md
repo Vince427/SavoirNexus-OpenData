@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q4053252
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q4053252
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q4053252 (World of Warships) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q4053252:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Doublons de World of Warships sont vendus par paquets fixes décalés du prix exact des navires premium et camouflages en boutique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/552990/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/552990/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q4053252 : Les Doublons de World of Warships sont vendus par paquets fixes décalés du prix exact des navires premium et camouflages en boutique."
 ---
 
 # World of Warships

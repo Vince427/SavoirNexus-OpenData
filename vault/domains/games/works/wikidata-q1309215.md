@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64"]
 genres: [platformer]
+game_modes: [multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1309215

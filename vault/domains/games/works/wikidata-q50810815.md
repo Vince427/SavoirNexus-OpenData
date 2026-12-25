@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q50810815
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q50810815
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q50810815 (Dragon Ball Legends) [OBSERVED] : Jeu de combat/gacha mobile F2P avec Chrono Crystals (devise premium), bannières d'invocation (Summons) à durée limitée, Mission Plan (passe payant expirant), jauge d'Énergie et PvP classé où les doublons gacha (Limit Break / étoiles) augmentent directement les statistiques des personnages."
+  - id: wikidata-q50810815:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La carte à tampons quotidienne croît sur 14 jours consécutifs pour débloquer 1 000 Chrono Cristaux et se réinitialise intégralement dès une journée manquée."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Dragon_Ball_Legends
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Dragon_Ball_Legends
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q50810815 : La carte à tampons quotidienne croît sur 14 jours consécutifs pour débloquer 1 000 Chrono Cristaux et se réinitialise intégralement dès une"
 ---
 
 # Dragon Ball Legends

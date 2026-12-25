@@ -5,6 +5,7 @@ title: "Night Trap"
 lang: fr
 platforms: [pc, retro]
 genres: [adventure]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1323428
 published_by: /domains/games/orgs/sega

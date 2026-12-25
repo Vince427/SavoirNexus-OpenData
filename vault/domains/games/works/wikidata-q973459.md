@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["R4600", "Nintendo 64", "Super Nintendo Entertainment System", "Game Boy", "arcade video game"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["2D fighting game"]
 coverage_status: heritage
 wikidata_id: Q973459

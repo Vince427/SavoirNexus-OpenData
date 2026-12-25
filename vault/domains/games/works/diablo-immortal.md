@@ -201,7 +201,20 @@ observations:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
         archive_url: https://web.archive.org/web/20261117000000/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Relevé UE [probabilites-opaques -> observed] sur diablo-immortal : affichage limité à des tranches agrégées par nombre d'étoiles sans pondération transparente individuelle."
-
+  - id: diablo-immortal:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diablo Immortal impose une connexion permanente aux serveurs Blizzard/NetEase y compris pour toute sa campagne scénarisée jouée en solo."
+    evidence:
+      - source_url: https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261224000000/https://diabloimmortal.blizzard.com/fr-fr/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur diablo-immortal : campagne solo inaccessible sans connexion permanente aux serveurs Blizzard."
 ---
 
 # Diablo Immortal

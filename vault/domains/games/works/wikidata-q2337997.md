@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["FM Towns", "3DO", "Classic Mac OS", "DOS", "NEC PC-9800 series", "Mac operating system", "Microsoft Windows"]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q2337997

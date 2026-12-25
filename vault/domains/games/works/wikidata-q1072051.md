@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Virtual Console", "Super Nintendo Entertainment System", "Wii U"]
 genres: [platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q1072051

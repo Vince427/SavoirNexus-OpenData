@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Wii U"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["crossover fiction", "mascot racer", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q622386

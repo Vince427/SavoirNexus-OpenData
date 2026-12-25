@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Philips CD-i", "Apple IIGS", "CDTV", "Amstrad CPC", "Amiga CD32", "Atari ST", "DOS", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1182594

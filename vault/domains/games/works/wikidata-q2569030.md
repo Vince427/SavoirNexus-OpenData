@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["arcade video game", "macOS", "Sega Genesis", "Linux", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["side-scrolling beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2569030

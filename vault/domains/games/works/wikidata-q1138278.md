@@ -4,6 +4,7 @@ id: wikidata-q1138278
 title: "Flyff"
 lang: fr
 platforms: [pc]
+game_modes: [multiplayer]
 coverage_status: heritage
 wikidata_id: Q1138278
 metadata_provenance: "Wikidata (CC0)"

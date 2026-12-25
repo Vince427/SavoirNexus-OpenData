@@ -5,6 +5,7 @@ title: "Konami Wai Wai World"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q3275676
 published_by: /domains/games/orgs/konami

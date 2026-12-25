@@ -5,6 +5,7 @@ title: "Guitar Hero"
 lang: fr
 platforms: [pc]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q116578
 developer: "Harmonix Music Systems"

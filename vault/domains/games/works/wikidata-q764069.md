@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System", "arcade video game", "Wii U"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "light-gun shooter", "hunting video game"]
 coverage_status: heritage
 wikidata_id: Q764069

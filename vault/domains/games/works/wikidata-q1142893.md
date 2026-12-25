@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["Namco System 11", "arcade video game"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q1142893

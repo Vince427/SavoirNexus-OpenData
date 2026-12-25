@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q28224681
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28224681
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q28224681 (Dragon Ball Z: Dokkan Battle) [OBSERVED] : Jeu mobile gacha F2P de Bandai Namco avec Pierres Dragon (Dragon Stones), bannières d'invocation temporaires (Dokkan Fest), et jauge d'ACT/Stamina (systeme-energie)."
+  - id: wikidata-q28224681:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Dragon Ball Z: Dokkan Battle est un jeu de puzzle-RPG strictement solo exigeant une connexion permanente aux serveurs Bandai Namco."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Dragon_Ball_Z:_Dokkan_Battle
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Dragon_Ball_Z:_Dokkan_Battle
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Dokkan Battle : quêtes solo impossibles sans connexion continue aux serveurs Bandai Namco."
+  - id: wikidata-q28224681:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Maintient une série de connexions consécutives réinitialisée en cas d'absence ainsi qu'un abonnement quotidien aux Pierres Dragon nécessitant une connexion journalière."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Dragon_Ball_Z:_Dokkan_Battle
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Dragon_Ball_Z:_Dokkan_Battle
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q28224681 : Maintient une série de connexions consécutives réinitialisée en cas d'absence ainsi qu'un abonnement quotidien aux Pierres Dragon nécessitan"
 ---
 
 # Dragon Ball Z: Dokkan Battle

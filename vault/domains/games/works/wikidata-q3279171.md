@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["crossover fiction", "2D fighting game"]
 coverage_status: heritage
 wikidata_id: Q3279171

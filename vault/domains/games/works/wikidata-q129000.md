@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["collect-a-thon platformer", "Christmas video game", "3D platform game"]
 coverage_status: heritage
 wikidata_id: Q129000

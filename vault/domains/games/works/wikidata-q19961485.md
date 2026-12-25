@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q19961485
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19961485
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q19961485 (Gangstar: Vegas) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q19961485:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffuse des publicités vidéo interstitielles plein écran non sollicitées lors des retours aux menus et fins de missions sur mobile."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Gangstar_Vegas
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Gangstar_Vegas
+        quote: "Vérification [publicite-intrusive -> observed] sur Gangstar Vegas : vidéos interstitielles forcées entre les missions sur mobile."
 ---
 
 # Gangstar: Vegas

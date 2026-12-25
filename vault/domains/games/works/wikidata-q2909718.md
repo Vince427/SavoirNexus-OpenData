@@ -5,6 +5,7 @@ title: "Bomberman Kart"
 lang: fr
 platforms: [pc]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q2909718

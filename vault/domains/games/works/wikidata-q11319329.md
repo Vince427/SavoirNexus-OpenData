@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy", "Super Nintendo Entertainment System", "Nintendo Entertainment System"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["falling block puzzle game"]
 coverage_status: heritage
 wikidata_id: Q11319329

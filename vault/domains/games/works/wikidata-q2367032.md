@@ -5,6 +5,7 @@ title: "Twisted Metal 2"
 lang: fr
 platforms: [pc, playstation]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2367032
 published_by: /domains/games/orgs/sony-interactive-entertainment

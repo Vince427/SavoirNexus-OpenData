@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Super System", "Super Nintendo Entertainment System", "mobile phone", "Wii"]
 genres: [action, platformer]
+game_modes: [single-player]
 genres_source: ["action game", "god game", "city-building game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q343033

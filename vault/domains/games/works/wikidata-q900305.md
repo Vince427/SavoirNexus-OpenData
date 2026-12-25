@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["Super Nintendo Entertainment System", "PlayStation Portable", "Microsoft Windows"]
 genres: [rpg]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q900305

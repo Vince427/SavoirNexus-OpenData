@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, xbox]
 platforms_source: ["Xbox Series X and Series S", "macOS", "Microsoft Windows", "Linux"]
 genres: [action, hack-and-slash, rpg]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game", "hack and slash", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q804850

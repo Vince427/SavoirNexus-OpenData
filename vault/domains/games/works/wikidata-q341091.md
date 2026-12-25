@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [strategy]
+game_modes: [multiplayer]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q341091

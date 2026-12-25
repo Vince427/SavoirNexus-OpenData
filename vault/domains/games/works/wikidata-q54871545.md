@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q54871545
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54871545
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54871545 (NBA 2K19) [OBSERVED] : Monétisation omnprésente via la Virtual Currency (VC) et les MT : packs de cartes aléatoires en MyTEAM, offres temporaires à minuteur, amélioration payante directe des attributs de son joueur en MyCAREER / The Neighborhood (PvP pay-to-win) et jauges de Gatorade Boosts / contrats."
+  - id: wikidata-q54871545:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le mode carrière solo MyCAREER de NBA 2K19 exigeait une connexion permanente aux serveurs 2K et est devenu définitivement injouable après leur coupure le 31 décembre 2020."
+    evidence:
+      - source_url: https://support.2k.com/hc/en-us/articles/360039990773
+        archive_url: https://web.archive.org/web/20261224000000/https://support.2k.com/hc/en-us/articles/360039990773
+        quote: "Vérification [connexion-permanente-solo -> observed] sur NBA 2K19 : mode solo MyCAREER définitivement perdu depuis l'arrêt des serveurs 2K fin 2020."
 ---
 
 # NBA 2K19

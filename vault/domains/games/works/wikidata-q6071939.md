@@ -5,6 +5,7 @@ title: "Pepsiman"
 lang: fr
 platforms: [pc]
 genres: [action, platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "action game"]
 coverage_status: heritage
 wikidata_id: Q6071939

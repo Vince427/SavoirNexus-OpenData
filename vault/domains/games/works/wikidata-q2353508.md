@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Sega Genesis"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2353508

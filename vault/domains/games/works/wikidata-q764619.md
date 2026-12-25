@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Virtual Boy"]
 genres: [sports]
+game_modes: [single-player]
 genres_source: ["sports video game", "squash video game"]
 coverage_status: heritage
 wikidata_id: Q764619

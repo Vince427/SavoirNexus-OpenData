@@ -4,6 +4,7 @@ id: wikidata-q164478
 title: "Circus"
 lang: fr
 platforms: [arcade, retro]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q164478
 published_by: /domains/games/orgs/exidy

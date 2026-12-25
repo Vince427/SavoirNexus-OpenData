@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["PlayStation Vita", "DOS", "PlayStation 3"]
 genres: [action]
+game_modes: [single-player, co-op]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q965458

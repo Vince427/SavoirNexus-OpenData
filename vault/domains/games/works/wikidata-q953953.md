@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [action, shooter, simulation]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "action game", "tactical shooter", "shooter game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q953953

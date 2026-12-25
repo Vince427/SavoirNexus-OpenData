@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [horror]
+game_modes: [single-player]
 genres_source: ["psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q2287670

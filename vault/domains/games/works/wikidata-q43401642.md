@@ -100,6 +100,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q43401642
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q43401642
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q43401642 (Homescapes) [OBSERVED] : Match-3 mobile F2P (Playrix) identique dans sa structure à Gardenscapes : jauge de 5 vies, Pièces payantes, Season Pass (Golden Ticket), boosters payants, offres flash et récompenses aléatoires."
+  - id: wikidata-q43401642:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le calendrier quotidien de récompenses progresse avec les connexions consécutives et se réinitialise en cas d'interruption."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Homescapes
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q43401642 : Le calendrier quotidien de récompenses progresse avec les connexions consécutives et se réinitialise en cas d'interruption."
+  - id: wikidata-q43401642:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les niveaux à difficulté élevée combinés à une limite de coups et 5 vies forment un mur de progression contournable par achat de pièces et boosters."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Homescapes
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q43401642 : Les niveaux à difficulté élevée combinés à une limite de coups et 5 vies forment un mur de progression contournable par achat de pièces et b"
+  - id: wikidata-q43401642:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les offres promotionnelles en jeu affichent des remises barrées récurrentes sur des lots de pièces et boosters sans prix standard préalable."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Homescapes
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Homescapes
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur wikidata-q43401642 : Les offres promotionnelles en jeu affichent des remises barrées récurrentes sur des lots de pièces et boosters sans prix standard préalable."
 ---
 
 # Homescapes

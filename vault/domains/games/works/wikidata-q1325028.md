@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1325028
 title: "Elasto Mania"
@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [puzzle, simulation]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["puzzle video game", "motorcycle simulation game"]
 coverage_status: heritage
 wikidata_id: Q1325028

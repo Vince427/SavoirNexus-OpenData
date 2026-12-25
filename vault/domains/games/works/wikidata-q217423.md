@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro, xbox]
 platforms_source: ["Xbox Series X and Series S", "Classic Mac OS", "Nintendo 64", "Microsoft Windows", "Linux"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q217423

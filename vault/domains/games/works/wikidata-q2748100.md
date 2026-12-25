@@ -5,6 +5,7 @@ title: "Olympic Summer Games: Atlanta 1996"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2748100
 published_by: /domains/games/orgs/us-gold

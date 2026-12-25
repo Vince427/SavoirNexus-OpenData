@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Neo Geo"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q1145282

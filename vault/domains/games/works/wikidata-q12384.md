@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["Intellivision", "Apple II", "Nintendo e-Reader", "ColecoVision", "Coleco", "Commodore VIC-20", "Amstrad CPC", "Texas Instruments TI-99/4A", "MSX", "Atari 7800", "Atari 8-bit family", "Game & Watch series", "IBM Personal Computer", "Atari 2600", "arcade video game", "DOS", "Nintendo Entertainment System", "Famicom Disk System", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q12384

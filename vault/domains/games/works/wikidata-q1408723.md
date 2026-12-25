@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 64"]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "action game", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1408723

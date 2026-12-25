@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [horror, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q817163

@@ -5,6 +5,7 @@ title: "Tear Ring Saga"
 lang: fr
 platforms: [pc]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2347711

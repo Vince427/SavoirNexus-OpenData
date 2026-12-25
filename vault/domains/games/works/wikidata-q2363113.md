@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["B movie", "fighting game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2363113

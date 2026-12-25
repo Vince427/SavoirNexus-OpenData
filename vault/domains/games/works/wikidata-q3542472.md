@@ -5,6 +5,7 @@ title: "Tux Typing"
 lang: fr
 platforms: [pc]
 genres: [puzzle, casual]
+game_modes: [single-player]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: heritage

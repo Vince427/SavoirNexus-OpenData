@@ -5,6 +5,7 @@ title: "Bubsy 3D: Furbitten Planet"
 lang: fr
 platforms: [pc]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2927403

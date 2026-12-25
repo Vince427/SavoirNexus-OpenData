@@ -5,6 +5,7 @@ title: "Terminator 3 : Le Soulèvement des machines"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q3984434

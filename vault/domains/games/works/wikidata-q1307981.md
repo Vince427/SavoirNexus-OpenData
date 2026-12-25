@@ -5,6 +5,7 @@ title: "Einhänder"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["post-apocalyptic video game", "science fiction video game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1307981

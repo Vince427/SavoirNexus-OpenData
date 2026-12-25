@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q483207
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q483207
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q483207 (The Exiled Realm of Arborea) [OBSERVED] : MMORPG avec EMP / Tera Thalers (monnaie premium), Loot Boxes de montures/matériaux, Battle Pass dans ses dernières années, système de Production Points / Adventure Coins (énergie d'artisanat/donjons) et matériaux d'enchantement payants."
+  - id: wikidata-q483207:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau XIGNCODE3 (pilote noyau Ring 0 xhunter1.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/212740/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/212740/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q483207 (The Exiled Realm of Arborea) : présence attestée de XIGNCODE3 sur la version PC."
 ---
 
 # The Exiled Realm of Arborea

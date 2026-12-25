@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["third-person shooter", "neo-noir video game"]
 coverage_status: heritage
 wikidata_id: Q1175156

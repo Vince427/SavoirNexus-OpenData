@@ -5,6 +5,7 @@ title: "WWE Raw"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2636640
 published_by: /domains/games/orgs/thq

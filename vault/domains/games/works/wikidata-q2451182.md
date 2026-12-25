@@ -5,6 +5,7 @@ title: "Armored Core: Master of Arena"
 lang: fr
 platforms: [pc]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2451182

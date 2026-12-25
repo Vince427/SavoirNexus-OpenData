@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Wii U"]
 genres: [rpg, sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q2086466

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo 3DS", "Wii U"]
 genres: [party]
+game_modes: [single-player, multiplayer]
 genres_source: ["party video game", "minigame collection"]
 coverage_status: heritage
 wikidata_id: Q1195267

@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q115641899
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q115641899
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur armored-core-6 (Q115641899) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: armored-core-6:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1888160/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1888160/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur armored-core-6 (Armored Core VI: Fires of Rubicon) : présence attestée de Easy Anti-Cheat sur la version PC."
 ---
 
 

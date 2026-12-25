@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo DS", "Wii U"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["crossover fiction", "kart racing game"]
 coverage_status: heritage
 wikidata_id: Q858564

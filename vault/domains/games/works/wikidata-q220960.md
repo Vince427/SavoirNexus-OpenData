@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "macOS", "Microsoft Windows"]
 genres: [action, rpg]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game", "action role-playing game", "dark fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q220960

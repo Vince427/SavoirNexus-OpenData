@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2297702

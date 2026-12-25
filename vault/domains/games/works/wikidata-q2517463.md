@@ -5,6 +5,7 @@ title: "Pokémon Pinball : Rubis et Saphir"
 lang: fr
 platforms: [nintendo-switch]
 genres: [board-game]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2517463
 published_by: /domains/games/orgs/nintendo

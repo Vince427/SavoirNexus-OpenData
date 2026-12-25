@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "FM Towns", "IBM Personal Computer", "Apple II series", "DOS", "Commodore 64", "Sega Genesis"]
 genres: [rpg, strategy]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1742178

@@ -5,6 +5,7 @@ title: "Clock Tower 3"
 lang: fr
 platforms: [pc]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q2666295

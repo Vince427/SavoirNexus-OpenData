@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q74122620
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q74122620
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q74122620 : parties classées et rapides illimitées."
+  - id: wikidata-q74122620:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau EQU8 Anti-Cheat (pilote noyau Ring 0 equ8_helper.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/677620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/677620/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q74122620 (Splitgate) : présence attestée de EQU8 sur la version PC."
 ---
 
 # Splitgate

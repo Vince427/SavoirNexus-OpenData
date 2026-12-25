@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["futuristic racing game"]
 coverage_status: heritage
 wikidata_id: Q1198491

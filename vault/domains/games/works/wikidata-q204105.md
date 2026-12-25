@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari 7800", "Atari 5200", "Commodore VIC-20", "MSX", "Atari 2600", "Famicom Disk System", "Atari 8-bit family", "Nintendo Entertainment System", "Game Boy", "Commodore 64", "Microsoft Windows"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q204105

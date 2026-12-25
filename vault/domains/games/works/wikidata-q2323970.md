@@ -5,6 +5,7 @@ title: "Death by Degrees"
 lang: fr
 platforms: [pc]
 genres: [action, adventure, fighting]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2323970

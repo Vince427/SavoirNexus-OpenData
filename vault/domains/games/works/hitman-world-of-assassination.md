@@ -103,6 +103,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q96216496
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q96216496
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur hitman-world-of-assassination (Q96216496) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: hitman-world-of-assassination:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Jeu d'infiltration strictement solo dont la progression, les défis, les niveaux de maîtrise, les équipements débloqués, les cibles fugitives et le mode Freelancer sont verrouillés derrière une connexion permanente aux serveurs IO Interactive."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1659040/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1659040/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur hitman-world-of-assassination : déblocages, défis, maîtrise et mode Freelancer solo verrouillés hors connexion aux serveurs IOI."
 ---
 
 # HITMAN World of Assassination

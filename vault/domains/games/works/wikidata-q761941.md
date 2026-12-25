@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["third-person shooter", "shoot 'em up", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q761941

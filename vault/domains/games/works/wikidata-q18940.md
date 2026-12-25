@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["Apple IIGS", "RISC OS", "Atari TOS", "Classic Mac OS", "Amiga 1200", "Atari Jaguar", "MorphOS", "Atari ST", "AmigaOS", "3DO", "IBM Personal Computer", "Apple II series", "NEC PC-9800 series", "Super Nintendo Entertainment System", "Acorn Archimedes", "Pocket PC", "PlayStation 3", "Linux", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q18940

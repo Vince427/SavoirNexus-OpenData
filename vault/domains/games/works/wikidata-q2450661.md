@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [action, shooter, simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "third-person shooter", "mech simulation game"]
 coverage_status: heritage
 wikidata_id: Q2450661

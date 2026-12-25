@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["macOS", "Microsoft Windows", "Wii"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q865237

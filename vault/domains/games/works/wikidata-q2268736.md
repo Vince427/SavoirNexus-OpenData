@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari 8-bit family", "Apple II series", "DOS"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "erotic video game"]
 coverage_status: heritage
 wikidata_id: Q2268736

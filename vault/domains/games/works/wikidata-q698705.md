@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["Hitachi 6309", "Atari 2600", "Amstrad CPC", "Atari 7800", "Atari ST", "Zeebo", "Nintendo 3DS", "arcade video game", "Nintendo Entertainment System", "DOS", "Commodore 64", "Wii U", "ZX Spectrum", "Sega Genesis"]
 genres: [fighting]
+game_modes: [co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q698705

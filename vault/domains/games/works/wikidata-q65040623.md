@@ -144,6 +144,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q65040623
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q65040623
         quote: "Relevé Palier 2 [recompense-quotidienne -> observed] sur NBA 2K20 : mécanique de roue quotidienne forçant l'assiduité journalière."
+  - id: wikidata-q65040623:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le mode carrière solo MyCAREER de NBA 2K20 exigeait une connexion permanente aux serveurs 2K et est devenu définitivement inaccessible après leur fermeture le 31 décembre 2021."
+    evidence:
+      - source_url: https://support.2k.com/hc/en-us/articles/360049685914
+        archive_url: https://web.archive.org/web/20261224000000/https://support.2k.com/hc/en-us/articles/360049685914
+        quote: "Vérification [connexion-permanente-solo -> observed] sur NBA 2K20 : mode solo MyCAREER définitivement inutilisable depuis l'arrêt des serveurs 2K fin 2021."
 ---
 
 # NBA 2K20

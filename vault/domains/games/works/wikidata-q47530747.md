@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q47530747
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q47530747
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q47530747 (Mario Kart Tour) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q47530747:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Mario Kart Tour exige une connexion Internet permanente aux serveurs Nintendo y compris pour l'ensemble des coupes et courses solo contre l'IA."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Mario_Kart_Tour
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Mario_Kart_Tour
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Mario Kart Tour : coupes solo contre IA impossibles hors connexion aux serveurs Nintendo."
 ---
 
 # Mario Kart Tour

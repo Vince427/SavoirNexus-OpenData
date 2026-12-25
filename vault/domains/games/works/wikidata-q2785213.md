@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["macOS", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [fighting]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["side-scrolling beat 'em up", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q2785213

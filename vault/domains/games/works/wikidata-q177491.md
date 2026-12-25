@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["Dynavision", "Atari 2600", "Atari 5200", "arcade video game", "Microsoft Windows"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "Breakout clone"]
 coverage_status: heritage
 wikidata_id: Q177491

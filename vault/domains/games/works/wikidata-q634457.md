@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Commodore 64", "ZX Spectrum"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q634457

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["NEC PC-8800 series", "MSX", "Nintendo Entertainment System"]
 genres: [platformer, puzzle]
+game_modes: [single-player]
 genres_source: ["platformer", "puzzle-platformer"]
 coverage_status: heritage
 wikidata_id: Q4037526

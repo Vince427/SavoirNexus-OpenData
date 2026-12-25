@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "macOS", "Microsoft Windows"]
 genres: [action, platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["side-scrolling video game", "action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2002026

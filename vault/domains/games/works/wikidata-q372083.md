@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q372083
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q372083
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q372083 : enchaînement libre des matchs multijoueurs."
+  - id: wikidata-q372083:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau nProtect GameGuard (pilote noyau Ring 0 npggNT.des), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://areweanticheatyet.com/game/gunbound
+        archive_url: https://web.archive.org/web/20260208023640/https://areweanticheatyet.com/game/gunbound
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q372083 (GunBound) : présence attestée de nProtect GameGuard sur la version PC."
 ---
 
 # GunBound

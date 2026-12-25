@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["vehicular combat game", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q1114989

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro, xbox]
 platforms_source: ["Xbox Series X and Series S", "N-Gage", "DOS", "Pocket PC", "macOS", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q317620

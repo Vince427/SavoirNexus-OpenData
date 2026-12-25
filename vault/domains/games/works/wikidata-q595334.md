@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["General Comprehensive Operating System", "PDP-7", "Multics"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["simulation video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q595334

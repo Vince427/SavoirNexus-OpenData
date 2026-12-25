@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [sports]
+game_modes: [multiplayer]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q216293

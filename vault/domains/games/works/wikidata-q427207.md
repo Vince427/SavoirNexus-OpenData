@@ -5,6 +5,7 @@ title: "Programme d'entraînement cérébral avancé du Dr Kawashima : Quel âge
 lang: fr
 platforms: [nintendo-switch]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q427207
 published_by: /domains/games/orgs/nintendo

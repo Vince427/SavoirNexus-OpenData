@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["NEC PC-9800 series", "DOS", "Sega Genesis"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["submarine simulator"]
 coverage_status: heritage
 wikidata_id: Q257540

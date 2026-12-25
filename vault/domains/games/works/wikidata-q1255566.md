@@ -5,6 +5,7 @@ title: "Drakengard"
 lang: fr
 platforms: [pc]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game", "dark fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q1255566

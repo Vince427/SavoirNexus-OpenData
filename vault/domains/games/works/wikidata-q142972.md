@@ -5,6 +5,7 @@ title: "Perfect World"
 lang: fr
 platforms: [pc]
 genres: [mmo, rpg]
+game_modes: [multiplayer]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: heritage

@@ -5,6 +5,7 @@ title: "Dragon Ball: Advanced Adventure"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3010914

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["iQue Player", "Nintendo 64", "Wii", "Wii U"]
 genres: [platformer, rpg]
+game_modes: [single-player]
 genres_source: ["platformer", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q149998

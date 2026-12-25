@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q14926451
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q14926451
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q14926451 (Final Fantasy Agito) [OBSERVED] : RPG mobile F2P (Square Enix) avec Cristaux (monnaie premium), gacha aléatoire d'armes/équipements sur bannières temporaires, jauge d'AP (énergie) et consommables de résurrection/boost payants."
+  - id: wikidata-q14926451:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Final Fantasy Agito exigeait une connexion permanente aux serveurs Square Enix pour sa campagne solo et est devenu définitivement inaccessible lors de sa fermeture le 30 novembre 2015."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Final_Fantasy_Agito
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Final_Fantasy_Agito
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Final Fantasy Agito : campagne solo définitivement inaccessible depuis l'arrêt serveur du 30 novembre 2015."
 ---
 
 # Final Fantasy Agito

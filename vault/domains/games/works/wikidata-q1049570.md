@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari 8-bit family", "Apple II series", "DOS", "Commodore 64"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["stealth game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1049570

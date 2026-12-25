@@ -5,6 +5,7 @@ title: "WWF WrestleMania 2000"
 lang: fr
 platforms: [nintendo-switch]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2016181
 published_by: /domains/games/orgs/thq

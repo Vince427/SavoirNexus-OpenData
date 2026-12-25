@@ -5,6 +5,7 @@ title: "O2Jam"
 lang: fr
 platforms: [pc]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1191461
 metadata_provenance: "Wikidata (CC0)"

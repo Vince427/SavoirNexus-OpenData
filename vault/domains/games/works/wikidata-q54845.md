@@ -5,6 +5,7 @@ title: "Star Wars: The New Droid Army"
 lang: fr
 platforms: [pc]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q54845

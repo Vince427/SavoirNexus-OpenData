@@ -4,6 +4,7 @@ id: wikidata-q1364881
 title: "Hover!"
 lang: fr
 platforms: [pc]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1364881
 published_by: /domains/games/orgs/xbox-game-studios

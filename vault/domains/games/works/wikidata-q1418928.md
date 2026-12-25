@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari ST", "Apple IIGS", "Nintendo Entertainment System", "Amstrad CPC", "DOS", "Commodore 64", "ZX Spectrum", "macOS", "Microsoft Windows", "Linux"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["submarine simulator"]
 coverage_status: heritage
 wikidata_id: Q1418928

@@ -5,6 +5,7 @@ title: "WWF SmackDown!"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2655866
 published_by: /domains/games/orgs/thq

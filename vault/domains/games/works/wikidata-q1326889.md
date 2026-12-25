@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super NES Classic Edition", "Super Nintendo Entertainment System"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["rail shooter"]
 coverage_status: heritage
 wikidata_id: Q1326889

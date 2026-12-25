@@ -5,6 +5,7 @@ title: "Rez"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["music video game", "rail shooter"]
 coverage_status: heritage
 wikidata_id: Q693311

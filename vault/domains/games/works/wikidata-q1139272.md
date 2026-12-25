@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, playstation]
 platforms_source: ["arcade video game", "Nintendo GameCube", "PlayStation Portable", "PlayStation 3", "Microsoft Windows"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1139272

@@ -5,6 +5,7 @@ title: "Neo Contra"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1456475
 published_by: /domains/games/orgs/konami

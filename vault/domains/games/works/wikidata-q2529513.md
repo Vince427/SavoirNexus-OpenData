@@ -5,6 +5,7 @@ title: "Rumble Roses"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2529513
 published_by: /domains/games/orgs/konami

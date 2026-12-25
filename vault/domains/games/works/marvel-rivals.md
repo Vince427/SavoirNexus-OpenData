@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q125175413
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q125175413
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur marvel-rivals (Q125175413) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: marvel-rivals:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le Lattice est vendu par paliers fixes (100, 500, 1 000, 2 180, 5 680, 11 680) décalés des prix des costumes et packs (1 400, 1 600 ou 2 200 Unités), laissant un reliquat résiduel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2767030/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2767030/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur marvel-rivals : Le Lattice est vendu par paliers fixes (100, 500, 1 000, 2 180, 5 680, 11 680) décalés des prix des costumes et packs (1 400, 1 600 ou 2 200"
 ---
 
 # Marvel Rivals

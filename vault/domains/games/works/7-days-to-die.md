@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q15633857
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q15633857
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur 7-days-to-die (Q15633857) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: 7-days-to-die:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/251570/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/251570/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur 7-days-to-die (7 Days to Die) : présence attestée de Easy Anti-Cheat sur la version PC."
 ---
 
 # 7 Days to Die

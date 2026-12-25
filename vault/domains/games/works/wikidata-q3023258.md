@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch]
 platforms_source: ["arcade video game", "Nintendo 64"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["vehicle simulation game"]
 coverage_status: heritage
 wikidata_id: Q3023258

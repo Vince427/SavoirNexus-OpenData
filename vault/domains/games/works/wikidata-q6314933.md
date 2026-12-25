@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["3DO"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q6314933

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Virtual Console", "Nintendo 64", "Wii U"]
 genres: [rpg, strategy]
+game_modes: [single-player]
 genres_source: ["real-time strategy", "tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2295559

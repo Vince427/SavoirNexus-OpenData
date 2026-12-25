@@ -5,6 +5,7 @@ title: "Radar Rat Race"
 lang: fr
 platforms: [retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q289109
 developer: "HAL Laboratory"

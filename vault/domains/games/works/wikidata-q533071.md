@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro, xbox]
 platforms_source: ["Xbox Series X and Series S", "DOS", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q533071

@@ -5,6 +5,7 @@ title: "Seaman"
 lang: fr
 platforms: [pc]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["biological simulation video game", "virtual pet video game"]
 coverage_status: heritage
 wikidata_id: Q7440692

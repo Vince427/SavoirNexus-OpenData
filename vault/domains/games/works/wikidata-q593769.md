@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable", "PlayStation 3"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game", "video game with LGBT character", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q593769

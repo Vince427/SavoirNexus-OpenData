@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "Commodore 64", "ZX Spectrum"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["life simulation game"]
 coverage_status: heritage
 wikidata_id: Q1424936

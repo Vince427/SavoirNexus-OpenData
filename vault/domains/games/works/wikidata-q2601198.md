@@ -5,6 +5,7 @@ title: "Alleyway"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2601198
 published_by: /domains/games/orgs/nintendo

@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q13576160
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13576160
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q13576160 (GeoGuessr) [NOT_OBSERVED] : critere systeme-energie non observe (modele a abonnement (subscription))."
+  - id: wikidata-q13576160:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La souscription Pro s'effectue en deux clics dès les écrans d'invitation, tandis que la résiliation traverse les paramètres de compte imbriqués puis plusieurs écrans de rétention et questionnaire avant validation finale."
+    evidence:
+      - source_url: https://www.geoguessr.com/support/subscriptions
+        archive_url: https://web.archive.org/web/20261224000000/https://www.geoguessr.com/support/subscriptions
+        quote: "Vérification [resiliation-difficile -> observed] sur GeoGuessr : parcours de résiliation Pro plus long que la souscription avec écrans de rétention."
 ---
 
 # GeoGuessr

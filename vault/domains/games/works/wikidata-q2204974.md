@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2204974
 title: "Rocks'n'Diamonds"
@@ -6,11 +6,13 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "macOS", "Microsoft Windows", "Linux"]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["scrolling", "transport puzzle", "tile-based game"]
 coverage_status: heritage
 wikidata_id: Q2204974
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
+cover_url: https://www.artsoft.org/rocksndiamonds/screenshots/mainmenu.png
 tags: [jeu, heritage, puzzle]
 ---
 

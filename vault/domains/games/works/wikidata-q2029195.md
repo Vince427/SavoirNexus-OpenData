@@ -5,6 +5,7 @@ title: "Pokémon Pinball"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [board-game]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2029195
 published_by: /domains/games/orgs/nintendo

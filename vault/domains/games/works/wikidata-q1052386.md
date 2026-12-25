@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Amiga CD32", "Super Nintendo Entertainment System", "DOS", "Sega Genesis", "Microsoft Windows"]
 genres: [platformer, puzzle]
+game_modes: [single-player, co-op]
 genres_source: ["platformer", "puzzle-platformer"]
 coverage_status: heritage
 wikidata_id: Q1052386

@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q18711530
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18711530
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18711530 (Assassin's Creed Identity) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q18711530:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Assassin's Creed Identity était un action-RPG solo payant imposant une connexion permanente aux serveurs Ubisoft ; leur fermeture le 1er décembre 2021 a rendu le jeu acheté définitivement injouable."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Assassin%27s_Creed_Identity
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Assassin%27s_Creed_Identity
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Assassin's Creed Identity : action-RPG solo payant définitivement injouable depuis la coupure serveur Ubisoft du 1er décembre 2021."
 ---
 
 # Assassin's Creed Identity

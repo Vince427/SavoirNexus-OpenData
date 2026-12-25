@@ -127,6 +127,20 @@ observations:
       - source_url: https://create.roblox.com/docs/production/monetization/paid-random-items
         archive_url: https://web.archive.org/web/20261206233358/https://create.roblox.com/docs/production/monetization/paid-random-items
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur roblox : politique officielle Paid Random Items imposant la divulgation numérique préalable des probabilités exactes (somme à 100 %)."
+  - id: roblox:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'abonnement Roblox Premium s'active en deux clics mais sa résiliation exige de parcourir Paramètres > Facturation > Abonnements (ou les réglages OS tiers Apple/Google/Xbox) avec plusieurs confirmations et rappels de perte d'avantages."
+    evidence:
+      - source_url: https://en.help.roblox.com/hc/en-us/articles/203312650-How-to-Cancel-or-Change-Your-Membership
+        archive_url: https://web.archive.org/web/20261224000000/https://en.help.roblox.com/hc/en-us/articles/203312650-How-to-Cancel-or-Change-Your-Membership
+        quote: "Vérification [resiliation-difficile -> observed] sur roblox : asymétrie entre souscription rapide à Roblox Premium et résiliation via menus imbriqués ou portails tiers."
 ---
 
 # Roblox

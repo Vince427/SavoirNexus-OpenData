@@ -5,6 +5,7 @@ title: "All Star Pro-Wrestling"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2595755
 published_by: /domains/games/orgs/square-enix

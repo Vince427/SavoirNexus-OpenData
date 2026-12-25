@@ -5,6 +5,7 @@ title: "WRC avec Sébastien Loeb : Édition 2005"
 lang: fr
 platforms: [pc]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3278817

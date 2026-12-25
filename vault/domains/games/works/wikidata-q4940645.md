@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q4940645

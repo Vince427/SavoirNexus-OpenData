@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["3DO", "Super Nintendo Entertainment System", "Sega Genesis"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q3022202

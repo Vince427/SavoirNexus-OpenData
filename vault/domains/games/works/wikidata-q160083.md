@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q160083

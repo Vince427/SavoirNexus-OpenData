@@ -5,6 +5,7 @@ title: "Resident Evil: Dead Aim"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["video game with LGBT character", "light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q1582779

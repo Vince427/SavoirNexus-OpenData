@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Amstrad CPC", "ZX Spectrum"]
 genres: [action, puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "action game"]
 coverage_status: heritage
 wikidata_id: Q3263157

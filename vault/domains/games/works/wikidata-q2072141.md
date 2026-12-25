@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari 400", "Apple II", "ColecoVision", "MSX", "Commodore 64"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q2072141

@@ -5,6 +5,7 @@ title: "Armored Core 2: Another Age"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2451303

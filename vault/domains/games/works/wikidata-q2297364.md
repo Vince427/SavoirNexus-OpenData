@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["arcade video game", "Super Nintendo Entertainment System"]
 genres: [fighting]
+game_modes: [single-player, co-op]
 genres_source: ["beat 'em up", "side-scrolling video game", "time travel video game"]
 coverage_status: heritage
 wikidata_id: Q2297364

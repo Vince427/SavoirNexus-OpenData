@@ -100,6 +100,62 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q28382640
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q28382640
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q28382640 (Fire Emblem Heroes) [OBSERVED] : RPG tactique mobile gacha F2P de Nintendo/Intelligent Systems avec Orbes (monnaie premium), bannières d'invocation temporaires, jauge d'endurance (Stamina), abonnement FEH Pass et modes PvP compétitifs (Arène, Aether Raids, Summoner Duels) où les fusions d'unités 5★ payantes donnent un avantage."
+  - id: wikidata-q28382640:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Fire Emblem Heroes est un RPG tactique principalement solo imposant une connexion permanente aux serveurs Nintendo."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Fire_Emblem_Heroes
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fire_Emblem_Heroes
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Fire Emblem Heroes : campagne solo inaccessible sans liaison permanente aux serveurs Nintendo."
+  - id: wikidata-q28382640:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Orbes de Fire Emblem Heroes sont vendus par paquets forfaitaires (3, 10, 23, 35, 48, 75, 140) décalés du coût de 20 Orbes d'une session complète de 5 invocations."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Fire_Emblem_Heroes
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fire_Emblem_Heroes
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q28382640 : Les Orbes de Fire Emblem Heroes sont vendus par paquets forfaitaires (3, 10, 23, 35, 48, 75, 140) décalés du coût de 20 Orbes d'une session"
+  - id: wikidata-q28382640:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les campagnes de bonus de connexion distribuent des Orbes sur 10 jours de présence conditionnés à l'ouverture quotidienne de l'application."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Fire_Emblem_Heroes
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fire_Emblem_Heroes
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q28382640 : Les campagnes de bonus de connexion distribuent des Orbes sur 10 jours de présence conditionnés à l'ouverture quotidienne de l'application."
+  - id: wikidata-q28382640:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Chaque bannière affiche dynamiquement en temps réel les taux exacts par catégorie et héros avant invocation, mis à jour après chaque session sans 5 étoiles."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Fire_Emblem_Heroes
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fire_Emblem_Heroes
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur wikidata-q28382640 : Chaque bannière affiche dynamiquement en temps réel les taux exacts par catégorie et héros avant invocation, mis à jour après chaque session"
 ---
 
 # Fire Emblem Heroes

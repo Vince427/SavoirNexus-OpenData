@@ -102,6 +102,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q63675773
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63675773
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q63675773:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys) ; ainsi que le DRM tiers Denuvo Anti-Tamper (Denuvo Anti-Temper 5 a day machine activation limit) avec limite d'activation matérielle quotidienne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q63675773 (Tom Clancy's Ghost Recon Breakpoint) : présence attestée de BattlEye+Denuvo Anti-Tamper sur la version PC."
+  - id: wikidata-q63675773:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Tom Clancy's Ghost Recon Breakpoint impose une connexion Internet permanente aux serveurs Ubisoft pour lancer et poursuivre la campagne solo, sans mode hors-ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2231380/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2231380/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Ghost Recon Breakpoint : connexion permanente aux serveurs Ubisoft exigée même en jeu strictement solo."
 ---
 
 # Tom Clancy's Ghost Recon Breakpoint

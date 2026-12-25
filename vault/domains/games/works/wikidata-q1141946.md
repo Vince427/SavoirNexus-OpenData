@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, playstation, retro]
 platforms_source: ["Amstrad CPC", "Atari ST", "arcade video game", "Super Nintendo Entertainment System", "ZX Spectrum", "PlayStation Portable", "Commodore 64", "Sega Genesis"]
 genres: [fighting]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["beat 'em up", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q1141946

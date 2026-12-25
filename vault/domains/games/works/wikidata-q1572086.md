@@ -5,6 +5,7 @@ title: "Jr. Pac-Man"
 lang: fr
 platforms: [arcade, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1572086
 published_by: /domains/games/orgs/midway-games

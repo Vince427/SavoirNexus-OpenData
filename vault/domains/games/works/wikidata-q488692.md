@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari 2600", "Atari 5200", "Commodore 64"]
 genres: [action]
+game_modes: [single-player, co-op]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q488692

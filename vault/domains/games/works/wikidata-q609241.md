@@ -5,6 +5,7 @@ title: "Tokimeki Memorial 2"
 lang: fr
 platforms: [pc]
 genres: [adventure]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q609241
 published_by: /domains/games/orgs/konami

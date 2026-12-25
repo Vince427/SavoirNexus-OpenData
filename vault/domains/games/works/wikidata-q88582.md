@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["NEC PC-8800 series", "MSX", "Atari ST", "FM Towns", "NEC PC-9800 series", "Amstrad CPC", "Nintendo Entertainment System", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q88582

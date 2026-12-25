@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [shooter, simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["shooter game", "mech simulation game"]
 coverage_status: heritage
 wikidata_id: Q971862

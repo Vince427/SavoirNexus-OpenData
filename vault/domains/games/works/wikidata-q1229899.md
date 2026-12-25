@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Super Nintendo Entertainment System", "DOS", "macOS", "Microsoft Windows", "Linux"]
 genres: [action, shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "action game", "Christian video game"]
 coverage_status: heritage
 wikidata_id: Q1229899

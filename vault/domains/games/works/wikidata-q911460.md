@@ -15,6 +15,7 @@ published_by: /domains/games/orgs/bigpoint
 developer: "Bigpoint GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-09
+cover_url: https://cdn1.site-media.eu/images/976/26670283/farmerama_teaser_1600x900-ZsNLqqpWa_uCWGODsohH6A.jpg
 tags: [jeu, audited, rpg, simulation]
 observations:
   - id: wikidata-q911460:obs-coffre-aleatoire-01

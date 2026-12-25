@@ -5,6 +5,7 @@ title: "D2"
 lang: fr
 platforms: [pc]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q2742896

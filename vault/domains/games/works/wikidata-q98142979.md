@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q98142979
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q98142979
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q98142979 (Suicide Squad : Kill the Justice League) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q98142979:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys) ; ainsi que le DRM tiers Denuvo Anti-Tamper (Denuvo Anti-Tamper)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/315210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/315210/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q98142979 (Suicide Squad : Kill the Justice League) : présence attestée de Easy Anti-Cheat+Denuvo Anti-Tamper sur la version PC."
 ---
 
 # Suicide Squad : Kill the Justice League

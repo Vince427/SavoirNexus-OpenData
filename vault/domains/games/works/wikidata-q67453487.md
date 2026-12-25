@@ -5,6 +5,7 @@ title: "The Sumerian Game"
 lang: fr
 platforms: [pc]
 genres: [simulation, strategy]
+game_modes: [single-player]
 monetization_model: premium
 publication_status: released
 coverage_status: heritage

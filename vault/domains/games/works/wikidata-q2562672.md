@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Game Boy Color", "Microsoft Windows"]
 genres: [sports]
+game_modes: [multiplayer]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2562672

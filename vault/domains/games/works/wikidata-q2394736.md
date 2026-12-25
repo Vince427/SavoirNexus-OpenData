@@ -5,6 +5,7 @@ title: "Lego Loco"
 lang: fr
 platforms: [pc]
 genres: [mmo]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2394736
 published_by: /domains/games/orgs/lego-group

@@ -5,6 +5,7 @@ title: "Mach Rider"
 lang: fr
 platforms: [arcade, nintendo-switch, retro]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q3274230
 published_by: /domains/games/orgs/nintendo

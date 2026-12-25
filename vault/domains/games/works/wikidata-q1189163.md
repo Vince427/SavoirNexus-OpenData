@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["Neo Geo", "arcade video game"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["cabal shooter"]
 coverage_status: heritage
 wikidata_id: Q1189163

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["DSiWare", "Game Boy Color", "Nintendo 3DS", "DOS", "PlayStation Portable", "Wii U", "Microsoft Windows"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q13219473

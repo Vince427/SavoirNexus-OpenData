@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["MSX", "Amstrad CPC", "ZX Spectrum", "Microsoft Windows"]
 genres: [action, adventure, platformer]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "science fiction video game", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q3031079

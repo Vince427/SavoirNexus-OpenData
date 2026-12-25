@@ -5,6 +5,7 @@ title: "Dragon Quest VII"
 lang: fr
 platforms: [pc]
 genres: [rpg, strategy]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2294865

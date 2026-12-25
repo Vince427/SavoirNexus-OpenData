@@ -5,6 +5,7 @@ title: "Syphon Filter 2"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q739782

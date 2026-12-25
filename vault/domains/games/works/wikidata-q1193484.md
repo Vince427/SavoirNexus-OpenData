@@ -5,6 +5,7 @@ title: "Active Worlds"
 lang: fr
 platforms: [pc]
 genres: [mmo]
+game_modes: [multiplayer]
 coverage_status: heritage
 wikidata_id: Q1193484
 metadata_provenance: "Wikidata (CC0)"

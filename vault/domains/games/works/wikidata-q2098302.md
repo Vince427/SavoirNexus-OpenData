@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Amstrad CPC", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [fighting]
+game_modes: [single-player, co-op]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2098302

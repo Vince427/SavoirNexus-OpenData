@@ -5,6 +5,7 @@ title: "Super Pitfall"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1058037
 published_by: /domains/games/orgs/pony-canyon

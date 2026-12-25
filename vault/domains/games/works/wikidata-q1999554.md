@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Neo Geo", "Super Nintendo Entertainment System", "Sega Genesis"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game", "arcade"]
 coverage_status: heritage
 wikidata_id: Q1999554

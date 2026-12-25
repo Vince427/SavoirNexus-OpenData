@@ -5,6 +5,7 @@ title: "The Transformers: Mystery of Convoy"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2449283
 published_by: /domains/games/orgs/takara

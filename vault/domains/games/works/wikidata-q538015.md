@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q538015

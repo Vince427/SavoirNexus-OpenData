@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["3DO", "Game Boy", "Super Nintendo Entertainment System", "Nintendo DS", "Sega Genesis"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1313980

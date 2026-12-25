@@ -4,6 +4,7 @@ id: wikidata-q1955352
 title: "Universal Studios Theme Parks Adventure"
 lang: fr
 platforms: [nintendo-switch]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1955352
 published_by: /domains/games/orgs/vivendi-games

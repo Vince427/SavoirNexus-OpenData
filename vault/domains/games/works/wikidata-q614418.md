@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q614418
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q614418
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q614418 (Wizard101) [OBSERVED] : Abonnement (Membership) ou déblocage de zones par devise premium (Crowns), Hoard/Lore Packs aléatoires (loot boxes donnant sorts et équipements à stats), Scroll of Fortune (passe saisonnier expirant), jauge d'Energy (pêche, jardinage, entraînement de familiers rechargeable en Crowns) et offres rotatives."
+  - id: wikidata-q614418:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'abonnement automatique Membership ne peut pas être annulé dans le client Wizard101 et exige de se connecter au portail web Account Management à travers plusieurs écrans de confirmation et rétention."
+    evidence:
+      - source_url: https://www.wizard101.com/game/support
+        archive_url: https://web.archive.org/web/20261224000000/https://www.wizard101.com/game/support
+        quote: "Vérification [resiliation-difficile -> observed] sur Wizard101 : annulation de l'abonnement automatique impossible en client, déportée sur le portail web."
 ---
 
 # Wizard101

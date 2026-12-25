@@ -5,6 +5,7 @@ title: "Full Tilt! Pinball"
 lang: fr
 platforms: [pc, retro]
 genres: [board-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q674213
 published_by: /domains/games/orgs/maxis

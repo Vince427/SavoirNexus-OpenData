@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Java Platform, Standard Edition"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1720838

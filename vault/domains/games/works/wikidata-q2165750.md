@@ -5,6 +5,7 @@ title: "Parasite Eve"
 lang: fr
 platforms: [pc]
 genres: [action, horror, rpg, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "Christmas video game", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2165750

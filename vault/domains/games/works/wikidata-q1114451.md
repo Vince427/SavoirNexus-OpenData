@@ -5,6 +5,7 @@ title: "Addiction Pinball"
 lang: fr
 platforms: [pc]
 genres: [board-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1114451
 published_by: /domains/games/orgs/microprose

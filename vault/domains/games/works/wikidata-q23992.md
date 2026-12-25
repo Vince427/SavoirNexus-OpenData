@@ -5,6 +5,7 @@ title: "Gunvalkyrie"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["third-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q23992

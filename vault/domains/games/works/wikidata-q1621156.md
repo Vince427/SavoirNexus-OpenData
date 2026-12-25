@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Game Boy"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "nonogram video game"]
 coverage_status: heritage
 wikidata_id: Q1621156

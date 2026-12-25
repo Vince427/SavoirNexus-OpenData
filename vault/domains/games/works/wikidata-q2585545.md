@@ -5,6 +5,7 @@ title: "Wacky Worlds Creativity Studio"
 lang: fr
 platforms: [pc, retro]
 genres: [casual]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2585545
 published_by: /domains/games/orgs/sega

@@ -103,6 +103,76 @@ observations:
       - source_url: https://store.steampowered.com/app/3164330/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3164330/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur infinity-nikki : Absence d'affrontement compétitif PvP rendant l'avantage compétitif payant non observable."
+  - id: infinity-nikki:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Anti-Cheat Expert / ACE (pilote noyau Ring 0 ACE-BASE.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3164330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3164330/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur infinity-nikki (Infinity Nikki) : présence attestée de Anti-Cheat Expert sur la version PC."
+  - id: infinity-nikki:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Infinity Nikki est un jeu d'aventure solo en monde ouvert exigeant une connexion permanente aux serveurs Infold Games, sans mode hors-ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3164330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3164330/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur infinity-nikki : aventure solo dépendante en permanence des serveurs Infold Games."
+  - id: infinity-nikki:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Stellarites sont vendues par paliers fixes (60, 300, 980, 1 980, 3 280, 6 480) décalés des prix des tenues boutique (680 ou 2 980) et du coût de 120 par tirage."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3164330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3164330/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur infinity-nikki : Les Stellarites sont vendues par paliers fixes (60, 300, 980, 1 980, 3 280, 6 480) décalés des prix des tenues boutique (680 ou 2 980) et du"
+  - id: infinity-nikki:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le pass mensuel payant Monthly Gifts octroie 90 Diamants par jour sur connexion quotidienne obligatoire, chaque journée non réclamée étant définitivement perdue."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3164330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3164330/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur infinity-nikki : Le pass mensuel payant Monthly Gifts octroie 90 Diamants par jour sur connexion quotidienne obligatoire, chaque journée non réclamée étant d"
+  - id: infinity-nikki:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Chaque bannière Résonance affiche avant dépense les taux exacts (1,5 % de base pour un élément 5 étoiles) ainsi que la garantie complète par pièce d'ensemble."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3164330/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3164330/
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur infinity-nikki : Chaque bannière Résonance affiche avant dépense les taux exacts (1,5 % de base pour un élément 5 étoiles) ainsi que la garantie complète par"
 ---
 
 # Infinity Nikki

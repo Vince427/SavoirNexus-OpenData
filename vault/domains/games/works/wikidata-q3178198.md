@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo DS"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["extreme sports video game"]
 coverage_status: heritage
 wikidata_id: Q3178198

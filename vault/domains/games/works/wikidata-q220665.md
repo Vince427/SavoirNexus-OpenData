@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, playstation, retro]
 platforms_source: ["mobile game", "WonderSwan", "Pelican VG Pocket", "handheld electronic game", "SG-1000", "Super Nintendo Entertainment System", "Nintendo 64", "MSX", "Atari 5200", "Game Boy", "dedicated console", "Game Boy Color", "arcade video game", "watch", "DOS", "Atari 2600", "Nintendo Entertainment System", "PlayStation Portable", "Commodore 64", "ZX Spectrum", "calculator", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q220665

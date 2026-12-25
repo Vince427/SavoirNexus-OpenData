@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "MSX", "DOS", "Commodore 64", "ZX Spectrum"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["turn-based tactics", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q407005

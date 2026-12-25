@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Super Nintendo Entertainment System", "Nintendo Entertainment System", "DOS", "Sega Genesis", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q3440992

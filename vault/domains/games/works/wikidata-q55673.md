@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["TurboGrafx-16", "MSX", "Amstrad CPC", "Atari ST", "PC Engine SuperGrafx", "Java virtual machine", "arcade video game", "Commodore 64", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q55673

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Sinclair ZX81"]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q229447

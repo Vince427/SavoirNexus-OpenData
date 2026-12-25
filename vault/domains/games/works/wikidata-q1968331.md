@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Java virtual machine", "macOS", "Microsoft Windows", "Linux"]
 genres: [puzzle]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1968331

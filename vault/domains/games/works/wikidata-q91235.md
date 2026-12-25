@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Thomson MO5", "Thomson TO7", "MSX", "Virtual Console", "BBC Micro", "Amstrad CPC", "Acorn Electron", "Commodore 64", "ZX Spectrum"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q91235

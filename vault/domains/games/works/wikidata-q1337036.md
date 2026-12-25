@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["ZX Spectrum", "Atari 2600", "Vectrex", "Atari 5200", "DOS", "Commodore 64"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1337036

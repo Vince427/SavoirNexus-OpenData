@@ -5,6 +5,7 @@ title: "Beat Down: Fists of Vengeance"
 lang: fr
 platforms: [pc]
 genres: [action, fighting]
+game_modes: [single-player]
 genres_source: ["action game", "fighting game"]
 coverage_status: heritage
 wikidata_id: Q4876931

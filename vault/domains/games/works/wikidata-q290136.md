@@ -5,6 +5,7 @@ title: "Space Channel 5"
 lang: fr
 platforms: [pc]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q290136
 published_by: /domains/games/orgs/sega

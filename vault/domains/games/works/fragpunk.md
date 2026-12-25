@@ -104,6 +104,20 @@ observations:
       - source_url: https://store.steampowered.com/app/2943650/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2943650/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur fragpunk : Affrontements PvP 5v5 reposant sur des armes et cartes Shard non améliorables en argent réel."
+  - id: fragpunk:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau NEAC Protect (pilote noyau Ring 0 NeacSafe64.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2943650/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2943650/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur fragpunk (FragPunk) : présence attestée de NEAC Protect sur la version PC."
 ---
 
 # FragPunk

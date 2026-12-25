@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, adventure, horror, survival]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["survival horror", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1563780

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Java platform", "Java virtual machine", "macOS", "Microsoft Windows"]
 genres: [mmo, rpg]
+game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q187732

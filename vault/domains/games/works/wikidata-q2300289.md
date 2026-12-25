@@ -5,6 +5,7 @@ title: "Ace Combat 3: Electrosphere"
 lang: fr
 platforms: [pc]
 genres: [action, simulation]
+game_modes: [single-player]
 genres_source: ["action game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2300289

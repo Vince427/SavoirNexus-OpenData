@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["BlackBerry Z10", "Zune HD", "IBM PC compatible", "DOS", "macOS", "Linux"]
 genres: [shooter]
+game_modes: [single-player, co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1152304

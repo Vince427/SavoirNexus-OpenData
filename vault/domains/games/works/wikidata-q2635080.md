@@ -5,6 +5,7 @@ title: "In the Groove"
 lang: fr
 platforms: [pc]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2635080
 developer: "Roxor Games"

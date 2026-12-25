@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q2071785

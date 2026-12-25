@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["Sharp X68000", "NEC PC-8800 series", "TurboGrafx-16", "MSX", "arcade video game", "Amstrad CPC", "Nintendo Entertainment System", "Commodore 64", "Wii U", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1324646

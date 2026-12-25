@@ -11,6 +11,7 @@ coverage_status: audited
 wikidata_id: Q1316604
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-01-01
+cover_url: https://upload.wikimedia.org/wikipedia/fa/c/c5/Gladiatus_logo.png
 tags: [jeu, audited, strategy]
 observations:
   - id: wikidata-q1316604:obs-coffre-aleatoire-01

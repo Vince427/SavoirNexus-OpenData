@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["CP System Changer", "arcade video game"]
 genres: [fighting]
+game_modes: [co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1045002

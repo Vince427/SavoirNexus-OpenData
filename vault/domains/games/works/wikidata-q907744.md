@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo 3DS", "Nintendo Entertainment System", "Wii U"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["science fiction video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q907744

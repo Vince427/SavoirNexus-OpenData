@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc]
 platforms_source: ["arcade video game", "macOS", "Microsoft Windows", "Linux"]
 genres: [fighting]
+game_modes: [single-player, co-op]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q2410458

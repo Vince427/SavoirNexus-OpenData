@@ -5,6 +5,7 @@ title: "Perfect Cherry Blossom"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1042119
 published_by: /domains/games/orgs/team-shanghai-alice

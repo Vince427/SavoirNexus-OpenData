@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Commodore 64"]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1755259

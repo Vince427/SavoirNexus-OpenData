@@ -5,6 +5,7 @@ title: "Food Force"
 lang: fr
 platforms: [pc, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1190708
 metadata_provenance: "Wikidata (CC0)"

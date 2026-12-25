@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "Commodore 64", "ZX Spectrum", "Microsoft Windows"]
 genres: [action, adventure, platformer]
+game_modes: [single-player]
 genres_source: ["adventure video game", "action-adventure game", "platformer", "action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q659990

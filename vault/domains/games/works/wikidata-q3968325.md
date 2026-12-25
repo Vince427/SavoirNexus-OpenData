@@ -5,6 +5,7 @@ title: "Star Wars: Demolition"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q3968325
 published_by: /domains/games/orgs/lucasarts

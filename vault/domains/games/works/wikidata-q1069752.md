@@ -5,6 +5,7 @@ title: "Gunstar Heroes"
 lang: fr
 platforms: [retro]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 coverage_status: heritage
 wikidata_id: Q1069752
 published_by: /domains/games/orgs/sega

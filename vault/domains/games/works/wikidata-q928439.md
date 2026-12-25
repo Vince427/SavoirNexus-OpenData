@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Apple IIGS", "MSX", "Nintendo Entertainment System", "Atari ST", "Amstrad CPC", "ZX Spectrum", "Commodore 64", "DOS"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q928439

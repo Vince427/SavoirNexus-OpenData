@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "DOS", "Sega Genesis"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2189424

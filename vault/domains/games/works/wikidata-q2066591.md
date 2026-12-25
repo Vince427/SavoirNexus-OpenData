@@ -14,6 +14,7 @@ wikidata_id: Q2066591
 developer: "SCS Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-13
+cover_url: https://upload.wikimedia.org/wikipedia/fi/7/72/German_Truck_Simulator.jpg
 tags: [jeu, audited, simulation]
 observations:
   - id: wikidata-q2066591:obs-coffre-aleatoire-01

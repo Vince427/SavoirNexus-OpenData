@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["N-Gage", "Microsoft Windows"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["tennis video game"]
 coverage_status: heritage
 wikidata_id: Q1853367

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["N-Gage", "Nintendo GameCube"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["life simulation game", "social simulation game"]
 coverage_status: heritage
 wikidata_id: Q951415

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo DS", "Wii U"]
 genres: [platformer, puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2632057

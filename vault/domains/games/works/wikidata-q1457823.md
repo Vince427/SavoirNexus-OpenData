@@ -6,6 +6,7 @@ lang: fr
 platforms: [xbox]
 platforms_source: ["Xbox Series X and Series S", "3DO"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["romantic comedy", "dating sim", "interactive film", "erotic video game", "point-and-click adventure", "graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q1457823

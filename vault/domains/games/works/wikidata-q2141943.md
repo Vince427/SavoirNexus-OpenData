@@ -5,6 +5,7 @@ title: "Samba de Amigo"
 lang: fr
 platforms: [nintendo-switch]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2141943
 published_by: /domains/games/orgs/sega

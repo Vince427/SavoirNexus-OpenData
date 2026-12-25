@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q484072
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q484072
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q484072 : sessions continues sans barre d'endurance commerciale."
+  - id: wikidata-q484072:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau X-Trap (pilote noyau Ring 0)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/319730/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/319730/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q484072 (Granado Espada) : présence attestée de X-Trap sur la version PC."
 ---
 
 # Granado Espada

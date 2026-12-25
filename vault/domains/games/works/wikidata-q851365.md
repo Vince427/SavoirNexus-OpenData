@@ -5,6 +5,7 @@ title: "Metal Slug: 1st Mission"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q851365

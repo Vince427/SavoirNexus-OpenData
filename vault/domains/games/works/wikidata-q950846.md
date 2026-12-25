@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "macOS", "Microsoft Windows"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "cyberpunk video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q950846

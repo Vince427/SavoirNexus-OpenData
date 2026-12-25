@@ -5,6 +5,7 @@ title: "3D Baseball"
 lang: fr
 platforms: [pc]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["baseball video game"]
 coverage_status: heritage
 wikidata_id: Q2816477

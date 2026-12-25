@@ -5,6 +5,7 @@ title: "Metroid"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2530723
 published_by: /domains/games/orgs/nintendo

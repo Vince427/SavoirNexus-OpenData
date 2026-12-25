@@ -5,6 +5,7 @@ title: "Tetravex"
 lang: fr
 platforms: [pc]
 genres: [puzzle]
+game_modes: [single-player]
 monetization_model: premium
 publication_status: released
 coverage_status: heritage

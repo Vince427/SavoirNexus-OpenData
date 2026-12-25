@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable"]
 genres: [action, rpg]
+game_modes: [multiplayer]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q6453694

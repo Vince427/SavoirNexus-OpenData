@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q63927755
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q63927755
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q63927755 (Minecraft Earth) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q63927755:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Minecraft Earth exigeait une connexion permanente aux serveurs Microsoft ; sa fermeture le 30 juin 2021 a rendu toute construction ou aventure solo définitivement inaccessible."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Minecraft_Earth
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Minecraft_Earth
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Minecraft Earth : fermeture définitive des serveurs le 30 juin 2021 sans alternative hors-ligne."
 ---
 
 # Minecraft Earth

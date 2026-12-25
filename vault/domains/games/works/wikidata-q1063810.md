@@ -5,6 +5,7 @@ title: "Jet Set Radio Future"
 lang: fr
 platforms: [pc]
 genres: [action, sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q1063810

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, playstation, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "arcade video game", "PlayStation 3", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2303080

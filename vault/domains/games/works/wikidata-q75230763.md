@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q75230763
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q75230763
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q75230763 : parties illimitées sans compteur d'endurance."
+  - id: wikidata-q75230763:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Cœurs Wild (Wild Cores) sont vendus par paliers fixes (425, 1 000, 1 850, 3 275, 4 800, 10 000) décalés des prix des skins de champions (725, 990 ou 1 325 Cœurs Wild)."
+    evidence:
+      - source_url: https://wildrift.leagueoflegends.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://wildrift.leagueoflegends.com/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q75230763 : Les Cœurs Wild (Wild Cores) sont vendus par paliers fixes (425, 1 000, 1 850, 3 275, 4 800, 10 000) décalés des prix des skins de champions"
 ---
 
 # League of Legends: Wild Rift

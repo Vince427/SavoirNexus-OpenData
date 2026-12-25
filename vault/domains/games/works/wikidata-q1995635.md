@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, playstation, retro]
 platforms_source: ["Amstrad CPC", "MSX", "arcade video game", "Nintendo Entertainment System", "Commodore 64", "Famicom Disk System", "ZX Spectrum", "PlayStation 3"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1995635

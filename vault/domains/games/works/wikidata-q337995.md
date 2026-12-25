@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc]
 platforms_source: ["arcade video game", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, co-op]
 genres_source: ["bullet hell", "vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q337995

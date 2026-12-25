@@ -157,7 +157,34 @@ observations:
       - source_url: https://genshin.hoyoverse.com/en/home
         archive_url: https://web.archive.org/web/20261209070657/https://genshin.hoyoverse.com/en/home
         quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur genshin-impact : perte définitive des 90 Primo-gemmes journalières de la Faveur de l'astre de la nuit en cas de journée sans connexion."
-
+  - id: genshin-impact:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau HoYoKProtect / mhyprot2 (pilote noyau Ring 0)."
+    evidence:
+      - source_url: https://areweanticheatyet.com/game/genshin-impact
+        archive_url: https://web.archive.org/web/20261222110051/https://areweanticheatyet.com/game/genshin-impact
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur genshin-impact (Genshin Impact) : présence attestée de miHoYo Protect sur la version PC."
+  - id: genshin-impact:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Genshin Impact est un action-RPG narratif joué majoritairement en solo qui impose une connexion Internet permanente aux serveurs HoYoverse, sans aucun mode hors-ligne ni sauvegarde locale."
+    evidence:
+      - source_url: https://genshin.hoyoverse.com/fr/
+        archive_url: https://web.archive.org/web/20261224000000/https://genshin.hoyoverse.com/fr/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur genshin-impact : campagne solo intégralement dépendante des serveurs HoYoverse sans mode hors-ligne."
 ---
 
 # Genshin Impact

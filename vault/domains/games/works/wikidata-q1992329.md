@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Virtual Console", "Super Nintendo Entertainment System"]
 genres: [action, fighting]
+game_modes: [single-player, co-op]
 genres_source: ["beat 'em up", "action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1992329

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari Lynx", "Atari ST", "Amstrad CPC", "DOS", "Commodore 64", "macOS", "ZX Spectrum", "Microsoft Windows"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2746450

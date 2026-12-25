@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["MSX", "Sharp X1", "FM-7", "Nintendo Entertainment System"]
 genres: [rpg, strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q388168

@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Commodore VIC-20", "Commodore 64", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shooter game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q735275

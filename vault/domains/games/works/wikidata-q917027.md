@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["Atari 2600", "Atari 5200", "arcade video game", "Commodore 64"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q917027

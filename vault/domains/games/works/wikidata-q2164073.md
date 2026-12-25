@@ -5,6 +5,7 @@ title: "Um Jammer Lammy"
 lang: fr
 platforms: [arcade]
 genres: [casual]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2164073
 published_by: /domains/games/orgs/sony-interactive-entertainment

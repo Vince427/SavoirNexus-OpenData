@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [adventure, mmo, rpg]
+game_modes: [multiplayer]
 genres_source: ["adventure video game", "massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q544071

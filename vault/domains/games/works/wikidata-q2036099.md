@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["3DO", "DOS", "macOS", "Sega Genesis", "Microsoft Windows"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["racing video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2036099

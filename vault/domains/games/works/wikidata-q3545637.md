@@ -5,6 +5,7 @@ title: "Sword of the Berserk: Guts' Rage"
 lang: fr
 platforms: [pc]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "action game"]
 coverage_status: heritage
 wikidata_id: Q3545637

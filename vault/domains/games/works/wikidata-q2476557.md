@@ -5,6 +5,7 @@ title: "WCW vs. The World"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2476557
 developer: "Asmik Ace Entertainment"

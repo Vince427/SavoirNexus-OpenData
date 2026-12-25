@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System", "Super Nintendo Entertainment System"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q639619

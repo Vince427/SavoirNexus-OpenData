@@ -5,6 +5,7 @@ title: "International Superstar Soccer Pro 98"
 lang: fr
 platforms: [pc]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1991333

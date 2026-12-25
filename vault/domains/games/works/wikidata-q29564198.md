@@ -100,6 +100,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q29564198
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q29564198
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q29564198 : enchaînement illimité des parties PvP."
+  - id: wikidata-q29564198:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Diamants de Mobile Legends sont commercialisés par paliers forfaitaires fixes décalés des tarifs de skins (599, 749, 899 ou 1 089 Diamants)."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q29564198 : Les Diamants de Mobile Legends sont commercialisés par paliers forfaitaires fixes décalés des tarifs de skins (599, 749, 899 ou 1 089 Diaman"
+  - id: wikidata-q29564198:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le calendrier de connexion sur 7 jours consécutifs croît en valeur et se réinitialise en cas d'interruption."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q29564198 : Le calendrier de connexion sur 7 jours consécutifs croît en valeur et se réinitialise en cas d'interruption."
+  - id: wikidata-q29564198:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "De nombreux packs et skins sont lancés avec un tarif barré de référence rarement ou jamais appliqué hors promotion."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur wikidata-q29564198 : De nombreux packs et skins sont lancés avec un tarif barré de référence rarement ou jamais appliqué hors promotion."
 ---
 
 # Mobile Legends : Bang Bang

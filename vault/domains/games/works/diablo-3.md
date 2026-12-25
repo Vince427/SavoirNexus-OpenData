@@ -103,6 +103,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q244030
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q244030
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur diablo-3 (Q244030) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: diablo-3:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La version PC exige une authentification et une connexion Internet permanentes aux serveurs Battle.net, y compris pour la campagne strictement solo, sans aucun mode hors-ligne."
+    evidence:
+      - source_url: https://us.battle.net/support/en/article/10457
+        archive_url: https://web.archive.org/web/20261224000000/https://us.battle.net/support/en/article/10457
+        quote: "Vérification [connexion-permanente-solo -> observed] sur diablo-3 : connexion Battle.net permanente exigée en mode solo sur PC sans mode hors-ligne."
 ---
 
 # Diablo III

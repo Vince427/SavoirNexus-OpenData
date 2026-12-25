@@ -101,6 +101,34 @@ observations:
       - source_url: https://apps.apple.com/fr/app/subway-surfers/id512939461
         archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/subway-surfers/id512939461
         quote: "Parties illimitées sans restriction d'énergie par session, les réapparitions optionnelles étant gérées par clés ou visionnage publicitaire."
+  - id: subway-surfers:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffuse des publicités vidéo interstitielles forcées entre les courses sur iOS et Android tant que le joueur n'effectue aucun achat intégré dans la boutique."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Subway_Surfers
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Subway_Surfers
+        quote: "Vérification [publicite-intrusive -> observed] sur subway-surfers : interstitiels vidéo automatiques entre les courses sur mobile en l'absence d'achat intégré."
+  - id: subway-surfers:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le défi de connexion quotidien progressif offre des récompenses croissantes sur 5 jours consécutifs, réinitialisées au jour 1 dès une journée manquée."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Subway_Surfers
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Subway_Surfers
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur subway-surfers : Le défi de connexion quotidien progressif offre des récompenses croissantes sur 5 jours consécutifs, réinitialisées au jour 1 dès une journé"
 ---
 
 # Subway Surfers

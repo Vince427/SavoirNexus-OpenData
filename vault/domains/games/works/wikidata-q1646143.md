@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["HP 3000"]
 genres: [simulation, strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game", "construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q1646143

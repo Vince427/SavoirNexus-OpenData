@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["BBC Micro", "Amstrad CPC", "Atari 8-bit family", "Apple II series", "Commodore 64", "ZX Spectrum"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1674315

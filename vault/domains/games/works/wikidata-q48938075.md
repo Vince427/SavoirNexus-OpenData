@@ -13,6 +13,7 @@ wikidata_id: Q48938075
 developer: "Pyramid, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-01-22
+cover_url: https://upload.wikimedia.org/wikipedia/zh/a/a5/Alice_Gear_Aegis_logo.png
 tags: [jeu, audited, action]
 observations:
   - id: wikidata-q48938075:obs-coffre-aleatoire-01

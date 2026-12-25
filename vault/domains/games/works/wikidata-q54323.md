@@ -5,6 +5,7 @@ title: "Star Wars Arcade"
 lang: fr
 platforms: [pc]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q54323

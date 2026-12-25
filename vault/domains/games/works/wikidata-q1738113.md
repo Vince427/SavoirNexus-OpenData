@@ -4,6 +4,7 @@ id: wikidata-q1738113
 title: "Xenon 2: Megablast"
 lang: fr
 platforms: [pc, retro]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1738113
 published_by: /domains/games/orgs/image-works

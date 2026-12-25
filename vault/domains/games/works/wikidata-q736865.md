@@ -5,6 +5,7 @@ title: "Le Maître de l'Olympe : Zeus"
 lang: fr
 platforms: [pc]
 genres: [strategy]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q736865
 published_by: /domains/games/orgs/sierra-entertainment

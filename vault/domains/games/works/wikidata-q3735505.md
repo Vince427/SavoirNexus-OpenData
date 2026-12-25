@@ -5,6 +5,7 @@ title: "Everybody's Golf 4"
 lang: fr
 platforms: [pc]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q3735505

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Commodore 64"]
 genres: [action, adventure, fighting]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action-adventure game", "beat 'em up", "arcade"]
 coverage_status: heritage
 wikidata_id: Q1707018

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Super Nintendo Entertainment System", "Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["city-building game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q201390

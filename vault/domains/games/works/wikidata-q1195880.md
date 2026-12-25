@@ -5,6 +5,7 @@ title: "Demain ne meurt jamais"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1195880

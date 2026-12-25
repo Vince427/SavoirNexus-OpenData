@@ -5,6 +5,7 @@ title: "Air Combat"
 lang: fr
 platforms: [pc]
 genres: [action, simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "combat flight simulator game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2604312

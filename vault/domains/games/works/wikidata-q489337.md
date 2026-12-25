@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "FreeBSD", "OpenBSD", "BeOS", "Mac operating system", "macOS", "Microsoft Windows", "Linux", "Raspberry Pi"]
 genres: [roguelike, rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "roguelike"]
 coverage_status: heritage
 wikidata_id: Q489337

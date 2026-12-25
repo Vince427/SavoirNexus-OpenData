@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["mech simulation game"]
 coverage_status: heritage
 wikidata_id: Q4043876

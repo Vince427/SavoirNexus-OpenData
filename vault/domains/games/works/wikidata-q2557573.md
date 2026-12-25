@@ -4,6 +4,7 @@ id: wikidata-q2557573
 title: "Plotting"
 lang: fr
 platforms: [nintendo-switch, retro]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2557573
 published_by: /domains/games/orgs/taito

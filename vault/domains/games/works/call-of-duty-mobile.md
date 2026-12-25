@@ -103,6 +103,48 @@ observations:
       - source_url: https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
         archive_url: https://web.archive.org/web/20260901000000/https://apps.apple.com/fr/app/call-of-duty-mobile/id1287282214
         quote: "Accès illimité aux modes multijoueurs sans restriction d'endurance de compte."
+  - id: call-of-duty-mobile:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Points COD (CP) sur mobile sont vendus par paliers forfaitaires fixes ne correspondant pas au coût cumulatif des tirages chanceux et packs de la boutique."
+    evidence:
+      - source_url: https://www.callofduty.com/mobile
+        archive_url: https://web.archive.org/web/20261224000000/https://www.callofduty.com/mobile
+        quote: "Audit Palier 2 [paquet-force -> observed] sur call-of-duty-mobile : Les Points COD (CP) sur mobile sont vendus par paliers forfaitaires fixes ne correspondant pas au coût cumulatif des tirages chanceux et pac"
+  - id: call-of-duty-mobile:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le calendrier mensuel de connexion quotidienne offre des récompenses croissantes aboutissant à un personnage épique réservé aux joueurs ayant cumulé suffisamment de jours de présence dans le mois."
+    evidence:
+      - source_url: https://www.callofduty.com/mobile
+        archive_url: https://web.archive.org/web/20261224000000/https://www.callofduty.com/mobile
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur call-of-duty-mobile : Le calendrier mensuel de connexion quotidienne offre des récompenses croissantes aboutissant à un personnage épique réservé aux joueurs ayan"
+  - id: call-of-duty-mobile:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La boutique affiche des prix barrés et pourcentages de remise dès la mise en vente de packs d'équipement inédits jamais commercialisés au prix de référence."
+    evidence:
+      - source_url: https://www.callofduty.com/mobile
+        archive_url: https://web.archive.org/web/20261224000000/https://www.callofduty.com/mobile
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur call-of-duty-mobile : La boutique affiche des prix barrés et pourcentages de remise dès la mise en vente de packs d'équipement inédits jamais commercialisés au pr"
 ---
 
 # Call of Duty: Mobile

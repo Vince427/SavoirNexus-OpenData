@@ -5,6 +5,7 @@ title: "The Simpsons Skateboarding"
 lang: fr
 platforms: [pc]
 genres: [sports, board-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2536271
 published_by: /domains/games/orgs/electronic-arts

@@ -5,6 +5,7 @@ title: "Torico"
 lang: fr
 platforms: [pc]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "interactive film"]
 coverage_status: heritage
 wikidata_id: Q2407315

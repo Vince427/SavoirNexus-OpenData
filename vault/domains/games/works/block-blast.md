@@ -98,6 +98,20 @@ observations:
       - source_url: https://www.blockblast.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.blockblast.com/
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur block-blast : parties relançables librement sans jauge payante."
+  - id: block-blast:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Diffuse des publicités vidéo interstitielles plein écran non sollicitées entre les parties et redémarrages sur iOS et Android, interrompant le flux de jeu."
+    evidence:
+      - source_url: https://www.blockblast.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.blockblast.com/
+        quote: "Vérification [publicite-intrusive -> observed] sur block-blast : diffusion d'interstitiels vidéo plein écran forcés entre les parties sur mobile."
 ---
 
 # Block Blast!

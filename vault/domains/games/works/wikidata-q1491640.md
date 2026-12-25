@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["4X", "strategy video game", "science fiction video game", "turn-based strategy video game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q1491640

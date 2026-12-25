@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["macOS", "Microsoft Windows", "Classic Mac OS"]
 genres: [simulation, strategy]
+game_modes: [single-player]
 genres_source: ["business simulation game", "real-time strategy", "construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q1050924

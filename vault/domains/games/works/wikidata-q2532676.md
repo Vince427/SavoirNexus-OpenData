@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Nintendo Entertainment System", "Game Boy", "Sega Genesis"]
 genres: [platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["platformer", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2532676

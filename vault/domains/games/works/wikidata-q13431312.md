@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q13431312
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q13431312
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q13431312 (Tom Clancy's The Division) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q13431312:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Tom Clancy's The Division propose une campagne intégralement jouable en solo mais exige une connexion permanente aux serveurs Ubisoft sans aucun mode hors-ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/365590/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/365590/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur The Division : campagne solo soumise à une connexion continue obligatoire aux serveurs Ubisoft."
 ---
 
 # Tom Clancy's The Division

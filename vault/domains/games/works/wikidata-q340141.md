@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Amstrad CPC", "Atari 7800", "MSX", "ZX Spectrum", "Commodore 64", "DOS"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q340141

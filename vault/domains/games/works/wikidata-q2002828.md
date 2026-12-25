@@ -5,6 +5,7 @@ title: "Bomberman II"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2002828
 published_by: /domains/games/orgs/hudson-soft

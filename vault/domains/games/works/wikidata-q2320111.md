@@ -5,6 +5,7 @@ title: "Vampire Killer"
 lang: fr
 platforms: [retro]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2320111
 published_by: /domains/games/orgs/konami

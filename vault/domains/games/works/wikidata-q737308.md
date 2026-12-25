@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q737308
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q737308
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q737308 (Star Wars : The Old Republic) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q737308:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La résiliation de l'abonnement récurrent SWTOR ne peut être effectuée en jeu et exige plusieurs étapes sur le portail web externe account.swtor.com avec avertissements de perte de privilèges et de plafond de crédits."
+    evidence:
+      - source_url: https://help.ea.com/en/help/star-wars/star-wars-the-old-republic/swtor-subscription/
+        archive_url: https://web.archive.org/web/20261224000000/https://help.ea.com/en/help/star-wars/star-wars-the-old-republic/swtor-subscription/
+        quote: "Vérification [resiliation-difficile -> observed] sur Star Wars The Old Republic : résiliation externe multi-étapes sur account.swtor.com avec écrans de rétention."
 ---
 
 # Star Wars : The Old Republic

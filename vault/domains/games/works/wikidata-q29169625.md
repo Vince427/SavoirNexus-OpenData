@@ -102,6 +102,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q29169625
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q29169625
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q29169625 (Honkai Impact 3rd) [OBSERVED] : Action-RPG gacha F2P de miHoYo avec Cristaux / B-Chips (monnaies premium), bannières gacha temporaires (Valkyries et Stigmates/Armes), Battle Pass (Knight/Paladin BP), jauge de Stamina et classements compétitifs (Abyss / Memorial Arena) sensibles à l'équipement gacha."
+  - id: wikidata-q29169625:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Anti-Cheat Expert / ACE (pilote noyau Ring 0 ACE-BASE.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1671200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1671200/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q29169625 (Honkai Impact 3rd) : présence attestée de Anti-Cheat Expert sur la version PC."
+  - id: wikidata-q29169625:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Honkai Impact 3rd est un action-RPG narratif principalement solo exigeant une connexion permanente aux serveurs HoYoverse."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1671200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1671200/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Honkai Impact 3rd : campagne solo inaccessible hors connexion aux serveurs HoYoverse."
+  - id: wikidata-q29169625:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La Carte mensuelle payante verse 60 Cristaux par jour uniquement en cas de connexion quotidienne, sans report des jours manqués, en plus du calendrier mensuel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1671200/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1671200/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q29169625 : La Carte mensuelle payante verse 60 Cristaux par jour uniquement en cas de connexion quotidienne, sans report des jours manqués, en plus du"
 ---
 
 # Honkai Impact 3rd

@@ -5,6 +5,7 @@ title: "Kessen III"
 lang: fr
 platforms: [pc]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["historical video game", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q3115857

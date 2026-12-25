@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System"]
 genres: [action, platformer, simulation]
+game_modes: [single-player]
 genres_source: ["action game", "platformer", "biological simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2628712

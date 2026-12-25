@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Linux", "Microsoft Windows"]
 genres: [mmo]
+game_modes: [multiplayer]
 genres_source: ["massively multiplayer online game", "virtual world", "erotic video game", "massively multiplayer online social game"]
 coverage_status: heritage
 wikidata_id: Q106827

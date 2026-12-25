@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy Color"]
 genres: [action, rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["action role-playing game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q2710825

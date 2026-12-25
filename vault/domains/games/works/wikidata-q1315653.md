@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["TurboGrafx-16", "Amstrad CPC", "Atari ST", "arcade video game", "Commodore 64", "ZX Spectrum", "Sega Genesis"]
 genres: [hack-and-slash, platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["platformer", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q1315653

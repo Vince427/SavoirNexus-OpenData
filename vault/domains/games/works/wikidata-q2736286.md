@@ -5,6 +5,7 @@ title: "Dino Stalker"
 lang: fr
 platforms: [pc]
 genres: [action, shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "action game", "light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q2736286

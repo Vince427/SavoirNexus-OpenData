@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["Atari 7800", "Atari 520 ST", "NEC PC-8800 series", "Amstrad CPC", "Atari 8-bit family", "FM-7", "Atari 2600", "arcade video game", "Nintendo Entertainment System", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q610968

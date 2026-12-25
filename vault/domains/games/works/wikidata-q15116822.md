@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Nintendo GameCube", "macOS", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q15116822

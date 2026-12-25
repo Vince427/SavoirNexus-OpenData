@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Atari ST", "Commodore 64", "DOS", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2570101

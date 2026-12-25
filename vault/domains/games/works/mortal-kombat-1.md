@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: mortal-kombat-1
 title: "Mortal Kombat 1"
@@ -97,6 +97,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q1
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q1
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur mortal-kombat-1 (Q1) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: mortal-kombat-1:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre sur PC le DRM intrusif Denuvo Anti-Tamper (Denuvo Anti-Tamper), exigeant une validation en ligne périodique et contrôlant l'environnement matériel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1971870/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1971870/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur mortal-kombat-1 (Mortal Kombat 1) : présence attestée de Denuvo Anti-Tamper sur la version PC."
+  - id: mortal-kombat-1:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Mortal Kombat 1 verrouille le mode solo Invasions, les récompenses saisonnières, la maîtrise des personnages et les déblocages cosmétiques derrière une connexion permanente aux serveurs Warner Bros."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1971870/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1971870/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur mortal-kombat-1 : mode solo Invasions et progression de maîtrise verrouillés sans connexion serveur."
+  - id: mortal-kombat-1:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Dragon Krystals sont vendus par lots fixes (500, 1 250, 2 700, 5 900) décalés des prix des tenues et annonceurs (800 ou 1 000 Krystals), imposant l'achat d'un palier supérieur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1971870/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1971870/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur mortal-kombat-1 : Les Dragon Krystals sont vendus par lots fixes (500, 1 250, 2 700, 5 900) décalés des prix des tenues et annonceurs (800 ou 1 000 Krystals),"
 ---
 
 # Mortal Kombat 1

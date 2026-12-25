@@ -5,6 +5,7 @@ title: "WWE SmackDown! Here Comes the Pain"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2024612
 published_by: /domains/games/orgs/thq

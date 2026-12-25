@@ -5,6 +5,7 @@ title: "Super Mario Ball"
 lang: fr
 platforms: [nintendo-switch]
 genres: [board-game]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1091226
 published_by: /domains/games/orgs/nintendo

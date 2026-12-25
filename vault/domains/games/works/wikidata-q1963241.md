@@ -5,6 +5,7 @@ title: "Tails and the Music Maker"
 lang: fr
 platforms: [pc]
 genres: [casual]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1963241
 developer: "Appaloosa Interactive"

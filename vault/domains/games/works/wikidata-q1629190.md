@@ -5,6 +5,7 @@ title: "Tail Concerto"
 lang: fr
 platforms: [pc]
 genres: [action, adventure, platformer]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1629190

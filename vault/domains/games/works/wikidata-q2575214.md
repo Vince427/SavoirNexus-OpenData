@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2575214

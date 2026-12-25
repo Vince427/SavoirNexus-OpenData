@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Sega Genesis"]
 genres: [fighting, platformer, puzzle]
+game_modes: [single-player, multiplayer]
 genres_source: ["beat 'em up", "puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3013926

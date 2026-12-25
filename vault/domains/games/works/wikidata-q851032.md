@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["TurboGrafx-16", "Sega Mega-Tech", "macOS", "Sega Genesis", "Linux", "Microsoft Windows"]
 genres: [action, shooter, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "strategy video game", "real-time tactics", "tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q851032

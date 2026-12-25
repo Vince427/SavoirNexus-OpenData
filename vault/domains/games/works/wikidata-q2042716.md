@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "ZX Spectrum", "Nintendo Entertainment System", "Commodore 64"]
 genres: [shooter]
+game_modes: [single-player, co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2042716

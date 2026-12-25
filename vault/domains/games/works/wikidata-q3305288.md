@@ -5,6 +5,7 @@ title: "Virtual Kasparov"
 lang: fr
 platforms: [pc]
 genres: [board-game]
+game_modes: [single-player, multiplayer]
 genres_source: ["chess video game"]
 coverage_status: heritage
 wikidata_id: Q3305288

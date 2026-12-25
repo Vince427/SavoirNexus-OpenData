@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Portable"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1992015

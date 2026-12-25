@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["MSX", "Commodore 16", "BBC Micro", "Commodore Plus/4", "Amstrad CPC", "Acorn Electron", "Game Boy Color", "arcade video game", "Nintendo Entertainment System", "Nintendo DS", "Commodore 64", "Wii U", "ZX Spectrum"]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q91220

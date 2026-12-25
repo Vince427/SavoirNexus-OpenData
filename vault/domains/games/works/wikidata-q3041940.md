@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Amstrad CPC", "Commodore 64", "ZX Spectrum"]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q3041940

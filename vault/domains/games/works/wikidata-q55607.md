@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["TurboGrafx-16", "Amstrad CPC", "Commodore 64", "ZX Spectrum", "macOS", "Sega Genesis", "Wii", "Linux", "Microsoft Windows"]
 genres: [action, platformer]
+game_modes: [single-player, co-op]
 genres_source: ["action game", "stealth game", "platformer", "side-scrolling video game"]
 coverage_status: heritage
 wikidata_id: Q55607

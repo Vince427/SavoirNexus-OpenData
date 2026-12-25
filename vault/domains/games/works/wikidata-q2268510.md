@@ -5,6 +5,7 @@ title: "We ♥ Katamari"
 lang: fr
 platforms: [pc]
 genres: [puzzle]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2268510

@@ -102,6 +102,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q600784
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q600784
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q600784 (Throne and Liberty) [OBSERVED] : MMORPG F2P (NCSoft / Amazon Games) utilisant le Lucent (monnaie premium achetable en argent réel et utilisable à l'Hôtel des Ventes pour acheter directement de l'équipement de haut niveau et des traits = pay-to-win), Battle Pass & Leveling Log, boutique rotative à minuteur et Abyssal Contract Tokens / Dimensional Contract Tokens limitant le butin quotidien des donjons."
+  - id: wikidata-q600784:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wikidata-q600784 (Throne and Liberty) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: wikidata-q600784:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le Lucent de Throne and Liberty est vendu par paquets forfaitaires fixes ne correspondant pas aux prix des cosmétiques et lots de la boutique."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2429640/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2429640/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q600784 : Le Lucent de Throne and Liberty est vendu par paquets forfaitaires fixes ne correspondant pas aux prix des cosmétiques et lots de la boutiqu"
 ---
 
 # Throne and Liberty

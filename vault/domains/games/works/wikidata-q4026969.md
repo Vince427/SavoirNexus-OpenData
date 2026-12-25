@@ -5,6 +5,7 @@ title: "Ikachan"
 lang: fr
 platforms: [pc]
 genres: [platformer]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q4026969
 developer: "Daisuke Amaya"

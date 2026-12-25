@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, web]
 platforms_source: ["macOS", "web browser", "Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["business simulation game"]
 coverage_status: heritage
 wikidata_id: Q2878962

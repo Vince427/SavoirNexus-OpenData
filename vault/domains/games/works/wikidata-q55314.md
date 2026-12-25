@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["IBM PC compatible", "Mac", "Microsoft Windows"]
 genres: [simulation]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["space combat simulation game"]
 coverage_status: heritage
 wikidata_id: Q55314

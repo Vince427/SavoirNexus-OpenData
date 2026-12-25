@@ -102,6 +102,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q54497595
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54497595
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54497595 (Fallout 76) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q54497595:obs-resiliation-difficile-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/resiliation-difficile
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'abonnement Fallout 1st est proposé directement dans la boutique atomique en jeu, mais sa résiliation ne peut s'effectuer dans l'interface du jeu et impose de passer par les menus externes de facturation Steam, Microsoft ou PlayStation."
+    evidence:
+      - source_url: https://help.bethesda.net/app/answers/detail/a_id/48836
+        archive_url: https://web.archive.org/web/20261224000000/https://help.bethesda.net/app/answers/detail/a_id/48836
+        quote: "Vérification [resiliation-difficile -> observed] sur Fallout 76 : résiliation de Fallout 1st absente du jeu et déportée vers des portails de facturation tiers."
+  - id: wikidata-q54497595:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Atomes de Fallout 76 sont vendus par paliers fixes (500, 1 100, 2 400, 5 000) décalés des prix des lots de la boutique atomique (1 200, 1 500 ou 1 800 Atomes)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1151340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q54497595 : Les Atomes de Fallout 76 sont vendus par paliers fixes (500, 1 100, 2 400, 5 000) décalés des prix des lots de la boutique atomique (1 200,"
+  - id: wikidata-q54497595:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "La boutique atomique de Fallout 76 a commercialisé des lots inédits affichant un prix barré fictif dès leur lancement (notamment le pack d'émotes festives), pratique documentée par la presse spécialisée."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1151340/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1151340/
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur wikidata-q54497595 : La boutique atomique de Fallout 76 a commercialisé des lots inédits affichant un prix barré fictif dès leur lancement (notamment le pack d'é"
 ---
 
 # Fallout 76

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc]
 platforms_source: ["Nintendo 64", "Microsoft Windows"]
 genres: [action, adventure, puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1527683

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["space trading and combat game", "space opera video game", "space flight simulation game"]
 coverage_status: heritage
 wikidata_id: Q666156

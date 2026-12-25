@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q128291
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q128291
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q128291 (Anno 2070) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q128291:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Anno 2070 lie des fonctionnalités majeures de sa campagne solo (améliorations d'Arche, votes mondiaux et inventaire inter-parties) aux serveurs en ligne Ubisoft, entraînant une dégradation directe du jeu solo en cas d'indisponibilité serveur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/48240/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/48240/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Anno 2070 : fonctions centrales de l'Arche en solo dépendantes des serveurs Ubisoft."
 ---
 
 # Anno 2070

@@ -99,6 +99,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q13609402
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q13609402
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q13609402 : restriction d'accès aux mini-jeux levée par attente de sommeil ou potion achetée en Coins."
+  - id: wikidata-q13609402:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre sur Android gratuit des bannières publicitaires permanentes et des interstitiels plein écran non sollicités lors de la navigation entre pièces et mini-jeux."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Pou_(video_game)
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pou_(video_game)
+        quote: "Vérification [publicite-intrusive -> observed] sur Pou : bannières persistantes et interstitiels plein écran sur l'édition gratuite Android."
 ---
 
 # Pou

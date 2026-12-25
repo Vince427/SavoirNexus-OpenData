@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["MSX", "NEC PC-8800 series", "TurboGrafx-16"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "cyberpunk video game", "Christmas video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1288651

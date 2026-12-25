@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Amiga 1200", "Game Boy", "Nintendo Entertainment System", "Super Nintendo Entertainment System", "DOS", "macOS", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q134138

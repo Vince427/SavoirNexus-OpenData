@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["3D platform game"]
 coverage_status: heritage
 wikidata_id: Q719176

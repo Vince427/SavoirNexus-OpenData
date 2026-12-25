@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q210275
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q210275
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q210275 (Destiny) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
+  - id: wikidata-q210275:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Destiny impose une connexion permanente aux serveurs Bungie même pour la campagne solo, sans aucun mode hors-ligne ni plan de préservation autonome."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Destiny_(video_game)
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Destiny_(video_game)
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Destiny : campagne solo inaccessible sans connexion continue aux serveurs Bungie."
 ---
 
 # Destiny

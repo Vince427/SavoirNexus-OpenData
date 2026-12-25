@@ -5,6 +5,7 @@ title: "King's Field III"
 lang: fr
 platforms: [pc]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q6410938

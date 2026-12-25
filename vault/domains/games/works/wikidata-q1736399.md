@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1736399
 title: "Ryzom"
@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Mac operating system", "macOS", "Microsoft Windows", "Linux"]
 genres: [mmo, rpg]
+game_modes: [multiplayer, co-op]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1736399

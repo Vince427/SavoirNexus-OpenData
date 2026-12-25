@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "game creation system"]
 coverage_status: heritage
 wikidata_id: Q136569

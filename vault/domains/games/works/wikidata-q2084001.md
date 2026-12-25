@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch]
 platforms_source: ["arcade video game", "Nintendo GameCube"]
 genres: [rpg]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2084001

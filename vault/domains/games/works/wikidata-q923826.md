@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["NEC PC-8800 series", "PC-6600 series", "MSX", "ZX Spectrum", "Toshiba Pasopia", "Basic Master", "Sharp MZ-2000", "Sony SMC-70", "PC-6000 series", "FM-7", "Sharp MZ-700"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q923826

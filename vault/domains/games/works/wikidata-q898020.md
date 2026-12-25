@@ -5,6 +5,7 @@ title: "Tenchu: Fatal Shadows"
 lang: fr
 platforms: [pc]
 genres: [action]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q898020
 published_by: /domains/games/orgs/sega

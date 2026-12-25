@@ -101,6 +101,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q18753801
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18753801
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18753801 (Need for Speed: No Limits) [OBSERVED] : Course mobile F2P (EA) avec Or (Gold, monnaie premium), caisses aléatoires (Loading Docks Crates), jauge de Carburant (Fuel / énergie), système VIP payant et marché noir rotatif à minuteur."
+  - id: wikidata-q18753801:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Need for Speed: No Limits exige une connexion permanente aux serveurs EA pour l'ensemble de sa campagne de courses solo."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Need_for_Speed:_No_Limits
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Need_for_Speed:_No_Limits
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Need for Speed No Limits : courses de campagne solo impossibles hors connexion aux serveurs EA."
+  - id: wikidata-q18753801:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déclenche des publicités vidéo interstitielles automatiques après certaines courses de campagne pour les joueurs gratuits (statut VIP 0)."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Need_for_Speed:_No_Limits
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Need_for_Speed:_No_Limits
+        quote: "Vérification [publicite-intrusive -> observed] sur Need for Speed No Limits : vidéos interstitielles automatiques post-course pour les comptes non payants."
+  - id: wikidata-q18753801:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Des seuils de performance (PR walls) imposent de répéter longuement les courses pour récolter plans et pièces, contournables par achats d'or et packs de plans."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Need_for_Speed:_No_Limits
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Need_for_Speed:_No_Limits
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q18753801 : Des seuils de performance (PR walls) imposent de répéter longuement les courses pour récolter plans et pièces, contournables par achats d'or"
 ---
 
 # Need for Speed: No Limits

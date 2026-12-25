@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade]
 platforms_source: ["arcade video game"]
 genres: [shooter, simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["combat flight simulator game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1122324

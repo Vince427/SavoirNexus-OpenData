@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["Atari ST", "Amstrad CPC", "Game Boy", "Nintendo Entertainment System", "DOS", "PlayStation Portable", "Commodore 64", "ZX Spectrum"]
 genres: [action, hack-and-slash]
+game_modes: [co-op]
 genres_source: ["action game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q1865060

@@ -5,6 +5,7 @@ title: "Super Pac-Man"
 lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 genres: [puzzle]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2366720
 published_by: /domains/games/orgs/bandai-namco

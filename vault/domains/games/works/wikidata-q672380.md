@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Mac operating system", "macOS", "Microsoft Windows", "Atari ST", "FM Towns", "Classic Mac OS", "TurboGrafx-16", "DOS"]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q672380

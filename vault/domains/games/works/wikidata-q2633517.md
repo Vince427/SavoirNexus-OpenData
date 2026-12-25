@@ -5,6 +5,7 @@ title: "Predator: Concrete Jungle"
 lang: fr
 platforms: [pc]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action game", "action-adventure game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2633517

@@ -5,6 +5,7 @@ title: "Test Drive Off-Road Wide Open"
 lang: fr
 platforms: [pc]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q7705718

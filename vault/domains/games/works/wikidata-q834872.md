@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Vita", "PlayStation Portable", "PlayStation 3"]
 genres: [racing]
+game_modes: [single-player, multiplayer]
 genres_source: ["vehicular combat game", "kart racing game", "mascot racer"]
 coverage_status: heritage
 wikidata_id: Q834872

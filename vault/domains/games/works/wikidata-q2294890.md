@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["Commodore 64", "ZX Spectrum", "MSX", "Amstrad CPC", "arcade video game"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up", "multidirectional shooter"]
 coverage_status: heritage
 wikidata_id: Q2294890

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["mainframe computer"]
 genres: [shooter]
+game_modes: [multiplayer]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q264530

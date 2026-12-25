@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Amiga CD32", "Amiga 1200", "DOS"]
 genres: [action]
+game_modes: [single-player, co-op]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1114758

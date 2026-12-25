@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["DOS", "PlayStation Portable"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q282941

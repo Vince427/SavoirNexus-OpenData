@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [hack-and-slash]
+game_modes: [single-player]
 genres_source: ["hack and slash"]
 coverage_status: heritage
 wikidata_id: Q1153197

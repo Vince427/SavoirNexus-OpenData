@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation Vita", "PlayStation 3"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["science fiction video game", "platformer", "cyberpunk video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q526700

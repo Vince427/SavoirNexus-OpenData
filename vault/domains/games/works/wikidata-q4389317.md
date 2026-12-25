@@ -5,6 +5,7 @@ title: "dispositif de jeu à tube cathodique"
 lang: fr
 platforms: [pc]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q4389317

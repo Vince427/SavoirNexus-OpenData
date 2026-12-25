@@ -5,6 +5,7 @@ title: "Donkey Kong Jr. Math"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [puzzle]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1026656
 published_by: /domains/games/orgs/nintendo

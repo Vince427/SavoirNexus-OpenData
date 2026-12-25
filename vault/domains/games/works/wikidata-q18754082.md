@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q18754082
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q18754082
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q18754082 (Sonic Runners) [OBSERVED] : Runner mobile F2P (Sega) avec Anneaux rouges (Red Star Rings), Roulette gacha aléatoire à bannières temporaires, jauge d'énergie/vies et boosters de score pour les ligues compétitives."
+  - id: wikidata-q18754082:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Sonic Runners était un jeu de course strictement solo imposant une connexion serveur continue ; sa fermeture par SEGA le 27 juillet 2016 a rendu le jeu définitivement injouable."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Sonic_Runners
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Sonic_Runners
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Sonic Runners : jeu solo définitivement inutilisable depuis l'arrêt serveur SEGA le 27 juillet 2016."
 ---
 
 # Sonic Runners

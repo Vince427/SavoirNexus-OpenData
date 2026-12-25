@@ -5,6 +5,7 @@ title: "WWF WrestleMania: The Arcade Game"
 lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 genres: [fighting]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q1318068
 developer: "Midway Games"

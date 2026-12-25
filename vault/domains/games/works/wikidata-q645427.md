@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "Microsoft Windows"]
 genres: [casual, sports]
+game_modes: [single-player]
 genres_source: ["sports video game", "endless runner game", "casual game"]
 coverage_status: heritage
 wikidata_id: Q645427

@@ -5,6 +5,7 @@ title: "Contra: Shattered Soldier"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2669694

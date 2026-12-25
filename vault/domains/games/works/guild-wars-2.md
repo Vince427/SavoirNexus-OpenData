@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q484907
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q484907
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur guild-wars-2 (Q484907) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: guild-wars-2:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Gemmes sont vendues par paliers fixes (400, 800, 1 600, 2 800, 4 000, 8 000) décalés de nombreux articles du Lion Noir (700 Gemmes pour une tenue, 1 200 ou 2 000 pour une monture)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1284210/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284210/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur guild-wars-2 : Les Gemmes sont vendues par paliers fixes (400, 800, 1 600, 2 800, 4 000, 8 000) décalés de nombreux articles du Lion Noir (700 Gemmes pour"
 ---
 
 # Guild Wars 2

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System", "Wii U"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["tactical role-playing game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q2604921

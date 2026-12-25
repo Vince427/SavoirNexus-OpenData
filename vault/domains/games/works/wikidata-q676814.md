@@ -5,6 +5,7 @@ title: "Record of Lodoss War: Advent of Cardice"
 lang: fr
 platforms: [pc]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "action role-playing game", "high fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q676814

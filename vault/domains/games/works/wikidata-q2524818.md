@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Windows 3.x", "Microsoft Windows"]
 genres: [roguelike]
+game_modes: [single-player]
 genres_source: ["roguelike"]
 coverage_status: heritage
 wikidata_id: Q2524818

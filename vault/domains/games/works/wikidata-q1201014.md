@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["NES Classic Edition", "PlayChoice-10", "Nintendo 3DS", "Nintendo e-Reader", "arcade video game", "Zilog Z80", "Sharp Zaurus", "Nintendo GameCube", "Nintendo Entertainment System", "Wii U", "Wii"]
 genres: [action, platformer]
+game_modes: [single-player]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1201014

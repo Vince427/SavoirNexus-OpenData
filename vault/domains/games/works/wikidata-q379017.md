@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation, retro]
 platforms_source: ["PlayStation 3", "Sega Genesis"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q379017

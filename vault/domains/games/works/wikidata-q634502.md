@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["adventure video game", "action game", "action-adventure game", "Metroidvania"]
 coverage_status: heritage
 wikidata_id: Q634502

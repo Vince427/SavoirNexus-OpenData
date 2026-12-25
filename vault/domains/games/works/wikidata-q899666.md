@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q899666
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q899666
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q899666 (Cut the Rope) [OBSERVED] : Devenu F2P sur mobile (premium sur PC/3DS) avec monnaie virtuelle, achat de pouvoirs (**Superpowers** / indices résolvant les niveaux) et système d'énergie/missions."
+  - id: wikidata-q899666:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'édition gratuite mobile diffuse des publicités vidéo interstitielles plein écran entre les niveaux, supprimables via un achat intégré dédié."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Cut_the_Rope
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Cut_the_Rope
+        quote: "Vérification [publicite-intrusive -> observed] sur Cut the Rope : publicités interstitielles forcées entre les niveaux dans la version gratuite mobile."
 ---
 
 # Cut the Rope

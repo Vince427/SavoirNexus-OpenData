@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["MSX", "Nintendo Entertainment System", "arcade video game"]
 genres: [action, platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q16611924

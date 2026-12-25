@@ -99,6 +99,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q22674199
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q22674199
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q22674199 (Pocket Mortys) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q22674199:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Affiche des publicités vidéo interstitielles non sollicitées lors des transitions sur mobile en plus des publicités récompensées."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Pocket_Mortys
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pocket_Mortys
+        quote: "Vérification [publicite-intrusive -> observed] sur Pocket Mortys : interstitiels vidéo forcés lors des transitions sur mobile."
 ---
 
 # Pocket Mortys

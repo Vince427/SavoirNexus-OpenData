@@ -5,6 +5,7 @@ title: "Tony Hawk's Pro Skater 2"
 lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [sports, board-game]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1538485
 published_by: /domains/games/orgs/activision

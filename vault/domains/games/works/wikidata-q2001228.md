@@ -5,6 +5,7 @@ title: "Dynasty Warriors Advance"
 lang: fr
 platforms: [pc]
 genres: [action, hack-and-slash]
+game_modes: [single-player]
 genres_source: ["hack and slash", "action game"]
 coverage_status: heritage
 wikidata_id: Q2001228

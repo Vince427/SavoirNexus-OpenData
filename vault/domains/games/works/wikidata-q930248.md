@@ -15,6 +15,7 @@ published_by: /domains/games/orgs/electronic-arts
 developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-06
+cover_url: https://upload.wikimedia.org/wikipedia/ru/3/3c/TS-LifeStories.jpg
 tags: [jeu, audited, simulation]
 observations:
   - id: wikidata-q930248:obs-coffre-aleatoire-01

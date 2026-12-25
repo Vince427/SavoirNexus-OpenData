@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Texas Instruments TI-99/4A", "mainframe computer"]
 genres: [horror, survival]
+game_modes: [single-player]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q1638078

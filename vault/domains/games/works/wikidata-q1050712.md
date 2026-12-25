@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari Panther", "Atari Jaguar"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["third-person shooter", "shooter game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1050712

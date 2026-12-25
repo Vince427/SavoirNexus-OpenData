@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System", "arcade video game"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shooter game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q5358604

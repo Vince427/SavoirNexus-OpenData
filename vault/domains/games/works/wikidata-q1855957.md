@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [action, platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "platformer", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q1855957

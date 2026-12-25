@@ -5,6 +5,7 @@ title: "WCW Backstage Assault"
 lang: fr
 platforms: [nintendo-switch]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2020334
 published_by: /domains/games/orgs/electronic-arts

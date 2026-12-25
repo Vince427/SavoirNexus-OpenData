@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "yuri game", "LGBT-themed video game", "video game with LGBT character", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2052915

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch]
 platforms_source: ["Nintendo GameCube"]
 genres: [action, adventure, hack-and-slash]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "historical video game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q1417303

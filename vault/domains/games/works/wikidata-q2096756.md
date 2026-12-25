@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Amstrad CPC", "Amiga CD32", "Atari ST", "Windows Phone", "Apple IIGS", "Apple II series", "DOS", "Nintendo Entertainment System", "Commodore 64", "macOS", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2096756

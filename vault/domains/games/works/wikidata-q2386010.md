@@ -5,6 +5,7 @@ title: "Heroes of Might and Magic: Quest for the DragonBone Staff"
 lang: fr
 platforms: [pc]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2386010

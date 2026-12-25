@@ -100,6 +100,76 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q18643731
         archive_url: https://web.archive.org/web/20261127000000/https://www.wikidata.org/wiki/Q18643731
         quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q18643731 : consommation de Quest Energy par déplacement et recharges payantes en Units."
+  - id: wikidata-q18643731:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Marvel : Tournoi des champions exige une connexion permanente aux serveurs Kabam y compris pour toutes ses quêtes d'histoire solo."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Marvel Tournoi des champions : quêtes solo impossibles sans liaison serveur permanente."
+  - id: wikidata-q18643731:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les calendriers mensuels de connexion réservent les cristaux et champions de plus haute rareté aux derniers jours du mois, pénalisant toute série interrompue."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q18643731 : Les calendriers mensuels de connexion réservent les cristaux et champions de plus haute rareté aux derniers jours du mois, pénalisant toute"
+  - id: wikidata-q18643731:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'ascension des champions 6 et 7 étoiles exige des catalyseurs rares fortement rationnés en jeu gratuit, régulièrement proposés dans des packs payants."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q18643731 : L'ascension des champions 6 et 7 étoiles exige des catalyseurs rares fortement rationnés en jeu gratuit, régulièrement proposés dans des pac"
+  - id: wikidata-q18643731:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les offres pop-up de cristaux et catalyseurs affichent régulièrement des multiplicateurs « x4 / x10 Valeur » sans vente préalable au tarif de référence."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur wikidata-q18643731 : Les offres pop-up de cristaux et catalyseurs affichent régulièrement des multiplicateurs « x4 / x10 Valeur » sans vente préalable au tarif d"
+  - id: wikidata-q18643731:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les cristaux payants de Marvel : Tournoi des champions publient des taux agrégés par nombre d'étoiles sans pondération détaillée par champion individuel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3127280/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wikidata-q18643731 : Les cristaux payants de Marvel : Tournoi des champions publient des taux agrégés par nombre d'étoiles sans pondération détaillée par champio"
 ---
 
 # Marvel : Tournoi des champions

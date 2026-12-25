@@ -5,6 +5,7 @@ title: "Illbleed"
 lang: fr
 platforms: [pc]
 genres: [action, adventure, horror, survival]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "survival horror"]
 coverage_status: heritage
 wikidata_id: Q929820

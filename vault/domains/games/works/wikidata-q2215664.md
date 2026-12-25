@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Virtual Boy"]
 genres: [action, platformer]
+game_modes: [single-player]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2215664

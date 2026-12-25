@@ -99,6 +99,34 @@ observations:
       - source_url: https://tcgpocket.pokemon.com/
         archive_url: https://web.archive.org/web/20261117000000/https://tcgpocket.pokemon.com/
         quote: "Relevé d'audit [systeme-energie -> observed] sur pokemon-tcg-pocket : jauges de recharge Vitalité contournables via Poké Lingots."
+  - id: pokemon-tcg-pocket:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Poké Lingots sont commercialisés par paliers forfaitaires (5, 25, 50, 100, 200, 500) incommensurables avec le coût exact d'ouverture d'un booster (6 Lingots) ou d'un lot de 10 (60 Lingots)."
+    evidence:
+      - source_url: https://tcgpocket.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://tcgpocket.pokemon.com/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur pokemon-tcg-pocket : Les Poké Lingots sont commercialisés par paliers forfaitaires (5, 25, 50, 100, 200, 500) incommensurables avec le coût exact d'ouverture d'u"
+  - id: pokemon-tcg-pocket:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'écran Taux d'apparition expose avant ouverture la probabilité exacte de chaque carte individuelle au centième de pourcent selon sa position dans le booster."
+    evidence:
+      - source_url: https://tcgpocket.pokemon.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://tcgpocket.pokemon.com/
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur pokemon-tcg-pocket : L'écran Taux d'apparition expose avant ouverture la probabilité exacte de chaque carte individuelle au centième de pourcent selon sa positio"
 ---
 
 # Pokémon TCG Pocket

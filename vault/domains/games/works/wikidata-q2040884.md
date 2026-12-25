@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Super Nintendo Entertainment System"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up", "horizontally scrolling shooter", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q2040884

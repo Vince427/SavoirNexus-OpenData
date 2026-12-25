@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc]
 platforms_source: ["arcade video game", "macOS", "Microsoft Windows", "Linux"]
 genres: [racing, sports]
+game_modes: [single-player]
 genres_source: ["racing video game", "winter sports video game"]
 coverage_status: heritage
 wikidata_id: Q142908

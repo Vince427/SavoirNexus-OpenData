@@ -5,6 +5,7 @@ title: "Echo Night"
 lang: fr
 platforms: [pc]
 genres: [adventure]
+game_modes: [single-player]
 genres_source: ["graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q16259463

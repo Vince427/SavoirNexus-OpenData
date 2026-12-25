@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["Classic Mac OS", "Windows Phone", "ColecoVision", "Commodore VIC-20", "MSX", "Atari 5200", "TRS-80 Model I", "Atari 2600", "Game Boy", "Game Boy Color", "Super Nintendo Entertainment System", "Nintendo DS", "Commodore 64", "Sega Genesis", "ZX Spectrum", "PlayStation 3", "Microsoft Windows"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q524267

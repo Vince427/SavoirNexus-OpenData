@@ -5,6 +5,7 @@ title: "Alex Kidd in High-Tech World"
 lang: fr
 platforms: [pc]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2293119

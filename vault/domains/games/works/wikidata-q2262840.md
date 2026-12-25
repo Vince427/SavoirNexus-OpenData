@@ -5,6 +5,7 @@ title: "DonPachi"
 lang: fr
 platforms: [arcade, playstation]
 genres: [shooter]
+game_modes: [single-player, co-op]
 coverage_status: heritage
 wikidata_id: Q2262840
 published_by: /domains/games/orgs/atlus

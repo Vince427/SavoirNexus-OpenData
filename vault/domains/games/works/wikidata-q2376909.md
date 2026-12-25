@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["DOS", "Super Nintendo Entertainment System"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q2376909

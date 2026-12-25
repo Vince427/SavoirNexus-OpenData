@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q382108
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q382108
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur team-fortress-2 (Q382108) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: team-fortress-2:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les caisses Mann Co. ouvertes à l'aide de clés payantes n'affichent aucune grille chiffrée complète des probabilités (notamment pour les objets Inhabituels) dans le client international avant achat."
+    evidence:
+      - source_url: https://store.steampowered.com/app/440/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur team-fortress-2 : Les caisses Mann Co. ouvertes à l'aide de clés payantes n'affichent aucune grille chiffrée complète des probabilités (notamment pour les obj"
 ---
 
 # Team Fortress 2

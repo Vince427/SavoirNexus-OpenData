@@ -5,6 +5,7 @@ title: "Beach Head"
 lang: fr
 platforms: [retro]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q812832
 developer: "Indie Built"

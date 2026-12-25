@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["TurboGrafx-16"]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 genres_source: ["sports video game", "dodgeball video game"]
 coverage_status: heritage
 wikidata_id: Q1056763

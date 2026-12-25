@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [rpg, simulation]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q642062

@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["TurboGrafx-16", "Amstrad CPC", "Atari ST", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q864340

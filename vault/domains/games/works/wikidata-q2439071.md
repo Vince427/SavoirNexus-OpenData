@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "MSX", "DOS", "Nintendo Entertainment System", "Microsoft Windows"]
 genres: [rpg, simulation, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["turn-based strategy video game", "tactical role-playing game", "simulation video game", "turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q2439071

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Tomy Tutor", "Vectrex"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q650757

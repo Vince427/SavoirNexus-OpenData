@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["macOS", "Wii", "Sega Genesis", "Microsoft Windows", "Linux"]
 genres: [action]
+game_modes: [single-player]
 genres_source: ["action game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q4037828

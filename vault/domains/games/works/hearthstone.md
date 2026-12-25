@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q8262784
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q8262784
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur hearthstone (Q8262784) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: hearthstone:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Pierres runiques introduites comme monnaie intermédiaire sont vendues par paliers fixes (500, 1 000, 1 500, 2 000, 5 000, 8 000) décalés de nombreux lots cosmétiques et héros vendus entre 300 et 2 500 Pierres."
+    evidence:
+      - source_url: https://hearthstone.blizzard.com/fr-fr
+        archive_url: https://web.archive.org/web/20261224000000/https://hearthstone.blizzard.com/fr-fr
+        quote: "Audit Palier 2 [paquet-force -> observed] sur hearthstone : Les Pierres runiques introduites comme monnaie intermédiaire sont vendues par paliers fixes (500, 1 000, 1 500, 2 000, 5 000, 8 000) décalés"
+  - id: hearthstone:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "L'écran d'achat des paquets de cartes n'affiche pas directement en jeu la grille complète des taux par carte dans les régions occidentales, renvoyant vers des moyennes générales sur les pages support."
+    evidence:
+      - source_url: https://hearthstone.blizzard.com/fr-fr
+        archive_url: https://web.archive.org/web/20261224000000/https://hearthstone.blizzard.com/fr-fr
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur hearthstone : L'écran d'achat des paquets de cartes n'affiche pas directement en jeu la grille complète des taux par carte dans les régions occidentales,"
 ---
 
 # Hearthstone

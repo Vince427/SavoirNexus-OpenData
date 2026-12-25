@@ -5,6 +5,7 @@ title: "Hyper Sports"
 lang: fr
 platforms: [arcade, nintendo-switch, retro]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q532200
 published_by: /domains/games/orgs/konami

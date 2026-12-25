@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Sharp X68000", "NEC PC-9800 series", "DOS", "Commodore 64", "Microsoft Windows"]
 genres: [rpg, simulation]
+game_modes: [single-player]
 genres_source: ["combat flight simulator game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1255124

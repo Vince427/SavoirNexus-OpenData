@@ -129,6 +129,20 @@ observations:
       - source_url: https://www.leagueoflegends.com/en-us/
         archive_url: https://web.archive.org/web/20261224012717/https://www.leagueoflegends.com/en-us/
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur league-of-legends : affichage in-client des probabilités détaillées et garanties avant l'achat de coffres et tirages du Sanctuaire."
+  - id: league-of-legends:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Riot Vanguard (pilote noyau Ring 0 vgk.sys chargé dès le démarrage de Windows), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://areweanticheatyet.com/game/league-of-legends
+        archive_url: https://web.archive.org/web/20261211035343/https://areweanticheatyet.com/game/league-of-legends
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur league-of-legends (League of Legends) : présence attestée de Vanguard sur la version PC."
 ---
 
 # League of Legends

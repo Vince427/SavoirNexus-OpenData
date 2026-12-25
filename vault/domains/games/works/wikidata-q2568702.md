@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS", "Microsoft Windows"]
 genres: [rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2568702

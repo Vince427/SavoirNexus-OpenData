@@ -5,6 +5,7 @@ title: "Journey to Silius"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [shooter]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q3810637
 published_by: /domains/games/orgs/sunsoft

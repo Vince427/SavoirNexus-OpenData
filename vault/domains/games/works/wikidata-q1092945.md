@@ -5,6 +5,7 @@ title: "Battlefield 2: Modern Combat"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1092945

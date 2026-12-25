@@ -5,6 +5,7 @@ title: "Kirby's Pinball Land"
 lang: fr
 platforms: [nintendo-switch, retro]
 genres: [board-game]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2568036
 published_by: /domains/games/orgs/nintendo

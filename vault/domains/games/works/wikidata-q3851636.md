@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Atari 2600", "Intellivision"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["shooter game"]
 coverage_status: heritage
 wikidata_id: Q3851636

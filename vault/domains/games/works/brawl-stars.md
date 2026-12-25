@@ -153,7 +153,20 @@ observations:
       - source_url: https://supercell.com/en/games/brawlstars/
         archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
         quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur brawl-stars : série quotidienne Daily Streak dont le compteur est réinitialisé au jour 1 en cas d'absence."
-
+  - id: brawl-stars:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les offres spéciales de la boutique mettent en avant des multiplicateurs « x3 / x5 / x10 Valeur » et prix barrés sur des lots cosmétiques ou de ressources inédits."
+    evidence:
+      - source_url: https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20261224000000/https://supercell.com/en/games/brawlstars/
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur brawl-stars : Les offres spéciales de la boutique mettent en avant des multiplicateurs « x3 / x5 / x10 Valeur » et prix barrés sur des lots cosmétiques ou"
 ---
 
 # Brawl Stars

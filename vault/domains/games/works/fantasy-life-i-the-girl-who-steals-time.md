@@ -104,6 +104,20 @@ observations:
       - source_url: https://store.steampowered.com/app/2993780/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2993780/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur fantasy-life-i-the-girl-who-steals-time : équilibrage sans avantage payant."
+  - id: fantasy-life-i-the-girl-who-steals-time:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2993780/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2993780/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur fantasy-life-i-the-girl-who-steals-time (FANTASY LIFE i: The Girl Who Steals Time) : présence attestée de Easy Anti-Cheat sur la version PC."
 ---
 
 # FANTASY LIFE i: The Girl Who Steals Time

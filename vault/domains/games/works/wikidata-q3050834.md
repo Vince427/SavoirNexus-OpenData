@@ -5,6 +5,7 @@ title: "Elfmania"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q3050834

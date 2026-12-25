@@ -5,6 +5,7 @@ title: "WWF SmackDown! 2: Know Your Role"
 lang: fr
 platforms: [pc]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q964374
 published_by: /domains/games/orgs/thq

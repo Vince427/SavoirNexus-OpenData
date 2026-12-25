@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q1977905

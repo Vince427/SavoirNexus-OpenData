@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["3DO", "DOS", "Microsoft Windows", "Linux"]
 genres: [adventure, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["adventure video game", "shoot 'em up", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q3968290

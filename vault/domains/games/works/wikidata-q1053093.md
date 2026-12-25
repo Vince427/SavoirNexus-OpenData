@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, retro]
 platforms_source: ["TurboGrafx-16", "PC Engine SuperGrafx", "arcade video game"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up", "arcade"]
 coverage_status: heritage
 wikidata_id: Q1053093

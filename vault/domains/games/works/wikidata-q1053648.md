@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation, retro]
 platforms_source: ["ColecoVision", "Atari 7800", "BBC Micro", "Atari 5200", "Atari 2600", "Game Boy Color", "PlayStation Vita", "Game Boy", "PlayStation Portable", "Commodore 64", "PlayStation 3", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["fixed shooter"]
 coverage_status: heritage
 wikidata_id: Q1053648

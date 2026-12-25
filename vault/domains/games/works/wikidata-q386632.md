@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, web]
 platforms_source: ["FreeBSD", "Unix-like operating system", "macOS", "web browser", "Microsoft Windows", "Linux"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "strategy video game", "science fiction video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q386632

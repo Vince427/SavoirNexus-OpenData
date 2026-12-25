@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q28360116
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q28360116
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q28360116 : aucune limite d'endurance en match."
+  - id: wikidata-q28360116:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Jetons d'Honor of Kings sont vendus par paliers fixes décalés des prix des tenues (710, 888 ou 1 688 Jetons), laissant un solde résiduel."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Honor_of_Kings
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Honor_of_Kings
+        quote: "Audit Palier 2 [paquet-force -> observed] sur wikidata-q28360116 : Les Jetons d'Honor of Kings sont vendus par paliers fixes décalés des prix des tenues (710, 888 ou 1 688 Jetons), laissant un solde résiduel"
 ---
 
 # Honor of Kings

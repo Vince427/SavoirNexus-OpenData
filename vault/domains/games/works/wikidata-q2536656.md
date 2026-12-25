@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2536656

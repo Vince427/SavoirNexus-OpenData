@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Commodore 64", "DOS", "macOS", "Linux", "Microsoft Windows"]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "post-apocalyptic video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q737653

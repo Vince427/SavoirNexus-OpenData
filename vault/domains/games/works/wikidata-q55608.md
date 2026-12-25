@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["ZX Spectrum"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q55608

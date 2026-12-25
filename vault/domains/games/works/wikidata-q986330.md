@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["MSX", "TurboGrafx-16", "Sega Genesis"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action game", "adventure video game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q986330

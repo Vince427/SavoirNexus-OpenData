@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game", "board video game"]
 coverage_status: heritage
 wikidata_id: Q2281747

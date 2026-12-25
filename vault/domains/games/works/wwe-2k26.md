@@ -104,6 +104,34 @@ observations:
       - source_url: https://store.steampowered.com/app/3717070/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3717070/
         quote: "Audit Palier 1 [avantage-competitif-payant -> observed] sur wwe-2k26 : Avantage statistique direct achetable via les VC pour renforcer les cartes MyFACTION et les attributs PvP dans The Island."
+  - id: wwe-2k26:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre sur PC le DRM intrusif Denuvo Anti-Tamper (Denuvo 5 different machines/24h machine activation limit) avec limite d'activation matérielle quotidienne, exigeant une validation en ligne périodique et contrôlant l'environnement matériel."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3717070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3717070/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur wwe-2k26 (WWE 2K26) : présence attestée de Denuvo Anti-Tamper sur la version PC."
+  - id: wwe-2k26:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les packs MyFACTION recourent à des probabilités agrégées par rareté (« < 2 % ») sans détailler la pondération individuelle de chaque catcheur."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3717070/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3717070/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wwe-2k26 : Les packs MyFACTION recourent à des probabilités agrégées par rareté (« < 2 % ») sans détailler la pondération individuelle de chaque catche"
 ---
 
 # WWE 2K26

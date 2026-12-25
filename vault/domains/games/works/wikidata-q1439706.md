@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo 3DS", "Nintendo Entertainment System", "Wii U", "Wii"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q1439706

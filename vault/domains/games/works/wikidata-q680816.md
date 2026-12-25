@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["N-Gage", "Microsoft Windows"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["artillery game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q680816

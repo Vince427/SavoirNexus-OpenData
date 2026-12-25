@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Sharp X68000", "Atari ST", "FM Towns", "DOS", "Super Nintendo Entertainment System", "Sega Genesis"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q939597

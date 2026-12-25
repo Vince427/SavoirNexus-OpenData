@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["Atari 5200", "Atari 8-bit family", "Atari 2600", "arcade video game"]
 genres: [platformer]
+game_modes: [single-player, co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2617620

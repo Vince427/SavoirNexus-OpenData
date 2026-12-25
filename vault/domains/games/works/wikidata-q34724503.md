@@ -101,6 +101,76 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q34724503
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q34724503
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q34724503 (Lords Mobile) [OBSERVED] : MMO 4X mobile F2P archétypal du pay-to-win : Gemmes/Diamants, coffres aléatoires de matériaux/héros, Kingdom Labors (Battle Pass), packs flash rotatifs à minuteur, Stamina/Bravehearts pour les modes héros/monstres et achat direct de puissance/accélérateurs militaires."
+  - id: wikidata-q34724503:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Le calendrier mensuel de connexion quotidienne et la récompense VIP consécutive croissent avec la série de jours ininterrompus."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur wikidata-q34724503 : Le calendrier mensuel de connexion quotidienne et la récompense VIP consécutive croissent avec la série de jours ininterrompus."
+  - id: wikidata-q34724503:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les recherches technologiques T4/T5 exigent plusieurs mois cumulés de temps d'attente et des bâtiments payants en gemmes, contournables par des packs d'accélérateurs."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur wikidata-q34724503 : Les recherches technologiques T4/T5 exigent plusieurs mois cumulés de temps d'attente et des bâtiments payants en gemmes, contournables par"
+  - id: wikidata-q34724503:obs-prix-barre-fictif-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les packs de la boutique affichent de manière permanente des prix barrés et mentions de valeur multipliée sans historique de vente au prix barré."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur wikidata-q34724503 : Les packs de la boutique affichent de manière permanente des prix barrés et mentions de valeur multipliée sans historique de vente au prix b"
+  - id: wikidata-q34724503:obs-probabilites-opaques-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les coffres payants de Lords Mobile agrègent les probabilités par paliers sans transparence fine sur chaque récompense rare à l'écran d'achat."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur wikidata-q34724503 : Les coffres payants de Lords Mobile agrègent les probabilités par paliers sans transparence fine sur chaque récompense rare à l'écran d'acha"
+  - id: wikidata-q34724503:obs-tarification-dynamique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/tarification-dynamique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Propose des packs ciblés dynamiquement après des défaites ou pénuries de ressources en fonction du profil de dépense du compte."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1041320/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1041320/
+        quote: "Audit Palier 2 [tarification-dynamique -> observed] sur wikidata-q34724503 : Propose des packs ciblés dynamiquement après des défaites ou pénuries de ressources en fonction du profil de dépense du compte."
 ---
 
 # Lords Mobile

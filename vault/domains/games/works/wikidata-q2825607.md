@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, retro]
 platforms_source: ["Neo Geo CD", "Neo Geo", "arcade video game"]
 genres: [shooter]
+game_modes: [single-player, co-op]
 genres_source: ["shooter game", "scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q2825607

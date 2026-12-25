@@ -143,6 +143,20 @@ observations:
       - source_url: https://supercell.com/en/games/clashofclans/
         archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
         quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur clash-of-clans : badges promotionnels « 5x / 10x Value » adossés à des valorisations théoriques en Gemmes non pratiquées."
+  - id: clash-of-clans:obs-mur-de-progression-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/mur-de-progression
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les durées de construction et d'amélioration passent de quelques minutes en début de partie à plus de deux semaines aux niveaux d'Hôtel de Ville élevés, contournables via Gemmes et Livres payants."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261224000000/https://supercell.com/en/games/clashofclans/
+        quote: "Audit Palier 2 [mur-de-progression -> observed] sur clash-of-clans : Les durées de construction et d'amélioration passent de quelques minutes en début de partie à plus de deux semaines aux niveaux d'Hôtel de V"
 ---
 
 # Clash of Clans

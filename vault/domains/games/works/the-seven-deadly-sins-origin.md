@@ -103,6 +103,34 @@ observations:
       - source_url: https://store.steampowered.com/app/3679080/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3679080/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur the-seven-deadly-sins-origin : Expérience solo et coopérative PvE sans affrontement joueur contre joueur direct."
+  - id: the-seven-deadly-sins-origin:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "The Seven Deadly Sins: Origin propose une campagne solo en monde ouvert exigeant une connexion permanente aux serveurs Netmarble, sans mode hors-ligne."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3679080/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3679080/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur the-seven-deadly-sins-origin : campagne solo dépendante en permanence des serveurs Netmarble."
+  - id: the-seven-deadly-sins-origin:obs-recompense-quotidienne-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Intègre un calendrier de connexion quotidienne à récompenses progressives et un pass mensuel conditionné à une présence journalière."
+    evidence:
+      - source_url: https://store.steampowered.com/app/3679080/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3679080/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur the-seven-deadly-sins-origin : Intègre un calendrier de connexion quotidienne à récompenses progressives et un pass mensuel conditionné à une présence journalière."
 ---
 
 # The Seven Deadly Sins: Origin

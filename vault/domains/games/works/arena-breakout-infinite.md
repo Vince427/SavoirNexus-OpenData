@@ -103,6 +103,20 @@ observations:
       - source_url: https://store.steampowered.com/app/2073620/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073620/
         quote: "Audit Palier 1 [avantage-competitif-payant -> not_observed] sur arena-breakout-infinite : Suppression confirmée de la vente directe de Koen : l'équipement de combat s'obtient uniquement par extraction et jeu."
+  - id: arena-breakout-infinite:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Anti-Cheat Expert / ACE (pilote noyau Ring 0 ACE-BASE.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2073620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073620/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur arena-breakout-infinite (Arena Breakout: Infinite) : présence attestée de Anti-Cheat Expert sur la version PC."
 ---
 
 # Arena Breakout: Infinite

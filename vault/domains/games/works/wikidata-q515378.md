@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["R-Zone", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["rail shooter"]
 coverage_status: heritage
 wikidata_id: Q515378

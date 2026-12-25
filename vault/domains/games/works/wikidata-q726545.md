@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["IBM PC compatible", "Symbian", "Classic Mac OS", "PlayStation Portable", "Mac operating system", "BeOS", "Microsoft Windows", "Linux"]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "arena shooter"]
 coverage_status: heritage
 wikidata_id: Q726545

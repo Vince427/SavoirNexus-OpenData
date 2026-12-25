@@ -135,7 +135,34 @@ observations:
       - source_url: https://www.bungie.net/7/en/Destiny
         archive_url: https://web.archive.org/web/20261219174957/https://www.bungie.net/7/en/Destiny
         quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur destiny-2 : achats cosmétiques déterministes dans la boutique Everversum sans tirage payant."
-
+  - id: destiny-2:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau BattlEye (pilote noyau Ring 0 BEDaisy.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1085660/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1085660/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur destiny-2 (Destiny 2) : présence attestée de BattlEye sur la version PC."
+  - id: destiny-2:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Destiny 2 exige une connexion permanente aux serveurs Bungie y compris pour les campagnes solo ; plusieurs campagnes solo payantes (La Guerre rouge, Renégats) ont en outre été définitivement retirées du jeu (Content Vault)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1085660/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1085660/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur destiny-2 : campagnes solo liées aux serveurs Bungie et retrait définitif de campagnes achetées via le Content Vault."
 ---
 
 # Destiny 2

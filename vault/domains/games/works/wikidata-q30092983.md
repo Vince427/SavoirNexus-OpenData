@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q30092983
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q30092983
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q30092983 (Les Sims Mobile) [OBSERVED] : Simulation de vie mobile F2P d'EA avec SimCash (monnaie premium), jauge d'énergie par Sim (systeme-energie), boîtes surprises lors des événements (Sweet Treat Showdown), Sim Festival Pass saisonnier et offres limitées."
+  - id: wikidata-q30092983:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Sims Mobile est un jeu de simulation de vie strictement solo exigeant une connexion permanente aux serveurs EA sans aucun mode hors-ligne."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/The_Sims_Mobile
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/The_Sims_Mobile
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Les Sims Mobile : simulation solo impossible sans connexion continue aux serveurs EA."
 ---
 
 # Les Sims Mobile

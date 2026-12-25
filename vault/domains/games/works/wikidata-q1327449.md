@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows", "Linux"]
 genres: [action, adventure, horror]
+game_modes: [single-player]
 genres_source: ["psychological horror fiction", "action-adventure game", "interactive film", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q1327449

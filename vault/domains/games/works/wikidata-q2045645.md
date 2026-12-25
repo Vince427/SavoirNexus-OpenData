@@ -5,6 +5,7 @@ title: "Pokémon Émeraude"
 lang: fr
 platforms: [pc]
 genres: [rpg]
+game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2045645

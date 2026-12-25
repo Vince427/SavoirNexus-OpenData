@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation, retro]
 platforms_source: ["NeXT", "Classic Mac OS", "DOS", "PlayStation 3", "Microsoft Windows", "Linux"]
 genres: [action, horror, shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "action game", "horror video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q755186

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "macOS", "Microsoft Windows", "Linux"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["city-building game", "construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q1750905

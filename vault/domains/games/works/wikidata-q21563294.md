@@ -101,6 +101,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q21563294
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q21563294
         quote: "Audit structurel [systeme-energie] sur wikidata-q21563294 (Gran Turismo Sport) : sessions sans contrainte de compteur d'energie."
+  - id: wikidata-q21563294:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Gran Turismo Sport imposait durant toute son exploitation commerciale une connexion permanente aux serveurs PSN pour sauvegarder la progression solo ; l'arrêt des services le 31 janvier 2024 a définitivement supprimé les livrées, décals, le mode Sport et les contenus en ligne."
+    evidence:
+      - source_url: https://www.gran-turismo.com/fr/gtsport/news/00_1344615.html
+        archive_url: https://web.archive.org/web/20261224000000/https://www.gran-turismo.com/fr/gtsport/news/00_1344615.html
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Gran Turismo Sport : sauvegarde solo liée aux serveurs PSN et arrêt définitif des services le 31 janvier 2024."
 ---
 
 # Gran Turismo Sport

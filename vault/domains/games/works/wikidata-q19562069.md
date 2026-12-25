@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q19562069
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q19562069
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q19562069 (Angry Birds 2) [OBSERVED] : Jeu mobile F2P (Rovio) cumulant Gemmes/Perles noires (monnaies payantes), Coffres aléatoires et Tour de la Fortune, jauge de 5 Vies, Passe saisonnier, événements temporaires et achat de sorts/oiseaux en Arène compétitive."
+  - id: wikidata-q19562069:obs-publicite-intrusive-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/publicite-intrusive
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Affiche des publicités vidéo interstitielles forcées entre les tentatives et niveaux sur iOS et Android, en plus des publicités récompensées facultatives."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_2
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_2
+        quote: "Vérification [publicite-intrusive -> observed] sur Angry Birds 2 : vidéos interstitielles automatiques entre les niveaux sur mobile."
 ---
 
 # Angry Birds 2

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo GameCube", "macOS", "PlayStation 3", "Microsoft Windows"]
 genres: [platformer]
+game_modes: [single-player, multiplayer]
 genres_source: ["3D platform game"]
 coverage_status: heritage
 wikidata_id: Q1416931

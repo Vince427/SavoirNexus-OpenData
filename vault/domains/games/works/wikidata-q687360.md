@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [racing]
+game_modes: [single-player]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q687360

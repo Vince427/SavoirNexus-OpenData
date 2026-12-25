@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["HP 2100", "Classic Mac OS", "Atari 8-bit family", "Apple II series", "DOS", "Commodore 64", "Mac operating system"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["simulation video game", "text-based video game"]
 coverage_status: heritage
 wikidata_id: Q1574053

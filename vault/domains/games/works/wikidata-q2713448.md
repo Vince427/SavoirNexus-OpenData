@@ -5,6 +5,7 @@ title: "Power Stone"
 lang: fr
 platforms: [arcade]
 genres: [fighting]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q2713448
 published_by: /domains/games/orgs/eidos-interactive-corp

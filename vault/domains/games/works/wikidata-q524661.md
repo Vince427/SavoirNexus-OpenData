@@ -5,6 +5,7 @@ title: "Perfect Dark Zero"
 lang: fr
 platforms: [pc]
 genres: [action, shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "action game"]
 coverage_status: heritage
 wikidata_id: Q524661

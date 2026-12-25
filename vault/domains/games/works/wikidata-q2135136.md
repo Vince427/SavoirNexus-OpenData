@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy Color"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["Metroidvania", "2D platform game"]
 coverage_status: heritage
 wikidata_id: Q2135136

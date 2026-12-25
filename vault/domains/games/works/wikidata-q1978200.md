@@ -5,6 +5,7 @@ title: "Twisted Metal III"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1978200
 published_by: /domains/games/orgs/sony-interactive-entertainment

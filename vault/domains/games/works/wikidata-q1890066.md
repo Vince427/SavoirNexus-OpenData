@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, playstation]
 platforms_source: ["Nintendo DS", "PlayStation Portable", "macOS", "Microsoft Windows", "Linux"]
 genres: [action, platformer, puzzle]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game", "puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1890066

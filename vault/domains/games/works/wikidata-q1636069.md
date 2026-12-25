@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "3DO", "DOS"]
 genres: [simulation]
+game_modes: [single-player, multiplayer]
 genres_source: ["space combat simulation game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1636069

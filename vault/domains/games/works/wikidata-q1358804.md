@@ -5,6 +5,7 @@ title: "The Legend of Zelda: A Link to the Past / Four Swords"
 lang: fr
 platforms: [pc]
 genres: [action, adventure]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1358804

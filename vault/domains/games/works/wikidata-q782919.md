@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["PDP-1", "mainframe computer", "Microsoft Windows"]
 genres: [shooter, simulation]
+game_modes: [multiplayer]
 genres_source: ["shoot 'em up", "science fiction video game", "space flight simulation game"]
 coverage_status: heritage
 wikidata_id: Q782919

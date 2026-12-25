@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["personal computer", "Microsoft Windows"]
 genres: [simulation, strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game", "city-building game", "simulation video game", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q717202

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Mega Drive Mini 2", "MSX 2", "i-αppli", "S!Appli", "Sharp X1", "NEC PC-8800 series", "TurboGrafx-16", "Binary Runtime Environment for Wireless", "NEC PC-9800 series", "DOS", "Microsoft Windows", "Wii", "Sega Genesis"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2746704

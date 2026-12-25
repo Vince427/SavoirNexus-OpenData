@@ -5,6 +5,7 @@ title: "Sonic Pinball Party"
 lang: fr
 platforms: [pc]
 genres: [action]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game", "pinball video game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q1839174

@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, nintendo-switch, pc, retro]
 platforms_source: ["MSX", "Atari ST", "Game Boy Color", "Game Boy", "Amstrad CPC", "arcade video game", "Nintendo Entertainment System", "DOS", "Famicom Disk System", "Commodore 64", "ZX Spectrum"]
 genres: [platformer]
+game_modes: [co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q88759

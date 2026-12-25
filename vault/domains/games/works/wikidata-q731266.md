@@ -5,6 +5,7 @@ title: "Brain Dead 13"
 lang: fr
 platforms: [pc, retro]
 genres: [adventure]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q731266
 developer: "ReadySoft Incorporated"

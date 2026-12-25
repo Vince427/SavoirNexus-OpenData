@@ -100,6 +100,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q50296394
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q50296394
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q50296394 (Harry Potter: Wizards Unite) [OBSERVED] : Jeu mobile en réalité augmentée F2P (Niantic) utilisant des Pièces d'or (devise premium), une jauge d'Énergie magique (Spell Energy) limitant chaque action et rechargeable contre de l'or, et des packs d'événements temporaires."
+  - id: wikidata-q50296394:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Harry Potter: Wizards Unite dépendait intégralement des serveurs Niantic/WB et a été définitivement rendu injouable le 31 janvier 2022 sans mode hors-ligne."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Harry_Potter:_Wizards_Unite
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Harry_Potter:_Wizards_Unite
+        quote: "Vérification [connexion-permanente-solo -> observed] sur Harry Potter Wizards Unite : arrêt définitif des serveurs le 31 janvier 2022 sans mode hors-ligne."
 ---
 
 # Harry Potter: Wizards Unite

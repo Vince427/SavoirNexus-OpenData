@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["mainframe computer", "DOS", "Linux"]
 genres: [strategy]
+game_modes: [single-player]
 genres_source: ["strategy video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q662253

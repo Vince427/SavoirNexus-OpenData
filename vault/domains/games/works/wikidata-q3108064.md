@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Sega Genesis"]
 genres: [action]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q3108064

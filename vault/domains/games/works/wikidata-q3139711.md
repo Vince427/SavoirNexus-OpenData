@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [simulation, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game", "real-time tactics", "simulation video game", "space opera video game", "space flight simulation game", "real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q3139711

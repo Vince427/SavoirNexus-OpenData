@@ -102,6 +102,20 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q54913731
         archive_url: https://web.archive.org/web/20261001000000/https://www.wikidata.org/wiki/Q54913731
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q54913731 (The Elder Scrolls: Blades) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
+  - id: wikidata-q54913731:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "The Elder Scrolls: Blades est un dungeon crawler principalement solo exigeant une connexion permanente aux serveurs Bethesda."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/The_Elder_Scrolls:_Blades
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/The_Elder_Scrolls:_Blades
+        quote: "Vérification [connexion-permanente-solo -> observed] sur The Elder Scrolls Blades : donjons et ville solo dépendants d'une connexion continue aux serveurs Bethesda."
 ---
 
 # The Elder Scrolls: Blades

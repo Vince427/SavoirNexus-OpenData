@@ -5,6 +5,7 @@ title: "Girl's Garden"
 lang: fr
 platforms: [retro]
 genres: [action, adventure]
+game_modes: [single-player]
 monetization_model: premium
 publication_status: released
 coverage_status: heritage

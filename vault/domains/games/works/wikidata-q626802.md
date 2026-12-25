@@ -6,6 +6,7 @@ lang: fr
 platforms: [playstation]
 platforms_source: ["PlayStation 3"]
 genres: [action, rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "action role-playing game", "Japanese role-playing video game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q626802

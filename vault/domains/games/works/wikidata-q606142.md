@@ -5,6 +5,7 @@ title: "Duke Nukem: Land of the Babes"
 lang: fr
 platforms: [pc]
 genres: [action, adventure, shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q606142

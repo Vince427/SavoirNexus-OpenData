@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Amiga 4000", "Amiga 1200"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1114413

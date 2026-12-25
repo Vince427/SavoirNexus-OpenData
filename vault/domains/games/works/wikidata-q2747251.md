@@ -5,6 +5,7 @@ title: "Mad Dog McCree"
 lang: fr
 platforms: [arcade, nintendo-switch, pc]
 genres: [adventure]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q2747251
 published_by: /domains/games/orgs/philips

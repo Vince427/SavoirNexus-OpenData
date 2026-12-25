@@ -5,6 +5,7 @@ title: "Track and Field"
 lang: fr
 platforms: [arcade, nintendo-switch, retro]
 genres: [sports]
+game_modes: [single-player, multiplayer]
 coverage_status: heritage
 wikidata_id: Q1630875
 published_by: /domains/games/orgs/konami

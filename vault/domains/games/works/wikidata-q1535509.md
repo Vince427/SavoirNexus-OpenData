@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Atari ST", "Classic Mac OS", "Nintendo Entertainment System", "Super Nintendo Entertainment System", "DOS", "Commodore 64", "Sega Genesis"]
 genres: [puzzle, strategy]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1535509

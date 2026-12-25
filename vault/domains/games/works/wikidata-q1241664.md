@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy Color", "Super Nintendo Entertainment System", "Wii U"]
 genres: [platformer]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["2D platform game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q1241664

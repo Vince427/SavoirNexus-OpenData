@@ -5,6 +5,7 @@ title: "Neon Genesis Evangelion 2"
 lang: fr
 platforms: [pc]
 genres: [rpg]
+game_modes: [single-player]
 genres_source: ["role-playing video game", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q1150974

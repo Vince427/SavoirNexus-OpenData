@@ -5,6 +5,7 @@ title: "SOCOM II: U.S. Navy SEALs"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q3268560

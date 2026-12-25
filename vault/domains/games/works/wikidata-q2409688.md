@@ -6,6 +6,7 @@ lang: fr
 platforms: [arcade, pc, playstation]
 platforms_source: ["arcade video game", "PlayStation 3", "Microsoft Windows"]
 genres: [shooter]
+game_modes: [single-player, multiplayer, co-op]
 genres_source: ["shoot 'em up", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2409688

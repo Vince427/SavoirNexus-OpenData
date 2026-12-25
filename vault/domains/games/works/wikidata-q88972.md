@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["ColecoVision", "Atari 5200", "MSX", "Atari 2600", "Commodore 64", "ZX Spectrum"]
 genres: [shooter]
+game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q88972

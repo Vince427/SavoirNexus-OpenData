@@ -6,6 +6,7 @@ lang: fr
 platforms: [retro]
 platforms_source: ["Philips CD-i", "Sega Genesis"]
 genres: [puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2061507

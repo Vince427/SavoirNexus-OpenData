@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Nintendo Entertainment System"]
 genres: [action, shooter]
+game_modes: [single-player]
 genres_source: ["action game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q798519

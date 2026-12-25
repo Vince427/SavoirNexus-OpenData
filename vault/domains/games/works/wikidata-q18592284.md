@@ -5,6 +5,7 @@ title: "Turochamp"
 lang: fr
 platforms: [pc]
 genres: [board-game]
+game_modes: [single-player]
 genres_source: ["computer chess"]
 coverage_status: heritage
 wikidata_id: Q18592284

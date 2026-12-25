@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["DOS"]
 genres: [simulation]
+game_modes: [single-player]
 genres_source: ["business simulation game"]
 coverage_status: heritage
 wikidata_id: Q2529609

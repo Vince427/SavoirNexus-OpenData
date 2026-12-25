@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [simulation, strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game", "business simulation game"]
 coverage_status: heritage
 wikidata_id: Q2242682

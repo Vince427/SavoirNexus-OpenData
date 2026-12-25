@@ -5,6 +5,7 @@ title: "Tom Clancy's Ghost Recon 2: Summit Strike"
 lang: fr
 platforms: [pc]
 genres: [shooter]
+game_modes: [single-player, multiplayer]
 genres_source: ["tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q1402539

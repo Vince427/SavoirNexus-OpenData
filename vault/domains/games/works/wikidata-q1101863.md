@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["macOS", "Microsoft Windows"]
 genres: [horror, shooter, survival]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "survival horror"]
 coverage_status: heritage
 wikidata_id: Q1101863

@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Classic Mac OS", "Philips CD-i", "3DO", "Super Nintendo Entertainment System", "DOS", "Acorn Archimedes", "Mac operating system", "macOS", "Microsoft Windows", "Sega Genesis"]
 genres: [action, platformer, puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle video game", "action game", "science fiction video game", "cinematic platformer", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1001925

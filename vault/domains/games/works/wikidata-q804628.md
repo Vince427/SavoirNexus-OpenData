@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, retro]
 platforms_source: ["Classic Mac OS", "MSX", "NEC PC-8800 series", "Apple IIGS", "Atari ST", "NEC PC-9800 series", "DOS"]
 genres: [strategy]
+game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q804628

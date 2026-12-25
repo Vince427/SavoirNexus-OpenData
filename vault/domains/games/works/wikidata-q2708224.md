@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro, xbox]
 platforms_source: ["Super Nintendo Entertainment System", "Sega Genesis", "Wii", "Xbox Series X and Series S"]
 genres: [platformer]
+game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2708224

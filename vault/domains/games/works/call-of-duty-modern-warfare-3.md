@@ -148,7 +148,48 @@ observations:
       - source_url: https://www.callofduty.com/modernwarfare3
         archive_url: https://web.archive.org/web/20241015000000/https://www.callofduty.com/modernwarfare3
         quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur call-of-duty-modern-warfare-3 : Rotation périodique des packs d'opérateurs et plans d'armes dans la boutique."
-
+  - id: call-of-duty-modern-warfare-3:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau RICOCHET Anti-Cheat (pilote noyau Ring 0 randgrid.sys), bloquant l'exécution sous Linux / SteamOS (Proton)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2519060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur call-of-duty-modern-warfare-3 (Call of Duty: Modern Warfare III) : présence attestée de RICOCHET sur la version PC."
+  - id: call-of-duty-modern-warfare-3:obs-connexion-permanente-solo-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/connexion-permanente-solo
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Call of Duty: Modern Warfare III impose sur PC via Call of Duty HQ une connexion Internet permanente y compris pour lancer et jouer la campagne solo."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2519060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
+        quote: "Vérification [connexion-permanente-solo -> observed] sur call-of-duty-modern-warfare-3 : liaison permanente exigée sur PC y compris pour la campagne scénarisée solo."
+  - id: call-of-duty-modern-warfare-3:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Points COD (CP) sont proposés exclusivement par paquets forfaitaires (200 à 13 000 CP) incommensurables avec des packs vendus 1 400, 1 800 ou 2 800 CP."
+    evidence:
+      - source_url: https://store.steampowered.com/app/2519060/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2519060/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur call-of-duty-modern-warfare-3 : Les Points COD (CP) sont proposés exclusivement par paquets forfaitaires (200 à 13 000 CP) incommensurables avec des packs vendus 1 400, 1 8"
 ---
 
 # Call of Duty: Modern Warfare III

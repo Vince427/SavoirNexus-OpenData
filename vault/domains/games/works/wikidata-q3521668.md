@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 platforms_source: ["Super Nintendo Entertainment System", "DOS"]
 genres: [platformer, puzzle]
+game_modes: [single-player]
 genres_source: ["puzzle-platformer"]
 coverage_status: heritage
 wikidata_id: Q3521668

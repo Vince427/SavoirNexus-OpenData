@@ -6,6 +6,7 @@ lang: fr
 platforms: [nintendo-switch, retro]
 platforms_source: ["Game Boy Color", "Nintendo 64"]
 genres: [fighting]
+game_modes: [single-player]
 genres_source: ["beat 'em up", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2891582

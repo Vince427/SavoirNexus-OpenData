@@ -5,6 +5,7 @@ title: "Galactic Pinball"
 lang: fr
 platforms: [pc]
 genres: [board-game]
+game_modes: [single-player]
 coverage_status: heritage
 wikidata_id: Q3090756
 published_by: /domains/games/orgs/nintendo

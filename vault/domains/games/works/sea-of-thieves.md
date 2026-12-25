@@ -100,6 +100,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q20113718
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20113718
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur sea-of-thieves (Q20113718) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: sea-of-thieves:obs-anti-triche-noyau-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/anti-triche-noyau
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Déploie sur PC l'anti-triche au niveau noyau Easy Anti-Cheat (pilote noyau Ring 0 EasyAntiCheat.sys / EasyAntiCheat_EOS.sys)."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1172620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172620/
+        quote: "Vérification technique [anti-triche-noyau -> observed] sur sea-of-thieves (Sea of Thieves) : présence attestée de Easy Anti-Cheat sur la version PC."
+  - id: sea-of-thieves:obs-paquet-force-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-ultra-rare-patterns-audit.md
+    statement: "Les Pièces anciennes sont proposées en paquets forfaitaires (150, 550, 1 000, 2 550, 4 250) décalés des prix d'articles du Pirate Emporium (249, 499, 999 ou 2 499 pièces), laissant un surplus captif."
+    evidence:
+      - source_url: https://store.steampowered.com/app/1172620/
+        archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172620/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur sea-of-thieves : Les Pièces anciennes sont proposées en paquets forfaitaires (150, 550, 1 000, 2 550, 4 250) décalés des prix d'articles du Pirate Emporium ("
 ---
 
 # Sea of Thieves
