@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1835554
+published_by: /domains/games/orgs/sunsoft
+developer: "Sunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/FestersQuest.jpg"

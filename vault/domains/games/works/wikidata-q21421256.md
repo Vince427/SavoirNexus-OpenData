@@ -11,6 +11,7 @@ genres_source: ["survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q21421256
+developer: "IllFonic, Gun Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438740/header.jpg"

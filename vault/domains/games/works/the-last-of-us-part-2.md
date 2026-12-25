@@ -12,6 +12,7 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/4/4f/TLOU_P2_Box_Art_2.png
 first_release: 2020-06-19
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q27950674
+developer: "Naughty Dog"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "TLOU Part 2"

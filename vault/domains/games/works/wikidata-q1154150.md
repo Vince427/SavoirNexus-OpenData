@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1154150
+published_by: /domains/games/orgs/sega
+developer: "Sega Wow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-04-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294860/header.jpg"

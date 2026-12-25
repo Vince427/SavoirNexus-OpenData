@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 coverage_status: heritage
 wikidata_id: Q1139866
+developer: "Ankama"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/254300/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4040359
+published_by: /domains/games/orgs/marvelous
+developer: "Marvelous Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214830/header.jpg"

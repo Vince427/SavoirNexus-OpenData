@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2297702
+published_by: /domains/games/orgs/natsume
+developer: "Victor Interactive Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/59/Harvest_Moon_-_A_Wonderful_Life_Coverart.png"

@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2686690
+developer: "Mattel Electronics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/Utopia_%28video_game%29_boxart.jpg"

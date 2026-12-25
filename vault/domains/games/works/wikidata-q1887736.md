@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "visual novel", "science fiction video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1887736
+published_by: /domains/games/orgs/konami
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5b/Timeholloweurope.jpg

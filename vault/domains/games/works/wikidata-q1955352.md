@@ -6,6 +6,8 @@ lang: fr
 platforms: [nintendo-switch]
 coverage_status: heritage
 wikidata_id: Q1955352
+published_by: /domains/games/orgs/vivendi-games
+developer: "Kemco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Universal_Studios_Theme_Parks_Adventure_Coverart.png"

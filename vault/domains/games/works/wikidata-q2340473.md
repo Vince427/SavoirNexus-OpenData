@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2340473
+published_by: /domains/games/orgs/konami
+developer: "Distinctive Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/TMNT_Manhattan_Missions_PC_box.jpg"

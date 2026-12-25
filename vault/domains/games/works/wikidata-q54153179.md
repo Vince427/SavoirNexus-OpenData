@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q54153179
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver, EA Romania"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-09-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/71/FIFA_19_cover.jpg

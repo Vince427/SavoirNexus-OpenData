@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["artillery game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2463280
+published_by: /domains/games/orgs/sega
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ae/Wfus-win-cover.jpg"

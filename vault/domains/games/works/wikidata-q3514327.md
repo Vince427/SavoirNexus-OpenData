@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3514327
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Takeshi_no_Chosenjo_boxart.png"

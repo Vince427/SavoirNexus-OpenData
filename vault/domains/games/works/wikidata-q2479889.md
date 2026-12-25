@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2479889
 title: "Time Commando"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2479889
+published_by: /domains/games/orgs/electronic-arts
+developer: "Adeline Software International"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-07-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1758910/header.jpg"

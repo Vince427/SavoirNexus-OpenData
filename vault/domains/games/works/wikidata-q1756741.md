@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1756741
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-06-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Star_Soldier_Cover.jpg"

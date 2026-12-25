@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["ice hockey video game"]
 coverage_status: heritage
 wikidata_id: Q3334428
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e5/NHL_99_Coverart.png"

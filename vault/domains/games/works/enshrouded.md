@@ -14,6 +14,7 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12
 published_by: /domains/games/orgs/keen-games
 storefronts: [steam, psn]
 wikidata_id: Q122914994
+developer: "Keen Games"
 metadata_provenance: "Wikidata (CC0) / Steam Storefront API (App 1203620)"
 tags: [jeu, premium, action, rpg, survival]
 observations:

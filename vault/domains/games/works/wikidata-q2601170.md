@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [party]
 coverage_status: heritage
 wikidata_id: Q2601170
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Rub_Rabbits.jpg"

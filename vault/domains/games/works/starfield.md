@@ -12,6 +12,7 @@ first_release: 2023-09-06
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1716740/header.jpg
 published_by: /domains/games/orgs/bethesda
 wikidata_id: Q55286432
+developer: "Bethesda Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg, action]
 observations:

@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q2569862
+published_by: /domains/games/orgs/vivendi-games
+developer: "Backbone Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Spyro_2_Season_of_Flame_box_art.JPG"

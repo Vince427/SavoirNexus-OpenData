@@ -8,6 +8,8 @@ genres: [simulation]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q2742856
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/Airforce_Delta_box_art.jpg"

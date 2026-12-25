@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "stealth game", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q2552890
+published_by: /domains/games/orgs/muse-software
+developer: "Muse Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Beyond_Castle_Wolfenstein_Coverart.jpg"

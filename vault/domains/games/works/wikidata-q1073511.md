@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q1073511
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/Tekken_4_Coverart.png"

@@ -12,6 +12,7 @@ first_release: 2022-09-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4f/Splatoon.3.jpg
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q105552720
+developer: "Nintendo Entertainment Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, action]
 observations:

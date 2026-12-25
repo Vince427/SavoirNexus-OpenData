@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4039700
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Double Helix Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8f/Green_Lantern_Rise_Of_The_Manhunters.jpg

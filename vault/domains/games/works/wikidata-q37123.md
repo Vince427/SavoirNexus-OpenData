@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q37123
 title: "Sonic the Hedgehog"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q37123
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team, Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-06-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71113/header.jpg"

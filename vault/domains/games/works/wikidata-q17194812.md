@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17194812
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sumo Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-11-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/be/LittleBigPlanet_3_boxart.jpg

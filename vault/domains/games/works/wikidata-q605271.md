@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q605271
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Capcom_vs_SNK_2.png"

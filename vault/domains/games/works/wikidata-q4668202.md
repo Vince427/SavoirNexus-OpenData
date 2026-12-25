@@ -10,6 +10,7 @@ genres_source: ["beat 'em up", "crossover fiction"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q4668202
+developer: "I-Mockery"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/85/Abobo%27s_Big_Adventure.jpg

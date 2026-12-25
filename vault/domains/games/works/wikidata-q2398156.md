@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2398156
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/ISS_98_N64.jpg"

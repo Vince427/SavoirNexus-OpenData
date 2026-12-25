@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q2743846
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco, Hamster Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Phelios.png"

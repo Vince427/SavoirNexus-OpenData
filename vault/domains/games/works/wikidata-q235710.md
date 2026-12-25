@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q235710
+published_by: /domains/games/orgs/vivendi-games
+developer: "Unique Development Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/Futurama-ps2-cover.jpg"

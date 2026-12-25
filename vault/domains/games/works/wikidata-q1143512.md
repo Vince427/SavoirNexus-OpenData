@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1143512
+published_by: /domains/games/orgs/konami
+developer: "Treasure"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/Gradius_V_cover.jpg"

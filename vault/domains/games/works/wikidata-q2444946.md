@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2444946
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b6/Valkyria_Chronicles_II.jpg

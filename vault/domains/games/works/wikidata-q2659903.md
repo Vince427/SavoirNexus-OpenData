@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2659903
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-05-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Jackal_game_flyer.png"

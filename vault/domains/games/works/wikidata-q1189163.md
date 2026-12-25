@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["cabal shooter"]
 coverage_status: heritage
 wikidata_id: Q1189163
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/NAM-1975_arcade_flyer.jpg"

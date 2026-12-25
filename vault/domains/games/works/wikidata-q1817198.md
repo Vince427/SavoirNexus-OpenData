@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "eroge", "drama anime and manga"]
 coverage_status: heritage
 wikidata_id: Q1817198
+developer: "Tactics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Moon._Tactics_game.jpg"

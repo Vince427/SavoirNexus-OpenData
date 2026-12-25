@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1442104
+published_by: /domains/games/orgs/accolade
+developer: "Distinctive Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5c/The_Duel_Test_Drive_II_cover.jpg"

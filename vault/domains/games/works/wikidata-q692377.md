@@ -11,6 +11,8 @@ genres_source: ["beat 'em up", "survival horror", "hack and slash", "post-apocal
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q692377
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bottlerocket Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4a/Splatterhouse_%282010_video_game%29.jpg

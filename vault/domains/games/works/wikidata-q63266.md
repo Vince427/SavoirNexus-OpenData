@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q63266
+published_by: /domains/games/orgs/maxis
+developer: "Intelligent Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/SimIsle_cover.jpg"

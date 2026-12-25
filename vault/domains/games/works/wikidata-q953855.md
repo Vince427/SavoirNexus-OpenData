@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game", "professional wrestling video game"]
 coverage_status: heritage
 wikidata_id: Q953855
+published_by: /domains/games/orgs/electronic-arts
+developer: "Syn Sophia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Def_Jam_Vendetta_-_Front_Cover_-_NTSC_-_Gamecube.jpg"

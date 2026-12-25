@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "action-adventure game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q54913467
+published_by: /domains/games/orgs/bethesda
+developer: "MachineGames, Arkane Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-07-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1056960/header.jpg"

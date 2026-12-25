@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q546745
+published_by: /domains/games/orgs/sega
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/The_Dark_Brotherhood.jpg

@@ -11,6 +11,8 @@ genres_source: ["real-time tactics", "turn-based tactics", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q840776
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21800/header.jpg"

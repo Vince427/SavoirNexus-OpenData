@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2404904
+published_by: /domains/games/orgs/strategic-simulations
+developer: "Frog City Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/73/Imperialism_II_-_Age_of_Exploration_Coverart.png"

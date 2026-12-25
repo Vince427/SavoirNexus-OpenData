@@ -12,6 +12,7 @@ first_release: 2024-08-20
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg
 published_by: /domains/games/orgs/game-science
 wikidata_id: Q98582386
+developer: "Game Science"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, rpg]
 observations:

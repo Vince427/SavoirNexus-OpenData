@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1385434
+published_by: /domains/games/orgs/atari
+developer: "Liquid Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/41/Dungeons_%26_Dragons_-_Dragonshard_Coverart.png"

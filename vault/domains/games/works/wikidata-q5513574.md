@@ -11,6 +11,7 @@ genres_source: ["racing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q5513574
+developer: "TiMi Studio Group"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-01
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/QQSpeed_Mobile_Spring_League_2024_%28P7%29.jpg/960px-QQSpeed_Mobile_Spring_League_2024_%28P7%29.jpg

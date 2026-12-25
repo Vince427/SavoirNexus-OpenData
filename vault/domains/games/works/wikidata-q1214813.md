@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action game", "action-adventure game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1214813
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-10-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Challenger_boxart.png"

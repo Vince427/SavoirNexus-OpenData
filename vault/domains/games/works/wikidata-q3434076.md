@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3434076
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-05-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/95/Road_Rash_3_coverart.png"

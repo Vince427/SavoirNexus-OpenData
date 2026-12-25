@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1761674
 title: "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q1761674
+developer: "Adventure Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/678760/header.jpg"

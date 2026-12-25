@@ -11,6 +11,8 @@ genres_source: ["turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17986512
+published_by: /domains/games/orgs/2k
+developer: "Firaxis Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-07-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/ce/Civilization_Revolution_2_cover.png

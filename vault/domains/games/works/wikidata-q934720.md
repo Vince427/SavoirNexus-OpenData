@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q934720
+published_by: /domains/games/orgs/thq
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Smackdown_vs_Raw_Boxart.jpg"

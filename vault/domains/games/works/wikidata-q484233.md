@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q484233
 title: "Dungeon Fighter Online"
@@ -9,6 +9,7 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q484233
+developer: "Neople"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/495910/header.jpg"

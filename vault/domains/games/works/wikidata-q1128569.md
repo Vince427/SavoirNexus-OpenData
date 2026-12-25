@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1128569
+developer: "Mike Singleton"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/LordsOfMidnight.jpg"

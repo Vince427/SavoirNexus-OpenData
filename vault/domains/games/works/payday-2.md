@@ -12,6 +12,7 @@ first_release: 2013-08-13
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/218620/header.jpg
 published_by: /domains/games/orgs/starbreeze-publishing
 wikidata_id: Q7156711
+developer: "Overkill Software"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, action]
 observations:

@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "turn-based strategy video game", "America
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2462284
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Cyanide"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/58520/header.jpg"

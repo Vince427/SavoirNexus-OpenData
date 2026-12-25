@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q10856190
 title: "Nobunaga's Ambition"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q10856190
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei Tecmo Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/521660/header.jpg"

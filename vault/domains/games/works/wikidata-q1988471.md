@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1988471
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/FIFA_Football_2005_UK_cover.jpg"

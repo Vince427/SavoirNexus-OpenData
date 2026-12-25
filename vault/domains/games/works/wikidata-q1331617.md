@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1331617
 title: "The Movies"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["business simulation game"]
 coverage_status: heritage
 wikidata_id: Q1331617
+published_by: /domains/games/orgs/activision
+developer: "Lionhead Studios, Robosoft Technologies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7900/header.jpg"

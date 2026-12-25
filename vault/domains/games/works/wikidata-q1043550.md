@@ -9,6 +9,8 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1043550
+published_by: /domains/games/orgs/electronic-arts
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Ultima_Online_cover.jpg"

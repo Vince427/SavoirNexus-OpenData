@@ -7,6 +7,8 @@ platforms: [arcade, pc, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q972627
+published_by: /domains/games/orgs/d4-enterprise
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/366260/header.jpg"

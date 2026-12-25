@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q971338
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/BatmanAnimatedGameBoy.jpg"

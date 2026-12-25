@@ -9,6 +9,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: heritage
 wikidata_id: Q1041815
+developer: "Ntreev Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/55/Trickster_logo.PNG"

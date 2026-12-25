@@ -11,6 +11,8 @@ genres_source: ["real-time strategy"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2067185
+published_by: /domains/games/orgs/headup-games
+developer: "11 Bit Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-04-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/91200/header.jpg"

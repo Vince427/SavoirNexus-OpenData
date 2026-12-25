@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2414296
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Axelay_SNES_box_art.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q392321
 title: "Age of Wonders"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q392321
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "Triumph Studios, Paradox Interactive, Epic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/61500/header.jpg"

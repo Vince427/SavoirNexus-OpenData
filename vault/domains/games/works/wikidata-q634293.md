@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q634293
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bullfrog Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Magic_Carpet_cover.png"

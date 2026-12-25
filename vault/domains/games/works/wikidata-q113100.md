@@ -9,6 +9,7 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q113100
+developer: "Jenova Chen"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Cloudbox.jpg"

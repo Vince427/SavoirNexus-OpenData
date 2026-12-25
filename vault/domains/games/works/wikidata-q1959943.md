@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q1959943
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Nbajam.jpg"

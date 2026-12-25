@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2059628
+published_by: /domains/games/orgs/ubisoft
+developer: "Vivid Image"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672340/header.jpg"

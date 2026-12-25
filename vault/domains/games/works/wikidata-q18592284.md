@@ -8,6 +8,7 @@ genres: [board-game]
 genres_source: ["computer chess"]
 coverage_status: heritage
 wikidata_id: Q18592284
+developer: "Alan Turing, D. G. Champernowne"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1948-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/TUROCHAMP_vs_Glennie%2C_1952.gif/500px-TUROCHAMP_vs_Glennie%2C_1952.gif"

@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q3493436
+published_by: /domains/games/orgs/activision
+developer: "Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Mysterio%27s_Menace.jpg"

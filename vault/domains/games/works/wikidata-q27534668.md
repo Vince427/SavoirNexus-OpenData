@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "post-apocalyptic video game", "science
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q27534668
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/543900/header.jpg"

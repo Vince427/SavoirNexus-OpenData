@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q979080
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Avalanche Software, Altron"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/340990/header.jpg"

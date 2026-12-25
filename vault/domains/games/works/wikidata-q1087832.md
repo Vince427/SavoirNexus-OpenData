@@ -11,6 +11,8 @@ genres_source: ["hack and slash", "crossover fiction", "crowd-combat video game"
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1087832
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4c/Orochi.jpg

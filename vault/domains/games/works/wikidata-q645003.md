@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "visual novel"]
 coverage_status: heritage
 wikidata_id: Q645003
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e6/Justice_for_All_cover_art.png"

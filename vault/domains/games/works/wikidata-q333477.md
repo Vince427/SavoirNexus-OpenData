@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q333477
+published_by: /domains/games/orgs/ljn
+developer: "Westone Bit Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1e/Jaws_%28NES%29.jpg"

@@ -10,6 +10,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2462098
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-04-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9e/Dwds-cover-front.jpg

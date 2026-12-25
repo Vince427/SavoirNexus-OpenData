@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3053294
 title: "Empire of Steel"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3053294
+developer: "Hot B"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-03-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/563260/header.jpg"

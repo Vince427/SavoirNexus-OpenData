@@ -11,6 +11,8 @@ genres_source: ["strategy video game", "grand strategy wargame", "historical vid
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q766612
+published_by: /domains/games/orgs/paradox-interactive
+developer: "Paradox Development Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-04-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/23420/header.jpg"

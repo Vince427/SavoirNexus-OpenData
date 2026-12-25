@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "space opera video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2619957
+published_by: /domains/games/orgs/sega
+developer: "Nude Maker, PlatinumGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f9/Infinite_Space_Cover.jpg

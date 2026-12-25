@@ -10,6 +10,8 @@ genres_source: ["action-adventure game", "dark fantasy video game", "character-a
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q751936
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/45700/header.jpg"

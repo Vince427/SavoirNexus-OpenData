@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3038740
+published_by: /domains/games/orgs/infogrames
+developer: "Webfoot Technologies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Dragon_Ball_Z_The_Legacy_of_Goku_II_NA_box_art.png"

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game", "cyberpunk
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q96873691
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-08-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/17/Hyper_Scape_cover.jpg

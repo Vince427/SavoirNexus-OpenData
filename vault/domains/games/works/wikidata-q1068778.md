@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q1068778
+published_by: /domains/games/orgs/take-two
+developer: "Red Storm Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Rb6box.jpg"

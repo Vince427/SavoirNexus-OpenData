@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q5233501
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/Super_Puzzle_Bobble_PS2_Cover.jpg"

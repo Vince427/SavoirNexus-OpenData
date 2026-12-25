@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q88561716
+published_by: /domains/games/orgs/aniplex
+developer: "f4samurai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-03-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/63/Disney-Twisted-Wonderland.jpg

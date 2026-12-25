@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q596596
 title: "Daikatana"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q596596
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Ion Storm, Kemco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242980/header.jpg"

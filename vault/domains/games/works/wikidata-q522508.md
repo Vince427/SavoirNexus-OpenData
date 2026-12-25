@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q522508
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-04-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c9/Super_Paper_Mario_cover.jpg

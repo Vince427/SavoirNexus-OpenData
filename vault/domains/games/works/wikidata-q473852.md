@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "biopunk", "science fiction video game"
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q473852
+published_by: /domains/games/orgs/activision
+developer: "Radical Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10150/header.jpg"

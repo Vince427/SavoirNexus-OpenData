@@ -11,6 +11,8 @@ genres_source: ["visual novel", "2D fighting game", "airdasher"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16746773
+published_by: /domains/games/orgs/atlus
+developer: "Arc System Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-11-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1602010/header.jpg"

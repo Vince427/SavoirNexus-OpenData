@@ -9,6 +9,8 @@ genres: [action, strategy]
 genres_source: ["action game", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2745625
+published_by: /domains/games/orgs/nintendo
+developer: "Kuju Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Battalionwarsbox.jpg"

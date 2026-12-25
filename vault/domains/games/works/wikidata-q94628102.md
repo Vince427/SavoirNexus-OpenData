@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q94628102
+published_by: /domains/games/orgs/2k
+developer: "2K Czech"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-09-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030840/header.jpg"

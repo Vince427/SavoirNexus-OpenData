@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1121493
+published_by: /domains/games/orgs/bandai-namco
+developer: "Media.Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-07-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/82/Dragon_Ball_Revenge_of_King_Piccolo.jpg

@@ -11,6 +11,8 @@ genres_source: ["olympic video game", "sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q478583
+published_by: /domains/games/orgs/sega
+developer: "SEGA Studios Australia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-06-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/32/London_2012_cover_%28PAL_region%29.jpg

@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q521272
+published_by: /domains/games/orgs/bandai-namco
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/Digital_Devil_Story_Megami_Tensei_II.JPG"

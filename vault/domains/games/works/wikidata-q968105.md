@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q968105
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-02-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/Wild_Gunman_Coverart.png"

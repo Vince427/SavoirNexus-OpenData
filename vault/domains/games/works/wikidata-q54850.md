@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q54850
+published_by: /domains/games/orgs/lucasarts
+developer: "Krome Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32420/header.jpg"

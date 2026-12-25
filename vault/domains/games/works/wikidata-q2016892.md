@@ -9,6 +9,8 @@ genres: [fighting, platformer]
 genres_source: ["beat 'em up", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2016892
+published_by: /domains/games/orgs/tradewest
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/Battletoads_in_Battlemaniacs.png"

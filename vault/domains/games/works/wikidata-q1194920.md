@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1194920
 title: "Star Wars: Galactic Battlegrounds"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1194920
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/356500/header.jpg"

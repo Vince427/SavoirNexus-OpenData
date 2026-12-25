@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3235008
+published_by: /domains/games/orgs/2k
+developer: "Visual Concepts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fe/F4_ROTSScover.jpg

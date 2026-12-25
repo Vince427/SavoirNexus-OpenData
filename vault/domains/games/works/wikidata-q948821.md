@@ -11,6 +11,8 @@ genres_source: ["life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q948821
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-29
 tags: [jeu, audited, simulation]

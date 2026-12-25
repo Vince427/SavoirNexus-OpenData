@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "real-time strategy", "science fiction v
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2575966
+published_by: /domains/games/orgs/unknown-worlds
+developer: "Unknown Worlds Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4920/header.jpg"

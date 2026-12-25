@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2351501
+published_by: /domains/games/orgs/titus-interactive
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/Evil_Zone.jpg"

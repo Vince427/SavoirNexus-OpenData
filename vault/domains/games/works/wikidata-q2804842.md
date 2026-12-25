@@ -7,6 +7,8 @@ platforms: [arcade]
 genres: [sports]
 coverage_status: heritage
 wikidata_id: Q2804842
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Konami_%2788.jpg"

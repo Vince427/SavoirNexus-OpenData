@@ -9,6 +9,8 @@ genres: [action, adventure, horror]
 genres_source: ["psychological horror fiction", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1258080
+published_by: /domains/games/orgs/nintendo
+developer: "Silicon Knights"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Eternal_Darkness_box.jpg"

@@ -11,6 +11,8 @@ genres_source: ["strategy video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1306507
+published_by: /domains/games/orgs/innogames
+developer: "InnoGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-01
 tags: [jeu, audited, strategy]

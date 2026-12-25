@@ -99,6 +99,35 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q20031743
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q20031743
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur rocket-league (Q20031743) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: rocket-league:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    platform: playstation
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Bien qu'Epic Games ait introduit le 14 octobre 2025 l'achat du montant exact de Crédits par tranches de 50 sur PC, Xbox, Nintendo Switch et web, la boutique PlayStation reste limitée aux paquets forfaitaires fixes (500, 1 100, 3 000, 6 500 Crédits) décalés des prix d'articles (700, 800, 1 200 ou 2 000 Crédits), laissant un solde résiduel."
+    evidence:
+      - source_url: https://www.rocketleague.com/en/
+        archive_url: https://web.archive.org/web/20260502212651/https://www.rocketleague.com/en/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur rocket-league (PlayStation) : maintien des lots fixes de Crédits (500 à 6 500) sur PlayStation malgré l'ajout du montant exact par tranches de 50 sur PC/Xbox/Switch le 14 octobre 2025."
+  - id: rocket-league:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les caisses aléatoires payantes ont été remplacées en décembre 2019 par des Plans révélant leur contenu exact et une boutique d'objets à prix ferme sans tirage payant."
+    evidence:
+      - source_url: https://www.rocketleague.com/en/
+        archive_url: https://web.archive.org/web/20260502212651/https://www.rocketleague.com/en/
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur rocket-league : Plans à contenu visible et boutique déterministe sans coffres aléatoires payants."
 ---
 
 # Rocket League

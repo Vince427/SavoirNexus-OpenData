@@ -12,6 +12,7 @@ first_release: 2015-05-19
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg
 published_by: /domains/games/orgs/cd-projekt-red
 wikidata_id: Q4267401
+developer: "CD Projekt RED"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "The Witcher 3"

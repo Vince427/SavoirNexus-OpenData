@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2497820
+published_by: /domains/games/orgs/perfect-world
+developer: "Perfect World"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/17/JadeDynastyLogo.PNG

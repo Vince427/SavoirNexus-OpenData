@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2811828
+published_by: /domains/games/orgs/capcom
+developer: "Eighting"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/1944_The_Loop_Master_flyer.jpg"

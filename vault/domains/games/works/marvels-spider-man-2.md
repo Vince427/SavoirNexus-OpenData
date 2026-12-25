@@ -12,6 +12,7 @@ first_release: 2023-10-20
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q108479502
+developer: "Insomniac Games, Nixxes Software"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Spider-Man 2"

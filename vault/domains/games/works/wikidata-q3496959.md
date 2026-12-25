@@ -11,6 +11,8 @@ genres_source: ["shooter game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3496959
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-09-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/88/Star_Fox_2_box_art.jpg

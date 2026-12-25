@@ -10,6 +10,8 @@ genres_source: ["action game", "biological simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1444293
+published_by: /domains/games/orgs/electronic-arts
+developer: "Babaroga"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/13/Sporemobile.jpg

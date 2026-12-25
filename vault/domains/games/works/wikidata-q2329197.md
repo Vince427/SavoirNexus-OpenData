@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2329197
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Krome Studios, The Mighty Troglodytes, Amaze Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/26/Eternal_Night.jpg

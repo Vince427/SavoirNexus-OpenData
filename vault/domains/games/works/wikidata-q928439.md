@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q928439
+published_by: /domains/games/orgs/us-gold
+developer: "Epyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/World_Games_cover.jpg"

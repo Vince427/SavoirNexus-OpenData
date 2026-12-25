@@ -9,6 +9,8 @@ genres: [fighting, hack-and-slash]
 genres_source: ["beat 'em up", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q3198012
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7f/Knights_of_the_Round_%28arcade_game_-_promo_art%29.png"

@@ -9,6 +9,8 @@ genres: [platformer, shooter]
 genres_source: ["platformer", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q170003
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/RaCbox.jpg"

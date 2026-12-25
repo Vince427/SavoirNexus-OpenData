@@ -11,6 +11,7 @@ genres_source: ["massively multiplayer online first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1327942
+developer: "Reto-Moto"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-09-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/227940/header.jpg"

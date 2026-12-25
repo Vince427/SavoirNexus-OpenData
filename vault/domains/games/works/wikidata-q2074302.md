@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2074302
+published_by: /domains/games/orgs/sega
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Shining_Force_Hajya.jpg"

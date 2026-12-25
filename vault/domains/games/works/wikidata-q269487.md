@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q269487
+published_by: /domains/games/orgs/softdisk
+developer: "id Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/Catacomb_3-D_The_Descent_title_screen.png"

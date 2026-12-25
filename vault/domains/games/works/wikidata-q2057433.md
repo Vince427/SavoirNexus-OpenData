@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2057433
+published_by: /domains/games/orgs/marvelous
+developer: "feelplus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-07-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d2/Ju-on_The_Grudge_game_logo.jpg

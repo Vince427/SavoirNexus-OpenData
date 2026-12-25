@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2289071
+published_by: /domains/games/orgs/activision
+developer: "Amaze Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2c/Call_of_Duty_Roads_to_Victory.jpg

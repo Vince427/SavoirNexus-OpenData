@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q265889
+published_by: /domains/games/orgs/sega
+developer: "Kuju Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-02-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f6/The_House_of_the_Dead_Overkill_USA.jpg

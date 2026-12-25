@@ -9,6 +9,8 @@ genres: [adventure, puzzle]
 genres_source: ["adventure video game", "puzzle video game", "graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q6497116
+published_by: /domains/games/orgs/broderbund
+developer: "Cyan Worlds"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-09-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/MystCover.png"

@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["interactive fiction"]
 coverage_status: heritage
 wikidata_id: Q304643
+published_by: /domains/games/orgs/infocom
+developer: "Infocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-02-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Bureaucracy_box_art.jpg"

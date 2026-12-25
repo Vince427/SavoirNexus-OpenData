@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2733791
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Austin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/03/BlackSite_Area_51_cover.jpg

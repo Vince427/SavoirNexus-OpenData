@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2572697
 title: "The Bard's Tale"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2572697
+published_by: /domains/games/orgs/vivendi-games
+developer: "inXile entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41900/header.jpg"

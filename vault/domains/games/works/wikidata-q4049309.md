@@ -11,6 +11,8 @@ genres_source: ["action game", "shoot 'em up", "turn-based strategy video game",
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4049309
+published_by: /domains/games/orgs/devolver-digital
+developer: "Vlambeer"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201480/header.jpg"

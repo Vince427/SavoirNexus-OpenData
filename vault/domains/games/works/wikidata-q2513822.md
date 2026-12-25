@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q2513822
+published_by: /domains/games/orgs/ubisoft
+developer: "Backbone Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Rayman-gba.jpg"

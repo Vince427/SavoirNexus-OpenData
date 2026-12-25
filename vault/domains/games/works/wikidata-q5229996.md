@@ -9,6 +9,7 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q5229996
+developer: "Tonkin House"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/Ys_4_Mask_of_the_Sun_cover.jpg"

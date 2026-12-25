@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q10328213
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/Megamanvbox.jpg"

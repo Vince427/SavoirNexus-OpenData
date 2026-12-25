@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1398972
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-11-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Faxanadu_NES_US_box.jpg"

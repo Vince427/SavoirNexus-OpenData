@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2255337
 title: "Messiah"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2255337
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Shiny Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/577980/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3120412
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "nStigate Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/59/PlayStation_Move_Heroes.png

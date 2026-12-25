@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action game", "action-adventure game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2633517
+published_by: /domains/games/orgs/vivendi-games
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Predator_concrete_jungle_PS2.jpg"

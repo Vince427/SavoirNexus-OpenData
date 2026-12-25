@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1355850
 title: "Altered Beast"
@@ -9,6 +9,8 @@ genres: [fighting, platformer]
 genres_source: ["beat 'em up", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1355850
+published_by: /domains/games/orgs/thq
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-11-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34281/header.jpg"

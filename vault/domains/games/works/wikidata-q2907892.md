@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2907892
+published_by: /domains/games/orgs/thq
+developer: "Tantalus Media"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ad/SpongeBob_Yellow_Avenger.jpg"

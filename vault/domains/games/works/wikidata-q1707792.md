@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "rail shooter"]
 coverage_status: heritage
 wikidata_id: Q1707792
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-10-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/SpaceHarrier_arcadeflyer.png"

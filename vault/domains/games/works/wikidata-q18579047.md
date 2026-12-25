@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "grand strategy wargame", "historical vide
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18579047
+published_by: /domains/games/orgs/sega
+developer: "Creative Assembly"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-02-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/325610/header.jpg"

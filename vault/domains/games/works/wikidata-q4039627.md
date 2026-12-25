@@ -7,6 +7,8 @@ platforms: [arcade]
 genres: [puzzle]
 coverage_status: heritage
 wikidata_id: Q4039627
+published_by: /domains/games/orgs/atari
+developer: "Atari"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1973-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Gotcha_flyer.jpg"

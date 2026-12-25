@@ -9,6 +9,8 @@ genres: [shooter, strategy]
 genres_source: ["first-person shooter", "real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1752541
+published_by: /domains/games/orgs/s2-games
+developer: "S2 Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Savage_The_Battle_for_Newerth_box_2003.jpg"

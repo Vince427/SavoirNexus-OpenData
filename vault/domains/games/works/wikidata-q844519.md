@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q844519
+published_by: /domains/games/orgs/psygnosis
+developer: "Rockstar North"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/Oh_No%21_More_Lemmings_Coverart.png"

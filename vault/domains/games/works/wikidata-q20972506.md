@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "visual novel", "speculative fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20972506
+published_by: /domains/games/orgs/spike-chunsoft
+developer: "Spike Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/567640/header.jpg"

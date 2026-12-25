@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2607689
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Castlevania_Dracula_X_cover_art.png"

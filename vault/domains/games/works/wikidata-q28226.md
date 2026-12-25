@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q28226
 title: "Army Men: RTS"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q28226
+published_by: /domains/games/orgs/the-3do-company
+developer: "Pandemic Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/694500/header.jpg"

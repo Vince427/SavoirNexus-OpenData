@@ -7,6 +7,8 @@ platforms: [arcade, nintendo-switch, retro]
 genres: [sports]
 coverage_status: heritage
 wikidata_id: Q1630875
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-10-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1e/Track%26Field_arcadeflyer.png"

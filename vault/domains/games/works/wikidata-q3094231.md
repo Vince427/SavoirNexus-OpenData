@@ -10,6 +10,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3094231
+published_by: /domains/games/orgs/bandai-namco
+developer: "Eutechnyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/ba/The_Fast_and_the_FuriousPS2.jpg

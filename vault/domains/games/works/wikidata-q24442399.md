@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q24442399
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver, EA Romania"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-09-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/08/FIFA_17_cover.jpeg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q18940
 title: "Wolfenstein 3D"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q18940
+published_by: /domains/games/orgs/3d-realms
+developer: "id Software, Raven Software, Nerve Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-05-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2270/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2462237
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/DynastyWarriorsVol2.jpg

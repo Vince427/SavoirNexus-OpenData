@@ -11,6 +11,7 @@ genres_source: ["survival horror"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q3178569
+developer: "Joonas Rikkonen"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-04-15
 cover_url: https://upload.wikimedia.org/wikipedia/commons/5/54/SCP_-_Containment_Breach.jpg

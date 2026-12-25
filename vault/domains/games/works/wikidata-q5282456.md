@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "crossover fiction"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q5282456
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Avalanche Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/541640/header.jpg"

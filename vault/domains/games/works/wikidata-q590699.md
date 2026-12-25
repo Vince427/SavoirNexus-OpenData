@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q590699
 title: "Leisure Suit Larry: In the Land of the Lounge Lizards"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q590699
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-07-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/763970/header.jpg"

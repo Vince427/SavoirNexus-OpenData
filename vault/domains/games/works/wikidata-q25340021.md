@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction", "cyberpunk video game", "science
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q25340021
+published_by: /domains/games/orgs/aspyr
+developer: "Bloober Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-08-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/514900/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "detective video game", "espionage video
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q385201
+published_by: /domains/games/orgs/electronic-arts
+developer: "Visceral Games, Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/55/MySims_Agents.jpg

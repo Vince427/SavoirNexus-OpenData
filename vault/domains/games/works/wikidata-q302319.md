@@ -11,6 +11,7 @@ genres_source: ["real-time strategy", "grand strategy wargame"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q302319
+published_by: /domains/games/orgs/paradox-interactive
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-04-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/73170/header.jpg"

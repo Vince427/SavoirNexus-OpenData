@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "Tron-like"]
 coverage_status: heritage
 wikidata_id: Q149612
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/Tron_Flyer.png"

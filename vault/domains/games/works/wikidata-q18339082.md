@@ -9,6 +9,8 @@ genres_source: ["role-playing video game", "gacha game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q18339082
+published_by: /domains/games/orgs/aniplex
+developer: "Lasengle, Delightworks"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-07-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/42/Fate_Grand_Order_logo.png

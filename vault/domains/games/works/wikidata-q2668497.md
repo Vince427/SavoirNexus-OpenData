@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2668497
+published_by: /domains/games/orgs/square-enix
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Ffcbox.jpg"

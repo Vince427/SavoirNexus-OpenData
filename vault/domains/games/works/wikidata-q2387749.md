@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2387749
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/10/International_Superstar_Soccer_64_Coverart.png"

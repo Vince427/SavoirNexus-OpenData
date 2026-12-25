@@ -12,6 +12,7 @@ first_release: 2025-10-01
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285190/header.jpg
 published_by: /domains/games/orgs/take-two
 wikidata_id: Q129437801
+developer: "Gearbox Software"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "BL4"

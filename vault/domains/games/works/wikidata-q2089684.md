@@ -9,6 +9,7 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2089684
+developer: "Hwang Shinwei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/it/thumb/f/f9/Magic_Jewelry.jpg/500px-Magic_Jewelry.jpg"

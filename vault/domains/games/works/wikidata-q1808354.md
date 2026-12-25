@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1808354
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-02-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088710/header.jpg"

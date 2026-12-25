@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "action game"]
 coverage_status: heritage
 wikidata_id: Q2660542
+published_by: /domains/games/orgs/activision
+developer: "Treyarch"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Spider-Man_2_Game_Cover.jpg"

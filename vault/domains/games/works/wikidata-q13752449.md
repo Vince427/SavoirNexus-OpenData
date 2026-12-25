@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "platformer", "Metroidvania", "LGBT-t
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q13752449
+published_by: /domains/games/orgs/cellar-door-games
+developer: "Cellar Door Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-06-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241600/header.jpg"

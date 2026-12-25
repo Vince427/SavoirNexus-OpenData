@@ -9,6 +9,8 @@ genres: [action, adventure, hack-and-slash]
 genres_source: ["action-adventure game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q2735354
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/CurseOfDarkness_NA_Cover.webp"

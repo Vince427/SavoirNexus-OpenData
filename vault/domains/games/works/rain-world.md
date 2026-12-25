@@ -12,6 +12,7 @@ first_release: 2017-03-28
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/312520/header.jpg
 published_by: /domains/games/orgs/akupara-games
 wikidata_id: Q24877479
+developer: "Videocult"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, survival, platformer]
 observations:

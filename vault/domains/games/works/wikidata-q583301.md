@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q583301
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/24/FIFA_10_Cover.jpg

@@ -11,6 +11,8 @@ genres_source: ["visual novel", "graphic adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2474856
+published_by: /domains/games/orgs/spike-chunsoft
+developer: "Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-12-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f1/Nine_Hours%2C_Nine_Persons%2C_Nine_Doors_Cover_Art.jpg

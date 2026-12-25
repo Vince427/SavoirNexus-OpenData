@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3051587
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/Mmandbass.jpg"

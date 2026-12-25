@@ -12,6 +12,7 @@ first_release: 2016-01-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/header.jpg
 published_by: /domains/games/orgs/capcom
 wikidata_id: Q3083413
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg, action]
 observations:

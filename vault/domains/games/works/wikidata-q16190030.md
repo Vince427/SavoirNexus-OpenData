@@ -11,6 +11,7 @@ genres_source: ["platformer", "arcade", "rhythm game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16190030
+developer: "RobTop Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg"

@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q39055524
+published_by: /domains/games/orgs/arc-system-works
+developer: "Arc System Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-05-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/702890/header.jpg"

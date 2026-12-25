@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1622707
+published_by: /domains/games/orgs/nintendo
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/90/Mask_of_Miracles_cover.png

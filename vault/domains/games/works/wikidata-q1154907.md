@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1154907
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development, Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/WarioWare_Touched.PNG"

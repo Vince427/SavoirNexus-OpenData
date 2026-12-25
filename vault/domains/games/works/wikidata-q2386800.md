@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2386800
 title: "Carmageddon: TDR 2000"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2386800
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Torus Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/331650/header.jpg"

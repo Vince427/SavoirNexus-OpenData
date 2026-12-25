@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15731655
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-07-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/29/Sengoku_BASARA_Samurai_Heroes_PS3.jpg

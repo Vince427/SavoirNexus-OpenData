@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2529833
+published_by: /domains/games/orgs/electronic-arts
+developer: "Grasshopper Manufacture"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/80/ShadowsOfTheDamned.jpg

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "racing video game", "vehicular combat g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q933890
+published_by: /domains/games/orgs/bethesda
+developer: "id Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9200/header.jpg"

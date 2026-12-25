@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q66105341
+published_by: /domains/games/orgs/interactive-magic
+developer: "Enlight Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Seven_Kingdoms_cover.jpg"

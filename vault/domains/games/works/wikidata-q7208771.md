@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7208771
+published_by: /domains/games/orgs/nintendo
+developer: "Ambrella"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2f/Pokemon_Rumble_U.png

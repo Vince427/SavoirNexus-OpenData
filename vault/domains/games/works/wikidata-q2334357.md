@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2334357
+published_by: /domains/games/orgs/ubisoft
+developer: "White Birds Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7c/Paradise_PC.jpg

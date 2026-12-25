@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1140411
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/Shadow_the_Hedgehog_Coverart.png"

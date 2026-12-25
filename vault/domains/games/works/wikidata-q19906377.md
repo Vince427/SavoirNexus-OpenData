@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19906377
+published_by: /domains/games/orgs/buka-entertainment
+developer: "4A Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-08-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c4/Metrolastlight.jpg

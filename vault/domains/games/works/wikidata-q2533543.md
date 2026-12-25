@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2533543
 title: "Agatha Christie : Devinez qui ? Adapté de Dix Petits Nègres"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2533543
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "AWE Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39600/header.jpg"

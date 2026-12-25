@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2757595
+published_by: /domains/games/orgs/activision
+developer: "Robomodo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2f/Tony_Hawk_Shred.jpg

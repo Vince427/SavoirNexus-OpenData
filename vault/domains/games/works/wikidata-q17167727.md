@@ -11,6 +11,8 @@ genres_source: ["survival horror", "action role-playing game", "zombie apocalypt
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17167727
+published_by: /domains/games/orgs/deep-silver
+developer: "Deep Silver Dambuster Studios, Yager Development, Sumo Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2023-04-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/934700/header.jpg"

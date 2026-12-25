@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["4X", "turn-based strategy video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q721687
+published_by: /domains/games/orgs/virgin-interactive
+developer: "The Logic Factory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Ascendancy_Coverart.png"

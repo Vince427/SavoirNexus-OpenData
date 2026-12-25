@@ -11,6 +11,7 @@ genres_source: ["survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5306230
+developer: "Digital Happiness"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-05-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/269790/header.jpg"

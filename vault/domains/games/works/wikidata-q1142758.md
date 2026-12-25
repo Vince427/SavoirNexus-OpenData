@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1142758
+published_by: /domains/games/orgs/2k
+developer: "Pterodon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Vietcong_2_Coverart.jpg"

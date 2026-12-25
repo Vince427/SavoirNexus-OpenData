@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2564704
+published_by: /domains/games/orgs/nintendo
+developer: "Eighting"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3d/Kuru_Kuru_Kururin_Coverart.jpg"

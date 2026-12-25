@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2415700
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-06-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/Marvelsuperheroesvsstreetfighter_title.png"

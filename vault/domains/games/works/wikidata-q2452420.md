@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2452420
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/Dinocrisis3box.jpg"

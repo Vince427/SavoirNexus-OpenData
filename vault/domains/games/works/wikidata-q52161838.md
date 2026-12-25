@@ -11,6 +11,7 @@ genres_source: ["action role-playing game", "sandbox game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q52161838
+published_by: /domains/games/orgs/square-enix
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-12-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1072420/header.jpg"

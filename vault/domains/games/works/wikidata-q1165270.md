@@ -11,6 +11,7 @@ genres_source: ["platformer"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q1165270
+developer: "Lima Sky"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-06
 cover_url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Doodle_Jump.png

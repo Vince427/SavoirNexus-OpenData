@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [card-game]
 coverage_status: heritage
 wikidata_id: Q17281123
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Microsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/Hearts_7.png"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q901627
+published_by: /domains/games/orgs/softdisk
+developer: "John Romero"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/Dangerous_Dave.png"

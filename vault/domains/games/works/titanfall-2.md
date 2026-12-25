@@ -12,6 +12,7 @@ first_release: 2020-06-18
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/header.jpg?t=1779987598
 published_by: /domains/games/orgs/electronic-arts
 wikidata_id: Q24044813
+developer: "Respawn Entertainment"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

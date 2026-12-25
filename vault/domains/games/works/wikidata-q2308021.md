@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2308021
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Genuine Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/50_Cent_Bulletproof.jpg"

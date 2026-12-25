@@ -11,6 +11,8 @@ genres_source: ["hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q911976
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-05-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/28/Legends_of_Troy.jpg

@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q6453694
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/03/MonsterHunterFreedom-NorthAmericanVersion-FrontCover.jpg"

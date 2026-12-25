@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q579353
+published_by: /domains/games/orgs/nexon
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-18
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Easports_fifa_logo.svg/960px-Easports_fifa_logo.svg.png

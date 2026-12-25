@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q2015773
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios Austin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/WWF_Attitude_PSX_cover.jpg"

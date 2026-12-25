@@ -10,6 +10,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2570333
+published_by: /domains/games/orgs/thq
+developer: "Nickelodeon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/77/Into_the_Inferno.jpg

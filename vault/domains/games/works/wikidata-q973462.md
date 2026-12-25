@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q973462
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-11-15
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Alex_Kidd_series_logo.png/500px-Alex_Kidd_series_logo.png"

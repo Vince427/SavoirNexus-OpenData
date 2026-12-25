@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3130597
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ae/MshSNES_boxart.jpg"

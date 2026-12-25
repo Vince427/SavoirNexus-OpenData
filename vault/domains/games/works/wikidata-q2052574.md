@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2052574
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/DreamMix_TV_World_Fighters_Coverart.png"

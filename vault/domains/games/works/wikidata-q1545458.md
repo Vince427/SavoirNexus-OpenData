@@ -9,6 +9,8 @@ genres: [shooter, strategy]
 genres_source: ["strategy video game", "shoot 'em up", "real-time tactics", "cyberpunk video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1545458
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bullfrog Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/Syndicate_Coverart.png"

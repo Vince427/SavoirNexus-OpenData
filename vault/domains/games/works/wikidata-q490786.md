@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q490786
+published_by: /domains/games/orgs/epyx
+developer: "Palace Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f1/Barbarian_-_The_Ultimate_Warrior_Coverart.png"

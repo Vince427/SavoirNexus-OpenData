@@ -12,6 +12,7 @@ first_release: 2011-05-16
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg
 published_by: /domains/games/orgs/re-logic
 wikidata_id: Q332697
+developer: "Engine Software, 505 Games, Re-Logic"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, sandbox, adventure, rpg]
 observations:

@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "puzzle-platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3989784
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Santa Monica Studio, Giant Sparrow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1206430/header.jpg"

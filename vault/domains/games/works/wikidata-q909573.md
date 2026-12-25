@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q909573
+published_by: /domains/games/orgs/game-arts
+developer: "Game Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Silpheed_cover.png"

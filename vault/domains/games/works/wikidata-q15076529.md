@@ -10,6 +10,8 @@ genres_source: ["racing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q15076529
+published_by: /domains/games/orgs/rovio-entertainment
+developer: "Rovio Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-12-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a3/Angry_birds_go_icon.png

@@ -10,6 +10,7 @@ genres_source: ["action role-playing game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q495115
+developer: "Gamevil"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4c/Zenonia_start_screen.jpg

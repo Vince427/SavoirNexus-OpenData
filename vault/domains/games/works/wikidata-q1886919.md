@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1886919
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/Super_Mario_Advance_4_cover.jpg"

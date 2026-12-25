@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "rail shooter"]
 coverage_status: heritage
 wikidata_id: Q388929
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2, Rutubo Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-07-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/AfterBurner_JParcadeflyer.png"

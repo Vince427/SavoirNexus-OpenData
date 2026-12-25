@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2539345
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "SCE Studio Liverpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0a/Wipeout_pulse_cover.jpg

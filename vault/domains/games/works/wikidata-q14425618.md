@@ -9,6 +9,7 @@ genres_source: ["puzzle video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q14425618
+developer: "Mad Head Limited"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8c/Tower_of_Saviors_Logo.png

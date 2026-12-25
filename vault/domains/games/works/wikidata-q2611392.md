@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2611392
+published_by: /domains/games/orgs/electronic-arts
+developer: "Criterion Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-20
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Burnout_Crash%21_logo_official_%28SGDB_14092%29.png/960px-Burnout_Crash%21_logo_official_%28SGDB_14092%29.png

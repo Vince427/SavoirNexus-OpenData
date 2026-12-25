@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "psychological horror fiction", "science
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q842431
+published_by: /domains/games/orgs/electronic-arts
+developer: "Visceral Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-01-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/47780/header.jpg"

@@ -10,6 +10,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1837400
+published_by: /domains/games/orgs/atari
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/39/Dragon_Ball_Z_Infinite_World.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1617336
 title: "Hidden and Dangerous 2"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1617336
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "2K Czech"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/703320/header.jpg"

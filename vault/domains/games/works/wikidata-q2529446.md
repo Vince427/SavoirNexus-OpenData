@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2529446
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Housemarque"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b0/Dead_Nation_cover.jpg

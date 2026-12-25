@@ -12,6 +12,7 @@ first_release: 2012-08-28
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1284210/header.jpg
 published_by: /domains/games/orgs/ncsoft
 wikidata_id: Q484907
+developer: "ArenaNet"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, free-to-play, mmo, rpg]
 observations:

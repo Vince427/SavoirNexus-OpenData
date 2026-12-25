@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1045002
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-03-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Warriors_of_Fate_sales_flyer.png"

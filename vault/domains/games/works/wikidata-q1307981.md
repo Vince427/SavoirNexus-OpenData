@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["post-apocalyptic video game", "science fiction video game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1307981
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Einhander.JPG"

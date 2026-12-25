@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3023396
+developer: "Q-Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105800/header.jpg"

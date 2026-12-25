@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["2D platform game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q854479
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Super_Mario_Bros._2_box_art.png"

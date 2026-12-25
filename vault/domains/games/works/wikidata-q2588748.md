@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2588748
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4b/Heroes_of_Mana.jpg

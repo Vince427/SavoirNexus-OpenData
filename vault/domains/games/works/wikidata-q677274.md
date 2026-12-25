@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "walking simulator", "art game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q677274
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "thatgamecompany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638230/header.jpg"

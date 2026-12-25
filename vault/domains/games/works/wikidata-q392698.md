@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q392698
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-07
 cover_url: https://images.gog-statics.com/5d831e59a53f30bb3c37c56177d729a6970791463596559d565b8c4487e7ea24.png

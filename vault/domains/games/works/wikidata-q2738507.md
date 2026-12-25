@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q2738507
+published_by: /domains/games/orgs/universal-entertainment
+developer: "Sacnoth"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/From_The_New_World.jpg"

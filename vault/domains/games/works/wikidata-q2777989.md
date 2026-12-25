@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2777989
+published_by: /domains/games/orgs/level-5
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-12-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a4/Inazuma_Eleven_3games_logo.png

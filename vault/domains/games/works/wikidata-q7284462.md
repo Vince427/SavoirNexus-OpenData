@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7284462
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Acquire"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6d/Rain_Cover_Art.png

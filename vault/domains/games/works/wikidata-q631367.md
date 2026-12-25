@@ -11,6 +11,8 @@ genres_source: ["fighting game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q631367
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6b/Mortal_Kombat_vs._DC_Universe_Coverart.png

@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q7446152
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-06-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34270/header.jpg"

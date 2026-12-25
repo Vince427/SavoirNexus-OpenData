@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "action role-playing game", "fantasy 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1141823
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco Tales Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/dc/Tales_of_Vesperia_Game_Cover.jpg

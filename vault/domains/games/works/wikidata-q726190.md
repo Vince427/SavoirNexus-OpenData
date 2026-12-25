@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q726190
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/10/Nfsu2-win-cover.jpg"

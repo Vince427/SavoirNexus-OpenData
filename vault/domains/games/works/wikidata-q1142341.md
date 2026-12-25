@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q1142341
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/Crystal_castles_poster.png"

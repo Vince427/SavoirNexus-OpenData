@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3197897
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-05-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/Klonoa_Moonlight_Museum_Packaging.jpg"

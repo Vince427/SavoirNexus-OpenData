@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q13442177
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Cube"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/33/Wii_Party_U_Box_art.jpg

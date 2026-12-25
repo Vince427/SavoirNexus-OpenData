@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2948513
+published_by: /domains/games/orgs/sunsoft
+developer: "Japan System Supply"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1e/Chameleon_Twist_Cover_Art.jpg"

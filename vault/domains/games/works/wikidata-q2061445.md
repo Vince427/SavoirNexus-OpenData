@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2061445
+published_by: /domains/games/orgs/idea-factory
+developer: "Idea Factory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-08-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/ca/HyperdimensionNeptuniaMk2.jpg

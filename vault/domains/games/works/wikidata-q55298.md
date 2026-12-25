@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55298
 title: "Star Wars Jedi Knight II: Jedi Outcast"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q55298
+published_by: /domains/games/orgs/lucasarts
+developer: "Raven Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6030/header.jpg"

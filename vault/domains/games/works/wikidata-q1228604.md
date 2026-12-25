@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1228604
+published_by: /domains/games/orgs/psygnosis
+developer: "Perfect Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Discworld_2_cover.jpg"

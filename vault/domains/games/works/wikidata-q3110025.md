@@ -9,6 +9,8 @@ genres: [fighting, hack-and-slash]
 genres_source: ["side-scrolling beat 'em up", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q3110025
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/The_Revenge_of_Death_Adder_%28leaflet%29.png"

@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q3494344
+published_by: /domains/games/orgs/atari
+developer: "Rage Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Jeff_Wayne%27s_The_War_of_the_Worlds_cover.png"

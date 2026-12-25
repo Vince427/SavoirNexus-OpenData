@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q6945909
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/69/My_Little_Pony_Friendship_Is_Magic_mobile_game_cover_art.jpg

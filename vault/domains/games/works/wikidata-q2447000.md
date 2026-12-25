@@ -11,6 +11,8 @@ genres_source: ["ice hockey video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2447000
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/NHL_09_Coverart.jpg

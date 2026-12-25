@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1547059
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "High Impact Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/dc/Jak_and_Daxter-_The_Lost_Frontier.jpg

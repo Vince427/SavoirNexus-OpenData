@@ -8,6 +8,7 @@ genres: [simulation]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q4389317
+developer: "Thomas T. Goldsmith Jr."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1947-01-28
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Cathode_ray_tube_amusement_device_-_schematic.jpg/500px-Cathode_ray_tube_amusement_device_-_schematic.jpg"

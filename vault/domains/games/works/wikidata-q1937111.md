@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1937111
+published_by: /domains/games/orgs/image-works
+developer: "Acclaim Studios London"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2d/Back_to_the_Future_Video_Game_III.jpg"

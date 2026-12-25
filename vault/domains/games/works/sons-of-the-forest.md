@@ -12,6 +12,7 @@ first_release: 2024-02-22
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg
 published_by: /domains/games/orgs/newnight
 wikidata_id: Q110379185
+developer: "Endnight Games"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, survival, horror]
 observations:

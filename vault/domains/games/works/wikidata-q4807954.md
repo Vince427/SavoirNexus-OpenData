@@ -10,6 +10,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4807954
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d4/Asphalt_4.jpg

@@ -11,6 +11,7 @@ genres_source: ["strategy video game", "city-building game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q12145459
+developer: "Shining Rock Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-02-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242920/header.jpg"

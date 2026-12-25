@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2323444
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Innerloop Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Project_I.G.I._I%27m_Going_In_%28cover%29.jpg"

@@ -9,6 +9,8 @@ genres: [party]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q1205676
+published_by: /domains/games/orgs/nintendo
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Marioparty2.jpg"

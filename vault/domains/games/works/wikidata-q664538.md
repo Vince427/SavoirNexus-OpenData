@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "real-time tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q664538
+published_by: /domains/games/orgs/ubisoft
+developer: "Massive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21760/header.jpg"

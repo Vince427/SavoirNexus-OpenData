@@ -9,6 +9,7 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q1891535
+published_by: /domains/games/orgs/accolade
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5c/Winter_Challenge_cover.jpg"

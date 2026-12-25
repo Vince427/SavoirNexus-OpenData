@@ -8,6 +8,8 @@ genres: [horror]
 genres_source: ["psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q2655757
+published_by: /domains/games/orgs/fromsoftware
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/Kuon_NA_cover.jpg"

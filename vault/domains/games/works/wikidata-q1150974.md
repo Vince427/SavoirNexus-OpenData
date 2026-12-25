@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q1150974
+published_by: /domains/games/orgs/bandai-namco
+developer: "Alfa System"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Shinseiki_Evangelion_2_Evangelions_cover.jpg"

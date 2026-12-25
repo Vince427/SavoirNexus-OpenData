@@ -9,6 +9,8 @@ genres: [adventure, shooter]
 genres_source: ["adventure video game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q493603
+published_by: /domains/games/orgs/epyx
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/The_Eidolon_Coverart.png"

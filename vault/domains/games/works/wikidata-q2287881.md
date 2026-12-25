@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2287881
+published_by: /domains/games/orgs/blizzard-entertainment
+developer: "Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0a/Guitar_Hero_-_On_Tour_Coverart.png

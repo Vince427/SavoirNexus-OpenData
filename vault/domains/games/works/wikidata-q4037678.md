@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4037678
 title: "Dungeon Lords"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q4037678
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Heuristic Park"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271760/header.jpg"

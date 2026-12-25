@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2541422
+published_by: /domains/games/orgs/mtv
+developer: "Harmonix Music Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-06-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f8/Green_Day_Rock_Band.jpg

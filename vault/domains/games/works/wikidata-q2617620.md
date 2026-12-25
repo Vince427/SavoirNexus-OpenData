@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2617620
+developer: "Sunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Kangaroo_arcadeflyer.png"

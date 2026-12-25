@@ -11,6 +11,8 @@ genres_source: ["action game", "survival horror", "third-person shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q18203301
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287290/header.jpg"

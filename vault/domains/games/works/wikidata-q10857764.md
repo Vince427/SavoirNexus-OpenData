@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "cyberpunk video game", "action-adventur
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q10857764
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal, Ubisoft Shanghai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233270/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q642489
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Grin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21070/header.jpg"

@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q54846
+published_by: /domains/games/orgs/lucasarts
+developer: "The Collective"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Star_Wars_Episode_III_cover.png"

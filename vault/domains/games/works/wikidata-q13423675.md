@@ -10,6 +10,8 @@ genres_source: ["fighting game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q13423675
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-06-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3d/Tekken_Revolution_Cover_Art.png

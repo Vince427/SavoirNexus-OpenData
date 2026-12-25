@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q11125803
+published_by: /domains/games/orgs/kadokawa-shoten
+developer: "Grasshopper Manufacture"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261110/header.jpg"

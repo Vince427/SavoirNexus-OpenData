@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["tennis video game"]
 coverage_status: heritage
 wikidata_id: Q2397985
+published_by: /domains/games/orgs/nintendo
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-07-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Mario_Tennis_box.jpg"

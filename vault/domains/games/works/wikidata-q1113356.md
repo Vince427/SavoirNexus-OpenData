@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1113356
+published_by: /domains/games/orgs/nippon-ichi-software
+developer: "Gust Co. Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e5/Atelier_Meruru_cover.jpg

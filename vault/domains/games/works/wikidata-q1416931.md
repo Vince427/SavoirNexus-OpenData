@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["3D platform game"]
 coverage_status: heritage
 wikidata_id: Q1416931
+developer: "Ubisoft Shanghai, Ubisoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/34/Rayman_3_Box_Art.png"

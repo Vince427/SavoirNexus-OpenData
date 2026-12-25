@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "post-apocalyptic video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20125373
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "The Coalition, Splash Damage"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-10-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/ff/Gears_of_War_4.jpg

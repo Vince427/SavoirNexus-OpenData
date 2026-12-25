@@ -7,6 +7,8 @@ platforms: [retro]
 genres: [platformer]
 coverage_status: heritage
 wikidata_id: Q2287101
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/QuackShot_-_Starring_Donald_Duck.jpg"

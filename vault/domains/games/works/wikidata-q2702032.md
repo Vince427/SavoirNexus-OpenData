@@ -10,6 +10,7 @@ genres_source: ["role-playing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2702032
+developer: "Artix Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/aa/DragonFable_logo.png

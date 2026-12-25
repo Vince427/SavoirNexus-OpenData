@@ -12,6 +12,7 @@ cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Pokemon_Go.svg/33
 first_release: 2016-07-06
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q20966579
+developer: "Scopely, Niantic Games Team"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, free-to-play, adventure, augmented-reality]
 observations:

@@ -10,6 +10,8 @@ genres_source: ["puzzle video game", "nonogram video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q21476380
+published_by: /domains/games/orgs/the-pokemon-company
+developer: "Jupiter"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-12-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5c/PokemonPicross.png

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2468272
 title: "Samorost 2"
@@ -9,6 +9,8 @@ genres: [adventure, puzzle]
 genres_source: ["puzzle video game", "art game", "point-and-click adventure", "graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q2468272
+published_by: /domains/games/orgs/amanita-design
+developer: "Jakub Dvorský"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40720/header.jpg"

@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1076255
+published_by: /domains/games/orgs/broderbund
+developer: "Dan Gorlin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-05-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/Choplifter_Cover.jpg"

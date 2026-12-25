@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q608920
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Cube"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f0/Mario_Party_9_US_cover.jpg

@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter", "advergame"]
 coverage_status: heritage
 wikidata_id: Q842636
+developer: "National Alliance"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Ethnic_Cleansing_%28video_game%29_logo.jpg"

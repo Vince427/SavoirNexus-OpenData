@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["3D platform game"]
 coverage_status: heritage
 wikidata_id: Q615211
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Crystal Dynamics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/79/Gex_3_box.jpg"

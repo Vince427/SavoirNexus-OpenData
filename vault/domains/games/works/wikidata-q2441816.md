@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "science fiction video game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q2441816
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/RG_EU_Cover_300.jpg"

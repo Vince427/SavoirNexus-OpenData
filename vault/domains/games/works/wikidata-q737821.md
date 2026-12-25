@@ -9,6 +9,7 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q737821
+published_by: /domains/games/orgs/lego-group
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9a/Lego_Racers_2.jpg"

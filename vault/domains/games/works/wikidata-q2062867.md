@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2062867
 title: "California Games II"
@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2062867
+published_by: /domains/games/orgs/epyx
+developer: "Epyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1418350/header.jpg"

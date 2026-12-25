@@ -11,6 +11,8 @@ genres_source: ["real-time tactics", "pinball video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1456914
+published_by: /domains/games/orgs/nintendo
+developer: "Vivarium Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9e/Odama.jpg

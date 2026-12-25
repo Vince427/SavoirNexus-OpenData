@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [strategy]
 coverage_status: heritage
 wikidata_id: Q1070478
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bullfrog Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2616430/header.jpg"

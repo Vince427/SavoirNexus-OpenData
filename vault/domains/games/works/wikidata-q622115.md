@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q622115
+published_by: /domains/games/orgs/irem
+developer: "Irem"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/In_the_Hunt_arcade_flyer.jpg"

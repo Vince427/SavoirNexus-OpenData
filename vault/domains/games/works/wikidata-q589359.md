@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q589359
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/Tekken_2_flyer.jpg"

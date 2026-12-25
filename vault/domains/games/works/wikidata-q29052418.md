@@ -10,6 +10,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q29052418
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Disney Online Studios Canada"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-03-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b7/Club_Penguin_Island_Logo.png

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1621509
 title: "Under a Killing Moon"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1621509
+published_by: /domains/games/orgs/us-gold
+developer: "Indie Built"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/302350/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["fighting game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q780225
+published_by: /domains/games/orgs/bandai-namco
+developer: "Eighting"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-07-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9e/Battlestadiumdon.jpg

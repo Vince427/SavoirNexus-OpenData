@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2474250
+published_by: /domains/games/orgs/bethesda
+developer: "Disney Interactive Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/62/Pirates_of_the_Caribbean_The_Legend_of_Jack_Sparrow_cover.png

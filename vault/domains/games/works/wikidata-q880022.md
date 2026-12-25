@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["god game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q880022
+published_by: /domains/games/orgs/electronic-arts
+developer: "Lionhead Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Black_%26_White_Coverart.png"

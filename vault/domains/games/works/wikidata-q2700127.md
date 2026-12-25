@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2700127
+published_by: /domains/games/orgs/marvelous
+developer: "Ganbarion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-05-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7b/Pandoras_Tower_box_artwork.png

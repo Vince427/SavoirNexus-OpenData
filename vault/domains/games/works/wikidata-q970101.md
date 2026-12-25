@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q970101
 title: "Soccer Kid"
@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q970101
+developer: "Krisalis Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1104480/header.jpg"

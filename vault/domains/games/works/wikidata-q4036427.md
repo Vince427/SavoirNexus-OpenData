@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["computer wargame", "turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q4036427
+published_by: /domains/games/orgs/cdv-software-entertainment
+developer: "Battlefront.com"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Combat_Mission_-_Barbarossa_to_Berlin_Coverart.png"

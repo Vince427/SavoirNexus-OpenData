@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2467881
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Mega_Man_X8_Coverart.png"

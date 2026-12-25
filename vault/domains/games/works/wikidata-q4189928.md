@@ -11,6 +11,8 @@ genres_source: ["beat 'em up", "time travel video game", "side-scrolling video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4189928
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Singapore"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-08-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c7/TMNTreshelled_cover.png

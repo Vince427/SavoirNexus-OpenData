@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2415823
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/MvC_Cover_Art.png"

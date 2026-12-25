@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3634758
+developer: "Imagineering"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Barbie_NES_box_art.jpg"

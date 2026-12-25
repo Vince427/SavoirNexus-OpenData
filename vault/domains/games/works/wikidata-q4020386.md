@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["space flight simulation game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q4020386
+published_by: /domains/games/orgs/electronic-arts
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/Armada-coverart.jpg"

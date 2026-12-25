@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q765425
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team, Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cd/Sonic_Advance_3_Coverart.png"

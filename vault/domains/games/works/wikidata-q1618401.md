@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1618401
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-11-09
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/SierraOnLine-Box-KingsQuest5.jpg/500px-SierraOnLine-Box-KingsQuest5.jpg"

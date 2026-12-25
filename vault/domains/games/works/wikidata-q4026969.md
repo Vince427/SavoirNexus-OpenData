@@ -7,6 +7,7 @@ platforms: [pc]
 genres: [platformer]
 coverage_status: heritage
 wikidata_id: Q4026969
+developer: "Daisuke Amaya"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Ikachan_Boxart.png"

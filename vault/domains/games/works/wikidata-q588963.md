@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q588963
 title: "Phantasmagoria"
@@ -9,6 +9,8 @@ genres: [adventure, horror]
 genres_source: ["interactive film", "gothic video game", "horror video game", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q588963
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/501990/header.jpg"

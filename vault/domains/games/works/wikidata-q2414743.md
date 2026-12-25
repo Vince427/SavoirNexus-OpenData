@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2414743
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Breath_of_Fire_II_cover_art.png"

@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1886410
+published_by: /domains/games/orgs/capcom
+developer: "Clover Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9a/VJbox.jpg"

@@ -11,6 +11,8 @@ genres_source: ["sandbox game", "strategy video game", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15269265
+published_by: /domains/games/orgs/headup-games
+developer: "Keen Software House"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-02-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/244850/header.jpg"

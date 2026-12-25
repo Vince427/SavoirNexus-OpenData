@@ -11,6 +11,8 @@ genres_source: ["strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2401672
+published_by: /domains/games/orgs/thq
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-08-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Wow2-psp-cover.jpg

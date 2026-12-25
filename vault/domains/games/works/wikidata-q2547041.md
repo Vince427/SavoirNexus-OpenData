@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["submarine simulator"]
 coverage_status: heritage
 wikidata_id: Q2547041
+published_by: /domains/games/orgs/ubisoft
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Silent_Hunter_II_cover.jpg"

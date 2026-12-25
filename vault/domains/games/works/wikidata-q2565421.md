@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2565421
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/09/Final_Fantasy_Crystal_Chronicles_-_The_Crystal_Bearers.png

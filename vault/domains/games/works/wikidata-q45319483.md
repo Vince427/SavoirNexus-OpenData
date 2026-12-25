@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "platformer", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q45319483
+published_by: /domains/games/orgs/headup-games
+developer: "ClockStone"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-12-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/684410/header.jpg"

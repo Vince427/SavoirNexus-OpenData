@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2632387
+published_by: /domains/games/orgs/electronic-arts
+developer: "Visceral Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/50/Dead_Space_Extraction.jpg

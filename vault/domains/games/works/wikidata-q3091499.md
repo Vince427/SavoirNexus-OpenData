@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3091499
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Suikoden_packaging01.jpg"

@@ -9,6 +9,8 @@ genres: [action, adventure, hack-and-slash]
 genres_source: ["action-adventure game", "hack and slash", "dark fantasy video game", "character-action video game"]
 coverage_status: heritage
 wikidata_id: Q583601
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/DMC2FrontCover.jpg"

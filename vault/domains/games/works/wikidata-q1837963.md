@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1837963
 title: "Vectorman 2"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1837963
+published_by: /domains/games/orgs/sega
+developer: "BlueSky Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211208/header.jpg"

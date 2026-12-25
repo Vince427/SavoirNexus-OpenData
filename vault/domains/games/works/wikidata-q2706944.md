@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2706944
+published_by: /domains/games/orgs/bandai-namco
+developer: "CyberConnect2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b7/Naruto-generations-ps3-pegi-pack-resize.jpg

@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q3072788
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/77/Fuuin_no_Tsurugi.jpg"

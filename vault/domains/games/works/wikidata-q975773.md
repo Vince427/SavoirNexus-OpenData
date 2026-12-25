@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q975773
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Polyphony Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Gran_Turismo_3_%28Original%29.jpg"

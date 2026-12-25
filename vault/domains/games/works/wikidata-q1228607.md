@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q1228607
+published_by: /domains/games/orgs/psygnosis
+developer: "Perfect Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Discworld_Cover.jpg"

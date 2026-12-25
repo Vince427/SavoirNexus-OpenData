@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1325680
 title: "Half-Life 2: Deathmatch"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1325680
+published_by: /domains/games/orgs/valve
+developer: "Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/320/header.jpg"

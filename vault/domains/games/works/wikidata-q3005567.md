@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3005567
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/Cruis%27n_World_Box_Art.jpg"

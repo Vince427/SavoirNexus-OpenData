@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q4051552
+published_by: /domains/games/orgs/jaleco
+developer: "Winning Entertainment Group"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-10-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/Shatterhand_cover.jpg"

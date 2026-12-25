@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1186739
+published_by: /domains/games/orgs/thq
+developer: "THQ"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/54/WWEAllStarsCoverArt.png

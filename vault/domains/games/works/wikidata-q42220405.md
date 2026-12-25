@@ -11,6 +11,7 @@ genres_source: ["first-person shooter", "horde shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q42220405
+developer: "Fatshark"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q644433
 title: "Gabriel Knight: Sins of the Fathers"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q644433
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/262000/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1776744
+published_by: /domains/games/orgs/electronic-arts
+developer: "Kuju Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/Rail_Siimulator_Cover.jpg

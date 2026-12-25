@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q54847
+published_by: /domains/games/orgs/lucasarts
+developer: "Krome Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d1/Star_Wars_The_Clone_Wars-_Lightsaber_Duels_cover.jpg

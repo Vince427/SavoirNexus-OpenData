@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2288749
+published_by: /domains/games/orgs/data-east
+developer: "Data East"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Atomic_Runner_Chelnov_arcade_flyer.jpg"

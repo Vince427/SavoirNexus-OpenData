@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "historical video game", "computer wargame
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3704762
+published_by: /domains/games/orgs/paradox-interactive
+developer: "Paradox Development Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-02-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/227760/header.jpg"

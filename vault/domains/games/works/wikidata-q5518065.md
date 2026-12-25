@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["space trading and combat game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q5518065
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/50/Galaxian_3_flyer.jpg"

@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2527522
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios London"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Batman_Forever_cover.jpg"

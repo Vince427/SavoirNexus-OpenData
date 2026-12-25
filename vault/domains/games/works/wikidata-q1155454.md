@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1155454
 title: "Master of Orion"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["4X", "turn-based strategy video game", "space-themed video game"]
 coverage_status: heritage
 wikidata_id: Q1155454
+published_by: /domains/games/orgs/microprose
+developer: "Simtex"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-09-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/410970/header.jpg"

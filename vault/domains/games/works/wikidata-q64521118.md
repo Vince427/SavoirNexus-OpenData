@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q64521118
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2022-04-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg"

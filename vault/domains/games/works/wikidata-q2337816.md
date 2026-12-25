@@ -9,6 +9,8 @@ genres: [action, adventure, hack-and-slash]
 genres_source: ["action-adventure game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q2337816
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/62/Chaos_Legion.jpg"

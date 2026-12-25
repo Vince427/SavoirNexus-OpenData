@@ -11,6 +11,8 @@ genres_source: ["shooter game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1351639
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a1/Link%27s_Crossbow_Training_Cover.png

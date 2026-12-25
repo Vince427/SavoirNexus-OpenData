@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1113003
+published_by: /domains/games/orgs/nintendo
+developer: "Genius Sonority"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/Pok%C3%A9mon_Trozei%21_Coverart.png"

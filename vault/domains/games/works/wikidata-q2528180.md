@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2528180
+published_by: /domains/games/orgs/electronic-arts
+developer: "Crytek UK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/48/TimeSplitters_-_Future_Perfect_cover.jpg"

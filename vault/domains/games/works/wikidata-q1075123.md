@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q1075123
+published_by: /domains/games/orgs/team-shanghai-alice
+developer: "Team Shanghai Alice"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8b/Th06cover.jpg"

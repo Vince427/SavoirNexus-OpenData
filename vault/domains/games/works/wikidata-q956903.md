@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q956903
+published_by: /domains/games/orgs/nintendo
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1c/SpiritCamera.jpg

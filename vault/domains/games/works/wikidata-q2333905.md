@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2333905
+published_by: /domains/games/orgs/activision
+developer: "Harmonix Music Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-07-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a0/Gh-encore-rocks-the-80s-cover.jpg

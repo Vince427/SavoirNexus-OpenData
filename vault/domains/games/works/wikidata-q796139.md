@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q796139
+published_by: /domains/games/orgs/sega
+developer: "Next Level Games, High Voltage Software, Griptonite Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-07-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/80/Captain_America_Super_Soldier.jpg

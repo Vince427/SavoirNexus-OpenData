@@ -9,6 +9,8 @@ genres: [action, strategy]
 genres_source: ["action game", "strategy video game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q2705639
+published_by: /domains/games/orgs/nintendo
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Bomberman64sa_box.jpg"

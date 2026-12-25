@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "third-person shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q16743064
+published_by: /domains/games/orgs/activision
+developer: "Sledgehammer Games, High Moon Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-11-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/209650/header.jpg"

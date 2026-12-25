@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2692639
+published_by: /domains/games/orgs/the-3do-company
+developer: "The 3DO Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/42/CrusadersOfMightAndMagicBox.jpg"

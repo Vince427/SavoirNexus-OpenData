@@ -11,6 +11,8 @@ genres_source: ["3D fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1088158
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-05-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7c/DeadOrAliveDimensions.jpg

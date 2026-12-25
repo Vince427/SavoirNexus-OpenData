@@ -8,6 +8,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q3038744
+published_by: /domains/games/orgs/sega
+developer: "Jフォース"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-03-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/Dragon_Force_Coverart.png"

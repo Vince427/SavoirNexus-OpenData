@@ -9,6 +9,8 @@ genres: [mmo]
 genres_source: ["massively multiplayer online game"]
 coverage_status: heritage
 wikidata_id: Q2279868
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/The_Sims_Online_Cover.jpg"

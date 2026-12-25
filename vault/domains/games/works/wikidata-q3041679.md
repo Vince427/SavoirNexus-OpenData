@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online first-person shooter", "science fi
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q3041679
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Fenris Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-05-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c3/Dust514BoxArt.jpg

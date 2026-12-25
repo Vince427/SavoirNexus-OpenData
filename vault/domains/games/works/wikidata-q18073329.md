@@ -9,6 +9,7 @@ genres_source: ["racing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q18073329
+developer: "Fingersoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/commons/f/fb/HillClimbRacingLogoNew.png

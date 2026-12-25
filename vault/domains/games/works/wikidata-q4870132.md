@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q4870132
+published_by: /domains/games/orgs/data-east
+developer: "Data East"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Bwings_arcadeflyer.PNG"

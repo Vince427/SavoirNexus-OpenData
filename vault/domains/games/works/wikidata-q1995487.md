@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["city-building game", "real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1995487
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Blue Byte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-04-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Settlers_2_cover.png"

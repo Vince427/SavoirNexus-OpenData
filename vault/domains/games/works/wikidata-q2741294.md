@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2741294
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-07-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/54/Dewy%27s_Adventure_Coverart.png

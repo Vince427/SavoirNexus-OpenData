@@ -9,6 +9,7 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q241377
+developer: "Naver Corporation, Codemasters"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cf/Archlord_cover.jpg"

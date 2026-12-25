@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up", "music video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1072735
+published_by: /domains/games/orgs/ubisoft
+developer: "Q Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3f/Child_of_Eden.jpeg

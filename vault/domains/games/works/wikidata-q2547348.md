@@ -8,6 +8,7 @@ genres: [shooter]
 genres_source: ["third-person shooter", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2547348
+published_by: /domains/games/orgs/electronic-arts
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/Medal_of_Honor_-_Infiltrator_Coverart.png"

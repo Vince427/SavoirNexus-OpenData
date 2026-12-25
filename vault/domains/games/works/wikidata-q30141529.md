@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30141529
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Gothenburg"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-11-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1262580/header.jpg"

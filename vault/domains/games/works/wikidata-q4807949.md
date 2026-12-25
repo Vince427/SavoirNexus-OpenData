@@ -10,6 +10,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4807949
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/11/Asphalt_3_Street_Rules_cover_art.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2241501
 title: "Cold Fear"
@@ -9,6 +9,8 @@ genres: [horror, shooter, survival]
 genres_source: ["survival horror", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2241501
+published_by: /domains/games/orgs/ubisoft
+developer: "Darkworks"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15270/header.jpg"

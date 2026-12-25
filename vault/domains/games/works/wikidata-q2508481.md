@@ -11,6 +11,7 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2508481
+developer: "Anuman, Microids, Kylotonn"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-04-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/464340/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1155168
 title: "Shadow of the Comet"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1155168
+published_by: /domains/games/orgs/infogrames
+developer: "Infogrames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389470/header.jpg"

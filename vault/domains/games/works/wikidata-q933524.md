@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q933524
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-06-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Pilotwings_64_box.jpg"

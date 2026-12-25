@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q599426
 title: "Risky Woods"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action game", "action-adventure game", "side-scrolling video game", "adventure video game"]
 coverage_status: heritage
 wikidata_id: Q599426
+published_by: /domains/games/orgs/electronic-arts
+developer: "Dinamic Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1920520/header.jpg"

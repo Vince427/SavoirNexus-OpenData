@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q1151933
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Irrational Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/SWAT_4_Coverart.png"

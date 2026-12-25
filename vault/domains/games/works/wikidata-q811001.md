@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q811001
 title: "Battle Realms"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q811001
+published_by: /domains/games/orgs/ubisoft
+developer: "Liquid Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1025600/header.jpg"

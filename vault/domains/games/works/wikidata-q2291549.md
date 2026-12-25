@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "stealth game", "video game with LGBT ch
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2291549
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Bend Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/08/PSP-SyphonFilterDarkMirrorUSversion-FrontCover.jpg

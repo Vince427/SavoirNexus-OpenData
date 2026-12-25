@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1967427
 title: "Ecco : Les Marées du temps"
@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1967427
+published_by: /domains/games/orgs/sega
+developer: "Novotrade"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-08-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34319/header.jpg"

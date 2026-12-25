@@ -11,6 +11,8 @@ genres_source: ["life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1989054
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/81/The_Sims_2_-_Castaway_Coverart.png

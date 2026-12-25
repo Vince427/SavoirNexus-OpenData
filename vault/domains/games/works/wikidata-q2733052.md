@@ -11,6 +11,8 @@ genres_source: ["basketball video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2733052
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ac/Nbalive09.jpg

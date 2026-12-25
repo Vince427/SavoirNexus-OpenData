@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1145485
+published_by: /domains/games/orgs/technos-japan
+developer: "Technōs Japan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-05-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Nintendo_World_Cup_Cover.jpg"

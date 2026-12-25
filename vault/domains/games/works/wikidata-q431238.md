@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q431238
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/KOF_Maximum_Impact_%28cover_art%29.jpg"

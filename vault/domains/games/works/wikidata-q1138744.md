@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1138744
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/35/2006_FIFA_World_Cup.jpg

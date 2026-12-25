@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2502136
+published_by: /domains/games/orgs/activision
+developer: "Toys for Bob"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0d/Skylanders_Giants_cover.png

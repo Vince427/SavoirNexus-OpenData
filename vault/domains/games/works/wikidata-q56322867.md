@@ -11,6 +11,8 @@ genres_source: ["3D fighting game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q56322867
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-03-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/838380/header.jpg"

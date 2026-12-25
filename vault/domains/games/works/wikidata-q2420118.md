@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "tactical shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2420118
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Zipper Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-04-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a8/SOCOM_4.png

@@ -12,6 +12,7 @@ first_release: 2018-01-23
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg
 published_by: /domains/games/orgs/unknown-worlds
 wikidata_id: Q21039915
+developer: "Unknown Worlds Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, survival, adventure]
 observations:

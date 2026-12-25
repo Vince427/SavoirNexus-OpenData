@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1514023
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Rush%27n_Attack_Flyer.png"

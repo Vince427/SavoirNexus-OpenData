@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [action]
 coverage_status: heritage
 wikidata_id: Q1407885
+published_by: /domains/games/orgs/activision
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Tenchu_Wrath_of_Heaven.jpg"

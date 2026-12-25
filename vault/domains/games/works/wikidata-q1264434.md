@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1264434
 title: "Duke Nukem II"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1264434
+published_by: /domains/games/orgs/atari
+developer: "Apogee Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/240180/header.jpg"

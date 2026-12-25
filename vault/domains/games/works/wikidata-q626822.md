@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q626822
 title: "Phantasy Star IV: The End of the Millennium"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q626822
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211205/header.jpg"

@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2443162
+published_by: /domains/games/orgs/activision
+developer: "Midway Studios – Los Angeles"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/X-Men_Mutant_Academy_Cover.png"

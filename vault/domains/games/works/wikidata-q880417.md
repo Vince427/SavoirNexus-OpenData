@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q880417
 title: "The Black Mirror"
@@ -9,6 +9,8 @@ genres: [adventure, horror]
 genres_source: ["adventure video game", "point-and-click adventure", "horror video game"]
 coverage_status: heritage
 wikidata_id: Q880417
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Future Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292930/header.jpg"

@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q23804986
+published_by: /domains/games/orgs/epic-games
+developer: "Epic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ae/Paragon_cover_art.jpg

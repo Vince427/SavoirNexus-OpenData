@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2660330
+published_by: /domains/games/orgs/natsume
+developer: "Winning Entertainment Group"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-04-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Abadox_box_art.jpg"

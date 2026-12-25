@@ -11,6 +11,8 @@ genres_source: ["action game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q65156799
+published_by: /domains/games/orgs/thq-nordic
+developer: "Purple Lamp"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-06-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/969990/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2007896
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/06/Medalofhonorsheroes.jpg

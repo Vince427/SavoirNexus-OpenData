@@ -10,6 +10,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q39878955
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Cube"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-11-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e1/MarioPartyTheTop100.jpg

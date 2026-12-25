@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "dark fantasy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1064927
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238040/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["construction and management simulation"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2308631
+published_by: /domains/games/orgs/atari
+developer: "n-Space"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/40/RollerCoaster_Tycoon_3D_cover.jpg

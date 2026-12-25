@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time strategy", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q2293374
+published_by: /domains/games/orgs/eidos-interactive-corp
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8b/Three_Kingdoms_Fate_of_the_Dragon_Cover.jpg"

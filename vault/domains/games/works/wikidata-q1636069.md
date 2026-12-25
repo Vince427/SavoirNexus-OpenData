@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["space combat simulation game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1636069
+published_by: /domains/games/orgs/origin-systems
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Wc3boxart.jpg"

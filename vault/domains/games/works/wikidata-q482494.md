@@ -11,6 +11,8 @@ genres_source: ["visual novel", "time travel video game", "science fiction video
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q482494
+published_by: /domains/games/orgs/spike-chunsoft
+developer: "5pb. Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412830/header.jpg"

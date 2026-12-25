@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2090121
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13640/header.jpg"

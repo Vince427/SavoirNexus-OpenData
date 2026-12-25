@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2484133
+published_by: /domains/games/orgs/capcom
+developer: "Inti Creates"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Mega_Man_Zero_cover.jpg"

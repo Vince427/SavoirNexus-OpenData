@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up", "arcade"]
 coverage_status: heritage
 wikidata_id: Q1207763
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-05-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Alien_Predator_arcade.jpg"

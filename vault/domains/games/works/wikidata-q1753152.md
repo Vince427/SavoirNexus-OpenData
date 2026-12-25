@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1753152
 title: "Déjà Vu II: Lost in Las Vegas"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1753152
+published_by: /domains/games/orgs/mindscape
+developer: "ICOM Simulations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/343830/header.jpg"

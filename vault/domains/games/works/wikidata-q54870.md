@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q54870
+published_by: /domains/games/orgs/lucasarts
+developer: "Rebellion Developments, n-Space"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/39/Battlefront_Elite_Squadron_cover.jpg

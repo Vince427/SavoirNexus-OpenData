@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1992811
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-08-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Bayou_Billy_box.jpg"

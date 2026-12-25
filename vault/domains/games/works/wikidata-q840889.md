@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "dark fantasy video game", "character-action video game"]
 coverage_status: heritage
 wikidata_id: Q840889
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-08-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1e/DMC1FrontCover.jpg"

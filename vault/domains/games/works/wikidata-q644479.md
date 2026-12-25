@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q644479
+published_by: /domains/games/orgs/activision
+developer: "Activision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Kaboomcover.jpg"

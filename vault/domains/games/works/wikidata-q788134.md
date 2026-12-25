@@ -11,6 +11,8 @@ genres_source: ["crossover fiction", "fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q788134
+published_by: /domains/games/orgs/capcom
+developer: "Capcom, Eighting"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b6/Marvel_Vs_Capcom_3_box_artwork.jpg

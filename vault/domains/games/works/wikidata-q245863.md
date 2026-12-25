@@ -9,6 +9,8 @@ genres: [action, adventure, platformer, racing]
 genres_source: ["action-adventure game", "racing video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q245863
+published_by: /domains/games/orgs/ocean-software
+developer: "Ocean Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Batman-1989-Ocean-Boxart.jpg"

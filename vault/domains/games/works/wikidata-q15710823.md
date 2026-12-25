@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q15710823
+published_by: /domains/games/orgs/wayforward-technologies
+developer: "WayForward Technologies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-10-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345820/header.jpg"

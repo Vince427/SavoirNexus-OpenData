@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q13462475
+published_by: /domains/games/orgs/entertainment-software-publishing
+developer: "Game Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Grandia_coverart.jpg"

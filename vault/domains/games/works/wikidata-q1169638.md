@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1169638
+developer: "Sensory Sweep Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/db/Alvin_and_the_Chipmunks_Cover.png

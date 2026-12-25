@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q973768
+published_by: /domains/games/orgs/sega
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Shiningwisdom.jpg"

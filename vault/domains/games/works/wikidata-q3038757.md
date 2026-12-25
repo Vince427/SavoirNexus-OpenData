@@ -11,6 +11,8 @@ genres_source: ["turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3038757
+published_by: /domains/games/orgs/square-enix
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5d/Dragon_Quest_Wars_Coverart.png

@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3021186
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts Chicago"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f5/Def_Jam_Icon_Game_Cover.jpeg

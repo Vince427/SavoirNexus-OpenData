@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q917027
+published_by: /domains/games/orgs/sega
+developer: "Banpresto"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Pengo_arcade_flyer.jpg"

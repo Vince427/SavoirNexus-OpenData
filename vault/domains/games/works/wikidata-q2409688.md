@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2409688
+published_by: /domains/games/orgs/sega
+developer: "Sega Wow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/The_House_of_the_Dead_III_Poster.png"

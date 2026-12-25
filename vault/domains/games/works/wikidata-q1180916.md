@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "interactive fiction"]
 coverage_status: heritage
 wikidata_id: Q1180916
+published_by: /domains/games/orgs/infocom
+developer: "Infocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Deadline_box_art.jpg"

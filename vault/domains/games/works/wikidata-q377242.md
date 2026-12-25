@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q377242
 title: "Tom Clancy's Splinter Cell"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q377242
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13560/header.jpg"

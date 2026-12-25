@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q885083
+published_by: /domains/games/orgs/atari
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-05-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Blood_logo.jpg"

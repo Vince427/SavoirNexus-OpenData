@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q93721073
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Studios, Bandai Namco Entertainment, Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-06-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/775500/header.jpg"

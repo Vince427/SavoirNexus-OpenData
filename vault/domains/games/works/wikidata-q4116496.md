@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q4116496
+published_by: /domains/games/orgs/ubisoft
+developer: "Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d2/Ice_age_game_box.jpg"

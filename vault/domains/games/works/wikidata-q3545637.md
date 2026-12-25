@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "action game"]
 coverage_status: heritage
 wikidata_id: Q3545637
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d7/Sword_of_the_Berserk_Guts%27_Rage.jpeg"

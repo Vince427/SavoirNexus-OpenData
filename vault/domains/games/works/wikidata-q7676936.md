@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q7676936
+published_by: /domains/games/orgs/thq
+developer: "Avalanche Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Tak_-_The_Great_Juju_Challenge_Coverart.png"

@@ -8,6 +8,8 @@ genres: [action, fighting]
 genres_source: ["action game", "fighting game"]
 coverage_status: heritage
 wikidata_id: Q4876931
+published_by: /domains/games/orgs/capcom
+developer: "Cavia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/55/Beat_Down.jpg"

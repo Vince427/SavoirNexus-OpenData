@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1341807
+published_by: /domains/games/orgs/atari
+developer: "Atari"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1974-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Gran_Trak_10_1974_Flyer.jpg"

@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2559001
+published_by: /domains/games/orgs/thq
+developer: "Swordfish Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-02-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/14/50_Cent_Blood_on_the_Sand.jpg

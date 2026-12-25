@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1998765
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a5/Ace_Attorney_Investigations_Prosecutor%27s_Gambit_Game_Cover.jpg

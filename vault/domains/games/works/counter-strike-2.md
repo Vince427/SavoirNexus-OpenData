@@ -108,6 +108,34 @@ observations:
       - source_url: https://store.steampowered.com/app/730/CounterStrike_2/
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/730/CounterStrike_2/
         quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> not_observed] sur counter-strike-2 : Le laissez-passer d'Armurerie ne comporte pas d'échéance saisonnière annulant la progression acquise."
+  - id: counter-strike-2:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les clés de caisses d'armes et le laissez-passer d'Armurerie sont facturés directement au prix exact en devise réelle via Steam sans monnaie virtuelle intermédiaire interne imposant un surplus."
+    evidence:
+      - source_url: https://store.steampowered.com/app/730/CounterStrike_2/
+        archive_url: https://web.archive.org/web/20261221171813/https://store.steampowered.com/app/730/CounterStrike_2/
+        quote: "Audit Palier 2 [paquet-force -> not_observed] sur counter-strike-2 : achats facturés en devise réelle au tarif unitaire sans lots de monnaie virtuelle interne."
+  - id: counter-strike-2:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "En dehors du client chinois (où Perfect World a publié les taux en 2017 pour se conformer à la réglementation chinoise : 79,92 % Mil-Spec à 0,26 % Objet rare spécial), Valve n'affiche pas les probabilités d'obtention des caisses d'armes dans l'interface d'achat internationale de Counter-Strike 2."
+    evidence:
+      - source_url: https://store.steampowered.com/app/730/CounterStrike_2/
+        archive_url: https://web.archive.org/web/20261221171813/https://store.steampowered.com/app/730/CounterStrike_2/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur counter-strike-2 : absence d'affichage des taux de tirage des caisses d'armes dans le client international avant l'achat d'une clé."
 
 ---
 

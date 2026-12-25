@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q942390
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Guerrilla Cambridge"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/Medievil_cover.jpg"

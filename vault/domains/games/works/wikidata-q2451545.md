@@ -11,6 +11,8 @@ genres_source: ["turn-based strategy video game", "grand strategy wargame"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2451545
+published_by: /domains/games/orgs/paradox-interactive
+developer: "Paradox France"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292760/header.jpg"

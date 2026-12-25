@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["science fiction video game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q622124
+published_by: /domains/games/orgs/irem
+developer: "Irem"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/R-Type_II_flyer.jpg"

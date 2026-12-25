@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q959102
+published_by: /domains/games/orgs/nintendo
+developer: "Flagship"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Kirby_-_Squeak_Squad_Coverart.png

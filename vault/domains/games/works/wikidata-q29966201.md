@@ -11,6 +11,8 @@ genres_source: ["sim racing"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q29966201
+published_by: /domains/games/orgs/codemasters
+developer: "Codemasters, Feral Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-08-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/515220/header.jpg"

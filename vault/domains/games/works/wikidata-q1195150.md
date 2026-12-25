@@ -11,6 +11,8 @@ genres_source: ["crossover fiction", "platform fighter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1195150
+published_by: /domains/games/orgs/nintendo
+developer: "Sora Ltd., Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/EB_Games_Expo_2015_-_Super_Smash_Bros._Nintendo_Stage.JPG/960px-EB_Games_Expo_2015_-_Super_Smash_Bros._Nintendo_Stage.JPG

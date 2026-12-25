@@ -11,6 +11,8 @@ genres_source: ["hack and slash", "first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q60773878
+published_by: /domains/games/orgs/playism
+developer: "FYQD-Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/955050/header.jpg"

@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2542525
+developer: "Frontier Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/WG_Project_Zoo.jpg"

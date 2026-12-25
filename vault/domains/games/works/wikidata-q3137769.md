@@ -10,6 +10,7 @@ genres_source: ["simulation video game", "business simulation game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q3137769
+developer: "NimbleBit"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/86/Tiny_Tower_icon.jpg

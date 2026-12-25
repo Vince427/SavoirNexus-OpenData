@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1318106
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/21/PES2011boxart.jpg

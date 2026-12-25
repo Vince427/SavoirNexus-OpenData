@@ -10,6 +10,8 @@ genres_source: ["American football video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3842306
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Orlando"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-08-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/69/Madden10_Xbox360.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1348266
 title: "Inherit the Earth"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1348266
+published_by: /domains/games/orgs/new-world-computing
+developer: "The Dreamers Guild"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257260/header.jpg"

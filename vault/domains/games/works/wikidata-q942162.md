@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q942162
 title: "The Feeble Files"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q942162
+developer: "Adventure Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1646930/header.jpg"

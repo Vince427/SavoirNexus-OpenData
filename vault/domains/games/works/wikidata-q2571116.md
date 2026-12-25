@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "city-building game", "historical video ga
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2571116
+published_by: /domains/games/orgs/kalypso-media
+developer: "Haemimont Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/23450/header.jpg"

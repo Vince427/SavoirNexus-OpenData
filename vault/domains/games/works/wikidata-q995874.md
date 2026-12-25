@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q995874
 title: "Fallout Tactics"
@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["real-time tactics", "tactical role-playing game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q995874
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Micro Forté"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/38420/header.jpg"

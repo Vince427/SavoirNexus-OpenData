@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q13479278
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Whoopee Camp"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Tomba%21_2_-_The_Evil_Swine_Return_Coverart.png"

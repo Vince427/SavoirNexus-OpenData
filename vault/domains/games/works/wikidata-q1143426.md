@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "third-person 
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1143426
+published_by: /domains/games/orgs/atari
+developer: "Cryptic Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9900/header.jpg"

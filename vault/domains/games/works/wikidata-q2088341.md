@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2088341
 title: "Syberia II"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2088341
+developer: "Microids"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg"

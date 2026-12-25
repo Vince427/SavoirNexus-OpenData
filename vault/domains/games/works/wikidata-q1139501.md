@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1139501
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Radical Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-07-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f0/The_World_is_Yours.jpg

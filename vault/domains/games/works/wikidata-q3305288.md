@@ -8,6 +8,8 @@ genres: [board-game]
 genres_source: ["chess video game"]
 coverage_status: heritage
 wikidata_id: Q3305288
+published_by: /domains/games/orgs/titus-interactive
+developer: "Titus Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Virtual_Kasparov_Coverart.png"

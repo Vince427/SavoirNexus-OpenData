@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q567244
+published_by: /domains/games/orgs/sunflowers-interactive
+developer: "Max Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Anno_1503_cover.jpg"

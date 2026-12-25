@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction", "horror video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2478472
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fb/Calling_%28video_game_box_art%29.jpg

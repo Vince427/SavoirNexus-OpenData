@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game", "cyberpunk
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q19789342
+published_by: /domains/games/orgs/activision
+developer: "Treyarch"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-11-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311210/header.jpg"

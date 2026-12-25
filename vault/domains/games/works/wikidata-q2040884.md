@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "horizontally scrolling shooter", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q2040884
+published_by: /domains/games/orgs/square-enix
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-02-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Gun_Hazard_Cover.png"

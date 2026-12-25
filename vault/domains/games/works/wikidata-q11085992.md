@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q11085992
 title: "Never 7: The End of Infinity"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q11085992
+published_by: /domains/games/orgs/kid
+developer: "KID"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2184620/header.jpg"

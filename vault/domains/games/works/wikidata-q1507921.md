@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1507921
+published_by: /domains/games/orgs/nintendo
+developer: "Mitchell Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0d/Magnetica.jpg

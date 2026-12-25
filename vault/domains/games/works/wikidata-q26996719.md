@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "walking simulator"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q26996719
+published_by: /domains/games/orgs/505-games
+developer: "Variable State"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-09-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374030/header.jpg"

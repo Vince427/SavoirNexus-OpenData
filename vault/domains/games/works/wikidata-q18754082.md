@@ -9,6 +9,8 @@ genres_source: ["action game", "platformer", "endless runner game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q18754082
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Sonic_Runners_logo.png

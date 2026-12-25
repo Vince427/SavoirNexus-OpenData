@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q804851
 title: "Baldur's Gate: Dark Alliance"
@@ -9,6 +9,8 @@ genres: [action, hack-and-slash, rpg]
 genres_source: ["hack and slash", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q804851
+published_by: /domains/games/orgs/black-isle-studios
+developer: "Snowblind Studios, High Voltage Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1695830/header.jpg"

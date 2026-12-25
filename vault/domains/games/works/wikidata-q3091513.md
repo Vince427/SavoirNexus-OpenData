@@ -8,6 +8,8 @@ genres: [rpg, strategy]
 genres_source: ["tactical role-playing game", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q3091513
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/MegaMan_Battle_Network_3_Blue_Version_Coverart.jpg"

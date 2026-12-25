@@ -8,6 +8,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "interactive film"]
 coverage_status: heritage
 wikidata_id: Q2407315
+published_by: /domains/games/orgs/sega
+developer: "System Sacom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-06-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Torico_European_Cover.jpeg"

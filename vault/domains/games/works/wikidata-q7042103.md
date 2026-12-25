@@ -11,6 +11,8 @@ genres_source: ["association football video game", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7042103
+published_by: /domains/games/orgs/level-5
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-12-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/90/InazumaElevenGO.jpg

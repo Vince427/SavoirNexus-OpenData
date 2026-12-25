@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1486269
 title: "Gods"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1486269
+published_by: /domains/games/orgs/renegade-software
+developer: "The Bitmap Brothers"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/628720/header.jpg"

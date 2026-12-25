@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "city-building game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3522664
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Blue Byte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/965310/header.jpg"

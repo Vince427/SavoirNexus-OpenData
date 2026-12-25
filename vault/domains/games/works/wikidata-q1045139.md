@@ -11,6 +11,8 @@ genres_source: ["golf video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1045139
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Ntreev Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/49/Super_Swing_Golf_-_Box_Front.jpg

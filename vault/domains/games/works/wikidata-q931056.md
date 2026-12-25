@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q931056
 title: "Simutrans"
@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["city-building game", "construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q931056
+developer: "Hansjörg Malthaner, Markus Pristovsek"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/434520/header.jpg"

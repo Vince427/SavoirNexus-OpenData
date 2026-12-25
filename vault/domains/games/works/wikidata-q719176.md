@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["3D platform game"]
 coverage_status: heritage
 wikidata_id: Q719176
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Naughty Dog"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png"

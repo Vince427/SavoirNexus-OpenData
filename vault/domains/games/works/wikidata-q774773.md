@@ -9,6 +9,8 @@ genres: [adventure, platformer]
 genres_source: ["adventure video game", "platformer", "collect-a-thon platformer"]
 coverage_status: heritage
 wikidata_id: Q774773
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ae/DonkeyKong64CoverArt.jpg"

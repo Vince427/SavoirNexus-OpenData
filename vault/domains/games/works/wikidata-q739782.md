@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q739782
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Bend Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Syphon_Filter_2_US_Cover.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1648994
+published_by: /domains/games/orgs/sega
+developer: "Atod"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4f/Bugs_Bunny_in_Double_Trouble_cover.jpg"

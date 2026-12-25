@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["erotic video game", "life simulation game"]
 coverage_status: heritage
 wikidata_id: Q2332682
+published_by: /domains/games/orgs/deep-silver
+developer: "Rotobee"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Singles_Flirt_Up_Your_Life.jpg"

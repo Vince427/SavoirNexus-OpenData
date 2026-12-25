@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1207061
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/60/Red_Steel_2_Box_Art.jpg

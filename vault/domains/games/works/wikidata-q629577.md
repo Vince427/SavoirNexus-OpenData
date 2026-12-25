@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q629577
+published_by: /domains/games/orgs/atari
+developer: "Obsidian Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2760/header.jpg"

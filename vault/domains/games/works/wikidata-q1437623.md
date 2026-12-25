@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1437623
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "SCE Studio Liverpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/F1_05_official.jpg"

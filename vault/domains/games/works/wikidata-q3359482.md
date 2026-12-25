@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q3359482
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/P.O.W._Prisoners_of_War_arcadeflyer.png"

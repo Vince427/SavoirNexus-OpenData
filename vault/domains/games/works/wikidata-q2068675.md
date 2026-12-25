@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["kart racing game"]
 coverage_status: heritage
 wikidata_id: Q2068675
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-07-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Super_Circuit.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2713289
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ad/Monsters%2C_Inc._Scream_Team_cover.jpg"

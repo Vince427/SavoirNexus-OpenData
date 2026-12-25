@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1895948
+published_by: /domains/games/orgs/sega
+developer: "Sega Wow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/ru/3/3c/Segasoniccosmofighter.jpg"

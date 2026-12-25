@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1040331
+published_by: /domains/games/orgs/nintendo
+developer: "Mitchell Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Polariumbox.jpg"

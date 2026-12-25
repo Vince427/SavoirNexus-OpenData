@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "LGBT-themed video game", "video game w
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1801455
+published_by: /domains/games/orgs/thq
+developer: "Volition"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/55230/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1277009
 title: "Psychonauts"
@@ -9,6 +9,8 @@ genres: [adventure, platformer]
 genres_source: ["adventure video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1277009
+published_by: /domains/games/orgs/majesco-entertainment
+developer: "Double Fine, Budcat Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3830/header.jpg"

@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["video game with LGBT character", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2003195
+published_by: /domains/games/orgs/universal-entertainment
+developer: "Sacnoth"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/79/SH_covenant.jpg"

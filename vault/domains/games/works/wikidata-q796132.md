@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q796132
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cf/Neon_Genesis_Evangelion_64_Game_Box.jpg"

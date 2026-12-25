@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2035941
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "High Impact Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/44/Size_Matters.jpg

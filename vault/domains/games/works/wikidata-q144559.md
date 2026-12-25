@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q144559
 title: "Zak McKracken and the Alien Mindbenders"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q144559
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/559070/header.jpg"

@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q10851671
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Arkadium, Microsoft Casual Games, Smoking Gun Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bd/Solitaire_%26_Casual_Games.png

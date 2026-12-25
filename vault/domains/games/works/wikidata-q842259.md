@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q842259
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5f/FIFA_08_Coverart.png

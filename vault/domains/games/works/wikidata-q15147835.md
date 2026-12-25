@@ -11,6 +11,8 @@ genres_source: ["association football management game", "association football vi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15147835
+published_by: /domains/games/orgs/sega
+developer: "Sports Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/231670/header.jpg"

@@ -8,6 +8,8 @@ genres: [horror, survival]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q3876783
+published_by: /domains/games/orgs/konami
+developer: "Kalisto Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/Nightmare_Creatures_II.jpg"

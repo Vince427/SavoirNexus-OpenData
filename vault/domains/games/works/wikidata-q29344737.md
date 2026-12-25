@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q29344737
+developer: "TheMeatly Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-02-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/622650/header.jpg"

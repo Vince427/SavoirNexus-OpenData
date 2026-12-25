@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1164863
 title: "Escape from Monkey Island"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1164863
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730830/header.jpg"

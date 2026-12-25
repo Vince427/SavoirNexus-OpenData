@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1513013
+published_by: /domains/games/orgs/deep-silver
+developer: "Piranha Bytes"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40300/header.jpg"

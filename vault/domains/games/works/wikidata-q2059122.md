@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2059122
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Media.Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Wild_Arms_4_Coverart.png"

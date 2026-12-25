@@ -10,6 +10,8 @@ genres_source: ["crossover fiction", "tennis video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2451357
+published_by: /domains/games/orgs/sega
+developer: "Sumo Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/10/SEGA_Superstars_Tennis.jpg

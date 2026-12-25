@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2760389
+published_by: /domains/games/orgs/bandai-namco
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/43/SaintSeiyaSanctuaryBattle.jpg

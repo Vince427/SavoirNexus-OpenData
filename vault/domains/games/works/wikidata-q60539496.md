@@ -11,6 +11,7 @@ genres_source: ["life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q60539496
+developer: "Sarepta Studio, Teknopilot"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-05-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1114070/header.jpg"

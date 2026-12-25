@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q949134
+published_by: /domains/games/orgs/activision
+developer: "Neversoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bb/Guitar_Hero_Warriors_of_Rock_Game_Cover.jpg

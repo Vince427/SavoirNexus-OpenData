@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "science ficti
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q2002015
+published_by: /domains/games/orgs/ncsoft
+developer: "Destination Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f6/Tabula_Rasa_video_game_cover_art.jpg

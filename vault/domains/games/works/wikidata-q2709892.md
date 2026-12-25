@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "action role-p
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2709892
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-07-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1056640/header.jpg"

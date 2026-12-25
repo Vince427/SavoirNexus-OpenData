@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2746582
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Mega_Man_Maverick_Hunter_X_PSP_box_art.jpg"

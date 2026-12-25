@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q3968325
+published_by: /domains/games/orgs/lucasarts
+developer: "Luxoflux"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Demolitiongamecover.jpg"

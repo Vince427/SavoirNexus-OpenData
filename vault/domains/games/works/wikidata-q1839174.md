@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game", "pinball video game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q1839174
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/Sonicpp.png"

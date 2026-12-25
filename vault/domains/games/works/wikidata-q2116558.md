@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2116558
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Crytek UK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Timesplitters.JPG"

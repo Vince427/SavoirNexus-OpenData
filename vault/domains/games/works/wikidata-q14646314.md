@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q14646314
+published_by: /domains/games/orgs/idea-factory
+developer: "Compile Heart"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/347830/header.jpg"

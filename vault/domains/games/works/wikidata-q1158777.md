@@ -10,6 +10,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1158777
+published_by: /domains/games/orgs/square-enix
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/04/Fftpsp3.jpg

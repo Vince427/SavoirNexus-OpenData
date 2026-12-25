@@ -12,6 +12,7 @@ first_release: 2022-10-25
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg
 published_by: /domains/games/orgs/tale-worlds-entertainment
 wikidata_id: Q18361009
+developer: "TaleWorlds"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Mount and Blade II: Bannerlord"

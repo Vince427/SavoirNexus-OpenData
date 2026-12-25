@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "interactive film", "science fiction vi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q166226
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Quantic Dream"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960990/header.jpg"

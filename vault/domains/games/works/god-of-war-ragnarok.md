@@ -12,6 +12,7 @@ first_release: 2022-11-09
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q99397916
+developer: "Santa Monica Studio, Jetpack Interactive"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 observations:

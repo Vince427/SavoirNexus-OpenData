@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2306270
 title: "Hillsfar"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2306270
+published_by: /domains/games/orgs/strategic-simulations
+developer: "Westwood Studios, Crosstalk Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-02-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904525/header.jpg"

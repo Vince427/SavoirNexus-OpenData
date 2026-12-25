@@ -11,6 +11,7 @@ genres_source: ["harem", "eroge", "visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q11488174
+developer: "Jin Happōbi"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-05-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/80/Kanojo_x_Kanojo_x_Kanojo_Original_Visual_Novel_Cover.jpg

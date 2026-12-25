@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q9029138
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-01
 cover_url: https://thumb.wikimedia.org/wikipedia/fr/thumb/b/b9/Mario_Kart_Arcade_GP_2_Logo.png/960px-Mario_Kart_Arcade_GP_2_Logo.png

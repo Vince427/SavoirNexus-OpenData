@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q19953622
+published_by: /domains/games/orgs/2k
+developer: "Visual Concepts, Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/385730/header.jpg"

@@ -10,6 +10,8 @@ genres_source: ["hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3044976
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Q Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ab/Ninety-Nine_Nights_cover.jpg

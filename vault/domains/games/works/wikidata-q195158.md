@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q195158
 title: "Lionheart: Legacy of the Crusader"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q195158
+published_by: /domains/games/orgs/black-isle-studios
+developer: "Reflexive Entertainment, Black Isle Studios, Interplay Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/595060/header.jpg"

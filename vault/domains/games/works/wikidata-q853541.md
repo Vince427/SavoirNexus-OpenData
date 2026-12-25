@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q853541
 title: "Sonic 3D: Flickies' Island"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q853541
+published_by: /domains/games/orgs/sega
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34278/header.jpg"

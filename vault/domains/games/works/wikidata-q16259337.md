@@ -9,6 +9,8 @@ genres: [party]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q16259337
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/SMB_DS.jpg"

@@ -8,6 +8,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2666099
+published_by: /domains/games/orgs/atari
+developer: "n-Space"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c8/Duke_Nukem_-_Time_to_Kill_Coverart.png"

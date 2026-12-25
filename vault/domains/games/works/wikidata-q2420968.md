@@ -10,6 +10,8 @@ monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2420968
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6d/Fight_Night_Round_4.jpg

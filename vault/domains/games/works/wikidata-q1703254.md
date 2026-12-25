@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1703254
 title: "Uplink"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["cracker", "simulation video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1703254
+published_by: /domains/games/orgs/introversion-software
+developer: "Introversion Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1510/header.jpg"

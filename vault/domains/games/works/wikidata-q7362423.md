@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q7362423
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Awakening_of_the_dragon.jpg"

@@ -9,6 +9,7 @@ genres: [racing]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q5424176
+developer: "Ubisoft Shanghai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/F1_Racing_Championship_Coverart.png"

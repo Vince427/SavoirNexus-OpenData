@@ -11,6 +11,8 @@ genres_source: ["sports video game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1202544
+published_by: /domains/games/orgs/nintendo
+developer: "Sonic Team, Racjin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/db/Mario_%26_Sonic_Winter.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3285256
 title: "Tiger Heli"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q3285256
+published_by: /domains/games/orgs/taito
+developer: "Toaplan, Micronics, Bitwave Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2022970/header.jpg"

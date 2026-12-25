@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q642359
 title: "Tomb Raider : Sur les traces de Lara Croft"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q642359
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/225000/header.jpg"

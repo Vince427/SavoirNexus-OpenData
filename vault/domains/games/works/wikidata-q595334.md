@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["simulation video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q595334
+developer: "Ken Thompson"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1969-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/commons/4/46/Space_Travel_Screenshot.png"

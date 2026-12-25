@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q110607
 title: "Clannad"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["harem", "visual novel", "romance adventure game"]
 coverage_status: heritage
 wikidata_id: Q110607
+published_by: /domains/games/orgs/sekai-project
+developer: "Key, Visual Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/324160/header.jpg"

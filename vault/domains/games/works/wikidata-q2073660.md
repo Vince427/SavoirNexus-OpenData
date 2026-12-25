@@ -8,6 +8,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q2073660
+published_by: /domains/games/orgs/sega
+developer: "Visual Concepts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/55/NBA_2K_Cover.jpg"

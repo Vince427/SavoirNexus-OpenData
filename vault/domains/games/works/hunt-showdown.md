@@ -12,6 +12,7 @@ first_release: 2019-08-27
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/594650/header.jpg
 published_by: /domains/games/orgs/crytek
 wikidata_id: Q17182512
+developer: "Crytek"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Hunt: Showdown"

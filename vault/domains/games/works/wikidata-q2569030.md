@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2569030
 title: "Streets of Rage 2"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["side-scrolling beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2569030
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71165/header.jpg"

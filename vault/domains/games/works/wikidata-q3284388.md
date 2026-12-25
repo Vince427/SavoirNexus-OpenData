@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3284388
+published_by: /domains/games/orgs/activision
+developer: "n-Space"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c3/MW3_Defiance.jpg

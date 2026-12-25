@@ -9,6 +9,8 @@ genres_source: ["roguelike", "rhythm game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q62128701
+published_by: /domains/games/orgs/nintendo
+developer: "Brace Yourself Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-06-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b1/Cadence_of_Hyrule.jpg

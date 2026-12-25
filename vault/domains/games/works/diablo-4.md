@@ -12,6 +12,7 @@ first_release: 2023-06-05
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2344520/header.jpg
 published_by: /domains/games/orgs/blizzard-entertainment
 wikidata_id: Q73154387
+developer: "Blizzard Entertainment, Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Diablo 4"

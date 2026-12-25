@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1584992
 title: "Wonder Boy in Monster World"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "Metroidvania"]
 coverage_status: heritage
 wikidata_id: Q1584992
+published_by: /domains/games/orgs/sega
+developer: "Westone Bit Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-10-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211209/header.jpg"

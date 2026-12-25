@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q816451
 title: "Tomb Raider II"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q816451
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Core Design, MacSoft Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/225300/header.jpg"

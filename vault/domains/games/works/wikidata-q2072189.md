@@ -10,6 +10,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2072189
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3f/Sonic_Free_Riders_Box_Artwork.jpg

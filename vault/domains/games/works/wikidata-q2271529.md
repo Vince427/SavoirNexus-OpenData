@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q2271529
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "Frog City Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Tropico2.jpg"

@@ -9,6 +9,8 @@ genres: [adventure, platformer]
 genres_source: ["adventure video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q4742157
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Activision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/The_Lion_King_Simba%27s_Mighty_Adventure_cover.jpg"

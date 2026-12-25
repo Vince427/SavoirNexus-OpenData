@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2212243
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Austin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/Area_51_cover_art.jpg"

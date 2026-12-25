@@ -10,6 +10,8 @@ genres_source: ["survival horror", "psychological horror video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30277535
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Supermassive Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-01-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4a/The_Inpatient_box_art.jpg

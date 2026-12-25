@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["collect-a-thon platformer", "Christmas video game", "3D platform game"]
 coverage_status: heritage
 wikidata_id: Q129000
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Banjo_Kazooie_Cover.png"

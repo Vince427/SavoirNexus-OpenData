@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q6407767
 title: "Killing Time"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q6407767
+published_by: /domains/games/orgs/the-3do-company
+developer: "The 3DO Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/493320/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q24031919
+published_by: /domains/games/orgs/bandai-namco
+developer: "Aquria"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-10-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/607890/header.jpg"

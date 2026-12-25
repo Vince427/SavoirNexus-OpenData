@@ -9,6 +9,8 @@ genres_source: ["ice hockey video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16202286
+published_by: /domains/games/orgs/2k
+developer: "2K Los Angeles"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bf/NHL_2K7_Coverart.png

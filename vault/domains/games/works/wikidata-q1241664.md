@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["2D platform game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q1241664
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Dkc3_snes_boxart.jpg"

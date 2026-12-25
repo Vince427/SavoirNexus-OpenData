@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2738582
 title: "Shining Force II"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2738582
+published_by: /domains/games/orgs/sega
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71160/header.jpg"

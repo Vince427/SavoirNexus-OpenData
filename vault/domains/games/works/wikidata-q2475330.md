@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2475330
+published_by: /domains/games/orgs/ubisoft
+developer: "Saber Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Will_Rock_Coverart.png"

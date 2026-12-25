@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2477594
 title: "Disciples: Sacred Lands"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2477594
+published_by: /domains/games/orgs/atari
+developer: "Strategy First"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281450/header.jpg"

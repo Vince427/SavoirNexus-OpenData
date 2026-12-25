@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "fantasy video
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q44695301
+published_by: /domains/games/orgs/jagex
+developer: "Jagex"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1343370/header.jpg"

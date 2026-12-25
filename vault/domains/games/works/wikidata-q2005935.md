@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "third-person shooter", "stealth game",
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2005935
+published_by: /domains/games/orgs/konami
+developer: "Kojima Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-04-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/86/Metal_Gear_Solid_Peace_Walker_Cover_Art.jpg

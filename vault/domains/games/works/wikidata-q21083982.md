@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q21083982
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft San Francisco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-10-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/488790/header.jpg"

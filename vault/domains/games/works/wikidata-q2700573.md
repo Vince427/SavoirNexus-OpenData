@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2700573
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Zoë Mode"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/Disney_Sing_It.jpg

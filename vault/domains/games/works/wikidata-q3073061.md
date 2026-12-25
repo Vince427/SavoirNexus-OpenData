@@ -9,6 +9,7 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q3073061
+developer: "Shouei System"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-04-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e2/Fist_of_the_North_Star_Coverart.png"

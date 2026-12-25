@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3286486
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Sidhe"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-05-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/57/Speed_Racer_game_Wii.jpg

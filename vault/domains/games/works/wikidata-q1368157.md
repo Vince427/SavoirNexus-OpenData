@@ -8,6 +8,8 @@ genres: [action, puzzle]
 genres_source: ["puzzle video game", "action game"]
 coverage_status: heritage
 wikidata_id: Q1368157
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development, Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/Wario_Ware_Twisted.jpg"

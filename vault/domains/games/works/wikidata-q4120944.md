@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q4120944
+developer: "Imangi Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/98/Temple_Run_2.png

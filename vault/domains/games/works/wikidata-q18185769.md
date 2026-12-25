@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18185769
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-07-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/PokkenTournamentBoxart.png

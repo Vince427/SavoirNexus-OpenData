@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "visual novel"]
 coverage_status: heritage
 wikidata_id: Q721710
+published_by: /domains/games/orgs/nintendo
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Pw3-cover-english.jpg"

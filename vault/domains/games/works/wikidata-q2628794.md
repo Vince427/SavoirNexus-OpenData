@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2628794
+published_by: /domains/games/orgs/nippon-ichi-software
+developer: "Gust Co. Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/81/Atelier-Rorona_2010_06-17-10_22.jpg_500.jpg

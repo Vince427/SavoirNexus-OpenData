@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2619366
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4a/Kirby%27s_Block_Ball_cover.png"

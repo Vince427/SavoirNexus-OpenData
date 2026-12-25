@@ -10,6 +10,8 @@ genres_source: ["visual novel", "eroge", "mystery video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1154860
+published_by: /domains/games/orgs/mangagamer
+developer: "Navel"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a3/ReallyReally.png

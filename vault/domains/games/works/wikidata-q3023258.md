@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["vehicle simulation game"]
 coverage_status: heritage
 wikidata_id: Q3023258
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Denshadego64.jpg"

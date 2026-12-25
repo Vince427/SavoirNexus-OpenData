@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1962011
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Knightmare_MSX_Cover_Art.jpg"

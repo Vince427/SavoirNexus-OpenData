@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q26218316
+published_by: /domains/games/orgs/thq-nordic
+developer: "Weappy Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-08-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/443810/header.jpg"

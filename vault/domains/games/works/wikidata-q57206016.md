@@ -11,6 +11,7 @@ genres_source: ["tower defense", "sandbox game", "factory simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q57206016
+developer: "Anuken"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-04-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1127400/header.jpg"

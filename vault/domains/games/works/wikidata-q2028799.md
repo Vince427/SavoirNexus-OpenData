@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q2028799
+published_by: /domains/games/orgs/nintendo
+developer: "Paradigm Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-07-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/F-1_World_Grand_Prix_Coverart.png"

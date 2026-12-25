@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2757555
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-06-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/27/SimCity_Social.png

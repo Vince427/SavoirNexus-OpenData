@@ -8,6 +8,8 @@ genres: [action, shooter]
 genres_source: ["action game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2450676
+published_by: /domains/games/orgs/agetec
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8b/Armored_Core_Project_Phantasma.jpg"

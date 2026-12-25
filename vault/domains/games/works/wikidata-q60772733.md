@@ -11,6 +11,7 @@ genres_source: ["battle royale game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q60772733
+developer: "Pixile Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-12-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/843380/header.jpg"

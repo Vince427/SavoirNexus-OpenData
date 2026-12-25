@@ -10,6 +10,7 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q15150055
+developer: "Pixel Tales, Star Stable Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-01-01
 cover_url: https://thumb.wikimedia.org/wikipedia/fr/thumb/5/5f/Logo_Star_Stable_Online.svg/960px-Logo_Star_Stable_Online.svg.png

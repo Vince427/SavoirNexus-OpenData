@@ -11,6 +11,8 @@ genres_source: ["real-time strategy"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20538667
+published_by: /domains/games/orgs/gsc-game-world
+developer: "GSC Game World"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-09-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/333420/header.jpg"

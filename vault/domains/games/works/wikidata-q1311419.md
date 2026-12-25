@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1311419
+published_by: /domains/games/orgs/simon-and-schuster
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/The_Pink_Panther_Passport_to_Peril_Windows_Cover_Art.jpg"

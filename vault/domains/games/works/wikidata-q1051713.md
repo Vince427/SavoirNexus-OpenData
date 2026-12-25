@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1051713
+published_by: /domains/games/orgs/team-shanghai-alice
+developer: "Team Shanghai Alice"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-05-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1043230/header.jpg"

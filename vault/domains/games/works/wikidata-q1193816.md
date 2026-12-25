@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1193816
+published_by: /domains/games/orgs/nintendo
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6d/Diabolical_Box.jpg

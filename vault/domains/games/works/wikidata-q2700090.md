@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2700090
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Harmonix Music Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fe/Dance_Central_3_cover.png

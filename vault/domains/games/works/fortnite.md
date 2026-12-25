@@ -158,6 +158,35 @@ observations:
       - source_url: https://www.fortnite.com/
         archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur fortnite : Les éléments vendus en Battle Royale sont purement cosmétiques et précisent n'accorder aucun avantage compétitif."
+  - id: fortnite:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    platform: playstation
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Bien qu'Epic Games ait introduit le 14 octobre 2025 l'achat du montant exact de V-Bucks par tranches de 50 sur PC, Xbox, Nintendo Switch, iOS, Android et la boutique web, l'achat in-game sur PlayStation demeure limité aux paquets forfaitaires fixes (1 000, 2 800, 5 000, 13 500 V-Bucks) décalés des tarifs de nombreux cosmétiques (800, 1 200, 1 500 ou 2 000 V-Bucks), laissant un solde résiduel."
+    evidence:
+      - source_url: https://www.fortnite.com/item-shop
+        archive_url: https://web.archive.org/web/20261223013108/https://www.fortnite.com/item-shop
+        quote: "Audit Palier 2 [paquet-force -> observed] sur fortnite (PlayStation) : maintien des lots fixes de V-Bucks (1 000 à 13 500) sur PlayStation malgré le lancement du montant exact par tranches de 50 sur PC/Xbox/Switch/mobile/web le 14 octobre 2025."
+  - id: fortnite:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "La boutique Fortnite Battle Royale vend des objets cosmétiques identifiés à prix fixe sans tirage aléatoire payant, et les lamas à rayons X du mode Sauver le monde affichent leur contenu exact avant tout achat."
+    evidence:
+      - source_url: https://www.fortnite.com/item-shop
+        archive_url: https://web.archive.org/web/20261223013108/https://www.fortnite.com/item-shop
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur fortnite : boutique à contenu déterminé sans coffres aléatoires payants."
 
 ---
 

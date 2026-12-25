@@ -11,6 +11,8 @@ genres_source: ["3D fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2290448
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco, Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-07-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d0/PSP-TekkenDarkRessurectionUSversion-FrontCover.jpg

@@ -12,6 +12,7 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/b/b8/Clash_Royale_game_logo
 first_release: 2016-03-02
 published_by: /domains/games/orgs/supercell
 wikidata_id: Q22095476
+developer: "Supercell"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, free-to-play, strategy, card-game, coffre-aleatoire, passe-saisonnier-expirant, monnaie-intermediaire, mur-de-progression]
 

@@ -11,6 +11,8 @@ genres_source: ["action game", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4690228
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-01-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/91/Afro_Samurai_%28video_game%29_cover.jpg

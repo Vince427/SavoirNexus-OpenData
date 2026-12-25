@@ -11,6 +11,7 @@ genres_source: ["visual novel", "eroge"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q405362
+developer: "Navel"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-01-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/09/Oretashi_ni_Tsubasa_wa_Nai_visual_novel_cover.jpg

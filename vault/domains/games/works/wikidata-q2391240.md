@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2391240
+published_by: /domains/games/orgs/ubisoft
+developer: "Telltale Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/13/Csi3boxcover.jpg

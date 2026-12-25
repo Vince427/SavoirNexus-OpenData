@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q6586317
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Rockman_1987.jpg"

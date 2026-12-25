@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q376672
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Pendulo Studios, S.L."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7220/header.jpg"

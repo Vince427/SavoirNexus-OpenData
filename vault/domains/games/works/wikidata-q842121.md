@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q842121
 title: "Jets'n'Guns"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q842121
+developer: "Rake in Grass"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/262260/header.jpg"

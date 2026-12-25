@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1863895
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/50/Sonic_Rush_Coverart.png"

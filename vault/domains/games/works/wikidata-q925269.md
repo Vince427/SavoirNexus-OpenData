@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q925269
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Mortal_Kombat_4_cover.jpg"

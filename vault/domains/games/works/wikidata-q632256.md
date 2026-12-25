@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q632256
+published_by: /domains/games/orgs/new-world-computing
+developer: "New World Computing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/Might_and_Magic_V_cover.jpg"

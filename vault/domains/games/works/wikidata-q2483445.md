@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q2483445
+published_by: /domains/games/orgs/activision
+developer: "Luxoflux"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Vigilante_8_-_Second_Offense_Coverart.png"

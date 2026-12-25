@@ -11,6 +11,8 @@ genres_source: ["action game", "stealth game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q11118657
+published_by: /domains/games/orgs/konami
+developer: "Kojima Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/89/Metal_gear_online.jpg

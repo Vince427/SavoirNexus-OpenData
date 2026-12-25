@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q1146191
+published_by: /domains/games/orgs/mindscape
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/SimFarm_Coverart.png"

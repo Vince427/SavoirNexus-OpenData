@@ -12,6 +12,7 @@ first_release: 2016-02-26
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg
 published_by: /domains/games/orgs/concernedape
 wikidata_id: Q23013817
+developer: "ConcernedApe LLC"
 metadata_provenance: "Wikidata (CC0)"
 observations:
   - id: stardew-valley:obs-coffre-aleatoire-01

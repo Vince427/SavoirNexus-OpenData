@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q147074
 title: "Zanzarah : La Légende des deux mondes"
@@ -9,6 +9,8 @@ genres: [action, adventure, rpg]
 genres_source: ["adventure video game", "action game", "role-playing game", "role-playing video game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q147074
+published_by: /domains/games/orgs/thq
+developer: "Funatics Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/384570/header.jpg"

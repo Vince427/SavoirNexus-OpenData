@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1643114
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/Futurecop.jpg"

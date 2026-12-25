@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1319139
+published_by: /domains/games/orgs/data-east
+developer: "Irem"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/KungFuMaster_arcadeflyer.png"

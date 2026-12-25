@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["American football video game"]
 coverage_status: heritage
 wikidata_id: Q2669580
+published_by: /domains/games/orgs/taito
+developer: "Irem"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/10YardFight_arcadeflyer.png"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q890707
 title: "Saya no Uta"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel", "eroge"]
 coverage_status: heritage
 wikidata_id: Q890707
+published_by: /domains/games/orgs/nitroplus
+developer: "Nitroplus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/702050/header.jpg"

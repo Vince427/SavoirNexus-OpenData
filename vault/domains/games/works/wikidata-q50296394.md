@@ -10,6 +10,7 @@ genres_source: ["location-based game", "role-playing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q50296394
+developer: "Niantic Games Team, Warner Bros. Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-06-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/48/HarryPotterWU-logo.png

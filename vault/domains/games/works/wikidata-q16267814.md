@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "action game", "science fiction video ga
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q16267814
+published_by: /domains/games/orgs/2k
+developer: "Turtle Rock Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-02-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273350/header.jpg"

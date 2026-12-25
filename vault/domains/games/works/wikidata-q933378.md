@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q933378
+published_by: /domains/games/orgs/kadokawa-shoten
+developer: "Prope"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/87/Rodeaboxartna.png

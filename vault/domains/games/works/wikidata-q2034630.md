@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2034630
 title: "Space Colony"
@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["real-time strategy", "life simulation game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2034630
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "Firefly Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/297920/header.jpg"

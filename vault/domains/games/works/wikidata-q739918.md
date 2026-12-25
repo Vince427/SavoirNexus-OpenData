@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "historical video game", "computer wargame", "grand strategy wargame"]
 coverage_status: heritage
 wikidata_id: Q739918
+published_by: /domains/games/orgs/strategy-first
+developer: "Paradox Development Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/HeartsOfIronBox.jpg"

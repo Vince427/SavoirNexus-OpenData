@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q7662707
+developer: "Nicholas Piegdon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-01
 cover_url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Synthesia_logo.jpg

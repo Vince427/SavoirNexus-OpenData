@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q1255578
+published_by: /domains/games/orgs/1c-company
+developer: "1C Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/IL-2_Sturmovik_-_Forgotten_Battles_Coverart.png"

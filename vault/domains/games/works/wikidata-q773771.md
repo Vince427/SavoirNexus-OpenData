@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "vehicular combat game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q773771
+published_by: /domains/games/orgs/ubisoft
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/29/Armored_Core_for_Answer_cover_art.PNG

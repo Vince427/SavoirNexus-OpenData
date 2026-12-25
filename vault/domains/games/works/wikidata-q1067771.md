@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "crossover fiction", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1067771
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/Shin_Megami_Tensei_Nocturne_NA_cover.png"

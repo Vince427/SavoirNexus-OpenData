@@ -11,6 +11,8 @@ genres_source: ["roguelike"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19962722
+published_by: /domains/games/orgs/the-pokemon-company
+developer: "The Pokémon Company, Spike Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5c/Pokemon_Super_Mystery_Dungeon.png

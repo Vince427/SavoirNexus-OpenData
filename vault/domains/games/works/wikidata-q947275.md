@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q947275
 title: "Alchemy"
@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q947275
+published_by: /domains/games/orgs/popcap-games
+developer: "PopCap Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-08-29
 tags: [jeu, heritage, puzzle]

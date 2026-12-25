@@ -8,6 +8,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2266405
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Parasite_Eve_II_Coverart.png"

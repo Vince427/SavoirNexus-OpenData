@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2001294
+published_by: /domains/games/orgs/nintendo
+developer: "Syn Sophia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/35/Style_Savvy_Coverart.png

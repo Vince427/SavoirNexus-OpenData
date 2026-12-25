@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q913536
 title: "Unreal Tournament 2004"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q913536
+published_by: /domains/games/orgs/atari
+developer: "Epic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13230/header.jpg"

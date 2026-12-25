@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "horror video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2905419
+published_by: /domains/games/orgs/thq-nordic
+developer: "Cranberry Production"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286480/header.jpg"

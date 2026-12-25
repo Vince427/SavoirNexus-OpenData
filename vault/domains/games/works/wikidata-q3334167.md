@@ -10,6 +10,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3334167
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-12-17
 cover_url: https://thumb.wikimedia.org/wikipedia/it/thumb/3/35/NOVA_HD_Gameplay.jpg/960px-NOVA_HD_Gameplay.jpg

@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [board-game]
 coverage_status: heritage
 wikidata_id: Q1114451
+published_by: /domains/games/orgs/microprose
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70660/header.jpg"

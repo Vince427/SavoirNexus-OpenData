@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q275122
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-10-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/GhoulsSNES_boxart.JPG"

@@ -12,6 +12,7 @@ first_release: 2020-11-10
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg
 published_by: /domains/games/orgs/ubisoft
 wikidata_id: Q92464687
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium-plus-mtx, action, rpg, adventure]
 observations:

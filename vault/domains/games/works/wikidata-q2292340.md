@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2292340
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Chak_%27n_Pop.png"

@@ -11,6 +11,8 @@ genres_source: ["real-time tactics", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q634893
+published_by: /domains/games/orgs/electronic-arts
+developer: "Danger Close Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/47700/header.jpg"

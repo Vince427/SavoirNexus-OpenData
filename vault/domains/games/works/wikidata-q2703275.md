@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2703275
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-01-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b6/Fragile_Dreams_US_box_art.jpg

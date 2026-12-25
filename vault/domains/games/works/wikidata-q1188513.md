@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1188513
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Project Siren, Bluepoint Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-02-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0e/GravityRushPSVitaCover.png

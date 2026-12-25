@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3041336
+published_by: /domains/games/orgs/sega
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Warriors_of_the_Eternal_Sun.jpg"

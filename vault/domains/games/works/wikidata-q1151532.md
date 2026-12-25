@@ -11,6 +11,8 @@ genres_source: ["platformer", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1151532
+published_by: /domains/games/orgs/capcom
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-08-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/26/PSP-UltimateGhostsnGoblins-USVersion-FrontCover.jpg

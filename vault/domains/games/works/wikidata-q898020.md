@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [action]
 coverage_status: heritage
 wikidata_id: Q898020
+published_by: /domains/games/orgs/sega
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Tenchu_Fatal_Shadows.jpg"

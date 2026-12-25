@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2626638
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Krome Studios Melbourne"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e8/Itchy_%26_Scratchy_in_Miniature_Golf_Madness_Coverart.png"

@@ -11,6 +11,8 @@ genres_source: ["hack and slash"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2298167
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Santa Monica Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/ba/God_of_War_Ascension.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1470332
 title: "Les Cochons de guerre"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["artillery game", "turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q1470332
+published_by: /domains/games/orgs/infogrames
+developer: "Infogrames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389900/header.jpg"

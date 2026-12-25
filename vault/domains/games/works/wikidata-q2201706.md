@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "halloween video game"]
 coverage_status: heritage
 wikidata_id: Q2201706
+published_by: /domains/games/orgs/thq
+developer: "Software Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/The_Simpsons_-_Night_of_the_Living_Treehouse_of_Horror_Coverart.png"

@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1987120
+developer: "Halfbrick Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-04-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c5/FruitNinja_logo.png

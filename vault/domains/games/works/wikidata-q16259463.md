@@ -8,6 +8,8 @@ genres: [adventure]
 genres_source: ["graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q16259463
+published_by: /domains/games/orgs/fromsoftware
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/10/Echo_Night_cover.png"

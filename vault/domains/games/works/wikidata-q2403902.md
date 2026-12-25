@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2403902
+published_by: /domains/games/orgs/nippon-ichi-software
+developer: "Nippon Ichi Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/10/Disgaea_4_-_A_Promise_Unforgotten.jpg

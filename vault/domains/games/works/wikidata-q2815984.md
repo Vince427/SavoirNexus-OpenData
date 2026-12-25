@@ -9,6 +9,8 @@ genres: [platformer, shooter]
 genres_source: ["third-person shooter", "platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2815984
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-03-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/NES3dworldrunnerbox_mod.png"

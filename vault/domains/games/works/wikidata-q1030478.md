@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "zombie apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1030478
+published_by: /domains/games/orgs/activision
+developer: "Terminal Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220050/header.jpg"

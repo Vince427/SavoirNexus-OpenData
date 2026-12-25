@@ -11,6 +11,8 @@ genres_source: ["survival horror", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2055688
+published_by: /domains/games/orgs/capcom
+developer: "Capcom Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/45770/header.jpg"

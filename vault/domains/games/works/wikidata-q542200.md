@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q542200
+published_by: /domains/games/orgs/thq
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2f/UFC_2009_Undisputed_cover.jpg

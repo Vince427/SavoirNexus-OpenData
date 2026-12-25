@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1411913
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/PlayStation_Fighting_Force_Cover.jpg"

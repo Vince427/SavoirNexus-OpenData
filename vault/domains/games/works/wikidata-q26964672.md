@@ -10,6 +10,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q26964672
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/ce/Final_Fantasy_XIV_Heavensward_box_cover.jpg

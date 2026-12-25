@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1090190
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-11-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/F-1_Race_Cover.jpg"

@@ -11,6 +11,8 @@ genres_source: ["turn-based tactics", "turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q78528783
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "The Coalition, Splash Damage"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-04-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1184050/header.jpg"

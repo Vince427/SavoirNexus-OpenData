@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2907887
+published_by: /domains/games/orgs/thq
+developer: "Blitz Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/28/SpongeBob_SquarePants_Creature_from_the_Krusty_Krab_Wii_cover.jpg

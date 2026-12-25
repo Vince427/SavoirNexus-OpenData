@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "tower defense"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q13455638
+published_by: /domains/games/orgs/electronic-arts
+developer: "PopCap Games, Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-02-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5d/Garden_Warfare_cover_art.png

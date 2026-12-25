@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2742396
+published_by: /domains/games/orgs/activision
+developer: "n-Space"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/46/CoDMW_Mobilized_cover.PNG

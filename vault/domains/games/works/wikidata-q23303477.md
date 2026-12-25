@@ -11,6 +11,8 @@ genres_source: ["casual game", "miniature golf video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q23303477
+published_by: /domains/games/orgs/team17
+developer: "Blacklight Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431240/header.jpg"

@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["platformer", "action game", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1780344
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-03-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/54/Strider_Hiryu_arcade_flyer.png"

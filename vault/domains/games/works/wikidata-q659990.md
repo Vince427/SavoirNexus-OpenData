@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q659990
 title: "Switchblade"
@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["adventure video game", "action-adventure game", "platformer", "action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q659990
+published_by: /domains/games/orgs/gremlin-interactive
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1137650/header.jpg"

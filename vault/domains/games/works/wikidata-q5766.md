@@ -11,6 +11,8 @@ genres_source: ["puzzle-platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5766
+published_by: /domains/games/orgs/nicalis-inc
+developer: "Terry Cavanagh"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70300/header.jpg"

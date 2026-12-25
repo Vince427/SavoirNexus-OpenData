@@ -12,6 +12,7 @@ monetization_model: free-to-play
 coverage_status: audited
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/0_A.D._alpha_25_-_playing_as_Spartans.jpg/330px-0_A.D._alpha_25_-_playing_as_Spartans.jpg
 wikidata_id: Q161234
+developer: "Wildfire Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-02-21
 tags: [jeu, audited, strategy]

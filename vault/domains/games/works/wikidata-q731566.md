@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q731566
+published_by: /domains/games/orgs/team17
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2d/Superfrogboxart.jpg"

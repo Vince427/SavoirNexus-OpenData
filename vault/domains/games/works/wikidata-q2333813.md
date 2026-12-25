@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q2333813
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Dead_or_Alive_3_cover_art.png"

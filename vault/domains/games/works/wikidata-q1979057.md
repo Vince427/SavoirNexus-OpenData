@@ -11,6 +11,8 @@ genres_source: ["tactical shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1979057
+published_by: /domains/games/orgs/codemasters
+developer: "Codemasters"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12830/header.jpg"

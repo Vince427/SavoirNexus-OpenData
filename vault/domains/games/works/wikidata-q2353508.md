@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2353508
+published_by: /domains/games/orgs/bandai-namco
+developer: "Now Production"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Splatterhouse_3_Box_Art.png"

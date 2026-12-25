@@ -12,6 +12,7 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/6/68/Bloodborne_Cover_Wallp
 first_release: 2015-03-24
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q17154554
+developer: "FromSoftware, Japan Studio"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, rpg]
 observations:

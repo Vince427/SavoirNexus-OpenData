@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q3190158
+published_by: /domains/games/orgs/ocean-software
+developer: "Ocean Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Jurassic_Park_Part_2_-_The_Chaos_Continues_Coverart.png"

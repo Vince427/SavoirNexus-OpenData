@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q671185
+published_by: /domains/games/orgs/infogrames
+developer: "Blitz Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Taz_Wanted.jpg"

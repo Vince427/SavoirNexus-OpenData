@@ -9,6 +9,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3122100
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-04-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6b/Samurai_Shodown_Sen.jpg

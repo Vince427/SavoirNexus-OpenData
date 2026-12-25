@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1150627
+published_by: /domains/games/orgs/snk
+developer: "Terminal Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9e/Metal_Slug_Anthology.jpg

@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2297514
+published_by: /domains/games/orgs/ocean-software
+developer: "Genki, Imagineer"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Fighters_destiny_box.JPG"

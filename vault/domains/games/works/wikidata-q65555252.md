@@ -10,6 +10,7 @@ monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
 wikidata_id: Q65555252
+developer: "Ninja Kiwi"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-12-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg"

@@ -11,6 +11,7 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q536859
+developer: "8monkey Labs"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/37700/header.jpg"

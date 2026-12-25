@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1196429
+published_by: /domains/games/orgs/nintendo
+developer: "iNiS"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f2/Elite_Beat_Agents.jpg

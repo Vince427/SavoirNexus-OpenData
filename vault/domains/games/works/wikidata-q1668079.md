@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1668079
+published_by: /domains/games/orgs/williams-electronics
+developer: "WMS Industries"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/34/SmashTV_flyer.jpg"

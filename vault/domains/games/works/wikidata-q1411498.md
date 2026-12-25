@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1411498
 title: "The Dig"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1411498
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6040/header.jpg"

@@ -8,6 +8,8 @@ genres: [action, adventure, horror, survival]
 genres_source: ["survival horror", "action-adventure game", "science fiction video game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q2742904
+published_by: /domains/games/orgs/sega
+developer: "Climax Graphics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Bluestinger.jpg"

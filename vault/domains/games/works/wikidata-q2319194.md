@@ -11,6 +11,7 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q2319194
+developer: "Aventurine SA"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-02-26
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Darkfall_New_Dawn_logo.jpg/960px-Darkfall_New_Dawn_logo.jpg

@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q919857
+published_by: /domains/games/orgs/new-world-computing
+developer: "New World Computing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/Heroes_of_Might_and_Magic_box.jpg"

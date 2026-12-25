@@ -11,6 +11,8 @@ genres_source: ["graphic adventure game", "video game with LGBT character", "zom
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3274141
+published_by: /domains/games/orgs/telltale-games
+developer: "Telltale Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-12-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261030/header.jpg"

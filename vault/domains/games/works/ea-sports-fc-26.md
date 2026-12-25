@@ -127,6 +127,20 @@ observations:
       - source_url: https://www.ea.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.ea.com/
         quote: "Relevé UE [probabilites-opaques -> observed] sur ea-sports-fc-26 : taux de tirage publiés par seuils agrégés sans détail individuel."
+  - id: ea-sports-fc-26:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Points FC sont vendus par paquets forfaitaires (100, 500, 1 050, 1 600, 2 800, 5 900, 12 000 Points FC) décalés des tarifs des packs et du passe saisonnier Ultimate Team, générant un solde résiduel captif."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc/fc-26
+        archive_url: https://web.archive.org/web/20260928061421/https://www.ea.com/games/ea-sports-fc/fc-26
+        quote: "Audit Palier 2 [paquet-force -> observed] sur ea-sports-fc-26 : lots forfaitaires de Points FC (100 à 12 000) incommensurables avec les tarifs des packs Ultimate Team."
 ---
 
 # EA Sports FC 26

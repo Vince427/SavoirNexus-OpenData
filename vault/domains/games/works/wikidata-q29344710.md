@@ -10,6 +10,7 @@ genres_source: ["fairy tale", "role-playing video game", "gacha game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q29344710
+published_by: /domains/games/orgs/square-enix
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-06-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/74/SINoALICE_game_logo.png

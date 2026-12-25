@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q613298
+published_by: /domains/games/orgs/thq
+developer: "Locomotive Games, Rainbow Studios, Helixe"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/331160/header.jpg"

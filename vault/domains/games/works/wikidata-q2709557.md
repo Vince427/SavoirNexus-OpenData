@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2709557
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/SNES_Dragon_Ball_Z_-_Super_But%C5%8Dden_2_cover_art.jpg"

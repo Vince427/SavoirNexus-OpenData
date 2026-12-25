@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2023451
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Revolution Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/Lure_of_the_Temptress_cover.jpg"

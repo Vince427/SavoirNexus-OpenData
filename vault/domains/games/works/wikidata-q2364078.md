@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2364078
+published_by: /domains/games/orgs/snk
+developer: "Noise Factory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Sengoku_3_arcade_flyer.jpg"

@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q3989775
+published_by: /domains/games/orgs/ljn
+developer: "LJN"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bd/The_Uncanny_X-Men_Coverart.png"

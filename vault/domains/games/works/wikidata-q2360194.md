@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2360194
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Megaman5_box.jpg"

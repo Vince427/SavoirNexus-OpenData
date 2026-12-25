@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "collect-a-thon platformer", "3D platform game"]
 coverage_status: heritage
 wikidata_id: Q3288573
+published_by: /domains/games/orgs/thq
+developer: "Heavy Iron Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/BattleForBikiniBottom.jpg"

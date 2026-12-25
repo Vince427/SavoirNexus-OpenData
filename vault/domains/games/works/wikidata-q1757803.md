@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [casual]
 coverage_status: heritage
 wikidata_id: Q1757803
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "NanaOn-Sha"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Vib-Ribbon.jpg"

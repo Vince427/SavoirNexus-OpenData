@@ -11,6 +11,8 @@ genres_source: ["visual novel", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q21775901
+published_by: /domains/games/orgs/pqube
+developer: "Mages"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-12-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/825630/header.jpg"

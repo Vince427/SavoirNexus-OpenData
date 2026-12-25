@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q678656
+published_by: /domains/games/orgs/activision
+developer: "Rockstar New England"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/StarTrekArmadaIICaseArt.jpg"

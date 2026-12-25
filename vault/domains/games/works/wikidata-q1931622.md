@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["space flight simulation game"]
 coverage_status: heritage
 wikidata_id: Q1931622
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Microsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Microsoft_space_simulator_cover.jpg"

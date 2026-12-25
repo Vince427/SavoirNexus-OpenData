@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "arena shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1342528
+published_by: /domains/games/orgs/bethesda
+developer: "id Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-08-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282440/header.jpg"

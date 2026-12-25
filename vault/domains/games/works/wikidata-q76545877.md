@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q76545877
+published_by: /domains/games/orgs/bandai-namco
+developer: "Spike Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/991560/header.jpg"

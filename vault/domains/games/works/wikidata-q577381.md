@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q577381
 title: "Freedom Fighters"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q577381
+published_by: /domains/games/orgs/electronic-arts
+developer: "IO Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1347780/header.jpg"

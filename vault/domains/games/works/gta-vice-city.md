@@ -12,6 +12,7 @@ first_release: 2002-10-27
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12110/header.jpg
 published_by: /domains/games/orgs/rockstar-games
 wikidata_id: Q94671
+developer: "Rockstar North"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 ---

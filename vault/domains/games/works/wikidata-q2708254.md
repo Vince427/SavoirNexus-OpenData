@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2708254
+published_by: /domains/games/orgs/nintendo
+developer: "Q Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Meteos.jpg"

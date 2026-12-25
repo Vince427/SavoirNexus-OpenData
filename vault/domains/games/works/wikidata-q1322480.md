@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "visual novel"]
 coverage_status: heritage
 wikidata_id: Q1322480
+published_by: /domains/games/orgs/nintendo
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/73/Phoenix_Wright_-_Ace_Attorney_Coverart.png"

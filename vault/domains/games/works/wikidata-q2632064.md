@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2632064
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Fe5box.jpg"

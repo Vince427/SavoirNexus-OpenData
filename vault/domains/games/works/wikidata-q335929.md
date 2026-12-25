@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "action role-playing game", "fantasy vi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q335929
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Marvelous"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/80/Soul_Sacrifice_NA_boxart.jpg

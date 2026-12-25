@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2449901
+published_by: /domains/games/orgs/cryo-interactive
+developer: "Cryo Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/Atlantis_III_-_The_New_World_Coverart.jpg"

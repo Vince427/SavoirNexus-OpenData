@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1985756
+published_by: /domains/games/orgs/data-east
+developer: "Data East, Nichibutsu"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/RoboCop_arcade_flyer.jpg"

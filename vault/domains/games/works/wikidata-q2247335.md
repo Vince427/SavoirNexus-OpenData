@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2247335
 title: "The Settlers : L'Héritage des Rois"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q2247335
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Blue Byte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15310/header.jpg"

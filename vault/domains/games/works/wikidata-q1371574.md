@@ -9,6 +9,8 @@ genres: [hack-and-slash]
 genres_source: ["hack and slash", "crowd-combat video game"]
 coverage_status: heritage
 wikidata_id: Q1371574
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Samurai_Warriors_Coverart.png"

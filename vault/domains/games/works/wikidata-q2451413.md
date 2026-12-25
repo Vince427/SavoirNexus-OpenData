@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q2451413
+developer: "Gainax"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Girlfriend_of_Steel_box.jpg"

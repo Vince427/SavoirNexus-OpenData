@@ -11,6 +11,8 @@ genres_source: ["sports video game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1139375
+published_by: /domains/games/orgs/nintendo
+developer: "Sega Sports R&D"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/56/Mariosonic2012.jpg

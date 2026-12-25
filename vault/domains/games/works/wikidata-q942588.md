@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q942588
 title: "Armed and Dangerous"
@@ -9,6 +9,8 @@ genres: [adventure, shooter]
 genres_source: ["first-person shooter", "third-person shooter", "adventure video game"]
 coverage_status: heritage
 wikidata_id: Q942588
+published_by: /domains/games/orgs/lucasarts
+developer: "Planet Moon Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6090/header.jpg"

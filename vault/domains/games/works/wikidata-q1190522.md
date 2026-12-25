@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1190522
 title: "X: Beyond the Frontier"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["simulation video game", "science fiction video game", "space trading and combat game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q1190522
+published_by: /domains/games/orgs/thq
+developer: "Egosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2840/header.jpg"

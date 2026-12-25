@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28450801
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-04-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/98/Fire_Emblem_Echoes_cover.png

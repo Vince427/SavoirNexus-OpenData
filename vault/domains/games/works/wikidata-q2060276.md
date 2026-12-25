@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["mech simulation game"]
 coverage_status: heritage
 wikidata_id: Q2060276
+published_by: /domains/games/orgs/activision
+developer: "Activision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/MechWarrior_2_cover.jpg"

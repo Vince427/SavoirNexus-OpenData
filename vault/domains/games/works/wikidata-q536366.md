@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q536366
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Casablanca"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2e/Prince_of_Persia_The_Fallen_King.jpg

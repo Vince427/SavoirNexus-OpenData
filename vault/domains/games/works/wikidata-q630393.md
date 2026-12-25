@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q630393
+developer: "Atlus, Fumariaceae"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Wacky_Races_front.jpg"

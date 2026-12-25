@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1300810
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/Mortal_Kombat_Special_Forces.jpg"

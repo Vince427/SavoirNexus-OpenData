@@ -11,6 +11,8 @@ genres_source: ["action game", "strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2366086
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Signal Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/98300/header.jpg"

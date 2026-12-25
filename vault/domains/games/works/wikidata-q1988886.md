@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1988886
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Media Molecule, PlayStation Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-01-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e7/Littlebigplanet2-boxart.jpg

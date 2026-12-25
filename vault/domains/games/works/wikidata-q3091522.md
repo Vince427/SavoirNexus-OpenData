@@ -8,6 +8,8 @@ genres: [rpg, strategy]
 genres_source: ["tactical role-playing game", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q3091522
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/46/Mega_Man_Battle_Network_4.jpg"

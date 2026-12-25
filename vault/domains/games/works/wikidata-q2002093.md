@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q2002093
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo development teams"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-09-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Superpunchoutbox.jpg"

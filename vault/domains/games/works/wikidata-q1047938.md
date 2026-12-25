@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1047938
+published_by: /domains/games/orgs/activision
+developer: "Neversoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/93/Guitar-hero-iii-cover-image.jpg

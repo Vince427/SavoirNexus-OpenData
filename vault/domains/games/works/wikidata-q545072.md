@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game", "mascot racer", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q545072
+published_by: /domains/games/orgs/rare
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/Diddy_Kong_Racing_Cover_Art.png"

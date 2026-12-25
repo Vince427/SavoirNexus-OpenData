@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2353071
+published_by: /domains/games/orgs/electronic-arts
+developer: "Stormfront Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Twotowersbox1.jpg"

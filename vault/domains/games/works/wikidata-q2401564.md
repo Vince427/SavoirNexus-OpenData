@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2401564
+published_by: /domains/games/orgs/rockstar-games
+developer: "Rockstar San Diego"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/Midnight_Club_-_Street_Racing_Coverart.jpg"

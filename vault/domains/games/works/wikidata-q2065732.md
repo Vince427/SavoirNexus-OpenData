@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "science fiction video game", "post-apocalyptic video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2065732
+published_by: /domains/games/orgs/majesco-entertainment
+developer: "Terminal Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Aeonfluxgame.jpg"

@@ -10,6 +10,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2020055
+published_by: /domains/games/orgs/thq
+developer: "Volition"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-08-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/59/Saints_Row_Box_Art.jpg

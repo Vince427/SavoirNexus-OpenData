@@ -12,6 +12,7 @@ first_release: 2023-03-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg
 published_by: /domains/games/orgs/capcom
 wikidata_id: Q112231148
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "RE4 Remake"

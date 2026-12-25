@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3276899
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/Magic_Sword_sales_flyer.jpg"

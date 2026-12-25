@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q6120028
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Sonic_Blast_Man_Poster.png"

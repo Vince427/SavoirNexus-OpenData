@@ -11,6 +11,7 @@ genres_source: ["action-adventure game", "roguelike"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16243694
+developer: "Capybara Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/250680/header.jpg"

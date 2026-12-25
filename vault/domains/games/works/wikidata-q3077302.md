@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3077302
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Forgotten_Worlds_%28flier%29.png"

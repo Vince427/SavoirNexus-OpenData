@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1748744
+published_by: /domains/games/orgs/electronic-arts
+developer: "Krome Studios Melbourne"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7f/KKnD_Coverart.png"

@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2288007
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Project Siren"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8b/Siren_Blood_Curse.jpg

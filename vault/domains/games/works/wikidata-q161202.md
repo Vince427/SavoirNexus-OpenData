@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q161202
+published_by: /domains/games/orgs/electronic-arts
+developer: "Visceral Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Everything_or_Nothing.jpg"

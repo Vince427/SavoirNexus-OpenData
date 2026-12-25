@@ -11,6 +11,7 @@ genres_source: ["government simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2452940
+published_by: /domains/games/orgs/paradox-interactive
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/74/Hearts_of_Iron_2_cover.jpg

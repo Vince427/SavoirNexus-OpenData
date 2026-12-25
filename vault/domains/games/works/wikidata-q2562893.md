@@ -9,6 +9,8 @@ genres: [action, adventure, rpg]
 genres_source: ["role-playing video game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2562893
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/MysticalNinjaStarringGoemon.jpg"

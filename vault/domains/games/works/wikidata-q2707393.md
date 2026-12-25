@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q2707393
+published_by: /domains/games/orgs/thq
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/WWFSmackDownJustBringIt.jpg"

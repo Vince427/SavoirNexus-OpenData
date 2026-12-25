@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q507396
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Radical Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b2/Crash_-_Mind_over_Mutant_Coverart.png

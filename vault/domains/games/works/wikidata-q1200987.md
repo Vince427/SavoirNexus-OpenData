@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1200987
+published_by: /domains/games/orgs/thq
+developer: "Pandemic Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/Destroy_All_Humans_box_art_for_the_PlayStation_2.jpg"

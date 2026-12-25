@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4869948
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "The Behemoth"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238460/header.jpg"

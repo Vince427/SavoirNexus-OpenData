@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q784714
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Zipper Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/44/MAG_%28video_game%29.jpg

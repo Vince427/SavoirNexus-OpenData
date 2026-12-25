@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2085448
+published_by: /domains/games/orgs/jaleco
+developer: "Jaleco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/Cisco_Heat_arcade_flyer.jpg"

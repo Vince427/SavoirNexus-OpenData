@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "survival game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q28753362
+published_by: /domains/games/orgs/funcom
+developer: "Funcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-05-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/440900/header.jpg"

@@ -9,6 +9,7 @@ genres: [shooter, strategy]
 genres_source: ["real-time strategy", "tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q2070837
+developer: "Blitz Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/WarGames_-_Defcon_1_Coverart.png"

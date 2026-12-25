@@ -10,6 +10,8 @@ genres_source: ["science fiction video game", "3D fighting game", "crossover fic
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15479130
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-09-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/71/Dead_or_Alive_Ultimate_5_cover.png

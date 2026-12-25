@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["strategy video game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q4062662
+published_by: /domains/games/orgs/1c-company
+developer: "Nival"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Rage_of_Mages_II_-_Necromancer_1999_Windows_Cover_Art.jpg"

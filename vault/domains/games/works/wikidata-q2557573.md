@@ -6,6 +6,8 @@ lang: fr
 platforms: [nintendo-switch, retro]
 coverage_status: heritage
 wikidata_id: Q2557573
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Plotting_Arcade_Flyer.png"

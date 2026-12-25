@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "science fiction video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2659257
+published_by: /domains/games/orgs/hi-rez-studios
+developer: "Hi-Rez Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17020/header.jpg"

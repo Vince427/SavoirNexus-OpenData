@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [casual]
 coverage_status: heritage
 wikidata_id: Q2141943
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/91/SambaDeAmigo.jpg"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2303948
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Pivotal Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Conflict_-_Global_Terror.jpg"

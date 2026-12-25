@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2081510
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team, Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/Sonic_Advance_US_cover.jpg"

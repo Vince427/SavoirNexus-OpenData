@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2592852
+published_by: /domains/games/orgs/codemasters
+developer: "Camerica"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Bignosecover.jpg"

@@ -113,6 +113,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q124179369
         archive_url: https://web.archive.org/web/20261117000000/https://www.wikidata.org/wiki/Q124179369
         quote: "Relevé UE [tarification-dynamique -> observed] sur monopoly-go : offres et paliers de prix de lots personnalisés algorithmiquement selon la valeur estimée du joueur."
+  - id: monopoly-go:obs-recompense-quotidienne-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Le calendrier Récompenses quotidiennes (Daily Treats) verse des récompenses croissantes conditionnées à une connexion journalière consécutive avant minuit, toute journée manquée réinitialisant intégralement la série au jour 1."
+    evidence:
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur monopoly-go : série Daily Treats réinitialisée au jour 1 en cas d'absence de connexion quotidienne."
+  - id: monopoly-go:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Scopely ne publie pas dans l'interface de Monopoly GO! de tableau détaillé des probabilités exactes par autocollant ou carte dorée pour les paquets d'autocollants inclus dans les offres payantes, dont les pondérations varient côté serveur d'un album à l'autre."
+    evidence:
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur monopoly-go : absence de divulgation chiffrée en jeu des probabilités exactes par carte dans les paquets d'autocollants payants."
+  - id: monopoly-go:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les offres commerciales de la boutique regroupent de manière forcée des lancers de dés, de l'argent virtuel et des paquets d'autocollants en lots forfaitaires sans option d'achat unitaire au prix exact."
+    evidence:
+      - source_url: https://www.monopolygo.com/
+        archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur monopoly-go : regroupement obligatoire de dés, billets et paquets d'autocollants dans des lots promotionnels forfaitaires."
 ---
 
 # Monopoly GO!

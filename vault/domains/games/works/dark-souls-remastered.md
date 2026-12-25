@@ -12,6 +12,7 @@ first_release: 2018-05-23
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110
 published_by: /domains/games/orgs/fromsoftware-inc
 wikidata_id: Q55728812
+developer: "QLOC"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

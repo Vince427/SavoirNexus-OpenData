@@ -11,6 +11,8 @@ genres_source: ["sandbox game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20024451
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Traveller's Tales, TT Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-06-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332310/header.jpg"

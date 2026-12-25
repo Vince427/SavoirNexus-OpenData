@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction horror video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q650025
+published_by: /domains/games/orgs/sega
+developer: "Gearbox Software, Nerve Software, TimeGate Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-02-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49540/header.jpg"

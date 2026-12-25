@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["Metroidvania", "2D platform game"]
 coverage_status: heritage
 wikidata_id: Q2135136
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cb/Warioland3.jpg"

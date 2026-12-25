@@ -7,6 +7,8 @@ platforms: [retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q1069752
+published_by: /domains/games/orgs/sega
+developer: "Treasure"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-09-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71117/header.jpg"

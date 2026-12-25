@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1782851
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e4/Nintendogs%2Bcats_box_art.jpg

@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "vehicle simulation game", "mecha video 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1077719
+published_by: /domains/games/orgs/square-enix
+developer: "Double Helix Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/43000/header.jpg"

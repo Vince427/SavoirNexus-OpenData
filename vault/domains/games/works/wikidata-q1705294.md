@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["rail shooter", "photography game"]
 coverage_status: heritage
 wikidata_id: Q1705294
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Pok%C3%A9mon_Snap_Coverart.png"

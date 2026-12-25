@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["life simulation game"]
 coverage_status: heritage
 wikidata_id: Q2525984
+published_by: /domains/games/orgs/nintendo
+developer: "Ambrella"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Hey_You%2C_Pikachu%21_Coverart.png"

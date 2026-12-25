@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2711767
 title: "Startopia"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["business simulation game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2711767
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Mucky Foot Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/243040/header.jpg"

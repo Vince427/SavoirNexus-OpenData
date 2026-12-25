@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [action]
 coverage_status: heritage
 wikidata_id: Q536851
+published_by: /domains/games/orgs/activision
+developer: "Acquire"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/Tenchu_2_-_Birth_of_the_Stealth_Assassins_Coverart.png"

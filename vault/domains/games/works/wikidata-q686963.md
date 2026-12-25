@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q686963
+developer: "Black Hole Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/11/Armies_of_Exigo.jpg"

@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["vehicular combat game", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q1114989
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bullfrog Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Hi-Octane_cover.png"

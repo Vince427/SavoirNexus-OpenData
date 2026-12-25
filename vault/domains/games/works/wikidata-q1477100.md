@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1477100
+published_by: /domains/games/orgs/crave-entertainment
+developer: "Genki"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Jade_Cocoon.jpg"

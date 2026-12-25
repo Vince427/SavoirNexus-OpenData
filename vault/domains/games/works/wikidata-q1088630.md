@@ -10,6 +10,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1088630
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-04-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/31/OrderAndChaosOnline_logo.png

@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2427005
+published_by: /domains/games/orgs/fromsoftware
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/Kingsfield1_cover.jpg"

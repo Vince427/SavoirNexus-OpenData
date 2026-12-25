@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1996527
+published_by: /domains/games/orgs/nintendo
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Super_Princess_Peach.jpg"

@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1702746
+published_by: /domains/games/orgs/thq
+developer: "Bits Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/Constantine_%28video_game%29.jpg"

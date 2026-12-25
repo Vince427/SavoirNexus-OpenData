@@ -10,6 +10,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1074021
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2d/Digimon_World_Data_Squad_%28game_box_cover_art%29.jpg

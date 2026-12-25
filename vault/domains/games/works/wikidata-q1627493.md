@@ -10,6 +10,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1627493
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/01/Metal_slug_3d_cover.jpg

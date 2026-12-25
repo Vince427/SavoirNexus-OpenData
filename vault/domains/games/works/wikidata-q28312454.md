@@ -10,6 +10,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28312454
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Planning & Development, Bandai Namco Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-06-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/cc/Arms_%28video_game%29.jpg

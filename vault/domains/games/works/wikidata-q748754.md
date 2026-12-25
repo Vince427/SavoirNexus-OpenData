@@ -8,6 +8,8 @@ genres: [action, rpg]
 genres_source: ["role-playing video game", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q748754
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Interplay Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Fallout-_Brotherhood_of_Steel_Box.jpg"

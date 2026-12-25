@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "historical video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2582942
+published_by: /domains/games/orgs/jowood-entertainment
+developer: "World Forge"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-04-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3a/Fate_of_Hellas_cover.jpg

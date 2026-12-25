@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q17639992
+developer: "Mobigame"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-05-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d5/Zombie_Carnaval_cover.jpg

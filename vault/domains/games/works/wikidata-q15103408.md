@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q15103408
+developer: "DashNet"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1454400/header.jpg"

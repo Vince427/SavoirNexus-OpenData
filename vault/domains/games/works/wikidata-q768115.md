@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q768115
+published_by: /domains/games/orgs/vic-tokai
+developer: "Tokai Communications"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-03-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/Sega_Genesis_Trouble_Shooter_cover_art.jpg"

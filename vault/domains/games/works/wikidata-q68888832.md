@@ -11,6 +11,7 @@ genres_source: ["first-person shooter", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q68888832
+developer: "Teyon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-11-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/954740/header.jpg"

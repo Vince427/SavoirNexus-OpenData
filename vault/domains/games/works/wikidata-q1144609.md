@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1144609
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Nadeo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f6/Cover_of_TrackMania_Nations_ESWC.jpg

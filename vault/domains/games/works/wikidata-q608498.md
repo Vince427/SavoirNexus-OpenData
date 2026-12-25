@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q608498
+published_by: /domains/games/orgs/electronic-arts
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Lands_of_Lore_III.PNG"

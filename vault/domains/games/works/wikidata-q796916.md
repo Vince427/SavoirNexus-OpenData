@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q796916
 title: "Brothers in Arms: Road to Hill 30"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q796916
+published_by: /domains/games/orgs/ubisoft
+developer: "Gearbox Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15190/header.jpg"

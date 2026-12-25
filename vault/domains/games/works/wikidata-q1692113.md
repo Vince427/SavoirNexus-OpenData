@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1692113
 title: "Joint Operations: Typhoon Rising"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1692113
+published_by: /domains/games/orgs/novalogic
+developer: "NovaLogic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32690/header.jpg"

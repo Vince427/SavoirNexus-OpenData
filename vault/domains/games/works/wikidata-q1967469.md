@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q1967469
+published_by: /domains/games/orgs/us-gold
+developer: "Atari Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/RoadBlasters.jpg"

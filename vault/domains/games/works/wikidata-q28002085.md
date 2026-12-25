@@ -11,6 +11,8 @@ genres_source: ["visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28002085
+published_by: /domains/games/orgs/visual-arts
+developer: "Key"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-06-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/897220/header.jpg"

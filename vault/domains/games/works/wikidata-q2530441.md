@@ -11,6 +11,8 @@ genres_source: ["flight simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2530441
+published_by: /domains/games/orgs/nintendo
+developer: "Monster Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d8/Pilotwings_Resort_NA_cover.png

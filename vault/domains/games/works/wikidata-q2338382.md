@@ -7,6 +7,7 @@ platforms: [pc]
 genres: [card-game]
 coverage_status: heritage
 wikidata_id: Q2338382
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Yu-Gi-Oh%21_The_Duelists_of_the_Roses_Cover.png"

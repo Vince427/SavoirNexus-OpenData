@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q210298
 title: "Call of Duty 2"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q210298
+published_by: /domains/games/orgs/activision
+developer: "Infinity Ward, Aspyr"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2630/header.jpg"

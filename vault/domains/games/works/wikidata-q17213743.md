@@ -10,6 +10,8 @@ genres_source: ["puzzle video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q17213743
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team, Bandai Namco Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2f/Sppq_game_icon.webp

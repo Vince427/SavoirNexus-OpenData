@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2301154
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco Tales Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/ToE_Cover.jpg"

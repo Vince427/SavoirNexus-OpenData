@@ -10,6 +10,8 @@ genres_source: ["turn-based Japanese role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q50179179
+published_by: /domains/games/orgs/nintendo
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-07-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/91/Yo-kai_Watch_3_%28North_American_cover_art%29.png

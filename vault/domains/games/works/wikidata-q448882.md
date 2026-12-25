@@ -9,6 +9,8 @@ genres: [platformer, puzzle]
 genres_source: ["puzzle-platformer"]
 coverage_status: heritage
 wikidata_id: Q448882
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Night_Shift_%28ZX_Spectrum_cover%29.jpg"

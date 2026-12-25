@@ -11,6 +11,7 @@ genres_source: ["first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q483850
+published_by: /domains/games/orgs/neowiz
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-01
 cover_url: https://upload.wikimedia.org/wikipedia/commons/1/15/Alliance-of-valiant-arms-logo.png

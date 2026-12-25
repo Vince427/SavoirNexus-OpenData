@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q1977905
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Mighty_Final_Fight_NA_Cover.png"

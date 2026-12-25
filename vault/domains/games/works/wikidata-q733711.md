@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q733711
 title: "Severance: Blade of Darkness"
@@ -9,6 +9,8 @@ genres: [action, adventure, rpg]
 genres_source: ["action-adventure game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q733711
+published_by: /domains/games/orgs/codemasters
+developer: "MercurySteam"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1710170/header.jpg"

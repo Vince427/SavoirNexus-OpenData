@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["interactive fiction"]
 coverage_status: heritage
 wikidata_id: Q300483
+published_by: /domains/games/orgs/infocom
+developer: "Infocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-08-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/A_Mind_Forever_Voyaging_Coverart.png"

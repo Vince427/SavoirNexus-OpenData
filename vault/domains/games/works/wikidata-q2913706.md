@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2913706
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-09-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/SSF2_US_flyer.png"

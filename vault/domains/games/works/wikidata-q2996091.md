@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2996091
 title: "Nexus: The Jupiter Incident"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2996091
+published_by: /domains/games/orgs/vivendi-games
+developer: "Mithis Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6420/header.jpg"

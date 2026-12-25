@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q586267
 title: "Sanitarium"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q586267
+developer: "DreamForge Intertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/284050/header.jpg"

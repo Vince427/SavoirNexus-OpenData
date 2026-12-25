@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q876975
 title: "Victoria : Un empire en construction 1836-1920"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "historical video game", "computer wargame", "grand strategy wargame"]
 coverage_status: heritage
 wikidata_id: Q876975
+published_by: /domains/games/orgs/strategy-first
+developer: "Paradox Development Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/42980/header.jpg"

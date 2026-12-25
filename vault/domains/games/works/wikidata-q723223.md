@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q723223
+published_by: /domains/games/orgs/paradox-interactive
+developer: "Fatshark"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/42160/header.jpg"

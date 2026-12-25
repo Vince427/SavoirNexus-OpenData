@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["crossover fiction", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1915791
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/AlexKiddInShinobiWorld.jpg"

@@ -11,6 +11,8 @@ genres_source: ["city-building game", "strategy video game", "simulation video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q86497383
+published_by: /domains/games/orgs/devolver-digital
+developer: "Free Lives"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2023-03-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593030/header.jpg"

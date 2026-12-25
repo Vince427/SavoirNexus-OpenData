@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q337995
 title: "Mushihime-Sama"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["bullet hell", "vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q337995
+developer: "CAVE"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377860/header.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q610968
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/Mariobrothers.png"

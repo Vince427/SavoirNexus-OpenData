@@ -11,6 +11,8 @@ genres_source: ["grand strategy wargame", "turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q69527376
+published_by: /domains/games/orgs/sega
+developer: "Creative Assembly, Creative Assembly Sofia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-08-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1099410/header.jpg"

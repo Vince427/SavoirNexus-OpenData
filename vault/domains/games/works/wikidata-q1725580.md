@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1725580
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "London Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c5/The_Getaway_Black_Monday.jpg"

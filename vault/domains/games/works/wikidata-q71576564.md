@@ -11,6 +11,7 @@ genres_source: ["first-person shooter", "self-reflexive video game", "parody vid
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q71576564
+developer: "Running with Scissors"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2022-04-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/707030/header.jpg"

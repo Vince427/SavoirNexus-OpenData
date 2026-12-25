@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1265969
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sucker Punch Productions, Sanzaru Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/Sly_3.jpg"

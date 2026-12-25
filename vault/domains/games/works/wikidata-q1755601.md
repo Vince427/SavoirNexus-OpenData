@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1755601
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development, Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/81/WarioWare_D.I.Y._box_art.png

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1865443
 title: "Majesty: The Fantasy Kingdom Sim"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1865443
+published_by: /domains/games/orgs/infogrames
+developer: "Cyberlore Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/25990/header.jpg"

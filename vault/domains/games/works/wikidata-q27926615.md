@@ -11,6 +11,8 @@ genres_source: ["business simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q27926615
+published_by: /domains/games/orgs/good-shepherd
+developer: "Urban Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-11-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/446800/header.jpg"

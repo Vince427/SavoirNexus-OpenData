@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2629917
+published_by: /domains/games/orgs/sammy-corporation
+developer: "Arc System Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Guilty_Gear_XX_PS2_JP.jpg"

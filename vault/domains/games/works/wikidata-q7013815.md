@@ -9,6 +9,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: heritage
 wikidata_id: Q7013815
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/it/thumb/e/e2/New_York_Nights_Success_in_the_City.png/500px-New_York_Nights_Success_in_the_City.png"

@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1440462
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Snowblind Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32800/header.jpg"

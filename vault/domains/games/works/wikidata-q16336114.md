@@ -11,6 +11,8 @@ genres_source: ["survival game", "post-apocalyptic video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q16336114
+published_by: /domains/games/orgs/daybreak-game-company
+developer: "Daybreak Game Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/295110/header.jpg"

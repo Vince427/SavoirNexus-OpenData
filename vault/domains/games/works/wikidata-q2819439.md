@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["science fiction video game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2819439
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-09-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Alpha_Mission_Arcade_Flyer.png"

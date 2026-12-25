@@ -11,6 +11,8 @@ genres_source: ["video game with LGBT character", "first-person shooter", "scien
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q57270
+published_by: /domains/games/orgs/2k
+developer: "Irrational Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-08-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg"

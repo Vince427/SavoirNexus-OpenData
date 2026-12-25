@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q512672
+published_by: /domains/games/orgs/popcap-games
+developer: "PopCap Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3540/header.jpg"

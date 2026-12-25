@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3020979
 title: "Decap Attack"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3020979
+published_by: /domains/games/orgs/sega
+developer: "Tokai Communications"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-09-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34318/header.jpg"

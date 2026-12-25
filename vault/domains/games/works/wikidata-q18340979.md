@@ -11,6 +11,8 @@ genres_source: ["science fiction video game", "3D fighting game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q18340979
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311730/header.jpg"

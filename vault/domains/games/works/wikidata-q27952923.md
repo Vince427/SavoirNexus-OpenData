@@ -9,6 +9,7 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q27952923
+developer: "Netmarble"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/21/Lineage_2_Revolution_Promo.jpg

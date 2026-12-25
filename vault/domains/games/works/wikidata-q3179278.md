@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3179278
+published_by: /domains/games/orgs/capcom
+developer: "Backbone Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9b/SSF_HD_Remix_Boxart.jpg

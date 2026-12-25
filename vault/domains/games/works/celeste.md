@@ -9,11 +9,12 @@ game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
 first_release: 2018-01-25
-wikidata_id: Q28859228
+wikidata_id: Q28451532
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0)"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg
 published_by: /domains/games/orgs/maddy-makes-games
+developer: "Maddy Makes Games"
 observations:
   - id: celeste:obs-coffre-aleatoire-01
     author: audit-indies-batch1

@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q3411120
+published_by: /domains/games/orgs/sega
+developer: "Compile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Puyo_Puyon.jpg"

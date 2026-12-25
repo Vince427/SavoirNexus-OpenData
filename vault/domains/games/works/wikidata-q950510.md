@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q950510
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/International_Superstar_Soccer_3.jpg"

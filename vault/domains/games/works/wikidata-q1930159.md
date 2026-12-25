@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["simulation video game", "business simulation game"]
 coverage_status: heritage
 wikidata_id: Q1930159
+developer: "Ascaron"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Port_Royale_cover.jpg"

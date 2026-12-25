@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q3056955
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Sports"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/NASCAR_Thunder_2003_Coverart.png"

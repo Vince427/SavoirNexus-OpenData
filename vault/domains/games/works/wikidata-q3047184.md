@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q3047184
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-05-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/3_Wonders_sales_flyer.png"

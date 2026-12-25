@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2421213
+published_by: /domains/games/orgs/nintendo
+developer: "Creatures"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-12-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/14/Pok%C3%A9Park_Wii_NA_Cover.png

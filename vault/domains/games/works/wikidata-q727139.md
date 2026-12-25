@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q727139
 title: "Earthworm Jim"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q727139
+published_by: /domains/games/orgs/sega
+developer: "Shiny Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/38480/header.jpg"

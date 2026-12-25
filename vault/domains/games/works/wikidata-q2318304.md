@@ -11,6 +11,8 @@ genres_source: ["sports video game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2318304
+published_by: /domains/games/orgs/nintendo
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-07-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a3/Mario_Hoops_3-on-3_Coverart.png

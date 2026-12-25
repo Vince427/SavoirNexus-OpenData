@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1155913
+published_by: /domains/games/orgs/codemasters
+developer: "Codemasters"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/TOCA_Race_Driver_cover.jpg"

@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["interactive fiction"]
 coverage_status: heritage
 wikidata_id: Q2192105
+developer: "Infocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Zork_I_box_art.jpg"

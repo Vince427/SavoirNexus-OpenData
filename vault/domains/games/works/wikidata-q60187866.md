@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "sandbox game", "fantasy video game", "r
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q60187866
+developer: "Hypixel Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2026-01-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/ba/Hytale_logo.png

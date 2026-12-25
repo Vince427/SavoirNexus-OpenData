@@ -13,6 +13,7 @@ first_release: 2024-10-08
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg
 published_by: /domains/games/orgs/konami
 wikidata_id: Q114770599
+developer: "Bloober Team"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "SH2 Remake"

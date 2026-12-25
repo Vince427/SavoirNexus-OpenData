@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q845162
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7a/Radiant_Historia_Cover_Art.jpg

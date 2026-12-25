@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q630033
+published_by: /domains/games/orgs/fromsoftware
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/ce/Tenchu_Z.jpg

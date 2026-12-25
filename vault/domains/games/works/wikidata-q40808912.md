@@ -11,6 +11,8 @@ genres_source: ["action game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q40808912
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/714370/header.jpg"

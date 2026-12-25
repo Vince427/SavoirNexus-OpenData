@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3062930
+published_by: /domains/games/orgs/nintendo
+developer: "Suzak Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/34/F-Zero_Climax_box.png"

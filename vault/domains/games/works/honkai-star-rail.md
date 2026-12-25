@@ -101,6 +101,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q108896777
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q108896777
         quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur honkai-star-rail (Q108896777) : La Puissance du pionnier limite le nombre d'activites de farming quotidiennes et se recharge avec le temps."
+  - id: honkai-star-rail:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les paliers d'Éclats oniriques (60, 300+30, 980+110, 1 980+260, 3 280+600, 6 480+1 600) ne correspondent pas exactement aux multiples de 160 Jades stellaires par Saut (1 600 par série de 10), laissant un solde résiduel captif."
+    evidence:
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
+        quote: "Audit Palier 2 [paquet-force -> observed] sur honkai-star-rail : paliers d'Éclats oniriques (60 à 6 480+1 600) incommensurables avec le coût exact de 160/1 600 Jades stellaires par tirage."
+  - id: honkai-star-rail:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "L'écran Détails de chaque bannière de Saut hyperespacial publie explicitement avant dépense les probabilités exactes (0,6 % pour un personnage 5 étoiles, 0,8 % pour un Cône de lumière 5 étoiles, taux consolidé 1,6 %) ainsi que les garanties à 90 et 80 tirages."
+    evidence:
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur honkai-star-rail : affichage explicite en jeu des taux exacts (0,6 % / 0,8 % de base) et des plafonds de garantie avant tirage."
+  - id: honkai-star-rail:obs-recompense-quotidienne-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Le Pass de ravitaillement de l'Express (30 jours) conditionne l'attribution quotidienne de 90 Jades stellaires à une connexion journalière avec perte définitive de la récompense pour chaque jour manqué, en plus du calendrier quotidien HoYoLAB."
+    evidence:
+      - source_url: https://hsr.hoyoverse.com/en-us/home
+        archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur honkai-star-rail : perte définitive des 90 Jades stellaires quotidiennes du Pass de ravitaillement en cas de journée sans connexion."
 ---
 
 # Honkai: Star Rail

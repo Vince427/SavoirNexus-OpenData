@@ -12,6 +12,7 @@ cover_url: https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_
 first_release: 2017-10-27
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q28234671
+developer: "Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, platformer, adventure]
 observations:

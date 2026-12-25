@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1325938
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b5/European_boxart_for_SSX_Blur.jpg

@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1109914
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Technology"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/Pok%C3%A9mon_Puzzle_League_Coverart.png"

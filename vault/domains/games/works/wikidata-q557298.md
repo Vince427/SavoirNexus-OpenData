@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q557298
 title: "Ankh"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q557298
+developer: "Deck13 Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/353980/header.jpg"

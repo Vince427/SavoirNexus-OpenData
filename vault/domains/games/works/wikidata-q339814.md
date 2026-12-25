@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q339814
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/16/Asphalt_5_icon.jpg

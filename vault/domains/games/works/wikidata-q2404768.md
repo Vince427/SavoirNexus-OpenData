@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["winter sports video game", "olympic video game"]
 coverage_status: heritage
 wikidata_id: Q2404768
+published_by: /domains/games/orgs/us-gold
+developer: "Tiertex Design Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/Winter_Olympics_-_Lillehammer_94_Coverart.jpg"

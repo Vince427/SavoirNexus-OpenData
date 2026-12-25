@@ -9,6 +9,8 @@ genres_source: ["social simulation game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q48928484
+published_by: /domains/games/orgs/tencent
+developer: "Papergames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-12-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6c/Mr_Love_Queen%27s_Choice.png

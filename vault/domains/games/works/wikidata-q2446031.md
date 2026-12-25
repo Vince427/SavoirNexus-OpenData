@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["life simulation game", "biological simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2446031
+published_by: /domains/games/orgs/maxis
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/SimLifeCover.jpg"

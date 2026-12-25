@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q976856
 title: "Evil Genius"
@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["real-time strategy", "god game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q976856
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Elixir Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3720/header.jpg"

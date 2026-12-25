@@ -11,6 +11,8 @@ genres_source: ["action game", "third-person shooter", "post-apocalyptic video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2357834
+published_by: /domains/games/orgs/konami
+developer: "Rebellion Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/cf/NeverDead_cover.png

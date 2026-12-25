@@ -10,6 +10,7 @@ genres_source: ["first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q965035
+developer: "Park ESM"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-01
 tags: [jeu, audited, shooter]

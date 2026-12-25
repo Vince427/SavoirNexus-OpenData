@@ -11,6 +11,8 @@ genres_source: ["sim racing"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q50296420
+published_by: /domains/games/orgs/505-games
+developer: "Kunos Simulazioni"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-05-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/805550/header.jpg"

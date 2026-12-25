@@ -10,6 +10,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q657658
+published_by: /domains/games/orgs/2k
+developer: "High Voltage Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fe/Family_Guy_Video_Game%21.jpg

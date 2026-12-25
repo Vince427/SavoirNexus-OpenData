@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["maze video game", "arcade", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q1592239
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1979-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b9/Head_On_promotional_flyer.jpg"

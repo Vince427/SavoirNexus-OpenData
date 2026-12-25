@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "science fiction video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q754335
+published_by: /domains/games/orgs/electronic-arts
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Cncts-win-cover.jpg"

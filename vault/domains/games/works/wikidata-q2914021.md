@@ -11,6 +11,8 @@ genres_source: ["visual novel", "otome game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2914021
+published_by: /domains/games/orgs/idea-factory
+developer: "Idea Factory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-05-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/952150/header.jpg"

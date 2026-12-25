@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1939103
 title: "Retour sur l'île mystérieuse"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1939103
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Kheops Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/277110/header.jpg"

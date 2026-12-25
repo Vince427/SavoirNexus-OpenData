@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1141963
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-04-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/StarFox64_N64_Game_Box.jpg"

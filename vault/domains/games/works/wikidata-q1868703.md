@@ -10,6 +10,8 @@ genres_source: ["action game", "action-adventure game", "hack and slash", "zombi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1868703
+published_by: /domains/games/orgs/kadokawa-shoten
+developer: "Grasshopper Manufacture"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-06-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/39/Lollipop_Chainsaw_Cover_Art.png

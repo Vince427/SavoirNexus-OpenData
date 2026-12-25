@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2083880
+published_by: /domains/games/orgs/bandai-namco
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-11-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7f/Ikki_arcadeflyer.png"

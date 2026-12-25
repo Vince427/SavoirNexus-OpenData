@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q5434195
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios London"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Fantastic-four-ps1.jpg"

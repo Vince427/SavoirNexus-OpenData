@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q492225
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Dynamix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/Tribes_2_cover.jpg"

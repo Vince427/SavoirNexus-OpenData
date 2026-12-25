@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "tactical shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1325327
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13540/header.jpg"

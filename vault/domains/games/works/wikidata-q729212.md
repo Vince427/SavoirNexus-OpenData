@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q729212
+published_by: /domains/games/orgs/activision
+developer: "Beenox"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/231990/header.jpg"

@@ -12,6 +12,7 @@ first_release: 2024-01-26
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1778820/header.jpg
 published_by: /domains/games/orgs/bandai-namco
 wikidata_id: Q105486599
+developer: "Bandai Namco Studios, Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "T8"

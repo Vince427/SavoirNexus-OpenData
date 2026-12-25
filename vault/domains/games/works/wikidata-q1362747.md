@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1362747
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9a/Metal_Slug_7_Coverart.png

@@ -10,6 +10,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q10268796
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Evolution Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-10-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6f/Driveclub_box_art.jpg

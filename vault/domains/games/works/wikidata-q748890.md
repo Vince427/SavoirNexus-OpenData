@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shooter game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q748890
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1979-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/81/Asteroids-arcadegame.jpg"

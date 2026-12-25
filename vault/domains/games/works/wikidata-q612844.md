@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q612844
+published_by: /domains/games/orgs/bandai-namco
+developer: "Telenet Japan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/Tod2cover.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17181585
+published_by: /domains/games/orgs/square-enix
+developer: "Crystal Dynamics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-12-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289690/header.jpg"

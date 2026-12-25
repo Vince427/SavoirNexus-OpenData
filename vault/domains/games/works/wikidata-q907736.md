@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q907736
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-07-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a3/BombermanLandTouch.jpg

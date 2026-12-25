@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2040154
+published_by: /domains/games/orgs/sammy-corporation
+developer: "Aicom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-11-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Viewpoint_arcade_flyer.jpg"

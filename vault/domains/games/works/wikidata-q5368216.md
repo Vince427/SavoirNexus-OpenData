@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5368216
 title: "Raiden III"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q5368216
+developer: "MOSS"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315670/header.jpg"

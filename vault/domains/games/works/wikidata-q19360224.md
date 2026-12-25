@@ -11,6 +11,7 @@ genres_source: ["survival game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19360224
+developer: "Beam Team Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/313120/header.jpg"

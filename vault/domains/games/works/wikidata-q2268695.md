@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2268695
+published_by: /domains/games/orgs/vivendi-games
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Buffy_the_Vampire_Slayer_-_Chaos_Bleeds_Coverart.png"

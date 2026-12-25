@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3010595
+developer: "CAVE, Degica"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/314180/header.jpg"

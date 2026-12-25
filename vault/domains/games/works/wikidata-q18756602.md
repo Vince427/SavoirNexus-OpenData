@@ -10,6 +10,7 @@ genres_source: ["real-time strategy"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q18756602
+developer: "XS Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/commons/7/75/Nemexia_logo.png

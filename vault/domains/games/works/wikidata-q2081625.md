@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2081625
+published_by: /domains/games/orgs/activision
+developer: "Bizarre Creations, n-Space"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/42730/header.jpg"

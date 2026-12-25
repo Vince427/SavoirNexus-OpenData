@@ -11,6 +11,8 @@ genres_source: ["survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16625874
+published_by: /domains/games/orgs/nintendo
+developer: "Koei Tecmo Holdings, Koei Tecmo Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1732190/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1799621
 title: "Team Fortress Classic"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1799621
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20/header.jpg"

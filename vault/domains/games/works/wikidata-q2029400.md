@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2029400
 title: "Conflict: Desert Storm"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2029400
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Pivotal Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211780/header.jpg"

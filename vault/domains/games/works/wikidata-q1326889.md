@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["rail shooter"]
 coverage_status: heritage
 wikidata_id: Q1326889
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development, Argonaut Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-02-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Star_Fox_SNES.jpg"

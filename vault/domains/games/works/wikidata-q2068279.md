@@ -11,6 +11,8 @@ genres_source: ["train simulator"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2068279
+published_by: /domains/games/orgs/electronic-arts
+developer: "Dovetail Games, Kuju Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-07-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24043/header.jpg"

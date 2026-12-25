@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1855503
 title: "Perimeter"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1855503
+published_by: /domains/games/orgs/1c-company
+developer: "K-D Lab"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289440/header.jpg"

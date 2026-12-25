@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q776131
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e2/Just_Dance_3.png

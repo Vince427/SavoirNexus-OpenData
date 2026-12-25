@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2735116
+published_by: /domains/games/orgs/d3-publisher
+developer: "Infinity Plus Two, 1st Playable Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12500/header.jpg"

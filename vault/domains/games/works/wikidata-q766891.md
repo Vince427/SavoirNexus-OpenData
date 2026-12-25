@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q766891
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Evolution Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/12/MotorStorm_Pacific_Rift.jpg

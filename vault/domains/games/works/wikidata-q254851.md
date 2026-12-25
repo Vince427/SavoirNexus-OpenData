@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q254851
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/cd/Harry_Potter_and_the_Order_of_the_Phoenix_Coverart.jpg

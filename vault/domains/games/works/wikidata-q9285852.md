@@ -9,6 +9,8 @@ genres: [party]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q9285852
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "7th Level, Tiertex Design Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Timon_%26_Pumbaa%27s_Jungle_Games_Coverart.png"

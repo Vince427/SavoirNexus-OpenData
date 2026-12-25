@@ -11,6 +11,7 @@ genres_source: ["action game", "massively multiplayer online game", "casual game
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q20012932
+developer: "Matheus Valadares"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-04-28
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Agar.io_Logo.png/960px-Agar.io_Logo.png

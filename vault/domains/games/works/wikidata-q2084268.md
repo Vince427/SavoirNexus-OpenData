@@ -11,6 +11,7 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2084268
+developer: "Lukewarm Media, Circle 5 Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/215470/header.jpg"

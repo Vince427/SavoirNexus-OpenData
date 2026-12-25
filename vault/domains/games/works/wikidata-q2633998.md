@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "crossover fiction", "cyberpunk video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2633998
+published_by: /domains/games/orgs/activision
+developer: "Beenox"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/df/Spider-Man_Edge_of_Time.jpg

@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16319370
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256290/header.jpg"

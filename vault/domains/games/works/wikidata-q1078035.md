@@ -11,6 +11,8 @@ genres_source: ["combat flight simulator game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1078035
+published_by: /domains/games/orgs/bandai-namco
+developer: "Access Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-08-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/80/Ace_Combat_Joint_Assault.png

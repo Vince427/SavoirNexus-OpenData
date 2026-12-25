@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["cyberpunk video game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q5447900
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Fighting_Force_2_Coverart.png"

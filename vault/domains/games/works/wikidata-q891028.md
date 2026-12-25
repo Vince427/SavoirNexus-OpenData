@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q891028
 title: "Boiling Point: Road to Hell"
@@ -9,6 +9,8 @@ genres: [rpg, shooter]
 genres_source: ["first-person shooter", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q891028
+published_by: /domains/games/orgs/atari
+developer: "Deep Shadows"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2000760/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q666156
 title: "X3: Reunion"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["space trading and combat game", "space opera video game", "space flight simulation game"]
 coverage_status: heritage
 wikidata_id: Q666156
+published_by: /domains/games/orgs/deep-silver
+developer: "Egosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2810/header.jpg"

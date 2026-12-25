@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3108764
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development, J.P ROOM Inc, Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-08-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1e/Rhythm_Tengoku_cover_art.jpg

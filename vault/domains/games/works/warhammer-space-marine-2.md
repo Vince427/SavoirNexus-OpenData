@@ -12,6 +12,7 @@ first_release: 2024-09-09
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg
 published_by: /domains/games/orgs/focus-entertainment
 wikidata_id: Q110055360
+developer: "Saber Interactive"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Space Marine 2"

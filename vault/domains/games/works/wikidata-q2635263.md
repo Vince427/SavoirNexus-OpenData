@@ -11,6 +11,8 @@ genres_source: ["3D fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2635263
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-08-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/03/Soulcalibur_Broken_Destiny.jpg

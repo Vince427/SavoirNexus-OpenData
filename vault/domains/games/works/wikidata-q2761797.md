@@ -9,6 +9,8 @@ genres: [action, racing]
 genres_source: ["racing video game", "action game"]
 coverage_status: heritage
 wikidata_id: Q2761797
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Special_criminal_investigation_arcadeflyer.png"

@@ -9,6 +9,7 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q71910
+developer: "Alexey Pajitnov, Vladimir Pokhilko, Vadim Gerasimov"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-06-06
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Tetris_logo_2019.svg/500px-Tetris_logo_2019.svg.png"

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "survival horror", "post-apocalyptic vid
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q788762
+published_by: /domains/games/orgs/gsc-game-world
+developer: "GSC Game World"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41700/header.jpg"

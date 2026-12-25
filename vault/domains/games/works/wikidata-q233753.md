@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game", "board video game"]
 coverage_status: heritage
 wikidata_id: Q233753
+published_by: /domains/games/orgs/nintendo
+developer: "Agenda"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Clubhouse_Games_cover.jpg"

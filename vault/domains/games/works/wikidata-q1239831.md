@@ -7,6 +7,8 @@ platforms: [pc, retro]
 genres: [puzzle]
 coverage_status: heritage
 wikidata_id: Q1239831
+published_by: /domains/games/orgs/us-gold
+developer: "Sierra Entertainment, Aackosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Donald_Duck%27s_Playground_Coverart.png"

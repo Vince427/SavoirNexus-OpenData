@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3130903
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/RidgeRacerVCover.jpg"

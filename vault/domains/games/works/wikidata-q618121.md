@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q618121
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Japan Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/Ape_Escape_2_Coverart.png"

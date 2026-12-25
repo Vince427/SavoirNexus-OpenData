@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q734758
+published_by: /domains/games/orgs/us-gold
+developer: "Atari Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8a/Gauntlet_game_flyer.png"

@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["action game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2453035
+published_by: /domains/games/orgs/agetec
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d2/PSPArmoredCoreFomulaOneFrontCover.jpg"

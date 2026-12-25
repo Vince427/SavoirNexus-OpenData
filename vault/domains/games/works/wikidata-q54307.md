@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q54307
+published_by: /domains/games/orgs/activision
+developer: "Factor 5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Rogue_squadron_2_Box.jpg"

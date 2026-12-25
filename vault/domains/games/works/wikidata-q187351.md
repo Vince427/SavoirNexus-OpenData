@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q187351
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Black Rock Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-05-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/297860/header.jpg"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1427606
+published_by: /domains/games/orgs/activision
+developer: "Raven Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Soldier_of_Fortune_Coverart.png"

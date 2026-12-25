@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q804859
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Baldur%27s_Gate_II_-_Shadows_of_Amn_Coverart.png"

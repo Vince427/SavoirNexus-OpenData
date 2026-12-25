@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1192794
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/Missile_Command_flyer.jpg"

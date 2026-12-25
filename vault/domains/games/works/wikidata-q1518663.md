@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1518663
 title: "Wacky Wheels"
@@ -9,6 +9,7 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q1518663
+published_by: /domains/games/orgs/3d-realms
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/358380/header.jpg"

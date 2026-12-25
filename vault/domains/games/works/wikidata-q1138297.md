@@ -11,6 +11,8 @@ genres_source: ["real-time strategy"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1138297
+published_by: /domains/games/orgs/square-enix
+developer: "Wargaming Seattle"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40100/header.jpg"

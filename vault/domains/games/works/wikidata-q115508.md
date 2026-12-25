@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q115508
+developer: "Bandai Namco Entertainment, Cygames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0d/The_Idolmaster_Cinderella_Girls_promo.jpg

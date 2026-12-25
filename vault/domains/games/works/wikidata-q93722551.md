@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q93722551
+published_by: /domains/games/orgs/raw-fury
+developer: "Out of the Blue"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-12-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1042490/header.jpg"

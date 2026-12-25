@@ -10,6 +10,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q392497
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Good Science Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/04/Kinect_Adventures_cover.jpg

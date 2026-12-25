@@ -11,6 +11,7 @@ genres_source: ["truck simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2066591
+developer: "SCS Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-13
 tags: [jeu, audited, simulation]

@@ -12,6 +12,7 @@ first_release: 2015-03-03
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/394510/header.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q16267719
+developer: "Arrowhead Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, action]
 observations:

@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q726167
+published_by: /domains/games/orgs/electronic-arts
+developer: "KnowWonder, Eurocom, EA Bright Light"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Harry_Potter_and_the_Chamber_of_Secrets_Coverart.png"

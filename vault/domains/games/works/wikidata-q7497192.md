@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7497192
+published_by: /domains/games/orgs/nintendo
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-12-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e7/Genei_Ibun_Roku_cover_art.jpg

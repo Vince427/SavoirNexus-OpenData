@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q392678
+published_by: /domains/games/orgs/tripwire-interactive
+developer: "Tripwire Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/35450/header.jpg"

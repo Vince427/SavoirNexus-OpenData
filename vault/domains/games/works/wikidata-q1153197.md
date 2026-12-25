@@ -9,6 +9,8 @@ genres: [hack-and-slash]
 genres_source: ["hack and slash"]
 coverage_status: heritage
 wikidata_id: Q1153197
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Devil_Kings.jpg"

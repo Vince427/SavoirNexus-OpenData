@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q68858557
+published_by: /domains/games/orgs/level-5
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2025-11-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2799860/header.jpg"

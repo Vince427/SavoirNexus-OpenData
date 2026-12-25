@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1079957
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/Martial_Champion_flyer.png"

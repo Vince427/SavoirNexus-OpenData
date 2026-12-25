@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1424444
+published_by: /domains/games/orgs/hewson-consultants
+developer: "Graftgold"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/Paradroid_cover.jpg"

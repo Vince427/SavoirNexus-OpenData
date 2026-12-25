@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q98097285
+developer: "Nicolas Julia, Adrien Montfort"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-01
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Logo_de_Sorare.png/960px-Logo_de_Sorare.png

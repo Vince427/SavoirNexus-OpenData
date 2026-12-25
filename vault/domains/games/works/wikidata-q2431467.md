@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2431467
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios Austin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-02-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/Turok-dinosaur_hunter_n64_cover.png"

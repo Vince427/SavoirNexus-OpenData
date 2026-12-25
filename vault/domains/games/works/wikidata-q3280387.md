@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q3280387
+published_by: /domains/games/orgs/bandai-namco
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-12-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Chubby_Cherub_Coverart.png"

@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1587638
+published_by: /domains/games/orgs/psygnosis
+developer: "FTL Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/Dungeon_Master_Box_Art.jpg"

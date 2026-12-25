@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q862524
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/68/Harry_Potter_and_the_Half-Blood_Prince_%28video_game%29.jpg

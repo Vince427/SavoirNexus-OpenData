@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["tennis video game"]
 coverage_status: heritage
 wikidata_id: Q2700588
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1, Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/98/Tennis_%28video_game%29.jpg"

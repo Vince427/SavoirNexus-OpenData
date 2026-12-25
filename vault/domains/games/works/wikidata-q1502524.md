@@ -11,6 +11,7 @@ genres_source: ["sim racing"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1502524
+developer: "SimBin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8600/header.jpg"

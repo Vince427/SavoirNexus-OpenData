@@ -11,6 +11,8 @@ genres_source: ["tennis video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2450773
+published_by: /domains/games/orgs/2k
+developer: "Indie Built"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/74/Topspin2_boxart.jpg

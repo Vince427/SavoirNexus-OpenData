@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2700150
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7c/Rhythm_Thief_and_the_Emperor%27s_Treasure.png

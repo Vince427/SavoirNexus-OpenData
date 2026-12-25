@@ -11,6 +11,7 @@ genres_source: ["post-apocalyptic video game", "first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2653011
+published_by: /domains/games/orgs/1c-company
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/91/You_Are_Empty.jpg

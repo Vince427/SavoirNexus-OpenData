@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1328117
 title: "MX vs. ATV Unleashed"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1328117
+published_by: /domains/games/orgs/thq
+developer: "Rainbow Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359220/header.jpg"

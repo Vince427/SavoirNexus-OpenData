@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q911619
+published_by: /domains/games/orgs/domark-software
+developer: "Domark Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-05-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/James_Bond_-_The_Duel_Coverart.png"

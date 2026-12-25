@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2473951
+published_by: /domains/games/orgs/thq
+developer: "Imagineering"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Adventures_of_Rocky_and_Bullwinkle_NES_box_art.jpg"

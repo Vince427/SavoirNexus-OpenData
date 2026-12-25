@@ -10,6 +10,8 @@ genres_source: ["sim racing"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1313644
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Polyphony Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/53/Tourist_Trophy_%28video_game%29.jpg

@@ -10,6 +10,8 @@ genres_source: ["roguelike"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q81650917
+published_by: /domains/games/orgs/the-pokemon-company
+developer: "Spike Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-03-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9e/Pok%C3%A9mon_Mystery_Dungeon_Rescue_Team_DX.jpg

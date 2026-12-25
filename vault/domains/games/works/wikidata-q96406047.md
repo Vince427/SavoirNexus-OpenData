@@ -9,6 +9,8 @@ genres_source: ["puzzle video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q96406047
+published_by: /domains/games/orgs/nintendo
+developer: "Genius Sonority"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/93/Pok%C3%A9mon_Caf%C3%A9_Mix_Cover_Art.jpg

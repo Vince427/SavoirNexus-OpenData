@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q167359
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Griptonite Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/46/DeadMansChest.jpg

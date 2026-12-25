@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["first-person shooter", "action game"]
 coverage_status: heritage
 wikidata_id: Q1956319
+published_by: /domains/games/orgs/the-3do-company
+developer: "New World Computing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7d/Legends_of_Might_and_Magic.jpg"

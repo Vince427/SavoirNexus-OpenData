@@ -12,6 +12,7 @@ first_release: 2018-10-17
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/header.jpg
 published_by: /domains/games/orgs/ludeon-studios
 wikidata_id: Q19581568
+developer: "Ludeon Studios"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, simulation, strategy]
 observations:

@@ -11,6 +11,7 @@ genres_source: ["chess video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q98109434
+developer: "Thunkspace"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-07-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1349230/header.jpg"

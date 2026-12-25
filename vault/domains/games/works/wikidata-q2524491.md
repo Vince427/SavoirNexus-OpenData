@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2524491
 title: "Darkstone"
@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2524491
+published_by: /domains/games/orgs/take-two
+developer: "Delphine Software International"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/320320/header.jpg"

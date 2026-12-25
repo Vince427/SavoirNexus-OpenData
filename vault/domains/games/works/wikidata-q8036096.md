@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q8036096
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Evolution Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/50/WRC-World_Rally_Championship.jpg"

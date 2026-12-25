@@ -9,6 +9,8 @@ genres_source: ["golf video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30607545
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Clap Hanz"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/93/Everybodys_Golf_2017.jpg

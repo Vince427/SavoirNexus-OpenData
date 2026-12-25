@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2093486
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/12/Ryu_ga_Gotoku_Kenzan%21_cover.png

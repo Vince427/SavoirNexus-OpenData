@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q769042
+published_by: /domains/games/orgs/nintendo
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b2/Mario_Party_8_NA_Box_Art.png

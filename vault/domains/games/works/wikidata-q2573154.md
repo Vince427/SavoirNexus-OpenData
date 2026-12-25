@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2573154
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d5/Uefaeuro2004vgcover.png"

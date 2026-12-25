@@ -11,6 +11,7 @@ genres_source: ["strategy video game", "casual game", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30931764
+developer: "Jutsu Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-02-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/503560/header.jpg"

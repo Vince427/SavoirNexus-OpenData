@@ -11,6 +11,7 @@ genres_source: ["puzzle-platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q489583
+developer: "Broken Rules"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/18700/header.jpg"

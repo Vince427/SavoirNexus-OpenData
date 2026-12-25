@@ -11,6 +11,8 @@ genres_source: ["action game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17182671
+published_by: /domains/games/orgs/marvelous
+developer: "GalaxyTrail"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-07-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/248310/header.jpg"

@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q67387574
+published_by: /domains/games/orgs/bandai-namco
+developer: "CyberConnect2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-01-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/851850/header.jpg"

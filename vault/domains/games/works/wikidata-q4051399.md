@@ -10,6 +10,8 @@ monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
 wikidata_id: Q4051399
+published_by: /domains/games/orgs/square-enix
+developer: "Eidos Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-02-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239160/header.jpg"

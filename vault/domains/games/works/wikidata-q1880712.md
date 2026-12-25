@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1880712
+published_by: /domains/games/orgs/playlogic-entertainment
+developer: "Creative Assembly Sofia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d4/Worldshift_tba.jpg

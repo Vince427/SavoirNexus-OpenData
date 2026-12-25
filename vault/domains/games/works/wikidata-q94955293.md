@@ -11,6 +11,7 @@ genres_source: ["survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q94955293
+developer: "Invader Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-09-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/842100/header.jpg"

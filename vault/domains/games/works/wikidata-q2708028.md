@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2708028
 title: "Sniper Elite"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q2708028
+published_by: /domains/games/orgs/bandai-namco
+developer: "Rebellion Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3700/header.jpg"

@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2907894
+published_by: /domains/games/orgs/thq
+developer: "Blue Tongue Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Nicktoons_Unite%21.jpg"

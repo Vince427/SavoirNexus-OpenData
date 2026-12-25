@@ -11,6 +11,7 @@ genres_source: ["role-playing video game", "tower defense"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q766077
+developer: "Chromatic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/65800/header.jpg"

@@ -10,6 +10,7 @@ genres_source: ["action game", "role-playing video game", "science fiction video
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q16267783
+developer: "Cygames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e5/Granblue_Fantasy_logo.png

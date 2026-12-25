@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2604256
+published_by: /domains/games/orgs/system-3
+developer: "Eutechnyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b0/Ferrari_Challenge_Cover.png

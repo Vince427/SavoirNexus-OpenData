@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q91501
+published_by: /domains/games/orgs/ljn
+developer: "Krome Studios Melbourne"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Back_to_the_Future_NES_cover.png"

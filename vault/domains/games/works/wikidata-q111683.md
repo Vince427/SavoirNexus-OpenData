@@ -10,6 +10,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q111683
+published_by: /domains/games/orgs/sega
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3c/Chromehounds.jpg

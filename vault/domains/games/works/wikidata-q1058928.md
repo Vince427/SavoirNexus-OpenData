@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel"]
 coverage_status: heritage
 wikidata_id: Q1058928
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e5/Silent-hill-gba-box-art.jpg"

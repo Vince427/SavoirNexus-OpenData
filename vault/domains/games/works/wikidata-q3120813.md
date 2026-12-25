@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3120813
 title: "Gunbird"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "video game with LGBT character", "vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q3120813
+developer: "Psikyo, Zerodiv, City Connection"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/379370/header.jpg"

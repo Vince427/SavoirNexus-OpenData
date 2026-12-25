@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "space opera v
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q737308
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-12-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1286830/header.jpg"

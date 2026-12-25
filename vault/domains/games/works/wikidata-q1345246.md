@@ -9,6 +9,7 @@ genres: [mmo, rpg, shooter]
 genres_source: ["massively multiplayer online role-playing game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1345246
+developer: "MindArk"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2a/Entropia_Universe_logo.png"

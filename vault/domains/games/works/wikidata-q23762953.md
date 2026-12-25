@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q23762953
+published_by: /domains/games/orgs/valve
+developer: "Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-04-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/450390/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q914334
 title: "Toki Tori"
@@ -9,6 +9,8 @@ genres: [platformer, puzzle]
 genres_source: ["puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q914334
+published_by: /domains/games/orgs/capcom
+developer: "Two Tribes"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/38700/header.jpg"

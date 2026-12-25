@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q226865
 title: "Fate"
@@ -9,6 +9,7 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q226865
+developer: "WildTangent"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246840/header.jpg"

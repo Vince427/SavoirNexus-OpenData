@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1892615
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Last_Battle.jpg"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2584289
+published_by: /domains/games/orgs/sega
+developer: "Sega Wow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/House_Of_The_Dead_2%2C_Thelogo.png"

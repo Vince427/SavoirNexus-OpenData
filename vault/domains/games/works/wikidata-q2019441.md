@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2019441
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-07-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/Saturday_Night_Slam_Masters_arcade_flyer_Capcom.jpg"

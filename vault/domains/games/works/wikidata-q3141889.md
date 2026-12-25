@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3141889
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Pacnrollbox.jpg"

@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1872394
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/Rickdangerousboxart.jpg"

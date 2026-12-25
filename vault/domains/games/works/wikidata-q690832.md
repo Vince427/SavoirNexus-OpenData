@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "real-time tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q690832
+published_by: /domains/games/orgs/nintendo
+developer: "Kuju Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f0/Battalion_Wars_2.jpg

@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1255555
+published_by: /domains/games/orgs/bigpoint
+developer: "Bigpoint GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-08-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2067850/header.jpg"

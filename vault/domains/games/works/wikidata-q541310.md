@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "role-playing 
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q541310
+published_by: /domains/games/orgs/nexon
+developer: "devCAT Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212160/header.jpg"

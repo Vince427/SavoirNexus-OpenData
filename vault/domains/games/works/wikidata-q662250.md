@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q662250
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Japan Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3d/Loco_Roco_2.jpg

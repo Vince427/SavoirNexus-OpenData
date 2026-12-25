@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q310003
 title: "Killer7"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q310003
+published_by: /domains/games/orgs/capcom
+developer: "Grasshopper Manufacture"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/868520/header.jpg"

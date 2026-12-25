@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1315886
 title: "Impossible Creatures"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1315886
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Relic Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/324680/header.jpg"

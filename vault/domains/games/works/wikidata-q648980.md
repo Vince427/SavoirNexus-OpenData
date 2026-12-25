@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q648980
+published_by: /domains/games/orgs/electronic-arts
+developer: "Spicy Horse"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/19680/header.jpg"

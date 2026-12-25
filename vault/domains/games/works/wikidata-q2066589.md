@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2066589
+published_by: /domains/games/orgs/vivendi-games
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Ice_Age_2_The_Meltdown_%28video_game%29.jpg

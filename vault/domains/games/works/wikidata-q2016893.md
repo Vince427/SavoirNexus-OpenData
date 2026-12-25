@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["American football video game"]
 coverage_status: heritage
 wikidata_id: Q2016893
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/TouchDownFever_arcadeflyer.png"

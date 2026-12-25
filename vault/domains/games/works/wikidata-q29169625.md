@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "hack and slash", "gacha game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q29169625
+published_by: /domains/games/orgs/hoyoverse
+developer: "miHoYo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-10-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671200/header.jpg"

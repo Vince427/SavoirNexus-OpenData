@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1060037
+published_by: /domains/games/orgs/nintendo
+developer: "Next Level Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/50/Mario_Strikers_Charged.jpg

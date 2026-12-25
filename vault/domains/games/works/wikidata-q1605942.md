@@ -8,6 +8,8 @@ genres: [action, fighting]
 genres_source: ["action game", "fighting game"]
 coverage_status: heritage
 wikidata_id: Q1605942
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Incognito Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8b/WarofthemonstersPS2.jpg"

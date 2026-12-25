@@ -11,6 +11,8 @@ genres_source: ["real-time strategy"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q791418
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Phenomic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24760/header.jpg"

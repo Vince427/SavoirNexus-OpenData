@@ -10,6 +10,8 @@ genres_source: ["strategy video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q27890265
+published_by: /domains/games/orgs/google
+developer: "Google"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-10-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/21/Magic_Cat_Academy_Title_Screen.jpg

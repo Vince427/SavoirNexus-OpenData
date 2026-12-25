@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["platformer", "action game"]
 coverage_status: heritage
 wikidata_id: Q2534019
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Imagineering"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Bart_world_front.jpg"

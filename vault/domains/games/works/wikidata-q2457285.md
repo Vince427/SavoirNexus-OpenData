@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2457285
+published_by: /domains/games/orgs/nintendo
+developer: "Arika"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f3/Dr._Mario_Online_Rx_Logo.PNG

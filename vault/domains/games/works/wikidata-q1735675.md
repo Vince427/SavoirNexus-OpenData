@@ -11,6 +11,7 @@ genres_source: ["eroge", "visual novel"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1735675
+developer: "Four Leaf Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3068300/header.jpg"

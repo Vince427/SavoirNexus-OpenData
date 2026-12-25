@@ -11,6 +11,8 @@ genres_source: ["fighting game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1299648
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e2/MKAPS2.jpg

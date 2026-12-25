@@ -11,6 +11,8 @@ genres_source: ["action game", "stealth game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3320085
+published_by: /domains/games/orgs/majesco-entertainment
+developer: "Pocketwatch Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/113020/header.jpg"

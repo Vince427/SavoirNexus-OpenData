@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2083777
+published_by: /domains/games/orgs/activision
+developer: "Activision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Sega_Genesis_Pitfall_-_The_Mayan_Adventure_cover_art.jpg"

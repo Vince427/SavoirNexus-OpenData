@@ -12,6 +12,7 @@ first_release: 2020-05-13
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548430/header.jpg
 published_by: /domains/games/orgs/coffee-stain-publishing
 wikidata_id: Q55381944
+developer: "Ghost Ship Games"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "DRG"

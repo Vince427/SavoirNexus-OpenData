@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1129937
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/PN03NTSCcover.jpg"

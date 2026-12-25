@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q890065
+published_by: /domains/games/orgs/midway-games
+developer: "Rockstar North"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Body_Harvest.jpg"

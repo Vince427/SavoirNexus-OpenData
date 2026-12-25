@@ -10,6 +10,8 @@ genres_source: ["augmented reality", "racing video game", "kart racing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q98844808
+published_by: /domains/games/orgs/nintendo
+developer: "Velan Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-10-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f5/Mario_Kart_Live_Home_Circuit.jpeg

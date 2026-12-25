@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q64024095
+developer: "GrizzlyGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-04-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1046030/header.jpg"

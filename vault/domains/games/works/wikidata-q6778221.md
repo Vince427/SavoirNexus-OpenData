@@ -11,6 +11,8 @@ genres_source: ["fighting game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q6778221
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-09-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f3/Marvel_vs._Capcom_Origins_Promo_Art.png

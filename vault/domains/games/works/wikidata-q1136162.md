@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1136162
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Studios – Los Angeles"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b1/TNA_iMPACT%21.jpg

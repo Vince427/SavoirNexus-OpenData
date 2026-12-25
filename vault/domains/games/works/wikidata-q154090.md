@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q154090
+published_by: /domains/games/orgs/atari
+developer: "Troika Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/The_Temple_of_Elemental_Evil_Coverart.png"

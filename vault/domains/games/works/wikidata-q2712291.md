@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2712291
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d4/FIFA95_coverart.jpg"

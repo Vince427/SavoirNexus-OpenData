@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2362073
 title: "Dr. Robotnik's Mean Bean Machine"
@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2362073
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34286/header.jpg"

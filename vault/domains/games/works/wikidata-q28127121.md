@@ -10,6 +10,8 @@ genres_source: ["first-person shooter", "massively multiplayer online role-playi
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q28127121
+published_by: /domains/games/orgs/madfinger-games
+developer: "Madfinger Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-22
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Shadowgun_Legends.jpg/960px-Shadowgun_Legends.jpg

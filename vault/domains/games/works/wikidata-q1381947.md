@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1381947
 title: "EverQuest II"
@@ -9,6 +9,8 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1381947
+published_by: /domains/games/orgs/daybreak-game-company
+developer: "Daybreak Game Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201230/header.jpg"

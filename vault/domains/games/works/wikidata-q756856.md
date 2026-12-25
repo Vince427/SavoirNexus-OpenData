@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q756856
 title: "Hitman : Tueur à gages"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q756856
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "IO Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6900/header.jpg"

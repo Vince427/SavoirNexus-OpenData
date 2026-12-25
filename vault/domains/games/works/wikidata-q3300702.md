@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q3300702
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/Kill.switch_Coverart.jpg"

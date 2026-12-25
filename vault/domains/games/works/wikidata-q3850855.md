@@ -9,6 +9,7 @@ genres_source: ["role-playing video game", "science fiction video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3850855
+published_by: /domains/games/orgs/electronic-arts
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3e/Mass_Effect_Infiltrator_Icon.png

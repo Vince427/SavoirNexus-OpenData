@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2575788
+published_by: /domains/games/orgs/epic-games
+developer: "Chair Entertainment, Epic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-12-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ab/Infinity_Blade_Icon.png

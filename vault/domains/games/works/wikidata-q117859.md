@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q117859
+published_by: /domains/games/orgs/southpeak-games
+developer: "Frozenbyte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-07-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/35700/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["fighting game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2561727
+published_by: /domains/games/orgs/konami
+developer: "Eighting"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/74/Castlevania_Judgement.jpg

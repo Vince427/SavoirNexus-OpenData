@@ -11,6 +11,8 @@ genres_source: ["crossover fiction", "science fiction video game", "3D fighting 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1168536
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja, Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/Art_cover_of_Dead_or_Alive_5.png

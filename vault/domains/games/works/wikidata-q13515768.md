@@ -9,6 +9,8 @@ genres_source: ["puzzle video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q13515768
+published_by: /domains/games/orgs/rovio-entertainment
+developer: "Rovio Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-02-13
 cover_url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Angry_Birds_Friends_logo.png

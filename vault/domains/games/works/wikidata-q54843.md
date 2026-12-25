@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q54843
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/95/Star_Wars_Obi_Wan_x-box_cover.jpg"

@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q23647157
+published_by: /domains/games/orgs/versus-evil
+developer: "Stoic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-04-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281640/header.jpg"

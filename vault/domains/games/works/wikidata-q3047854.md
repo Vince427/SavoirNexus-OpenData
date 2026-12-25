@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3047854
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1842984/header.jpg"

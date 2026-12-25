@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17163279
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-02-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/22/Kirby_and_the_rainbow_curse_art.jpg

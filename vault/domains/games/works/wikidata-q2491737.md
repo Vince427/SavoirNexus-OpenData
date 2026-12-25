@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2491737
+published_by: /domains/games/orgs/infogrames
+developer: "Winning Entertainment Group"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-06-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/S.C.A.T._-_Special_Cybernetic_Attack_Team_%28game_box_art%29.jpg"

@@ -11,6 +11,8 @@ genres_source: ["simulation video game", "fumblecore"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q12496422
+published_by: /domains/games/orgs/valve
+developer: "Bossa Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233720/header.jpg"

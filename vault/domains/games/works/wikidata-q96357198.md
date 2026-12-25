@@ -10,6 +10,8 @@ genres_source: ["simulation video game", "rail shooter", "photography game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q96357198
+published_by: /domains/games/orgs/nintendo
+developer: "Bandai Namco Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-04-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f1/Newpokemonsnap.png

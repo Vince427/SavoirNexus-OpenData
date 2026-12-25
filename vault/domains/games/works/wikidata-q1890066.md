@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1890066
 title: "N"
@@ -9,6 +9,7 @@ genres: [action, platformer, puzzle]
 genres_source: ["action game", "puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1890066
+developer: "Metanet Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230270/header.jpg"

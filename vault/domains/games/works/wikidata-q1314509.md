@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "harem", "bishōjo game", "dating sim", "eroge"]
 coverage_status: heritage
 wikidata_id: Q1314509
+developer: "Leaf"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-05-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b9/ToHeart_cover_art.jpg"

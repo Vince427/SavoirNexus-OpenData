@@ -11,6 +11,8 @@ genres_source: ["action game", "beat 'em up", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2628757
+published_by: /domains/games/orgs/activision
+developer: "Underground Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-05-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a2/X-Men_-_The_Official_Game_Coverart.png

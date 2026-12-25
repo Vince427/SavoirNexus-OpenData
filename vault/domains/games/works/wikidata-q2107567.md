@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2107567
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-11-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/41/Clu_Clu_Land_Cover.jpg"

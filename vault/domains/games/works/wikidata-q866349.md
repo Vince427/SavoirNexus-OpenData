@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q866349
 title: "Dungeon Siege"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q866349
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Wargaming Seattle"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39190/header.jpg"

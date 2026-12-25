@@ -11,6 +11,7 @@ genres_source: ["first-person shooter", "tactical shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1517369
+developer: "Tripwire Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1200/header.jpg"

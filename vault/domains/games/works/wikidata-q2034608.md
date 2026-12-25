@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2034608
 title: "Zero Tolerance"
@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["action game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2034608
+published_by: /domains/games/orgs/accolade
+developer: "Technopop"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1257930/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2352386
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "AWE Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39620/header.jpg"

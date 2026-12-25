@@ -2,6 +2,7 @@
 type: game
 id: call-of-duty-mobile
 wikidata_id: Q64029241
+developer: "TiMi Studio Group"
 title: "Call of Duty: Mobile"
 lang: fr
 platforms: [ios, android, pc]

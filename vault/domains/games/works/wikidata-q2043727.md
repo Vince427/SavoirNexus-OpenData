@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2043727
 title: "Simon the Sorcerer"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q2043727
+developer: "Adventure Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-09-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/674150/header.jpg"

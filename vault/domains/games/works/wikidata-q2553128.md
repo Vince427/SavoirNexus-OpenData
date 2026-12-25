@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [board-game]
 coverage_status: heritage
 wikidata_id: Q2553128
+published_by: /domains/games/orgs/nintendo
+developer: "Silverball Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/55/Metroid_Prime_Pinball.jpg"

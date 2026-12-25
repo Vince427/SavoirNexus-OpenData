@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2708114
+published_by: /domains/games/orgs/activision
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f1/GoldenEye_007_2010_remake_box_art.png

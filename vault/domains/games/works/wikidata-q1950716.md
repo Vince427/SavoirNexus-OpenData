@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1950716
+published_by: /domains/games/orgs/irem
+developer: "Compile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-02-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/TGL_Box.jpg"

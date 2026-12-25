@@ -7,6 +7,8 @@ platforms: [arcade, nintendo-switch, pc]
 genres: [adventure]
 coverage_status: heritage
 wikidata_id: Q2747251
+published_by: /domains/games/orgs/philips
+developer: "American Laser Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/Mad_Dog_McCree_arcade_flyer.jpg"

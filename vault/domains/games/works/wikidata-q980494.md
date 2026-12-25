@@ -8,6 +8,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q980494
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c5/UEFA_Euro_2000_-_EA_Sports.jpg"

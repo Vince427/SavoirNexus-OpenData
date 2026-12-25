@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2393985
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Technology"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4c/Mario_vs._Donkey_Kong_-_Minis_March_Again_Coverart.png

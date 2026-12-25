@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q635706
+published_by: /domains/games/orgs/electronic-arts
+developer: "Infogrames, White Park Bay Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/V-Rally_Coverart.png"

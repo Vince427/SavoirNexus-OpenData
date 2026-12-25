@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2160091
 title: "Alien Storm"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up", "science fiction video game", "shooting gallery game"]
 coverage_status: heritage
 wikidata_id: Q2160091
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34315/header.jpg"

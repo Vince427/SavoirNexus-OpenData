@@ -9,6 +9,8 @@ genres: [adventure, horror, survival]
 genres_source: ["survival horror", "psychological horror fiction", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q2465338
+published_by: /domains/games/orgs/agetec
+developer: "Human Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/Clocktowerghostheadasi7ll1.jpg"

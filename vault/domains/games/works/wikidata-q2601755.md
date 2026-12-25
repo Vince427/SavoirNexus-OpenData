@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2601755
 title: "SNK vs. Capcom: SVC Chaos"
@@ -9,6 +9,8 @@ genres: [action, fighting]
 genres_source: ["action game", "fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2601755
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2442380/header.jpg"

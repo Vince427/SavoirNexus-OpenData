@@ -11,6 +11,8 @@ genres_source: ["simulation video game", "minigame"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1367120
+published_by: /domains/games/orgs/taito
+developer: "Cooking Mama Limited"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/87/Cooking_Mama.JPG

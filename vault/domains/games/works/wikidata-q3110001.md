@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q3110001
+published_by: /domains/games/orgs/midway-games
+developer: "Radical Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e6/JackieChanStuntmaster.jpg"

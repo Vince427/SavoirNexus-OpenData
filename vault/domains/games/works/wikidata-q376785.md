@@ -9,6 +9,7 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q376785
+developer: "Aisystem Tokyo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-05-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/F-1_Hero_MD.jpg"

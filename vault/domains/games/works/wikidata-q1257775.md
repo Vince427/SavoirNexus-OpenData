@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1257775
+published_by: /domains/games/orgs/vivendi-games
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/Crash_Twinsanity_North_American_PS2_cover.jpg"

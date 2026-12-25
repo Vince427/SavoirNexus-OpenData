@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q7578980
+published_by: /domains/games/orgs/thq
+developer: "Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e8/Spongebob_Squarepants_-_Revenge_of_the_Flying_Dutchman_Coverart.png"

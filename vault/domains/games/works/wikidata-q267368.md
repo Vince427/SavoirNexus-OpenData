@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q267368
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/UN_Squadron_game_flyer.png"

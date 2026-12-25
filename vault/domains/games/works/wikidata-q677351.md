@@ -11,6 +11,8 @@ genres_source: ["beat 'em up", "action-adventure game", "nonlinear gameplay", "s
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q677351
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48190/header.jpg"

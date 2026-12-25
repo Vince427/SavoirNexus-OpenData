@@ -11,6 +11,8 @@ genres_source: ["racing video game", "stunt racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q430080
+published_by: /domains/games/orgs/nintendo
+developer: "Monster Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b9/Excite_Truck_Coverart.png

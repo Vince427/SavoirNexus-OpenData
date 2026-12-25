@@ -11,6 +11,8 @@ genres_source: ["4X", "grand strategy wargame", "turn-based strategy video game"
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q74705108
+published_by: /domains/games/orgs/sega
+developer: "Amplitude Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-08-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1124300/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q24071
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Bigbig Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f7/MotorStorm_Arctic_Edge.jpg

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shooter game", "scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q2825607
+published_by: /domains/games/orgs/snk
+developer: "Video System"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f2/Aero_Fighters_2_arcade_flyer.jpg"

@@ -9,6 +9,8 @@ genres: [action, hack-and-slash, rpg]
 genres_source: ["role-playing video game", "action role-playing game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q650804
+published_by: /domains/games/orgs/hudson-soft
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-03-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ae/TurboGrafx-16_Dungeon_Explorer_cover_art.jpg"

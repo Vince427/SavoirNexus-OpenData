@@ -12,6 +12,7 @@ first_release: 2020-03-19
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/feaf8293bcd2d078422faa547bc0d707c08f606e/header.jpg?t=1783432602
 published_by: /domains/games/orgs/bethesda-softworks
 wikidata_id: Q55662649
+developer: "id Software"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

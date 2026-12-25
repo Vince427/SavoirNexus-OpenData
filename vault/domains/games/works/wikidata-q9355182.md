@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q9355182
+developer: "Metropolis Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-02-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Tajemnica_Statuetki_cover.jpg"

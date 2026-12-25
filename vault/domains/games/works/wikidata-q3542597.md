@@ -9,6 +9,8 @@ genres: [fighting, platformer]
 genres_source: ["beat 'em up", "platformer", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q3542597
+published_by: /domains/games/orgs/data-east
+developer: "Data East"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-05-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Two_Crude_Arcade_Flyer.png"

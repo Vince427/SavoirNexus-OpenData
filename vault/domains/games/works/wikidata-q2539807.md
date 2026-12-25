@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2539807
+published_by: /domains/games/orgs/activision
+developer: "Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2b/Tony-hawk-ground.JPG

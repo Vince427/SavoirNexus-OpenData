@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q3477465
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-12-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Section_Z_%28brochure%29.png"

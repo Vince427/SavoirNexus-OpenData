@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["ice hockey video game"]
 coverage_status: heritage
 wikidata_id: Q603874
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development, Nintendo Research & Development 2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3d/Icehockeyvideogame.jpg"

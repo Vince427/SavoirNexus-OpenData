@@ -11,6 +11,7 @@ genres_source: ["survival horror", "horror video game", "parody video game", "sa
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q54882623
+developer: "Micah McGonigal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/13/Baldis_Basics_in_Education_and_Learining_cover_art.webp

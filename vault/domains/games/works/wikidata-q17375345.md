@@ -11,6 +11,8 @@ genres_source: ["beat 'em up", "action game", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17375345
+published_by: /domains/games/orgs/activision
+developer: "PlatinumGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-10-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281690/header.jpg"

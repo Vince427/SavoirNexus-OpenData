@@ -8,6 +8,8 @@ genres: [simulation]
 genres_source: ["tank simulation game"]
 coverage_status: heritage
 wikidata_id: Q4046400
+published_by: /domains/games/orgs/agetec
+developer: "Enterbrain"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Panzer_Front.jpg"

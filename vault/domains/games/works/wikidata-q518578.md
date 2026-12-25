@@ -10,6 +10,8 @@ genres_source: ["role-playing video game", "action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q518578
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Blueside"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f5/Kingdom_Under_Fire_Circle_of_Doom_Xbox_360_Game_Cover.jpg

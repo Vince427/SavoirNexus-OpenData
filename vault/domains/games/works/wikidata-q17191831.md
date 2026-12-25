@@ -11,6 +11,7 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17191831
+developer: "Inti Creates"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-08-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388800/header.jpg"

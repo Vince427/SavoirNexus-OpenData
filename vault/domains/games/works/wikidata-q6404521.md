@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q6404521
+published_by: /domains/games/orgs/irem
+developer: "Irem"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-10-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/KaiketsuYanchamaru_arcadeflyer.png"

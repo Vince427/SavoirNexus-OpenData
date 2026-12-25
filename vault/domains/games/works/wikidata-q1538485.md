@@ -7,6 +7,8 @@ platforms: [nintendo-switch, pc, retro]
 genres: [sports, board-game]
 coverage_status: heritage
 wikidata_id: Q1538485
+published_by: /domains/games/orgs/activision
+developer: "Neversoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/41/Tony_Hawk%27s_Pro_Skater_2_cover.png"

@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q665733
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/97/Harry_potter_and_the_deathly_hallows_part_1_game_final_cover.jpg

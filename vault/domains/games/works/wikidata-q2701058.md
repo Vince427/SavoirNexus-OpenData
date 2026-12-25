@@ -11,6 +11,7 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2701058
+published_by: /domains/games/orgs/disney-interactive-studios
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-22
 cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/b/b3/Where%27s_My_Water_logo.svg/960px-Where%27s_My_Water_logo.svg.png

@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2463353
+published_by: /domains/games/orgs/microids
+developer: "Kheops Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289840/header.jpg"

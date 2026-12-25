@@ -11,6 +11,8 @@ genres_source: ["action game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1241633
+published_by: /domains/games/orgs/nintendo
+developer: "Paon DP"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-08-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/43/DK_Jungle_Climber.PNG

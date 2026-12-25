@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2088538
+published_by: /domains/games/orgs/konami
+developer: "M2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/92/Contra_ReBirth_Coverart.png

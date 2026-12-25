@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5976694
+published_by: /domains/games/orgs/nintendo
+developer: "Vanpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-08-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/55/Irozuki_Tingle_no_Koi_no_Balloon_Trip.jpg

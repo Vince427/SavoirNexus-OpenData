@@ -8,6 +8,8 @@ genres: [action, adventure, rpg]
 genres_source: ["action-adventure game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3110022
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Golden_Axe_Warrior.PNG"

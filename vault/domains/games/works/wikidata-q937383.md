@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q937383
 title: "Fear Effect"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "cyberpunk video game", "LGBT-themed video game"]
 coverage_status: heritage
 wikidata_id: Q937383
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Kronos Digital Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3504570/header.jpg"

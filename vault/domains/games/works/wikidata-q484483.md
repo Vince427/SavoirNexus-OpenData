@@ -10,6 +10,7 @@ genres_source: ["harem", "visual novel", "eroge", "romance adventure game", "bis
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q484483
+developer: "Feng"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1a/Hoshikaka_game_cover.jpg

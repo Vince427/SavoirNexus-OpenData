@@ -8,6 +8,8 @@ genres: [action, simulation]
 genres_source: ["action game", "simulation video game", "flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2558736
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Ac04box.jpg"

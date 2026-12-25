@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2741554
+published_by: /domains/games/orgs/bandai-namco
+developer: "Nex Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3f/Time_Crisis_4_Flyer.jpg

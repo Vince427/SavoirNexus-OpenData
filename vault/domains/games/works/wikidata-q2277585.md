@@ -8,6 +8,8 @@ genres: [action, rpg, simulation]
 genres_source: ["action role-playing game", "video game with LGBT character", "dark fantasy video game", "combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q2277585
+published_by: /domains/games/orgs/square-enix
+developer: "Cavia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Drakengard_2_Coverart.png"

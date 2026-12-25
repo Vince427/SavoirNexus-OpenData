@@ -11,6 +11,7 @@ genres_source: ["first-person shooter", "cyberpunk video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2340125
+developer: "Zombie Studios, Hardsuit Labs"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-04-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/209870/header.jpg"

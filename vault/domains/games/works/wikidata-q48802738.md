@@ -11,6 +11,8 @@ genres_source: ["action game", "hack and slash", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q48802738
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei Tecmo Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601050/header.jpg"

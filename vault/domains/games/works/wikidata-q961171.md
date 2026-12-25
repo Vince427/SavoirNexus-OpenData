@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q961171
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "LightBox Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-05-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7b/Starhawk_coverart.jpg

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shooter game"]
 coverage_status: heritage
 wikidata_id: Q2862835
+published_by: /domains/games/orgs/the-3do-company
+developer: "The 3DO Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/Army_Men_Air_Attack_cover_art.jpg"

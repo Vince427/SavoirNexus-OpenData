@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2343381
 title: "Call to Power II"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2343381
+published_by: /domains/games/orgs/activision
+developer: "Activision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/572050/header.jpg"

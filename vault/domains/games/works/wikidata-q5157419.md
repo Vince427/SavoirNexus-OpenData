@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [strategy]
 coverage_status: heritage
 wikidata_id: Q5157419
+published_by: /domains/games/orgs/strategic-simulations
+developer: "Strategic Simulations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/65/Computer_Bismarck_game_cover.jpg"

@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1622605
+published_by: /domains/games/orgs/atari
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Tactical_Ops_AoT_cover.jpg"

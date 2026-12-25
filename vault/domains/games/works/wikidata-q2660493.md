@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2660493
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/SaGa_Frontier_2_cover.jpg"

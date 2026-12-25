@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q633461
+published_by: /domains/games/orgs/electronic-arts
+developer: "Acclaim Studios London"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/FIFA_96_cover.jpg"

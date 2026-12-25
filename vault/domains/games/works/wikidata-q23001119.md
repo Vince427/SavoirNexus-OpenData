@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q23001119
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-10-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/be/Paper_Mario_Color_Splash.jpg

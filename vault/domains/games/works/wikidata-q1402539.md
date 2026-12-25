@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q1402539
+published_by: /domains/games/orgs/ubisoft
+developer: "Red Storm Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/GhostRecon2SSCover.jpg"

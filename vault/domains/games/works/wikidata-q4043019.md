@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4043019
+published_by: /domains/games/orgs/paradox-interactive
+developer: "NeocoreGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/42920/header.jpg"

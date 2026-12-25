@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "hack and slash"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q5267229
+published_by: /domains/games/orgs/nintendo
+developer: "Tomonobu Itagaki"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5a/Devils_Third_boxart.jpg

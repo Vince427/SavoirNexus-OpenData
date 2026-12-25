@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up", "rail shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2732145
+published_by: /domains/games/orgs/nintendo
+developer: "Treasure"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7b/SinPunishmentStarSuccessorBox.jpg

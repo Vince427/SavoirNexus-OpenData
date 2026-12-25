@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2239210
 title: "Sonic the Hedgehog Spinball"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "pinball video game"]
 coverage_status: heritage
 wikidata_id: Q2239210
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34313/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "stealth game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1950734
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft, Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9d/Tom_Clancy%27s_Splinter_Cell_-_Essentials.jpg

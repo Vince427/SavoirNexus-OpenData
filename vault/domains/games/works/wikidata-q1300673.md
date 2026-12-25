@@ -9,6 +9,8 @@ genres: [action, adventure, fighting, platformer]
 genres_source: ["action-adventure game", "beat 'em up", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1300673
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Mortal_Kombat_Mythologies.jpg"

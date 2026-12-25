@@ -10,6 +10,7 @@ monetization_model: premium
 coverage_status: audited
 first_release: 2024-02-20
 wikidata_id: Q124357469
+developer: "LocalThunk"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0)"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg

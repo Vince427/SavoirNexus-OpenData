@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["real-time strategy", "tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2295559
+published_by: /domains/games/orgs/nintendo
+developer: "Quest"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/OgreBattle64.jpg"

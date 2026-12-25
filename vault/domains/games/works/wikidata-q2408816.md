@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2408816
+developer: "Akira Toriyama"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/36/Dbo_keyv1.jpg

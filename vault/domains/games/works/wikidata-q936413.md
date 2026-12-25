@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q936413
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Donkey_Kong_Jungle_Beat_Coverart.jpg"

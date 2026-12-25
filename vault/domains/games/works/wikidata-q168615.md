@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [sports, board-game]
 coverage_status: heritage
 wikidata_id: Q168615
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-02-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/1080snowboardingbox.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3178375
 title: "Original War"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q3178375
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Altar Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/235320/header.jpg"

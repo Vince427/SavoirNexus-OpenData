@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q268616
 title: "Metin2"
@@ -9,6 +9,7 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q268616
+published_by: /domains/games/orgs/gameforge
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550900/header.jpg"

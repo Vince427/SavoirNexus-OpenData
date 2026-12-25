@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q5576952
+developer: "22Cans"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-09-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/232810/header.jpg"

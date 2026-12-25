@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q457957
+published_by: /domains/games/orgs/epyx
+developer: "Epyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Impossible_Mission_Coverart.png"

@@ -11,6 +11,8 @@ genres_source: ["flight simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1995146
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Xbox Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/314160/header.jpg"

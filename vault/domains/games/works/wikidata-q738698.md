@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q738698
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Tecmo, Koei Tecmo Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-03-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Bombjack.png"

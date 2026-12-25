@@ -11,6 +11,8 @@ genres_source: ["construction and management simulation"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2700360
+published_by: /domains/games/orgs/marvelous
+developer: "Marvelous Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b0/Harvest_Moon_-_Tree_of_Tranquility_Coverart.png

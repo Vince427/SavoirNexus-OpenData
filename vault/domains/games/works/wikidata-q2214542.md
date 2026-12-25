@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["business simulation game", "truck simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2214542
+published_by: /domains/games/orgs/1c-company
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-07
 cover_url: "https://upload.wikimedia.org/wikipedia/ru/b/b3/%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B1%D0%BE%D0%B9%D1%89%D0%B8%D0%BA%D0%B8_2_%288.1%29.jpg"

@@ -10,6 +10,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q54936079
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Cube"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-10-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6c/Super_Mario_Party.jpg

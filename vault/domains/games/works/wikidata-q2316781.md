@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["life simulation game"]
 coverage_status: heritage
 wikidata_id: Q2316781
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/The_Urbz_-_Sims_in_the_City_Coverart.png"

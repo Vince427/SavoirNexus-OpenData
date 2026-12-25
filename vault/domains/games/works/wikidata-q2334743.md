@@ -11,6 +11,8 @@ genres_source: ["3D fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2334743
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-07-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c0/Virtua_Fighter_5_Box_Art.jpg

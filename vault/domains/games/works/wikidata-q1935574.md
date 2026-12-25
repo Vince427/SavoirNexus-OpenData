@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1935574
 title: "Rise of the Triad"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1935574
+published_by: /domains/games/orgs/3d-realms
+developer: "Apogee Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/358410/header.jpg"

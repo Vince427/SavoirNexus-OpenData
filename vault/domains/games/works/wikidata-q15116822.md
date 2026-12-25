@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q15116822
 title: "Tom Clancy's Ghost Recon"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q15116822
+published_by: /domains/games/orgs/ubisoft
+developer: "Red Storm Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15300/header.jpg"

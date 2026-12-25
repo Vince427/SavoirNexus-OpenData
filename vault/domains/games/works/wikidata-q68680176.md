@@ -11,6 +11,7 @@ genres_source: ["action game", "action-adventure game", "roguelike", "falling-sa
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q68680176
+developer: "Nolla Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-09-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/881100/header.jpg"

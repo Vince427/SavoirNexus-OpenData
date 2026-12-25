@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q4021199
+published_by: /domains/games/orgs/activision
+developer: "Backbone Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-05-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/X-Men_-_Wolverine%27s_Rage_Coverart.png"

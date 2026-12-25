@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "third-person shooter", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q3407123
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Drath_ProjectEden_10382543.jpg"

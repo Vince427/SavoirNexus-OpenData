@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "cyberpunk video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q6888602
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/36/Modern_Combat_4.jpg

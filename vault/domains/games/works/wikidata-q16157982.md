@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q16157982
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ee/Iron_Man_3_The_Official_Game_logo.jpg

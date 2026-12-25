@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1750895
+published_by: /domains/games/orgs/electronic-arts
+developer: "Tilted Mill Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b8/SimCity_Societies_Coverart.jpg

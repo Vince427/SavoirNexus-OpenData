@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q3334242
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bc/NBA_Live_2003_cover.jpg"

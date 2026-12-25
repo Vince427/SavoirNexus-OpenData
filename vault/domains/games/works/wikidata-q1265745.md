@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1265745
+published_by: /domains/games/orgs/square-enix
+developer: "Obsidian Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39160/header.jpg"

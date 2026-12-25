@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "crossover fiction", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2444666
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Virgin Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/Robocop_versus_Terminator_cover.jpg"

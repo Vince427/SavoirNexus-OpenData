@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q596631
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Dune2_BOD.jpg"

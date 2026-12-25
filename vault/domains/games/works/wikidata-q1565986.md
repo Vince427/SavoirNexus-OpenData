@@ -11,6 +11,8 @@ genres_source: ["sports video game", "racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1565986
+published_by: /domains/games/orgs/activision
+developer: "Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c7/Tony_Hawk%27s_Downhill_Jam_Coverart.png

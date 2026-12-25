@@ -11,6 +11,7 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1997094
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e2/Pro_Evolution_Soccer_2011_3D.jpg

@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q166394
+developer: "Gravity Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381990/header.jpg"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q843547
+published_by: /domains/games/orgs/sega
+developer: "G.rev"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/69/Under_Defeat_arcade_flyer.jpg"

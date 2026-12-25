@@ -11,6 +11,8 @@ genres_source: ["action game", "platformer", "fighting game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q22262001
+published_by: /domains/games/orgs/ubisoft
+developer: "Blue Mammoth Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/291550/header.jpg"

@@ -9,6 +9,8 @@ genres: [action, adventure, puzzle]
 genres_source: ["action-adventure game", "puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2319782
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Curse_of_Enchantia_box_artwork.png"

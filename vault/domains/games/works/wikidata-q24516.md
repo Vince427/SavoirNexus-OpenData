@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q24516
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-07-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/41/FE_New_Mystery_cover_art.png

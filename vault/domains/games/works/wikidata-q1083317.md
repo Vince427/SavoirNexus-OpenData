@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1083317
+published_by: /domains/games/orgs/domark-software
+developer: "Sports Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Championship_Manager_Coverart.png"

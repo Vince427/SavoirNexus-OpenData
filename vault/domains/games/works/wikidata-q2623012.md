@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2623012
+published_by: /domains/games/orgs/data-east
+developer: "Data East"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c5/Bumpnjump_arcadeflyer.PNG"

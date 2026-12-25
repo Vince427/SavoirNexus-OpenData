@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2412998
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Clap Hanz"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/76/Everybodys_golf_5_cover.jpg

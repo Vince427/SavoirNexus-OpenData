@@ -10,6 +10,8 @@ genres_source: ["role-playing video game", "turn-based Japanese role-playing gam
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2083917
+published_by: /domains/games/orgs/square-enix
+developer: "Silicon Studio, Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/be/BDFF_Logo.jpg

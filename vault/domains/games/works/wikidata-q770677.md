@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q770677
+published_by: /domains/games/orgs/sega
+developer: "Sega Racing Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/39/Sega_Rally_Revo_%28XB360_USA%29.PNG

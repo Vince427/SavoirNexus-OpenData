@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1247366
+published_by: /domains/games/orgs/2k
+developer: "The Collective"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-05-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b6/The_Da_Vinci_Code.jpg

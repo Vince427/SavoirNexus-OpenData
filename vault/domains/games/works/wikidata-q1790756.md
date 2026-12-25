@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1790756
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d7/SODBoxhot.jpg"

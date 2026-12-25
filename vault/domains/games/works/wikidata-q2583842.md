@@ -9,6 +9,8 @@ genres: [action, adventure, fighting]
 genres_source: ["action-adventure game", "action game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2583842
+published_by: /domains/games/orgs/activision
+developer: "Blizzard Albany, Treyarch, Beenox"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Ultimate_Spider-Man_boxart.jpg"

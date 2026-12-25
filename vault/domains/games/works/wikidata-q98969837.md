@@ -10,6 +10,8 @@ genres_source: ["hack and slash", "crowd-combat video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q98969837
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Omega Force"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-11-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e1/Hyrule_Warriors_Age_Of_Calamity.jpg

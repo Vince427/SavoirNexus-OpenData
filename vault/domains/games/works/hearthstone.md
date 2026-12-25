@@ -12,6 +12,7 @@ cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Hearthstone_2016_
 first_release: 2014-03-11
 published_by: /domains/games/orgs/blizzard-entertainment
 wikidata_id: Q8262784
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, free-to-play, card-game, strategy]
 observations:

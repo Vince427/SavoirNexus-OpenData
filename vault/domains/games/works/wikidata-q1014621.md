@@ -9,6 +9,7 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1014621
+developer: "Altar Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-04-07
 cover_url: "https://upload.wikimedia.org/wikipedia/commons/7/74/Fillets-ng_ru_blanka_fisho.png"

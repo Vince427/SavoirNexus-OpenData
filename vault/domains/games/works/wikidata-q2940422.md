@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2940422
+published_by: /domains/games/orgs/thq
+developer: "THQ"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332260/header.jpg"

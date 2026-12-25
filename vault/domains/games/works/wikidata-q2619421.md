@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2619421
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Kirbys-star-stacker-gameboy-boxart.png"

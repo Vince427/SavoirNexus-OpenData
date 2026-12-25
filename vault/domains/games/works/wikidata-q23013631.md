@@ -11,6 +11,8 @@ genres_source: ["post-apocalyptic video game", "battle royale game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q23013631
+published_by: /domains/games/orgs/daybreak-game-company
+developer: "Daybreak Game Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-02-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/433850/header.jpg"

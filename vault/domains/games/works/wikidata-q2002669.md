@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q2002669
+published_by: /domains/games/orgs/atari
+developer: "SingleTrac"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/Rogue_trip.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "platformer", "stealth game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q93235255
+published_by: /domains/games/orgs/daedalic-entertainment
+developer: "Daedalic Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2023-05-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1265780/header.jpg"

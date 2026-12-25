@@ -12,6 +12,7 @@ first_release: 2019-02-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg
 published_by: /domains/games/orgs/deep-silver
 wikidata_id: Q30238508
+developer: "4A Games"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, action, survival]
 observations:

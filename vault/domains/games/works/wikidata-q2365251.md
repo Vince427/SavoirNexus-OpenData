@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2365251
+published_by: /domains/games/orgs/sammy-corporation
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Berserk_PS2_JP.jpeg"

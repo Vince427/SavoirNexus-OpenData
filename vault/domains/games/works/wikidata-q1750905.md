@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1750905
 title: "SimCity 3000"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["city-building game", "construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q1750905
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2741560/header.jpg"

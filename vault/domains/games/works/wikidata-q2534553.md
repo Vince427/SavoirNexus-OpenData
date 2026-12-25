@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q2534553
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Enthusia_Professional_Racing_Coverart.png"

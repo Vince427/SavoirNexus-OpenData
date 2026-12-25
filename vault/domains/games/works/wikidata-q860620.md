@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "tactical role-playing game", "Japane
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q860620
+published_by: /domains/games/orgs/falcom
+developer: "Nihon Falcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1668510/header.jpg"

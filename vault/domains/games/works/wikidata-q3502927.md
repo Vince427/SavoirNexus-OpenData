@@ -11,6 +11,8 @@ genres_source: ["real-time tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3502927
+published_by: /domains/games/orgs/cdv-software-entertainment
+developer: "Fireglow Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/612540/header.jpg"

@@ -12,6 +12,7 @@ cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/34
 first_release: 2024-04-26
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q108481438
+developer: "Shift Up, PlayStation Studios XDev"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 observations:

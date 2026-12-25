@@ -11,6 +11,8 @@ genres_source: ["beat 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2080333
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal, Ubisoft Chengdu"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-08-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215260/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q31685
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/29/Spore_Hero_Arena_Coverart.png

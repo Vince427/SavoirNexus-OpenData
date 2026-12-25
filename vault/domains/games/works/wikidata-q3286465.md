@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3286465
+published_by: /domains/games/orgs/activision
+developer: "Beenox"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/48/Bee_Movie_Game.jpg

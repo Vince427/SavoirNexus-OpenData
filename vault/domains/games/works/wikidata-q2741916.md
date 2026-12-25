@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "third-person shooter", "vampire video game"]
 coverage_status: heritage
 wikidata_id: Q2741916
+published_by: /domains/games/orgs/capcom
+developer: "High Moon Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/95/Darkwatch.jpg"

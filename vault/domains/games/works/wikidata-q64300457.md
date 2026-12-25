@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q64300457
+published_by: /domains/games/orgs/sega
+developer: "Sega Sports R&D"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/67/Mario_%26_Sonic_at_the_Olympic_Games_Tokyo_2020.jpg

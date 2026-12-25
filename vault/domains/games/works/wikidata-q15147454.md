@@ -11,6 +11,7 @@ genres_source: ["beat 'em up", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15147454
+developer: "Acquire"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-07-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/333980/header.jpg"

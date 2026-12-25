@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["science fiction video game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1631643
+published_by: /domains/games/orgs/softdisk
+developer: "id Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/Hovertank_3D_title_screen.jpg"

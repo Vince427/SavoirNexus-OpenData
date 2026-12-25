@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1964787
 title: "Warlords Battlecry III"
@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1964787
+developer: "Infinity Plus Two"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/433280/header.jpg"

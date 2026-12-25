@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["top-down shooter"]
 coverage_status: heritage
 wikidata_id: Q4686640
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-02-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/AdventuresofDinoRiki.jpg"

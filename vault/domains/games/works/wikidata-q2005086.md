@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2005086
+published_by: /domains/games/orgs/topware-interactive
+developer: "Reality Pump Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1930/header.jpg"

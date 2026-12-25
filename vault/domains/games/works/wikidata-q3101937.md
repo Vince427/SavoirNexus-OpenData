@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3101937
 title: "Onimusha 3: Demon Siege"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "dark fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q3101937
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6570/header.jpg"

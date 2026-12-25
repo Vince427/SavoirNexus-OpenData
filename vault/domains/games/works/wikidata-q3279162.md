@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q3279162
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-02-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/SuperBomberman5.jpg"

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1998483
+published_by: /domains/games/orgs/infogrames
+developer: "PAM Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-05-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/RonaldoVFootballCOVER.jpg"

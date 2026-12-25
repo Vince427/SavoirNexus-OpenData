@@ -7,6 +7,8 @@ platforms: [arcade, pc, playstation, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q14942984
+published_by: /domains/games/orgs/snk
+developer: "Nazca Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/366250/header.jpg"

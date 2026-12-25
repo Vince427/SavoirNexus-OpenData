@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q660148
 title: "Condemned: Criminal Origins"
@@ -9,6 +9,8 @@ genres: [horror]
 genres_source: ["psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q660148
+published_by: /domains/games/orgs/sega
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4720/header.jpg"

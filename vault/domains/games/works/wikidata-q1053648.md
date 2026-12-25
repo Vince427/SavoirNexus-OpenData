@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["fixed shooter"]
 coverage_status: heritage
 wikidata_id: Q1053648
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/Centipede-arcade-flyer.jpg"

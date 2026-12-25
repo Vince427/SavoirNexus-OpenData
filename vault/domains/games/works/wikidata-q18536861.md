@@ -11,6 +11,8 @@ genres_source: ["interactive film", "graphic adventure game", "science fiction v
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18536861
+published_by: /domains/games/orgs/square-enix
+developer: "Don’t Nod"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319630/header.jpg"

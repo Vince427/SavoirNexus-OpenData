@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2588758
+published_by: /domains/games/orgs/square-enix
+developer: "1-Up Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/Sword_of_Mana.jpg"

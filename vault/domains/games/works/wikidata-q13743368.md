@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q13743368
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Killer_Instinct_Gold_cover_art.jpg"

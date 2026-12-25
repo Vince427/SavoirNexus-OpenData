@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q3089311
+published_by: /domains/games/orgs/utv-ignition-games
+developer: "Success, Robot Communications, KITERETSU"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d7/Zoo_Keeper.jpg"

@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1180940
+published_by: /domains/games/orgs/utv-ignition-games
+developer: "Access Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247660/header.jpg"

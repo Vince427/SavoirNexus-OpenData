@@ -11,6 +11,8 @@ genres_source: ["ice hockey video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q16782034
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b3/NHL_15_official_cover.jpg

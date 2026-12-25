@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "city-building game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2365182
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Blue Byte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b5/Settlers_2_10th_Anniversary_cover.jpg

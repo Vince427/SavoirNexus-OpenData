@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1058750
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-07-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/Puyo_Puyo_20th_Anniversary.jpg

@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q127328367
+published_by: /domains/games/orgs/nintendo
+developer: "Mages"
 metadata_provenance: "Wikidata (CC0) / Nintendo eShop"
 first_release: 2024-08-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9c/Emio_The_Smiling_Man.jpg

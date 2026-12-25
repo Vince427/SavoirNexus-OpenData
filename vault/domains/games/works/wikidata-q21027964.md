@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "science fiction video game", "cyber
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q21027964
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Spiders"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-06-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/338390/header.jpg"

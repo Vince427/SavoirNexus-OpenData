@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q39058311
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Toronto"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-10-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/950050/header.jpg"

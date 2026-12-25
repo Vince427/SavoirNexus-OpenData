@@ -9,6 +9,7 @@ genres: [shooter, simulation]
 genres_source: ["shoot 'em up", "science fiction video game", "space flight simulation game"]
 coverage_status: heritage
 wikidata_id: Q782919
+developer: "Steve Russell"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1962-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Spacewar%21-PDP-1-20070512.jpg/500px-Spacewar%21-PDP-1-20070512.jpg"

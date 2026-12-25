@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2777742
+published_by: /domains/games/orgs/fromsoftware
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/64/Armored_Core_V_cover.png

@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q980535
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Polyphony Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/GranTurismo2.jpg"

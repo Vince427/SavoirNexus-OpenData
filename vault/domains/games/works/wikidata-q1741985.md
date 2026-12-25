@@ -10,6 +10,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1741985
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ae/Kinect_Sports.jpg

@@ -9,6 +9,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28312055
+published_by: /domains/games/orgs/nintendo
+developer: "SFB Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-03-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f6/Snipperclips.png

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q571299
+published_by: /domains/games/orgs/atari
+developer: "Starbreeze Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9860/header.jpg"

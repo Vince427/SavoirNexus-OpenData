@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2005105
 title: "Pizza Tycoon"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2005105
+published_by: /domains/games/orgs/microprose
+developer: "Software 2000"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/598990/header.jpg"

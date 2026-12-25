@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q831796
 title: "Half-Life: Blue Shift"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q831796
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Gearbox Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/130/header.jpg"

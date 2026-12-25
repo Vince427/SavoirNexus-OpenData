@@ -8,6 +8,7 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q3783835
+developer: "Savage Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/He-Man_-_Defender_of_Grayskull_Coverart.png"

@@ -10,6 +10,8 @@ genres_source: ["life simulation game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2411216
+published_by: /domains/games/orgs/electronic-arts
+developer: "Playfish"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-08-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/44/Sims_Social_Logo.png

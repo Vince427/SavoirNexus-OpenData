@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1748800
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-06-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Hogan%27s_Alley_Cover.jpg"

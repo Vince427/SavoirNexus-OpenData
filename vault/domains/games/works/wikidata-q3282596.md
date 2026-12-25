@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3282596
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3f/Everybody_Votes_Channel.jpg

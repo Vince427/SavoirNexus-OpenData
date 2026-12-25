@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q270477
 title: "Luxor"
@@ -9,6 +9,7 @@ genres: [puzzle]
 genres_source: ["puzzle video game", "Puzz Loop clone"]
 coverage_status: heritage
 wikidata_id: Q270477
+developer: "MumboJumbo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15970/header.jpg"

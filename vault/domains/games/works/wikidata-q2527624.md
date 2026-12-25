@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2527624
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3b/Mercs_flyer.jpg"

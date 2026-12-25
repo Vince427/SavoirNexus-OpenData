@@ -11,6 +11,8 @@ genres_source: ["action game", "massively multiplayer online game", "vehicular c
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q2379281
+published_by: /domains/games/orgs/ncsoft
+developer: "NetDevil"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4f/Auto_Assault_cover.jpg

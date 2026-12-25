@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1975690
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/ca/Dance_Dance_Revolution_SuperNova_PS2.jpg

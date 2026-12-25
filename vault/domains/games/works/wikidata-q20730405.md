@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20730405
+published_by: /domains/games/orgs/nintendo
+developer: "Sega Sports R&D"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a8/M%26s_rio_2016_wii_u_cover_art.jpg

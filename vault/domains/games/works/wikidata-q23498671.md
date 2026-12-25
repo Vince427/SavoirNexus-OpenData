@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q23498671
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Technology"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8e/Mini_Mario_and_Friends_amiibo_Challenge_Logo.png

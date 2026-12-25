@@ -10,6 +10,8 @@ genres_source: ["action game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30589355
+published_by: /domains/games/orgs/nintendo
+developer: "Omega Force, Team Ninja, Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e2/Fire_Emblem_Warriors.jpg

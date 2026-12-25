@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2669942
+published_by: /domains/games/orgs/square-enix
+developer: "Matrix Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Final_Fantasy_Gaiden.jpg

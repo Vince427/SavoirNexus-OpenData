@@ -11,6 +11,8 @@ genres_source: ["life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2400670
+published_by: /domains/games/orgs/electronic-arts
+developer: "Syn Sophia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/41/SimCity_DS_2.jpg

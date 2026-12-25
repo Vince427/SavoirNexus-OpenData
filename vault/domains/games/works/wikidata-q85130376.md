@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q85130376
+published_by: /domains/games/orgs/starbreeze-publishing
+developer: "Overkill Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2023-09-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1272080/header.jpg"

@@ -8,6 +8,8 @@ genres: [action, sports]
 genres_source: ["action game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q1063810
+published_by: /domains/games/orgs/sega
+developer: "Sega Sports R&D"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/JetSetRadioFuturebox.jpg"

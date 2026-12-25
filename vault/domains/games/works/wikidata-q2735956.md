@@ -11,6 +11,8 @@ genres_source: ["platformer", "stealth game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2735956
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sanzaru Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-02-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/40/Sly_Cooper_-_Thieves_in_Time_Cover_Art.jpg

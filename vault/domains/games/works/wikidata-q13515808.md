@@ -8,6 +8,7 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q13515808
+developer: "Acquire"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-02-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/Tenchu_Stealth_Assassins.jpg"

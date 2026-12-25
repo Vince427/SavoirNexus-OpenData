@@ -12,6 +12,7 @@ first_release: 2018-10-26
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg
 published_by: /domains/games/orgs/rockstar-games
 wikidata_id: Q27438121
+developer: "Rockstar San Diego"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "RDR2"

@@ -11,6 +11,8 @@ genres_source: ["action game", "Metroidvania"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2452472
+published_by: /domains/games/orgs/capcom
+developer: "Inti Creates"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Mega_Man_ZX_Advent_front.jpg

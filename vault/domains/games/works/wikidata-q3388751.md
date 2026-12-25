@@ -9,6 +9,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: heritage
 wikidata_id: Q3388751
+developer: "Étranges Libellules"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/ru/thumb/a/af/PinkPantherCookRU.jpg/500px-PinkPantherCookRU.jpg"

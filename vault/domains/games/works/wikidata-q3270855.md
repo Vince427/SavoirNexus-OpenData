@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3270855
+published_by: /domains/games/orgs/square-enix
+developer: "Arika"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a6/BustAMove_Universe_cover.jpg

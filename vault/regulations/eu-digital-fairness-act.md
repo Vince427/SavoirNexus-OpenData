@@ -9,7 +9,7 @@ status: proposal
 adopted: "2026-11-11"
 in_force: false
 source_url: https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en
-archive_url: https://web.archive.org/web/*/https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en
+archive_url: https://web.archive.org/web/20261222015655/https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en
 tags: [dark-patterns, loot-boxes, gaming, addiction, consumer-protection, europe, dfa]
 ---
 

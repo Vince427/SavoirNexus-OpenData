@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1937488
+published_by: /domains/games/orgs/technos-japan
+developer: "East Technology Corp."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-05-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/Double_Dragon_3_flyer.jpg"

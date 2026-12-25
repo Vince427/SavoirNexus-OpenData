@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["crossover fiction", "platform fighter"]
 coverage_status: heritage
 wikidata_id: Q870981
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/42/Supersmashbox.jpg"

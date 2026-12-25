@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1817109
+published_by: /domains/games/orgs/dtp-entertainment
+developer: "Deck13 Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/338140/header.jpg"

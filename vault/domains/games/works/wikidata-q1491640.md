@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1491640
 title: "Galactic Civilizations"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["4X", "strategy video game", "science fiction video game", "turn-based strategy video game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q1491640
+published_by: /domains/games/orgs/strategy-first
+developer: "Stardock"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214150/header.jpg"

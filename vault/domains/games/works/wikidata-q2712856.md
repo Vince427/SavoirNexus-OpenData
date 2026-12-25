@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2712856
+published_by: /domains/games/orgs/capcom
+developer: "Inti Creates"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Mmzero2box.jpg"

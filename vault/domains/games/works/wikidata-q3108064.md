@@ -9,6 +9,7 @@ genres: [action]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q3108064
+published_by: /domains/games/orgs/sega
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/X-Men_%281993_Sega_video_game_cover%29.jpg"

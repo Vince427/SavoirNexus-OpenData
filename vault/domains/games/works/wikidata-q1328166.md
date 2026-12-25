@@ -11,6 +11,8 @@ genres_source: ["platformer", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1328166
+published_by: /domains/games/orgs/thq
+developer: "Heavy Iron Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/331750/header.jpg"

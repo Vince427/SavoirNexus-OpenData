@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "side-scrolling video game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q1531134
+published_by: /domains/games/orgs/activision
+developer: "Pack-In-Video"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/Die_hard_nes_cover.jpeg"

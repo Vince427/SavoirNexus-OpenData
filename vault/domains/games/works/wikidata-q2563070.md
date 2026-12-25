@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2563070
+published_by: /domains/games/orgs/us-gold
+developer: "Acclaim Studios London"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/Out_Run_Europa_Cover.jpg"

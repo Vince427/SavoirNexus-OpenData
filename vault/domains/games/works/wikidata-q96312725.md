@@ -11,6 +11,8 @@ genres_source: ["action game", "space flight simulation game", "space combat sim
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q96312725
+published_by: /domains/games/orgs/electronic-arts
+developer: "Motive Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-10-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222730/header.jpg"

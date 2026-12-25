@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2072281
+published_by: /domains/games/orgs/thq
+developer: "VIS Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/75/Evil_Dead_-_A_Fistful_of_Boomstick_Coverart.jpg"

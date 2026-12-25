@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["interactive fiction", "text-based video game"]
 coverage_status: heritage
 wikidata_id: Q379904
+developer: "William Crowther, Don Woods"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1976-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ADVENT_--_Crowther_Woods.png/500px-ADVENT_--_Crowther_Woods.png"

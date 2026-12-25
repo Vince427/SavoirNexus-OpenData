@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3504240
+published_by: /domains/games/orgs/sega
+developer: "Amusement Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d5/Super_Monkey_Ball_2_Coverart.png"

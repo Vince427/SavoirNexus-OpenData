@@ -12,6 +12,7 @@ first_release: 2012-09-07
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200260/header.jpg?t=1745964057
 published_by: /domains/games/orgs/wb-games
 wikidata_id: Q288811
+developer: "Rocksteady Studios, WB Games Montréal, Feral Interactive"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure]

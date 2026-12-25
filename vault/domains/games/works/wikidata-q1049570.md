@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["stealth game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1049570
+published_by: /domains/games/orgs/muse-software
+developer: "Muse Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Castle_Wolfenstein_video_game_cover.jpg"

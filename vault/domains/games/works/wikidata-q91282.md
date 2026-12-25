@@ -7,6 +7,8 @@ platforms: [nintendo-switch, pc, retro]
 genres: [puzzle]
 coverage_status: heritage
 wikidata_id: Q91282
+published_by: /domains/games/orgs/romstar
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Arkanoid_arcadeflyer.png"

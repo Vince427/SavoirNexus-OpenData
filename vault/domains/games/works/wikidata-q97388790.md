@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q97388790
+published_by: /domains/games/orgs/konami
+developer: "Konami, Konami Digital Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1665460/header.jpg"

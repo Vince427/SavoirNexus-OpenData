@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1984869
+published_by: /domains/games/orgs/atari
+developer: "Gremlin Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Shadow_of_Apokolips_Box_Art.jpg"

@@ -9,6 +9,7 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q508004
+developer: "Dino Dini"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/fr/b/b7/Kick_Off_Logo.png"

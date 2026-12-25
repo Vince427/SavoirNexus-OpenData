@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "fantasy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q287637
+published_by: /domains/games/orgs/atari
+developer: "CD Projekt RED"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b0/The_Witcher_EU_box.jpg

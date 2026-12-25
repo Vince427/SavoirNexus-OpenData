@@ -12,6 +12,7 @@ first_release: 2022-02-04
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg
 published_by: /domains/games/orgs/techland
 wikidata_id: Q55004330
+developer: "Techland"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, rpg, survival]
 observations:

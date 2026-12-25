@@ -7,6 +7,8 @@ platforms: [pc, playstation]
 genres: [casual]
 coverage_status: heritage
 wikidata_id: Q20669585
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team, Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71260/header.jpg"

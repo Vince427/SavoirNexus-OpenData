@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q748579
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/Mickey_Mania.jpg"

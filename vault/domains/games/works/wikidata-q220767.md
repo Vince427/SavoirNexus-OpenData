@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q220767
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Ensemble Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Age_of_Empires_Coverart.jpg"

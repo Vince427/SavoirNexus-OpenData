@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2016149
+published_by: /domains/games/orgs/thq
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/WWE_WrestleMania_XIX_box.jpg"

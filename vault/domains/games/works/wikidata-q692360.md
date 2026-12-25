@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q692360
+published_by: /domains/games/orgs/electronic-arts
+developer: "2015, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Medal_of_Honor_-_Allied_Assault_Coverart.png"

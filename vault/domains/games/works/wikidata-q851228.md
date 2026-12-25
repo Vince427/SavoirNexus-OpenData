@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q851228
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/96/Dynasty_Wars_Arcade_flyer.jpg"

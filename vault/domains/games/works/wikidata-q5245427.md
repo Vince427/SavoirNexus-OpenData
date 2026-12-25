@@ -10,6 +10,8 @@ genres_source: ["first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q5245427
+published_by: /domains/games/orgs/madfinger-games
+developer: "Madfinger Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-06-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/20/Dead_Trigger_logo.png

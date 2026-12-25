@@ -9,6 +9,7 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q494010
+developer: "Webzen Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/MU_Online_logo.jpg"

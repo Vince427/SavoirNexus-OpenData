@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q6143748
+published_by: /domains/games/orgs/taito
+developer: "Neverland"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-02-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/Lufia_II.jpg"

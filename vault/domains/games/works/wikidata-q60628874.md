@@ -11,6 +11,7 @@ genres_source: ["psychological horror fiction", "adventure video game", "puzzle 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q60628874
+developer: "Red Candle Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-02-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1006510/header.jpg"

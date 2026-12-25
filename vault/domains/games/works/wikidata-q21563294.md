@@ -10,6 +10,8 @@ genres_source: ["sim racing"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q21563294
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Polyphony Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-10-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/96/GT_Sport_cover_art.jpg

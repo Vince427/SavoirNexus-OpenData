@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2362543
+published_by: /domains/games/orgs/marvelous
+developer: "Marvelous Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/87/Case_Closed_The_Mirapolis_Investigation.jpeg

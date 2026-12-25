@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q6726125
+published_by: /domains/games/orgs/activision
+developer: "Toys for Bob"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d4/Madagascar_Escape_2_Africa_%28video_game%29_cover.jpg

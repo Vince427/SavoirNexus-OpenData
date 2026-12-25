@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1872579
+published_by: /domains/games/orgs/electronic-arts
+developer: "Criterion Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Burnout_Legends.jpg"

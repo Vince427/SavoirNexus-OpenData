@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "survival horror", "post-apocalyptic vid
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q569898
+published_by: /domains/games/orgs/deep-silver
+developer: "4A Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-05-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c4/Metrolastlight.jpg

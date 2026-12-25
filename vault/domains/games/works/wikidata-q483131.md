@@ -9,6 +9,7 @@ genres: [sports]
 genres_source: ["fantasy video game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q483131
+developer: "Ntreev Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/commons/4/4a/PangYa_logo.jpg"

@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1957354
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Dr._Mario_64.jpg"

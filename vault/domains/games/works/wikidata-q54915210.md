@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q54915210
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-10-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/65/Just_Dance_2019.png

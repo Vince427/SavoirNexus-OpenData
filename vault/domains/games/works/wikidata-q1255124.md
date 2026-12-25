@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1255124
 title: "DragonStrike"
@@ -9,6 +9,8 @@ genres: [rpg, simulation]
 genres_source: ["combat flight simulator game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1255124
+published_by: /domains/games/orgs/strategic-simulations
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2350520/header.jpg"

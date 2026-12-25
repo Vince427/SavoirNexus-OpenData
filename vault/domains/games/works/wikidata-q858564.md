@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["crossover fiction", "kart racing game"]
 coverage_status: heritage
 wikidata_id: Q858564
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/Mario_Kart_DS_cover.jpg"

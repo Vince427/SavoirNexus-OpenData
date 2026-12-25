@@ -11,6 +11,8 @@ genres_source: ["hack and slash", "crowd-combat video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2987027
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei Tecmo Holdings, Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9d/Samurai_Warriors_2_NA_cover.jpg

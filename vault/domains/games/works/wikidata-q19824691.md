@@ -11,6 +11,7 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19824691
+developer: "Defiant Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-02-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/266510/header.jpg"

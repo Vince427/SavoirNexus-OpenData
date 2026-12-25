@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q750086
 title: "Stronghold: Crusader"
@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["real-time strategy", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q750086
+published_by: /domains/games/orgs/take-two
+developer: "Firefly Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40970/header.jpg"

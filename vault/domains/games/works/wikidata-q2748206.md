@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2748206
+published_by: /domains/games/orgs/sega
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10520/header.jpg"

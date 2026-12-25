@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2836843
+developer: "The Behemoth"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Alien_Hominid_cover.png"

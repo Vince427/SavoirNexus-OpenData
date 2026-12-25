@@ -10,6 +10,8 @@ genres_source: ["life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1620251
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a0/Viva_Pinata_Trouble_in_Paradise.jpg

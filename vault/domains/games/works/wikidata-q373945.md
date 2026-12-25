@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q373945
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/10/LostMagic_Coverart.jpg

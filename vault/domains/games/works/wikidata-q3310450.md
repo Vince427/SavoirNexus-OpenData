@@ -11,6 +11,8 @@ genres_source: ["action game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3310450
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/46/Mega_Man_X_Collection_Coverart.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1154327
 title: "XIII"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1154327
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1170760/header.jpg"

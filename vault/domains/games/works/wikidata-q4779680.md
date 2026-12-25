@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "turn-based Japanese role-playing gam
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4779680
+published_by: /domains/games/orgs/nintendo
+developer: "AlphaDream"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-07-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bc/MarioLuigiDreamTeam.jpg

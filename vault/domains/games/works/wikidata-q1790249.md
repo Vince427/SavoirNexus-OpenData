@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["winter sports video game"]
 coverage_status: heritage
 wikidata_id: Q1790249
+published_by: /domains/games/orgs/epyx
+developer: "Epyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/74/Winter_Games_Coverart.png"

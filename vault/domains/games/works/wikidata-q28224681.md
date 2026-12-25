@@ -9,6 +9,8 @@ genres_source: ["puzzle video game", "gacha game", "collectible card video game"
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q28224681
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/67/Dragon_Ball_Z_Dokkan_Battle_logo.png

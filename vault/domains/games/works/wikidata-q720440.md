@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q720440
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-03-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Darius_Twin_Cover.jpg"

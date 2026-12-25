@@ -8,6 +8,8 @@ genres: [racing, rpg]
 genres_source: ["racing video game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q907402
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Racing_Lagoon_cover.jpg"

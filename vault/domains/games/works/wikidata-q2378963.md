@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2378963
+published_by: /domains/games/orgs/activision
+developer: "Neversoft, Beenox, Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Tony_Hawks_Underground_2_PS2.jpg"

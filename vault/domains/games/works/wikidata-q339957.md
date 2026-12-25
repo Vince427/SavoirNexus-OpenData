@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q339957
+published_by: /domains/games/orgs/bandai-namco
+developer: "Access Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/22/Acx_cover1.jpg

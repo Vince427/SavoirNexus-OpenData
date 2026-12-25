@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2251404
+published_by: /domains/games/orgs/activision
+developer: "Raven Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Heretic_II_Coverart.png"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q5609898
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Grobda_arcade_flyer.png"

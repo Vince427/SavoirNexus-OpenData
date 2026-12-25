@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["first-person shooter", "action game", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1408723
+published_by: /domains/games/orgs/rare
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-05-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Perfect_dark_box.jpg"

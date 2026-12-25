@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror", "psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q613124
+published_by: /domains/games/orgs/konami
+developer: "Team Silent"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/Silent2002.jpg"

@@ -9,6 +9,7 @@ genres: [casual, sports]
 genres_source: ["sports video game", "endless runner game", "casual game"]
 coverage_status: heritage
 wikidata_id: Q645427
+published_by: /domains/games/orgs/xbox-game-studios
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cf/Skifree_screenshot.png"

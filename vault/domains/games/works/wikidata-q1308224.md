@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1308224
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/30/Michael_Jackson_The_Experience_Game_Cover.png

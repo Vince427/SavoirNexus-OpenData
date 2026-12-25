@@ -9,6 +9,7 @@ genres: [rpg, strategy]
 genres_source: ["tactical role-playing game", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2734372
+developer: "Quest"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/SNES_Ogre_Battle_-_The_March_of_the_Black_Queen_cover_art.jpg"

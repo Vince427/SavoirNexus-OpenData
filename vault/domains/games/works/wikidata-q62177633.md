@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "immersive sim", "action role-playing
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q62177633
+published_by: /domains/games/orgs/paradox-interactive
+developer: "The Chinese Room, Hardsuit Labs"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2025-10-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/532790/header.jpg"

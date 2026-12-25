@@ -9,6 +9,8 @@ genres: [action, adventure, platformer, puzzle]
 genres_source: ["action-adventure game", "puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1942249
+published_by: /domains/games/orgs/ljn
+developer: "Krome Studios Melbourne"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/BTTFIIandIII.jpg"

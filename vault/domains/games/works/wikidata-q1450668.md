@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1450668
+published_by: /domains/games/orgs/ubisoft
+developer: "Crytek UK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-05-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f4/Haze_boxart.jpg

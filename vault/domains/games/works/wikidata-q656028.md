@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q656028
 title: "Giants: Citizen Kabuto"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q656028
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Planet Moon Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/557750/header.jpg"

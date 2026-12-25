@@ -10,6 +10,8 @@ genres_source: ["fighting game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2633663
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b3/Naruto_The_Broken_Bond.jpg

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q596392
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Super_Mario_Land_2_box_art.jpg"

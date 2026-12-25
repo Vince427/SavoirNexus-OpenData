@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "action game", "third-person shooter", "sci
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2180479
+developer: "Naked Sky Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4300/header.jpg"

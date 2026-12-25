@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2636258
+published_by: /domains/games/orgs/nicalis-inc
+developer: "Nabi Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/248570/header.jpg"

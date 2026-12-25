@@ -9,6 +9,8 @@ genres: [fighting, platformer]
 genres_source: ["platformer", "fighting game"]
 coverage_status: heritage
 wikidata_id: Q3331195
+published_by: /domains/games/orgs/sega
+developer: "Banpresto"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/34/MyHeroMasterSystem.png"

@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3084347
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-07-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/MegaManXtreme2.jpg"

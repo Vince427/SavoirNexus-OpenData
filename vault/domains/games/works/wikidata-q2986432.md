@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["simulation video game", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q2986432
+developer: "Gainax"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/Ayanami_Raising_Project.jpg"

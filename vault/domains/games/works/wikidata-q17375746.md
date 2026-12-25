@@ -11,6 +11,7 @@ genres_source: ["strategy video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q17375746
+developer: "Imperia Online JSC"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-04-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/424780/header.jpg"

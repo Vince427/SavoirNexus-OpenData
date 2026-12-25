@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q6296588
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-08-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/NES_Slalom.jpg"

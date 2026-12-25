@@ -11,6 +11,7 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q67138302
+developer: "Game Freak"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-10-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1183510/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q610785
 title: "Dragon Ball : Le Secret du dragon"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q610785
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 tags: [jeu, heritage, action, adventure]

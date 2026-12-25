@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q2710825
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Bomberman_Quest.jpg"

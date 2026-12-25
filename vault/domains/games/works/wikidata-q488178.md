@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q488178
+published_by: /domains/games/orgs/nexon
+developer: "Nexon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/KartRider_map.PNG/500px-KartRider_map.PNG"

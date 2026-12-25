@@ -11,6 +11,8 @@ genres_source: ["action game", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2858083
+published_by: /domains/games/orgs/activision
+developer: "Gaijin Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ae/Apache_Air_Assault.jpg

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1071800
+published_by: /domains/games/orgs/vivendi-games
+developer: "Starbreeze Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/RiddickButcherBay.jpg"

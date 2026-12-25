@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1815902
+published_by: /domains/games/orgs/deep-silver
+developer: "Daedalic Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-08-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268540/header.jpg"

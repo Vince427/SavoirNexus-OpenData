@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3325280
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Evolution Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e1/MotorStormRC.png

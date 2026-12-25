@@ -9,6 +9,8 @@ genres: [rpg, shooter]
 genres_source: ["first-person shooter", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q838642
+published_by: /domains/games/orgs/electronic-arts
+developer: "id Software, Fountainhead Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Doom_RPG_logo.jpg"

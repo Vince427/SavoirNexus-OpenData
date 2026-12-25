@@ -11,6 +11,7 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2664557
+published_by: /domains/games/orgs/electronic-arts
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-02
 cover_url: https://upload.wikimedia.org/wikipedia/commons/5/50/FIFA_Manager_series_logo.png

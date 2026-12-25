@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q681057
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bullfrog Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/Powermonger_cover.png"

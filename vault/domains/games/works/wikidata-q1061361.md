@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1061361
 title: "Hearts of Iron II"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "grand strategy wargame", "historical video game", "computer wargame"]
 coverage_status: heritage
 wikidata_id: Q1061361
+published_by: /domains/games/orgs/paradox-interactive
+developer: "Paradox Development Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22130/header.jpg"

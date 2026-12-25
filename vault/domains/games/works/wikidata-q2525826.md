@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2525826
 title: "The Beast Within: A Gabriel Knight Mystery"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "interactive film", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q2525826
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/496760/header.jpg"

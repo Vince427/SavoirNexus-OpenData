@@ -10,6 +10,8 @@ genres_source: ["action game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q89374092
+published_by: /domains/games/orgs/nintendo
+developer: "Paladin Studios, Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-03-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fc/Good_Job_%28video_game%29.jpg

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2992258
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Factor 5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-08-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/48/Lair_front.jpg

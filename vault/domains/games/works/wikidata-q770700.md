@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q770700
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bd/Dead_or_Alive_Paradise_Cover_Art.jpg

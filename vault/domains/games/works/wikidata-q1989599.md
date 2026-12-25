@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1989599
+published_by: /domains/games/orgs/ocean-software
+developer: "Ocean Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/Addams_Family_video_game_box_art.jpg"

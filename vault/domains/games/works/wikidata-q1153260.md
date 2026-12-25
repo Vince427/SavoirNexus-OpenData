@@ -10,6 +10,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1153260
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "TT Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/12/Bionicle.jpg

@@ -11,6 +11,7 @@ genres_source: ["collectible card video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q27890279
+developer: "Cygames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-06-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/453480/header.jpg"

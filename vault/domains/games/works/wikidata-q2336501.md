@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q2336501
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Naughty Dog"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/Jak_X_-_Combat_Racing_Coverart.png"

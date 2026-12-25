@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2110246
 title: "Sacrifice"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q2110246
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Shiny Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/38440/header.jpg"

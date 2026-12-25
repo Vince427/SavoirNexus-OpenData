@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1785645
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Future Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Nibiru.jpg"

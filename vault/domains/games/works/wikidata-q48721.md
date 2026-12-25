@@ -10,6 +10,7 @@ genres_source: ["massively multiplayer online game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q48721
+developer: "22Cans"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9c/Curiosity_App_Logo.png

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55607
 title: "Bonanza Bros."
@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "stealth game", "platformer", "side-scrolling video game"]
 coverage_status: heritage
 wikidata_id: Q55607
+published_by: /domains/games/orgs/sega
+developer: "Sega, U.S. Gold"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-06-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34284/header.jpg"

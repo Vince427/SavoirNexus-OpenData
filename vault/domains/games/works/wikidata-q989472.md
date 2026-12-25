@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q989472
+published_by: /domains/games/orgs/electronic-arts
+developer: "Intelligent Games, Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/EmperorBoxshot.jpg"

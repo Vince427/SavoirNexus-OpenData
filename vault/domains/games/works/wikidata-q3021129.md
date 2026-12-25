@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3021129
+published_by: /domains/games/orgs/sega
+developer: "Aspect"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Deep_Duck_Trouble_Starring_Donald_Duck_Coverart.png"

@@ -9,6 +9,7 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1050071
+developer: "Twilight Frontier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/Th075cover.jpg"

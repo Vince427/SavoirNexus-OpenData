@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "science fiction video game", "arcade"]
 coverage_status: heritage
 wikidata_id: Q1192318
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Rampage_flyer.png"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1049210
 title: "Street Legal Racing: Redline"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1049210
+published_by: /domains/games/orgs/activision
+developer: "Invictus Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/497180/header.jpg"

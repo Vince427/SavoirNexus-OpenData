@@ -11,6 +11,8 @@ genres_source: ["strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q659767
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Cyanide"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/58550/header.jpg"

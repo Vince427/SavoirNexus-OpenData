@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2417526
 title: "Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2417526
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/765840/header.jpg"

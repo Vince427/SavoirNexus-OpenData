@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["role-playing video game", "action role-playing game", "dark fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q220960
+published_by: /domains/games/orgs/blizzard-entertainment
+developer: "Blizzard North"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3a/Diablo_Coverart.png"

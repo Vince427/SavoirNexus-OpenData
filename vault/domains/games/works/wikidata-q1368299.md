@@ -11,6 +11,8 @@ genres_source: ["visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1368299
+published_by: /domains/games/orgs/spike-chunsoft
+developer: "5pb. Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1961950/header.jpg"

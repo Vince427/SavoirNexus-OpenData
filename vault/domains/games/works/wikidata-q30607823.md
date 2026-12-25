@@ -11,6 +11,7 @@ genres_source: ["first-person shooter", "action game", "strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30607823
+developer: "New World Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-03-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/447820/header.jpg"

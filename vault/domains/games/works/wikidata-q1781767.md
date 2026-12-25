@@ -11,6 +11,8 @@ genres_source: ["tactical shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1781767
+published_by: /domains/games/orgs/ci-games
+developer: "CI Games S.A."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-06-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34830/header.jpg"

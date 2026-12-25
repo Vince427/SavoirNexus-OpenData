@@ -12,6 +12,7 @@ first_release: 2024-10-25
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2933620/header.jpg
 published_by: /domains/games/orgs/activision
 wikidata_id: Q125962931
+developer: "Treyarch, Raven Software"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "BO6"

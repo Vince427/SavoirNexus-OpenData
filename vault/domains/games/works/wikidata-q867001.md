@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q867001
+published_by: /domains/games/orgs/team-shanghai-alice
+developer: "Team Shanghai Alice"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1100170/header.jpg"

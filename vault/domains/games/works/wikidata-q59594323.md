@@ -10,6 +10,8 @@ genres_source: ["racing video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q59594323
+published_by: /domains/games/orgs/activision
+developer: "Beenox"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-06-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/36/Crash_Team_Racing_Nitro-Fueled_cover_art.jpg

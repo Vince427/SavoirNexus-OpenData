@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1143274
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/60/Wizards_and_Warriors_NES_cover.jpg"

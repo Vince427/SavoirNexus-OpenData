@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["vehicle simulation game", "arcade"]
 coverage_status: heritage
 wikidata_id: Q2590391
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1979-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Lunar_lander_flier.jpg"

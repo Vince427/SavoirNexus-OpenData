@@ -9,6 +9,8 @@ genres: [horror, shooter]
 genres_source: ["first-person shooter", "third-person shooter", "psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q579105
+published_by: /domains/games/orgs/midway-games
+developer: "Surreal Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Suffering_coverart.jpg"

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q2361288
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Sports"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f4/Nba_live_98_front.jpg"

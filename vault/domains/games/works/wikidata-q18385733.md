@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q18385733
+developer: "D-Pad Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-11-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/115800/header.jpg"

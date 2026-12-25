@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3280208
+published_by: /domains/games/orgs/marvelous
+developer: "GungHo Online Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d5/Rodsboxart.jpg

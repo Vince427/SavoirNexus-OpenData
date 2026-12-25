@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel", "harem", "eroge"]
 coverage_status: heritage
 wikidata_id: Q682892
+published_by: /domains/games/orgs/visual-arts
+developer: "Key"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/Kanon_original_game_cover.jpg"

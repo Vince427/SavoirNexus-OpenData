@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "harem", "romance anime and manga", "school anime and manga", "drama anime and manga", "fantasy anime and manga", "eroge"]
 coverage_status: heritage
 wikidata_id: Q1195840
+developer: "Tactics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-05-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/65/One_original_game_cover.jpg"

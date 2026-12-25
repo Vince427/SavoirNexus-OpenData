@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game", "turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q535928
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8a/Battles_of_Prince_Of_Persia_Coverart.png"

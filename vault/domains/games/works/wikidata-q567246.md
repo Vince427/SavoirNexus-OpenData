@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "city-building game", "business simulation
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q567246
+published_by: /domains/games/orgs/ubisoft
+developer: "Blue Byte Mainz, Ubisoft Blue Byte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Anno_1404.jpg

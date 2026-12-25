@@ -10,6 +10,8 @@ genres_source: ["simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3282764
+published_by: /domains/games/orgs/marvelous
+developer: "ArtePiazza"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/ba/Innocent_Life_-_A_Futuristic_Harvest_Moon.jpg

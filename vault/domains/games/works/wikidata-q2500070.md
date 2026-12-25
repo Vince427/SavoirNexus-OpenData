@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2500070
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Harmonix Music Systems, TT Fusion, Backbone Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0a/Lego_Rock_Band.jpg

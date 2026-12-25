@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2289666
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Criterion Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Burnout_%28video_game%29.jpg"

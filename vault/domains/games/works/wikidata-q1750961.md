@@ -9,6 +9,8 @@ genres: [racing, shooter]
 genres_source: ["shooter game", "driving video game"]
 coverage_status: heritage
 wikidata_id: Q1750961
+published_by: /domains/games/orgs/atari
+developer: "Ubisoft Reflections"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/68/Driver_3_cover.jpg"

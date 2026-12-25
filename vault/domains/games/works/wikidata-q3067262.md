@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3067262
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Cryo Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Hellboy_Dogs_of_the_Night_cover.png"

@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1753454
+published_by: /domains/games/orgs/vivendi-games
+developer: "Computer Artworks"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2024-12-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2d/The_Thing_VG.jpg

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2710516
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Imagineering"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/Bart_Simpson%27s_Escape_from_Camp_Deadly_official_cover.jpg"

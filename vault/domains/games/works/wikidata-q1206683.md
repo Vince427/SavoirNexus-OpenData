@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1206683
+published_by: /domains/games/orgs/atlus
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-07-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222940/header.jpg"

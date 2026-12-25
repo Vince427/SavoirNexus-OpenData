@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q965458
+published_by: /domains/games/orgs/team17
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Alien_Breed_cover_art.jpg"

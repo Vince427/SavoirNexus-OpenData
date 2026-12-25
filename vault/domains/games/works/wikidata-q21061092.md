@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q21061092
+published_by: /domains/games/orgs/bandai-namco
+developer: "Hipster Whale, 3 Sprockets"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-08-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/455400/header.jpg"

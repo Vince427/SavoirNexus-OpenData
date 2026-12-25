@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["role-playing video game", "action role-playing game", "Japanese role-playing video game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q626802
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Kingdom_Hearts_II_%28PS2%29.jpg"

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2531844
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8b/Resistance_3_box_artwork.png

@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q758900
+published_by: /domains/games/orgs/valve
+developer: "Dylan Fitterer"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-02-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12900/header.jpg"

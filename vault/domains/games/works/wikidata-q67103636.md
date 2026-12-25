@@ -11,6 +11,8 @@ genres_source: ["hack and slash", "adventure video game", "dungeon crawl", "rogu
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q67103636
+published_by: /domains/games/orgs/11-bit-studios
+developer: "Dead Mage"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-09-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/330020/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["life simulation game", "biological simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q645101
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-01-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c5/SimAnimals.jpg

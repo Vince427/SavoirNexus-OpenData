@@ -11,6 +11,7 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q218568
+developer: "Terry Cavanagh"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-09-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221640/header.jpg"

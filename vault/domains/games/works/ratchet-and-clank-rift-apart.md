@@ -12,6 +12,7 @@ first_release: 2023-07-26
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1895880/header.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q96217480
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Ratchet and Clank: Rift Apart"

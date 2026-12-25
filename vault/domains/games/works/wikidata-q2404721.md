@@ -11,6 +11,7 @@ genres_source: ["first-person shooter", "psychological horror fiction", "massive
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2404721
+developer: "VG Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-04-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/355840/header.jpg"

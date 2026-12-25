@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q3777687
+published_by: /domains/games/orgs/sunsoft
+developer: "Sunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/AlbertOdysseyfront.jpg"

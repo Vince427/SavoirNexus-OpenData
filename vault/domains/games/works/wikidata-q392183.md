@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q392183
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Funcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-05-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/217750/header.jpg"

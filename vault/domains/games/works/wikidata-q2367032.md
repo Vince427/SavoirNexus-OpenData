@@ -7,6 +7,8 @@ platforms: [pc, playstation]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q2367032
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "SingleTrac, 989 Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Twisted_Metal_2.jpg"

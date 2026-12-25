@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2058640
+published_by: /domains/games/orgs/d3-publisher
+developer: "Monkey Bar Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/92/Ben_10_Galactic_Racing_3DS_cover.jpg

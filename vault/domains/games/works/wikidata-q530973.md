@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q530973
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Tantalus Media"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/South_Park_Rally_PS.jpg"

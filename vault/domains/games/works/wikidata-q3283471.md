@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3283471
+published_by: /domains/games/orgs/atlus
+developer: "Noise Factory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-07-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/65/Ontamarama.png

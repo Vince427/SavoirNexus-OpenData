@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "LGBT-themed video game", "dark fanta
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q735926
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/47810/header.jpg"

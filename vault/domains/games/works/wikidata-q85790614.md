@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q85790614
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-07-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/981890/header.jpg"

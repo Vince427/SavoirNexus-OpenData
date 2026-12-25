@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q5003536
+published_by: /domains/games/orgs/activision
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/BuzzLightyearofStarCommandVideoGameCover.png"

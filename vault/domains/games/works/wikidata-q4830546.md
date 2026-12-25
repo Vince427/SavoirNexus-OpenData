@@ -11,6 +11,7 @@ genres_source: ["action-adventure game", "Metroidvania", "science fiction video 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4830546
+developer: "Thomas Happ Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332200/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3063073
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/90/Worms_-_Battle_Islands_Coverart.png

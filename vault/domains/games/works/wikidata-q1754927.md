@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1754927
+published_by: /domains/games/orgs/sega
+developer: "Sega AM3"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Sega_Rally_flyer.jpg"

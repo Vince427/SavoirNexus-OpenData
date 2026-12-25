@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "action role-playing game", "massively m
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q13431312
+published_by: /domains/games/orgs/ubisoft
+developer: "Massive Entertainment, Ubisoft Reflections, Red Storm Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-03-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/365590/header.jpg"

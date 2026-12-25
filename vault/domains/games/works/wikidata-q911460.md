@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "simulation video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q911460
+published_by: /domains/games/orgs/bigpoint
+developer: "Bigpoint GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-09
 tags: [jeu, audited, rpg, simulation]

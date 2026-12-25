@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2031030
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Team Soho"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/The_Getaway_PS2.jpg"

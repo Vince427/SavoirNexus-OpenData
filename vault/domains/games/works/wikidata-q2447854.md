@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2447854
+published_by: /domains/games/orgs/activision
+developer: "Traveller's Tales, Tiertex Design Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Toy_Story_Racer.jpg"

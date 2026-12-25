@@ -11,6 +11,7 @@ genres_source: ["action-adventure game", "action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q23927058
+developer: "Drinkbox Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Severed_video_game_logo.png/960px-Severed_video_game_logo.png

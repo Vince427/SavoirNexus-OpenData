@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q858935
+published_by: /domains/games/orgs/activision
+developer: "Étranges Libellules"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/80/How_to_Train_Your_Dragon_Coverart.png

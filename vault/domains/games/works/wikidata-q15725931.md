@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15725931
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-10-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/19/KH_HD_2.5_ReMIX_NA_Boxart.jpg

@@ -9,6 +9,8 @@ genres: [action, shooter, simulation]
 genres_source: ["action game", "third-person shooter", "mech simulation game"]
 coverage_status: heritage
 wikidata_id: Q2450661
+published_by: /domains/games/orgs/fromsoftware
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-07-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/ArmoredCorePS1.jpg"

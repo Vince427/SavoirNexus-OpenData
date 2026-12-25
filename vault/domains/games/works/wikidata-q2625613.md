@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2625613
+published_by: /domains/games/orgs/activision
+developer: "Shaba Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/01/Shrek_the_Third_video_game_console_neutral_boxart.png

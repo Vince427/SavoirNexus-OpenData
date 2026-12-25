@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1996911
+published_by: /domains/games/orgs/konami
+developer: "Kojima Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d2/Metal_Gear_Solid_Portable_Ops_cover.jpg

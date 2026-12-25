@@ -7,6 +7,7 @@ platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q604532
+developer: "Transhuman Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638490/header.jpg"

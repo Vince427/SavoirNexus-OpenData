@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2081133
 title: "Street Fighter Alpha: Warriors' Dreams"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2081133
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-06-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1842972/header.jpg"

@@ -10,6 +10,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q22968456
+published_by: /domains/games/orgs/atlus
+developer: "Aquria"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b5/The_Caligula_Effect_cover_art_decalless.jpeg

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1029084
+published_by: /domains/games/orgs/warner-bros-games
+developer: "WayForward Technologies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0f/Batman%2C_The_Brave_and_the_Bold_Videogame_Wii_Cover.jpg

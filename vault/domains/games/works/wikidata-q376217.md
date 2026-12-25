@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q376217
+published_by: /domains/games/orgs/atari
+developer: "Ubisoft Reflections"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21780/header.jpg"

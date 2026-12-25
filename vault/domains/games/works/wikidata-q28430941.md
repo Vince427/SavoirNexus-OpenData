@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q28430941
+published_by: /domains/games/orgs/dotemu
+developer: "Lizardcube"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-04-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/543260/header.jpg"

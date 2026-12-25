@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1069059
 title: "Sonic Adventure"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1069059
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team, Now Production"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71250/header.jpg"

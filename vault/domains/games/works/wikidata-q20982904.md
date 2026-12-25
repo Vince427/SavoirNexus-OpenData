@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q20982904
+published_by: /domains/games/orgs/atlus
+developer: "Vanillaware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-11-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3f/13_Sentinels_Aegis_Rim_cover_art.jpg

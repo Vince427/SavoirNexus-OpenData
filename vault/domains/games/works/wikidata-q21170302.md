@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "monster-taming game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q21170302
+published_by: /domains/games/orgs/bandai-namco
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b9/NiNoKuni.jpg

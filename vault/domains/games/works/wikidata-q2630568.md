@@ -11,6 +11,8 @@ genres_source: ["action game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2630568
+published_by: /domains/games/orgs/banpresto
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-08-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f5/Another_Century_Episode_R_Cover.jpg

@@ -10,6 +10,7 @@ genres_source: ["association football video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2585406
+developer: "Miniclip Netherlands"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/commons/6/67/Wikiofm.png

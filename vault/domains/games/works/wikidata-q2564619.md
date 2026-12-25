@@ -10,6 +10,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2564619
+published_by: /domains/games/orgs/square-enix
+developer: "tri-Ace"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/46/InfiniteUndiscoveryBoxart.jpg

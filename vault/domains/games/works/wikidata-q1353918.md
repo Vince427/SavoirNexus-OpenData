@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1353918
+published_by: /domains/games/orgs/game-arts
+developer: "Game Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Thexder_cover.png"

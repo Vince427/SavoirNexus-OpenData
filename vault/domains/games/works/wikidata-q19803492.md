@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19803492
+published_by: /domains/games/orgs/bandai-namco
+developer: "Banpresto, Monolith Soft Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-11-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d7/Project_X_Zone_2.png

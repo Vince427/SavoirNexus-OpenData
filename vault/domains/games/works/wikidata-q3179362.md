@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "action game", "fighting game", "horror 
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3179362
+published_by: /domains/games/orgs/bandai-namco
+developer: "CyberConnect2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9f/JoJosBizarreAdventureAllStarBattle.jpg

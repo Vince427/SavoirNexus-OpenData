@@ -11,6 +11,7 @@ genres_source: ["hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30598166
+developer: "Triternion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-04-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/629760/header.jpg"

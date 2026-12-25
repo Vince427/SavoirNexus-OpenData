@@ -11,6 +11,8 @@ genres_source: ["survival horror", "survival game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q56272201
+published_by: /domains/games/orgs/netease-games
+developer: "NetEase, Joker Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-04-02
 cover_url: https://upload.wikimedia.org/wikipedia/fr/f/f4/Identity_V_Logo.png

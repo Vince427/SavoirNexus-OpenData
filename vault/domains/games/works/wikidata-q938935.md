@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q938935
+published_by: /domains/games/orgs/konami
+developer: "Double Helix Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/19000/header.jpg"

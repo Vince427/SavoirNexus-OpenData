@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q986330
 title: "Valis II"
@@ -9,6 +9,7 @@ genres: [action, adventure]
 genres_source: ["action game", "adventure video game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q986330
+developer: "Telenet Japan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-08-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3097610/header.jpg"

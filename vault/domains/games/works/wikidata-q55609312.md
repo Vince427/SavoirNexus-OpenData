@@ -10,6 +10,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q55609312
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-11-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c9/Derecine_artwork.jpg

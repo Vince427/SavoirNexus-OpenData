@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1476209
+published_by: /domains/games/orgs/nintendo
+developer: "Next Level Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Supermariostrikersbox.jpg"

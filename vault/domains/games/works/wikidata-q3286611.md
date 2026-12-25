@@ -11,6 +11,8 @@ genres_source: ["basketball video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3286611
+published_by: /domains/games/orgs/2k
+developer: "Visual Concepts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/76/NBA_2K7_cover_art.jpg

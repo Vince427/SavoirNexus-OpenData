@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1143911
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bc/PS1_Dragon_Ball_Z_-_Ultimate_Battle_22_cover_art.jpg"

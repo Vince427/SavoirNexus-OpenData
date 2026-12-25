@@ -11,6 +11,7 @@ genres_source: ["comedy video game", "simulation video game", "fumblecore"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q23762874
+developer: "Owlchemy Labs"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-04-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448280/header.jpg"

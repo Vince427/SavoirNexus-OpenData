@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1125364
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Pivotal Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Conflict_-_Desert_Storm_II_-_Back_to_Baghdad_Coverart.png"

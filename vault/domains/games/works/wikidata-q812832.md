@@ -7,6 +7,7 @@ platforms: [retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q812832
+developer: "Indie Built"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Beach_Head_cover.jpg"

@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30138107
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver, EA Romania"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-09-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d4/FIFA18cover.png

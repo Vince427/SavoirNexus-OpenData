@@ -11,6 +11,8 @@ genres_source: ["hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q573779
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Ready at Dawn"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/26/GOW_Ghost_of_Sparta_boxart.jpg

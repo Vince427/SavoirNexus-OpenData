@@ -12,6 +12,8 @@ monetization_model: premium
 coverage_status: cataloged
 cover_url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Beyond_Good_and_Evil_2_boxshot.jpg
 wikidata_id: Q2555753
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 publication_status: announced
 tags: [jeu, cataloged, announced, action, adventure, rpg]

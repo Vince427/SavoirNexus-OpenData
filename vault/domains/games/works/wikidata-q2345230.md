@@ -8,6 +8,8 @@ genres: [party]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q2345230
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Sonicshufflebox.png"

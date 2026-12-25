@@ -10,6 +10,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1187204
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/64/Beautiful_katamari_cover.jpg

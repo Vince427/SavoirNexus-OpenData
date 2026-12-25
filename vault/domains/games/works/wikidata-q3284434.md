@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3284434
+published_by: /domains/games/orgs/activision
+developer: "Beenox"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fb/Monsters_vs_Aliens_Game.PNG

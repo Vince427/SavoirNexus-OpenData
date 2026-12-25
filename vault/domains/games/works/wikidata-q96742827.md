@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q96742827
+developer: "Dry Cactus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-05-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1062160/header.jpg"

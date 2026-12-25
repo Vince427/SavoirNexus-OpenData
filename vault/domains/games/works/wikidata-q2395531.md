@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2395531
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/it/d/da/Driver_Vegas.png

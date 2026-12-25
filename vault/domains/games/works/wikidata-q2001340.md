@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2001340
+published_by: /domains/games/orgs/bandai-namco
+developer: "Ganbarion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f1/From_TV_Animation%2C_One_Piece%2C_Grand_Battle%21.jpg"

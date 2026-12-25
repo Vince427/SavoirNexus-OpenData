@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "strategy video game", "science fiction vi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q24032098
+published_by: /domains/games/orgs/sega
+developer: "Relic Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-04-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/285190/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q520192
+published_by: /domains/games/orgs/nintendo
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/19/Golden_Sun_Dark_Dawn.jpg

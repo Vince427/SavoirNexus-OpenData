@@ -9,6 +9,8 @@ genres: [shooter, simulation]
 genres_source: ["shooter game", "flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q1814896
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Rage Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d7/Incoming_cover.jpg"

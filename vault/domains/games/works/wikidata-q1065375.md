@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "city-building game", "real-time tactics"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1065375
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Phenomic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-04-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/ff/Lord_of_Ultima_Logo.png

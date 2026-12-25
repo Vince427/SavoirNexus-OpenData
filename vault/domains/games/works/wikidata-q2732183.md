@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2732183
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Circus_Charlie_Arcade_Flyer.png"

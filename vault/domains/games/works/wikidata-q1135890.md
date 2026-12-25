@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1135890
+developer: "Hidden Path Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/18500/header.jpg"

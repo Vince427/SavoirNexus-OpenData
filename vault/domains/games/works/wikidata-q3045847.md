@@ -8,6 +8,8 @@ genres: [fighting, sports]
 genres_source: ["fighting game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q3045847
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Sculptured Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Ecw_anarchy_rulz.jpg"

@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "biological simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1495152
+developer: "Hemisphere Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-08-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/29180/header.jpg"

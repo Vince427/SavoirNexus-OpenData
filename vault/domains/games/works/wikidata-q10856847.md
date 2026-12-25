@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q10856847
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Armature Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/267490/header.jpg"

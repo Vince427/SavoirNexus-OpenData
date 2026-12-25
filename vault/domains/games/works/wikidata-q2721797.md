@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2721797
+published_by: /domains/games/orgs/technos-japan
+developer: "Technōs Japan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/DD2_Flyer.jpg"

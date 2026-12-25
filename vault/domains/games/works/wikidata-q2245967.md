@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2245967
+published_by: /domains/games/orgs/snk
+developer: "ADK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/Aggressors_of_Dark_Kombat_arcade_flyer.jpg"

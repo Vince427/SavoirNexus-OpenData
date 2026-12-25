@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q27107
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Daybreak Game Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-01-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24200/header.jpg"

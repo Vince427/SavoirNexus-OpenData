@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["action game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2452376
+published_by: /domains/games/orgs/fromsoftware
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/Silent_Line_-_Armored_Core.jpg"

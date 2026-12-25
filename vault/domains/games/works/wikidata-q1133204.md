@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["2D fighting game"]
 coverage_status: heritage
 wikidata_id: Q1133204
+published_by: /domains/games/orgs/data-east
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-02-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/SF2_JPN_flyer.jpg"

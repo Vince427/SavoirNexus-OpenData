@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2623667
 title: "Leisure Suit Larry V : Passionate Patti se fait détective privée"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2623667
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-09-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/765860/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4943317
 title: "Bookworm"
@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q4943317
+published_by: /domains/games/orgs/popcap-games
+developer: "PopCap Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3370/header.jpg"

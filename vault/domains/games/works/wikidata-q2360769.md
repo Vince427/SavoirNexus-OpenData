@@ -9,6 +9,8 @@ genres: [action, adventure, fighting]
 genres_source: ["beat 'em up", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2360769
+published_by: /domains/games/orgs/activision
+developer: "Beenox"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/Fantastic_Four_PS2.jpg"

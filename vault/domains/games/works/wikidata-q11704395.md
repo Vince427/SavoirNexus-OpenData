@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q11704395
+published_by: /domains/games/orgs/midway-games
+developer: "High Voltage Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e4/Billy_and_Mandy_video_game_cover_art.jpg

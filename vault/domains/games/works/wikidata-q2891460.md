@@ -9,6 +9,8 @@ genres: [action, fighting]
 genres_source: ["action game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2891460
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/Batman_-_Rise_of_Sin_Tzu_Coverart.png"

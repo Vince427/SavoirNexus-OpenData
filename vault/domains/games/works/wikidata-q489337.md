@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q489337
 title: "Ancient Domains of Mystery"
@@ -9,6 +9,7 @@ genres: [roguelike, rpg]
 genres_source: ["role-playing video game", "roguelike"]
 coverage_status: heritage
 wikidata_id: Q489337
+developer: "Thomas Biskup"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/333300/header.jpg"

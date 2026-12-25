@@ -9,6 +9,8 @@ genres: [adventure, platformer]
 genres_source: ["adventure video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q925748
+published_by: /domains/games/orgs/midway-games
+developer: "Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/The_Mis-Edventures.jpg"

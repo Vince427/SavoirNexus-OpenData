@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2546129
+published_by: /domains/games/orgs/thq
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/Finding_Nemo_Coverart.png"

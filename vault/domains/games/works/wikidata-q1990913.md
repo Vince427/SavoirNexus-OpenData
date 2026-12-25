@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1990913
+published_by: /domains/games/orgs/thq
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/SmackDown%21vsRAW2008.jpg

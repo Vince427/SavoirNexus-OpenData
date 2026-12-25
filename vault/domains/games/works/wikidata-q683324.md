@@ -11,6 +11,8 @@ genres_source: ["visual novel", "fantasy video game", "romance video game", "urb
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q683324
+published_by: /domains/games/orgs/visual-arts
+developer: "Key"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1680000/header.jpg

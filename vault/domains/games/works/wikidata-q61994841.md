@@ -11,6 +11,7 @@ genres_source: ["survival horror", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q61994841
+developer: "The Farm 51"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-10-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1016800/header.jpg"

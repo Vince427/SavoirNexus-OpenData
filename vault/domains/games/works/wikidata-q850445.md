@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q850445
+published_by: /domains/games/orgs/electronic-arts
+developer: "Danger Close Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/47790/header.jpg"

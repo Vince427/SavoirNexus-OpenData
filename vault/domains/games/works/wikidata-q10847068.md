@@ -11,6 +11,8 @@ genres_source: ["visual novel", "eroge", "hentai"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q10847068
+published_by: /domains/games/orgs/mangagamer
+developer: "Clockup"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/71/Euphoria_vn_cover.png

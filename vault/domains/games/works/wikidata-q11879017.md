@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q11879017
+published_by: /domains/games/orgs/konami
+developer: "Kojima Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311340/header.jpg"

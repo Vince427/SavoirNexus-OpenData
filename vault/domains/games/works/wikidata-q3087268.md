@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3087268
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/ChikiChikiBoys_arcadeflyer.png"

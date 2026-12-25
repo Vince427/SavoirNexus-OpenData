@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4045043
+published_by: /domains/games/orgs/square-enix
+developer: "Epics Inc"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8b/Nanashi_no_Game.jpg

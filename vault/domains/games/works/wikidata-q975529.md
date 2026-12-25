@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q975529
 title: "D"
@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q975529
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "WARP"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/510590/header.jpg"

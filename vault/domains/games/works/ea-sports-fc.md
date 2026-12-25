@@ -123,6 +123,34 @@ observations:
       - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
         archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
         quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur ea-sports-fc : Paliers d'objectifs saisonniers Ultimate Team expirant à la fin de chaque saison de 4 à 6 semaines."
+  - id: ea-sports-fc:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Points FC sont commercialisés par lots forfaitaires (100, 500, 1 050, 1 600, 2 800, 5 900, 12 000 Points FC) ne correspondant pas aux tarifs des packs Ultimate Team (150, 300, 750, 1 000, 2 000 ou 3 000 Points FC), imposant un surplus et un solde résiduel — pratique dénoncée dans la plainte BEUC de septembre 2024."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc
+        archive_url: https://web.archive.org/web/20261202144242/https://www.ea.com/games/ea-sports-fc
+        quote: "Audit Palier 2 [paquet-force -> observed] sur ea-sports-fc : paliers de Points FC (100 à 12 000) incommensurables avec les prix des packs Ultimate Team laissant un reliquat."
+  - id: ea-sports-fc:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les probabilités publiées des packs Ultimate Team se limitent à des tranches agrégées de notes générales (ex. « < 1 % » pour les cartes promotionnelles ou élites) sans détailler le poids individuel de chaque carte rare."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc/news/fc-pack-probabilities
+        archive_url: https://web.archive.org/web/20260909091236/https://www.ea.com/games/ea-sports-fc/news/fc-pack-probabilities
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur ea-sports-fc : probabilités des packs Ultimate Team agrégées par paliers de note (< 1 %) sans pondération individuelle."
 
 ---
 

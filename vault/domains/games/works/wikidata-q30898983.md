@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q30898983
+developer: "Image & Form"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252410/header.jpg"

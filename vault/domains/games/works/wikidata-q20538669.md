@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q20538669
+developer: "Sam Barlow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-06-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/header.jpg"

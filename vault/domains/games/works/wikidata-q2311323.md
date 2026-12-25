@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "arcade"]
 coverage_status: heritage
 wikidata_id: Q2311323
+published_by: /domains/games/orgs/rockstar-games
+developer: "Rockstar San Diego, Rebellion Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Smugglers_Run_PS2.jpg"

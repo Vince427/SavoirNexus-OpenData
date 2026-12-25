@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q204105
 title: "Dig Dug"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q204105
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-04-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403400/header.jpg"

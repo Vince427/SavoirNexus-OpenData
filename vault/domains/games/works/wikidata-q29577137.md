@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q29577137
+published_by: /domains/games/orgs/activision
+developer: "Sledgehammer Games, Raven Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-11-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/476600/header.jpg"

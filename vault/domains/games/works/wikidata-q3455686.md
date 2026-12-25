@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3455686
+published_by: /domains/games/orgs/taito
+developer: "Nichibutsu"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-05-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/MoonCresta_NBarcadeflyer.png"

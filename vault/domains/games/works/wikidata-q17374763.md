@@ -10,6 +10,8 @@ genres_source: ["vertical platformer"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q17374763
+published_by: /domains/games/orgs/sega
+developer: "Hardlight"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-07-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/32/Sonic_Jump_Fever.png

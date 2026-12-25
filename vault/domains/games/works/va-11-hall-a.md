@@ -2,6 +2,7 @@
 type: game
 id: va-11-hall-a
 wikidata_id: Q24574609
+developer: "Sukeban Games"
 title: "VA-11 Hall-A: Cyberpunk Bartender Action"
 lang: fr
 platforms: [pc, playstation, nintendo-switch]

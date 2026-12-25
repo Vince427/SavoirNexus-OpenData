@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1150685
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3b/SonicRiders2.PNG

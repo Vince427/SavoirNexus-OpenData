@@ -13,6 +13,7 @@ first_release: 2021-11-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7f/Grand_Theft_Auto_-_The_Trilogy_-_The_Definitive_Edition.jpg
 published_by: /domains/games/orgs/rockstar-games
 wikidata_id: Q108757235
+developer: "Rockstar Games, Grove Street Games"
 metadata_provenance: "Wikidata (CC0)"
 storefronts: [steam, psn, xbox-store, nintendo-eshop, app-store, google-play]
 tags: [jeu, audited, released, premium, action, adventure]

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1982333
+published_by: /domains/games/orgs/activision
+developer: "Exakt Entertainment, Spark Unlimited, Kuju Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Codfhbox.jpg"

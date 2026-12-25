@@ -9,6 +9,7 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2448514
+developer: "Career Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/Langrisser_III_Coverart.png"

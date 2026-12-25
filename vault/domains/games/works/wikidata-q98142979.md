@@ -11,6 +11,8 @@ genres_source: ["action game", "first-person shooter", "action-adventure game", 
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q98142979
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Rocksteady Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2024-02-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315210/header.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2705249
+published_by: /domains/games/orgs/ocean-software
+developer: "Ocean Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Pugley%27s_Scavenger_Hunt_cover_art.png"

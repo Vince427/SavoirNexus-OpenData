@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1361363
+published_by: /domains/games/orgs/nintendo
+developer: "Good-Feel"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Kirby%27s_Epic_Yarn_Title.png

@@ -8,6 +8,7 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q6410942
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/91/King%27s_Field_IV.jpg"

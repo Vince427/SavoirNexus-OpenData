@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2265002
 title: "Riven"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q2265002
+developer: "Cyan Worlds"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/63610/header.jpg"

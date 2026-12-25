@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4035752
+published_by: /domains/games/orgs/ubisoft
+developer: "Techland"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-05-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg"

@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "platformer", "side-scrolling video game", 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15963969
+developer: "Rain Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-12-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/249590/header.jpg"

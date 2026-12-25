@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2337936
 title: "Alone in the Dark: The New Nightmare"
@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q2337936
+published_by: /domains/games/orgs/infogrames
+developer: "Darkworks"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-05-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/259190/header.jpg"

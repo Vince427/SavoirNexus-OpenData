@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "survival horror", "horde shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q16989070
+published_by: /domains/games/orgs/tripwire-interactive
+developer: "Tripwire Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-11-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/232090/header.jpg"

@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q635989
+published_by: /domains/games/orgs/bandai-namco
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/Sega_Saturn_Dragon_Ball_Z_-_Idainaru_Dragon_Ball_Densetsu_cover_art.jpg"

@@ -11,6 +11,8 @@ genres_source: ["2D fighting game", "airdasher"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q9287527
+published_by: /domains/games/orgs/arc-system-works
+developer: "Arc System Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8c/BlazBlue_Continuum_Shift.jpg

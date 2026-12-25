@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q5245663
+published_by: /domains/games/orgs/irem
+developer: "Lenar"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f3/Deadly_Towers_boxart.png"

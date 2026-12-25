@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q96603714
+published_by: /domains/games/orgs/square-enix
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-11-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c0/KINGDOM_HEARTS_Melody_of_Memory_box_art.jpg

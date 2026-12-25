@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q766232
+published_by: /domains/games/orgs/bandai-namco
+developer: "Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-27
 cover_url: "https://upload.wikimedia.org/wikipedia/fr/1/1c/Counter-Strike_Neo_Logo.png"

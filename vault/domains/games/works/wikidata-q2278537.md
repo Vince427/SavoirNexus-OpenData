@@ -9,6 +9,8 @@ genres: [rpg, sports]
 genres_source: ["role-playing video game", "association football video game"]
 coverage_status: heritage
 wikidata_id: Q2278537
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Tecmo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-07-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cd/Captain_Tsubasa_Vol._II_-_Super_Striker_Coverart.png"

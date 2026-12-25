@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "action-advent
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2270292
+published_by: /domains/games/orgs/electronic-arts
+developer: "Funcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-07-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/215280/header.jpg"

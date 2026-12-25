@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q756646
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Cryo Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Atlantisthelosttales.jpg"

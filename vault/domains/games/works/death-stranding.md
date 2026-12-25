@@ -12,6 +12,7 @@ first_release: 2019-11-08
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q24666782
+developer: "Kojima Productions, Guerrilla Games"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 observations:

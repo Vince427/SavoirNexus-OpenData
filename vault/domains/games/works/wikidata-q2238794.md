@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2238794
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-05-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Metrocross_arcadeflyer.png"

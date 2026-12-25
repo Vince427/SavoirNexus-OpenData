@@ -9,6 +9,8 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q959892
+published_by: /domains/games/orgs/sega
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/The_Matrix_Online_Coverart.png"

@@ -12,6 +12,7 @@ first_release: 2020
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/header.jpg?t=1776465788
 published_by: /domains/games/orgs/playstation-publishing-llc
 wikidata_id: Q20155528
+developer: "Guerrilla Games, Sony Interactive Entertainment"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure, rpg]

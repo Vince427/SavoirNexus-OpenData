@@ -10,6 +10,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3137430
+published_by: /domains/games/orgs/activision
+developer: "High Moon Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/42/Transformers_Dark_of_the_Moon_cover.jpg

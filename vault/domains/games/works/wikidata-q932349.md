@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q932349
+published_by: /domains/games/orgs/electronic-arts
+developer: "Danger Close Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/PacificAssaultBox.jpg"

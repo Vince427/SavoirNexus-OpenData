@@ -9,6 +9,8 @@ genres: [party]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q1206503
+published_by: /domains/games/orgs/nintendo
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/Mario_Party_Advance_Box.jpg"

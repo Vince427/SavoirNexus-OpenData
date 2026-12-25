@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2986962
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory, Compile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/Kirby%27s_Avalanche_Coverart.png"

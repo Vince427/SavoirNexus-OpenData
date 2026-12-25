@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "city-building game", "science fiction vid
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q128291
+published_by: /domains/games/orgs/ubisoft
+developer: "Blue Byte Mainz, Ubisoft Blue Byte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48240/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2469760
+published_by: /domains/games/orgs/thq
+developer: "Paradigm Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/24/Stuntman_Ignition2.jpg

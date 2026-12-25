@@ -7,6 +7,7 @@ platforms: [pc]
 genres: [puzzle, party]
 coverage_status: heritage
 wikidata_id: Q2842078
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/ru/4/40/SonicSchoolhouseBox.jpg"

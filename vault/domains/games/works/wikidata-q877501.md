@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["social simulation game"]
 coverage_status: heritage
 wikidata_id: Q877501
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Animal_Crossing_Wild_World_cover.png"

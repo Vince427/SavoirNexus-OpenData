@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q693937
 title: "Half-Life: Opposing Force"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q693937
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Gearbox Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/50/header.jpg"

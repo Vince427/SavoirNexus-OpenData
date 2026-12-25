@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1688483
+published_by: /domains/games/orgs/rare
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Jet_Force_Gemini_box.jpg"

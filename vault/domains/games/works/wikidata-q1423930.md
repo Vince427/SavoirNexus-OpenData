@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1423930
 title: "Hexen"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1423930
+developer: "Raven Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2360/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2140407
 title: "Rogue"
@@ -9,6 +9,8 @@ genres: [roguelike]
 genres_source: ["roguelike"]
 coverage_status: heritage
 wikidata_id: Q2140407
+published_by: /domains/games/orgs/epyx
+developer: "Epyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1443430/header.jpg"

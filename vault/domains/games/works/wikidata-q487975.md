@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q487975
 title: "Grand Chase"
@@ -9,6 +9,7 @@ genres: [fighting, mmo, platformer]
 genres_source: ["platformer", "fighting game", "side-scrolling video game", "massively multiplayer online game"]
 coverage_status: heritage
 wikidata_id: Q487975
+developer: "KOG Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/985810/header.jpg"

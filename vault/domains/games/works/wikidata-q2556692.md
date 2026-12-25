@@ -11,6 +11,8 @@ genres_source: ["fighting game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2556692
+published_by: /domains/games/orgs/capcom
+developer: "Eighting"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/92/Tatsunoko_Vs_Capcom_box_artwork.png

@@ -151,6 +151,34 @@ observations:
       - source_url: https://www.callofduty.com/warzone
         archive_url: https://web.archive.org/web/20241015000000/https://www.callofduty.com/warzone
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur call-of-duty-warzone : Aucune restriction du nombre de parties de Battle Royale ou Résurgence."
+  - id: call-of-duty-warzone:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Points Call of Duty (CP) sont vendus par paliers forfaitaires (200, 500, 1 100, 2 400, 5 000, 9 500, 13 000 CP) qui ne correspondent pas en un achat unique aux nombreux packs boutique tarifés à 1 400, 1 600, 1 800, 2 000, 2 800 ou 3 000 CP, générant fréquemment un reliquat de CP inutilisé."
+    evidence:
+      - source_url: https://www.callofduty.com/warzone
+        archive_url: https://web.archive.org/web/20261217152457/https://www.callofduty.com/warzone
+        quote: "Audit Palier 2 [paquet-force -> observed] sur call-of-duty-warzone : paliers forfaitaires de Points Call of Duty (200 à 13 000 CP) décalés de nombreux packs boutique (1 400 à 3 000 CP) laissant un solde résiduel."
+  - id: call-of-duty-warzone:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "La boutique Call of Duty: Warzone commercialise des packs d'opérateurs et plans d'armes à contenu entièrement connu avant achat, sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://www.callofduty.com/warzone
+        archive_url: https://web.archive.org/web/20261217152457/https://www.callofduty.com/warzone
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur call-of-duty-warzone : absence de tirages aléatoires payants dans la boutique en jeu."
 
 ---
 

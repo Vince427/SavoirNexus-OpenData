@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2709391
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/XmenSNES_boxart.JPG"

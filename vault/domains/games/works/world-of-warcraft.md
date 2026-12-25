@@ -12,6 +12,7 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/6/65/World_of_Warcraft.png
 first_release: 2004-11-23
 published_by: /domains/games/orgs/blizzard-entertainment
 wikidata_id: Q131007
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "WoW"

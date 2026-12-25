@@ -11,6 +11,8 @@ genres_source: ["tennis video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1276932
+published_by: /domains/games/orgs/2k
+developer: "2K Czech"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4d/Top_Spin_4_cover.jpg

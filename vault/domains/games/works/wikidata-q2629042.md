@@ -11,6 +11,8 @@ genres_source: ["action game", "fighting game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2629042
+published_by: /domains/games/orgs/ubisoft
+developer: "Game Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a7/TMNT_Smash-Up.jpg

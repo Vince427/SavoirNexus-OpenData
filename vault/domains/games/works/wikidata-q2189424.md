@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2189424
+published_by: /domains/games/orgs/core-design
+developer: "The Galleon Group"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0f/Corporation_box_art.jpg"

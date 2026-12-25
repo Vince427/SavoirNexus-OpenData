@@ -9,6 +9,7 @@ genres_source: ["falling block puzzle game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q64697911
+published_by: /domains/games/orgs/nintendo
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-07-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/03/Drmarioworld.png

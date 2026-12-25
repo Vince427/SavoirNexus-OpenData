@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1145665
 title: "Strikers 1945"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1145665
+published_by: /domains/games/orgs/agetec
+developer: "Psikyo, City Connection, Zerodiv"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1261960/header.jpg"

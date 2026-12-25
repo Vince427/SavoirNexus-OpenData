@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["first-person shooter", "action-adventure game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1299587
+published_by: /domains/games/orgs/electronic-arts
+developer: "Danger Close Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Jp-trespasser-cover.png"

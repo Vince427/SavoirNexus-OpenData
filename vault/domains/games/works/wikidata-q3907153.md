@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3907153
+published_by: /domains/games/orgs/nintendo
+developer: "Creatures"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d3/Pok%C3%A9Park_2_-_Wonders_Beyond_cover.png

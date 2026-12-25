@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3282588
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Cing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-12-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5f/Again_Cover.jpg

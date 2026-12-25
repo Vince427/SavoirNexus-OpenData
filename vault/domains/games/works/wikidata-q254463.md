@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q254463
+published_by: /domains/games/orgs/activision
+developer: "Activision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Star_Trek_-_Armada_Coverart.png"

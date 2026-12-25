@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q795360
 title: "Dark Project: Deadly Shadows"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "third-person shooter", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q795360
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Ion Storm"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6980/header.jpg"

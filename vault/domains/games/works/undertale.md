@@ -12,6 +12,7 @@ first_release: 2015-09-15
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115
 published_by: /domains/games/orgs/tobyfox
 wikidata_id: Q21039924
+developer: "8-4"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, rpg]

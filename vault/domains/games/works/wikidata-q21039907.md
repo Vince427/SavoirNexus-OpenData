@@ -11,6 +11,7 @@ genres_source: ["platformer", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q21039907
+developer: "Outerminds Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-09-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/390520/header.jpg"

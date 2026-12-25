@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2746450
 title: "Chip's Challenge"
@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2746450
+published_by: /domains/games/orgs/atari
+developer: "Epyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/346850/header.jpg"

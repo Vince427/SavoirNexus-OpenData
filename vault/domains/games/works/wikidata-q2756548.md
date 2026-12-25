@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2756548
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4f/Ratchet_%26_Clank_-_Full_Frontal_Assault.png

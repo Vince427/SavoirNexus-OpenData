@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1075410
+published_by: /domains/games/orgs/marvelous
+developer: "Type‐Moon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-07-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/34/Fate_Extra_Cover_Art.png

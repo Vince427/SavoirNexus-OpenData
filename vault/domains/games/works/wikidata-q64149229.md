@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q64149229
+published_by: /domains/games/orgs/codemasters
+developer: "Codemasters"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-09-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/703860/header.jpg"

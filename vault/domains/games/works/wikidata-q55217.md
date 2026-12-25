@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55217
 title: "Star Wars Episode I: Racer"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q55217
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-05-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/808910/header.jpg"

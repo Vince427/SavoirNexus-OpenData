@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1954442
 title: "Vampire : La Mascarade - Rédemption"
@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1954442
+published_by: /domains/games/orgs/activision
+developer: "nStigate Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/559680/header.jpg"

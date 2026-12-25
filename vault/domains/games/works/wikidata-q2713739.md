@@ -10,6 +10,7 @@ genres_source: ["massively multiplayer online role-playing game", "action-advent
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2713739
+developer: "Artificial Life, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-04-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/62/8-Bit_Rebellion%21.jpg

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1567658
+published_by: /domains/games/orgs/psygnosis
+developer: "SCE Studio Liverpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c8/The_Adventures_of_Lomax.jpg"

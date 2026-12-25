@@ -11,6 +11,8 @@ genres_source: ["kart racing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1117024
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development, Retro Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-12-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2a/Mario_Kart_7_box_art.jpg

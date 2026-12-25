@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1069373
 title: "Lumines"
@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1069373
+published_by: /domains/games/orgs/bandai-namco
+developer: "Q Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/11900/header.jpg"

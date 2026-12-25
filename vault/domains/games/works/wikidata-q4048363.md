@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game", "role-playing video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q4048363
+published_by: /domains/games/orgs/square-enix
+developer: "Quintet"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Robotrekboxart.jpg"

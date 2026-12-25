@@ -10,6 +10,8 @@ genres_source: ["battle royale game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q63595820
+published_by: /domains/games/orgs/krafton
+developer: "Lightspeed and Quantum Studios Group, PUBG Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-19
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/PUBG_Mobile_simple_logo_black.svg/960px-PUBG_Mobile_simple_logo_black.svg.png

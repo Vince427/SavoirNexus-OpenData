@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1977516
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Game Republic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/92/Genji_days_of_the_blade_PS3.jpg

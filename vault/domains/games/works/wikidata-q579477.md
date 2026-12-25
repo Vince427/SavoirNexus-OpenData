@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q579477
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Jet_Li_Rise_to_Honour_256x362.jpg"

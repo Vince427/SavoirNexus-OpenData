@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q617303
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-07-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/09/Castlevania_chronicles_na.jpg"

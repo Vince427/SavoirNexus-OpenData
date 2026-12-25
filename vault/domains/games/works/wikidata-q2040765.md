@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2040765
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Zyrinx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Red_Zone_cover.jpg"

@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1194033
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/202530/header.jpg"

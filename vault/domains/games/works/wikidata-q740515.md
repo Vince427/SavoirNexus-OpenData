@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q740515
+published_by: /domains/games/orgs/activision
+developer: "Toys for Bob"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/Madagascar_front.jpg"

@@ -10,6 +10,7 @@ genres_source: ["massively multiplayer online game", "strategy video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q28127282
+developer: "Plarium"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-08-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/da/Vikings_War_of_Clans_logo_Wiki.png

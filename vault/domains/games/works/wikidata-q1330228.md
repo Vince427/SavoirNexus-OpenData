@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1330228
+published_by: /domains/games/orgs/nintendo
+developer: "Cing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-01-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/51/Hotel_Dusk.jpg

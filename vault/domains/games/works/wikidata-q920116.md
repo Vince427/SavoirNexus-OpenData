@@ -11,6 +11,8 @@ genres_source: ["life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q920116
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Liquid Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/62/Dhw_game.jpg

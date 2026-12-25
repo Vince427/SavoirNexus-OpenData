@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q83115
+published_by: /domains/games/orgs/codemasters
+developer: "Oliver Twins"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/Fantasy_World_Dizzy_Coverart.png"

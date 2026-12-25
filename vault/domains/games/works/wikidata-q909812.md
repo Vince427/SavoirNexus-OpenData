@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q909812
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Ridge_Racer_6.jpg"

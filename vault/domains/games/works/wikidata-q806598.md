@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q806598
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/41/Banjo-Tooie_Coverart.png"

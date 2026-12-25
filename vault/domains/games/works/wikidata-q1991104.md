@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1991104
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/11/Pro_Evolution_Soccer_5_cover.jpg"

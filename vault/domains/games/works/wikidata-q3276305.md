@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q3276305
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-05-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Mr._Driller_European_arcade_flyer.png"

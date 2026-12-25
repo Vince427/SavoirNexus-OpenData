@@ -2,6 +2,7 @@
 type: game
 id: final-fantasy-vii-rebirth
 wikidata_id: Q112617712
+developer: "Square Enix"
 title: "Final Fantasy VII Rebirth"
 lang: fr
 platforms: [playstation, pc]

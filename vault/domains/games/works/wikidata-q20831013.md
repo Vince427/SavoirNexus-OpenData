@@ -11,6 +11,8 @@ genres_source: ["real-time strategy"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20831013
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Halo Studios, Creative Assembly"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-02-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f6/Hw2_coverart.png

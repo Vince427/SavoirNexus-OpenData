@@ -10,6 +10,8 @@ genres_source: ["action role-playing game", "Japanese role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q56063408
+published_by: /domains/games/orgs/nintendo
+developer: "Monolith Soft Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-09-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/dc/Xenoblade_Chronicles_2_Torna_%E2%80%93_The_Golden_Country.jpg

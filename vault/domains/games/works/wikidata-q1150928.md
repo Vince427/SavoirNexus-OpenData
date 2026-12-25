@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1150928
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a0/Sonic_unleashed_boxart.jpg

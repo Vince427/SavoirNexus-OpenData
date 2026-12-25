@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "stealth game", "science fiction video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q538821
+published_by: /domains/games/orgs/electronic-arts
+developer: "Crytek, Crytek UK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-02-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282690/header.jpg"

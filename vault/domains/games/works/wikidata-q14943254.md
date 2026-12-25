@@ -10,6 +10,8 @@ genres_source: ["puzzle video game", "crossover fiction"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q14943254
+published_by: /domains/games/orgs/lucasarts
+developer: "Rovio Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-09-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d4/Angry_Birds_Star_Wars_II.png

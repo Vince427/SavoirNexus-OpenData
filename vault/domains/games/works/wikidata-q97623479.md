@@ -11,6 +11,8 @@ genres_source: ["3D platform game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q97623479
+published_by: /domains/games/orgs/square-enix
+developer: "Arzest"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-03-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1341050/header.jpg"

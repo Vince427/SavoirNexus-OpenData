@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q281924
+developer: "Imagineering"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Battle_Tank_cover.png"

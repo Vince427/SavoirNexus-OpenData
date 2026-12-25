@@ -11,6 +11,8 @@ genres_source: ["video game with LGBT character", "visual novel", "LGBT-themed v
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q22129090
+published_by: /domains/games/orgs/mangagamer
+developer: "NOVECT"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/303310/header.jpg"

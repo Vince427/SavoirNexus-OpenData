@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "action-adventure game", "action game", "pl
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q287409
+published_by: /domains/games/orgs/thq
+developer: "Blue Tongue Entertainment, Ronimo Games, Universomo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-07-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/532320/header.jpg"

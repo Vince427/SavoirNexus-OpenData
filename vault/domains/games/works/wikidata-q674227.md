@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q674227
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Tecmo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-06-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Ninja_Gaiden_III_The_Ancient_Ship_of_Doom.jpg"

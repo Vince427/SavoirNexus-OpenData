@@ -10,6 +10,8 @@ genres_source: ["action game", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q838396
+published_by: /domains/games/orgs/electronic-arts
+developer: "id Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-05-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/ba/Orcs_%26_Elves_Cover.jpg

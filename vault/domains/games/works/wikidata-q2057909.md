@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: heritage
 wikidata_id: Q2057909
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Block_Breaker_Deluxe.jpg"

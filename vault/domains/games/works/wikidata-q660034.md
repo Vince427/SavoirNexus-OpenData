@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q660034
 title: "Carmageddon II: Carpocalypse Now"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q660034
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Stainless Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282030/header.jpg"

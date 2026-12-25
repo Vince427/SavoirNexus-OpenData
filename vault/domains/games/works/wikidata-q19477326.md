@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q19477326
+developer: "Harmonix Music Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Rock_band_4_cover.png

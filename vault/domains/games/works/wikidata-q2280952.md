@@ -10,6 +10,7 @@ genres_source: ["casual game", "role-playing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2280952
+developer: "Zynga"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2d/Mafia_Wars_logo.jpg

@@ -9,6 +9,8 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2441260
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Disney Interactive Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-02
 cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/3/33/Toontown-Logo.svg/500px-Toontown-Logo.svg.png"

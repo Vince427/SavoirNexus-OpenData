@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2477674
 title: "Myst IV: Revelation"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "family drama"]
 coverage_status: heritage
 wikidata_id: Q2477674
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/925940/header.jpg"

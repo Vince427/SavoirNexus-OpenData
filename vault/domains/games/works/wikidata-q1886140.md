@@ -9,6 +9,7 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1886140
+developer: "Sir-Tech, Game Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Wizardry_pgotmo.jpg"

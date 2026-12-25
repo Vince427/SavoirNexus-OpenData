@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q845526
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/ru/thumb/2/24/New_Horizons_-_Sega_-_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg/500px-New_Horizons_-_Sega_-_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg"

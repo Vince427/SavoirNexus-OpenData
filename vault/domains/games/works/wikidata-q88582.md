@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q88582
 title: "Heroes of the Lance"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q88582
+published_by: /domains/games/orgs/strategic-simulations
+developer: "U.S. Gold"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2350511/header.jpg"

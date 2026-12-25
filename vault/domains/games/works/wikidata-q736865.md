@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [strategy]
 coverage_status: heritage
 wikidata_id: Q736865
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Impressions Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/566050/header.jpg"

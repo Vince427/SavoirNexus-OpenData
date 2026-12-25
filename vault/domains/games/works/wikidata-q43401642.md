@@ -9,6 +9,8 @@ genres_source: ["puzzle video game", "match-three video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q43401642
+published_by: /domains/games/orgs/playrix
+developer: "Playrix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7e/Homescapes_icon.png

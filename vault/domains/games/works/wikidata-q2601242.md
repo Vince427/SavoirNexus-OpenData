@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2601242
+published_by: /domains/games/orgs/nintendo
+developer: "Ambrella"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/13/Pokemon_Rumble_coverart.jpg

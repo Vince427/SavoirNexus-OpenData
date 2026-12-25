@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2443996
+published_by: /domains/games/orgs/atari
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/Terminator_3_War_of_the_Machines.jpg"

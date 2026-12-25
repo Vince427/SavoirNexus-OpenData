@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shooter game"]
 coverage_status: heritage
 wikidata_id: Q2534891
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Video System"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Aero_Fighters_Poster.png"

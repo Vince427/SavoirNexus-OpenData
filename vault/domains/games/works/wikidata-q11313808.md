@@ -8,6 +8,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q11313808
+published_by: /domains/games/orgs/ubisoft
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/Super_Puzzle_Bobble_2_PS2_cover.jpg"

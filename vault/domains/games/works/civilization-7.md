@@ -12,6 +12,7 @@ first_release: 2025-02-11
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1295660/header.jpg
 published_by: /domains/games/orgs/take-two
 wikidata_id: Q126405953
+developer: "Firaxis Games"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Civ 7"

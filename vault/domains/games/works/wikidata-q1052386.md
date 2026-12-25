@@ -9,6 +9,8 @@ genres: [platformer, puzzle]
 genres_source: ["platformer", "puzzle-platformer"]
 coverage_status: heritage
 wikidata_id: Q1052386
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/74/The_Lost_Vikings_SNES_cover.jpg"

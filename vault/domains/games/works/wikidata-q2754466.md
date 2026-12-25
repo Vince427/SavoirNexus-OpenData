@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "massively mul
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2754466
+published_by: /domains/games/orgs/wargaming
+developer: "Wargaming.Net, Persha Studia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-11-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/790710/header.jpg"

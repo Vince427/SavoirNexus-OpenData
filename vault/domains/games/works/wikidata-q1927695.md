@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel"]
 coverage_status: heritage
 wikidata_id: Q1927695
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-02-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/Radical_dreamers.png"

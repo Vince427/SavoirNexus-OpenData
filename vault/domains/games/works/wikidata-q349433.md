@@ -11,6 +11,7 @@ genres_source: ["first-person shooter", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q349433
+developer: "Propaganda Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-02-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9d/Turok_2008.jpg

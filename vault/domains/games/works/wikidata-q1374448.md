@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1374448
 title: "Sherlock Holmes : Le Mystère de la momie"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1374448
+developer: "Frogwares"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/11130/header.jpg"

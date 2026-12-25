@@ -11,6 +11,8 @@ genres_source: ["racing video game", "vehicular combat game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1427314
+published_by: /domains/games/orgs/empire-interactive
+developer: "Bugbear Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-07-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12360/header.jpg"

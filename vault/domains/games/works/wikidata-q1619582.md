@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1619582
 title: "Red Faction II"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1619582
+published_by: /domains/games/orgs/thq
+developer: "Volition"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20550/header.jpg"

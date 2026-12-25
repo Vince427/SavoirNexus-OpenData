@@ -11,6 +11,7 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7954911
+developer: "Milestone S.r.l."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/88/WRC_%282010_video_game%29.png

@@ -12,6 +12,7 @@ first_release: 2017-03-17
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg?t=1785182957
 published_by: /domains/games/orgs/square-enix
 wikidata_id: Q21078985
+developer: "PlatinumGames"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, rpg]

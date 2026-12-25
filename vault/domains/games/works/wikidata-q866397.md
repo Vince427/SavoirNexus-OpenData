@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q866397
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Jawbreaker"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/30/NFS_Hot_Pursuit_2_box_art.jpg"

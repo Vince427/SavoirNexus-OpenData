@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1535956
 title: "Knights of the Temple: Infernal Crusade"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1535956
+published_by: /domains/games/orgs/take-two
+developer: "Starbreeze Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1194610/header.jpg"

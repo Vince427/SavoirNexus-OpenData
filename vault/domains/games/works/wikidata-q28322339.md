@@ -11,6 +11,8 @@ genres_source: ["action game", "maze video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28322339
+published_by: /domains/games/orgs/konami
+developer: "Konami Digital Entertainment, HexaDrive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-03-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/702700/header.jpg"

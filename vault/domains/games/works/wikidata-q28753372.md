@@ -11,6 +11,8 @@ genres_source: ["survival horror", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28753372
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Cyanide"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-10-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/399810/header.jpg"

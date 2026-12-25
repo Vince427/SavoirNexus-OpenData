@@ -12,6 +12,7 @@ first_release: 2013-08-08
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239030/header.jpg
 published_by: /domains/games/orgs/3909
 wikidata_id: Q14565978
+developer: "Lucas Pope"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, simulation, puzzle]
 observations:

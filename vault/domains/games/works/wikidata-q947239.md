@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q947239
+published_by: /domains/games/orgs/epoch-co
+developer: "Epoch Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-14
 cover_url: "https://thumb.wikimedia.org/wikipedia/it/thumb/3/3d/Doraemon_Zombie.jpg/500px-Doraemon_Zombie.jpg"

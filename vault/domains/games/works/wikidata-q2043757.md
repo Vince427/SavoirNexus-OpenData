@@ -11,6 +11,7 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2043757
+developer: "Silver Style Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c8/Simon_the_Sorcerer_4_-_Chaos_Happens_Coverart.png

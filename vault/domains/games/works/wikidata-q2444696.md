@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2444696
+published_by: /domains/games/orgs/square-enix
+developer: "Produce!"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/The_7th_Saga_Box_Art.png"

@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2290347
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/09/Monkey_Ball_Wii.JPG

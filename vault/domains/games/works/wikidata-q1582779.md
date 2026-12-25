@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["video game with LGBT character", "light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q1582779
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Residentevildeadaim.jpg"

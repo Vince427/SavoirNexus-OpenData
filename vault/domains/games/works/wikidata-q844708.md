@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q844708
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/48/Monster_Hunter_Frontier.jpg

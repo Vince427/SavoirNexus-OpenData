@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q926901
+published_by: /domains/games/orgs/ubisoft
+developer: "Land Ho!"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6a/Just_Dance_Kids.jpg

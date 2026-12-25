@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2132221
+published_by: /domains/games/orgs/lego-group
+developer: "Silicon Dreams Studios, Crawfish Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Lego_island_2.jpg"

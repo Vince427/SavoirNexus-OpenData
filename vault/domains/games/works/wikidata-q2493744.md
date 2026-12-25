@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2493744
 title: "Master of Orion II: Battle at Antares"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["4X", "space opera video game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2493744
+published_by: /domains/games/orgs/microprose
+developer: "Simtex"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/410980/header.jpg"

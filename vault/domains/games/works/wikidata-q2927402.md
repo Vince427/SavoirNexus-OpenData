@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2927402
+published_by: /domains/games/orgs/accolade
+developer: "Accolade"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/Bubsy_2_cover.png"

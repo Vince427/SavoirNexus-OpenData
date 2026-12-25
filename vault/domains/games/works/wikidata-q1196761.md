@@ -9,6 +9,8 @@ genres: [party]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q1196761
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems, Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/79/WarioWare%2C_Inc.%2C_Mega_Party_Games_box_art.jpg"

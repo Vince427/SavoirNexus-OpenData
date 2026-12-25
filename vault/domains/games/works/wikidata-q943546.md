@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q943546
+published_by: /domains/games/orgs/vivendi-games
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/62/Spyro_-_A_Hero%27s_Tail_Coverart.jpg"

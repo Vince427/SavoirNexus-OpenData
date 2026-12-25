@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q98657399
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-11-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/af/Just_Dance_2021.jpg

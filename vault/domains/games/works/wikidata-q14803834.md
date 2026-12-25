@@ -11,6 +11,8 @@ genres_source: ["action game", "platformer", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q14803834
+published_by: /domains/games/orgs/deep-silver
+developer: "Inti Creates"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/314710/header.jpg"

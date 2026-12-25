@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2290426
+published_by: /domains/games/orgs/bungie
+developer: "Bungie"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-11-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/Myth_-_The_Fallen_Lords.jpg"

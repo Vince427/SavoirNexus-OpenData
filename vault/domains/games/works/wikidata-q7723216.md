@@ -9,6 +9,8 @@ genres: [roguelike]
 genres_source: ["roguelike"]
 coverage_status: heritage
 wikidata_id: Q7723216
+published_by: /domains/games/orgs/sega
+developer: "Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Shiren_cover_art.jpg"

@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [sports]
 coverage_status: heritage
 wikidata_id: Q1571727
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/Internationaltrackandfield2000.jpg"

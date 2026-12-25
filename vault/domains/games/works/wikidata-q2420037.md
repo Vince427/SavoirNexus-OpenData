@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2420037
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Sculptured Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c0/Bart%27s_Nightmare.jpg"

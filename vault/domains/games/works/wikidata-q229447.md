@@ -9,6 +9,7 @@ genres: [horror, survival]
 genres_source: ["survival horror", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q229447
+developer: "Malcolm Evans"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6c/3DMonsterMaze.JKGS.tape-cover.jpg"

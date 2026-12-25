@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3029522
+published_by: /domains/games/orgs/sega
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Otogi_2_-_Immortal_Warriors_Coverart.png"

@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "turn-based Japanese role-playing gam
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q764736
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a6/PaperMarioStickerStarCover.jpg

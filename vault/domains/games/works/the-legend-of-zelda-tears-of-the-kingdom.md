@@ -12,6 +12,7 @@ cover_url: https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_
 first_release: 2023-05-12
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q64577191
+developer: "Nintendo Entertainment Planning & Development, Monolith Soft Inc."
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Zelda TOTK"

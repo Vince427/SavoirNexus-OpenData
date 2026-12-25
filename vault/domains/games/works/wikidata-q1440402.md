@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1440402
 title: "Urban Chaos"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1440402
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Mucky Foot Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/243060/header.jpg"

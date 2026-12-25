@@ -11,6 +11,7 @@ genres_source: ["psychological horror video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q565315
+developer: "Parsec Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-06-26
 cover_url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Slender_The_Eight_Pages_Logo.png

@@ -7,6 +7,7 @@ platforms: [pc]
 genres: [casual]
 coverage_status: heritage
 wikidata_id: Q116578
+developer: "Harmonix Music Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2d/Guitarhero-cover.jpg"

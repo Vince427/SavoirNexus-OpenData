@@ -9,6 +9,7 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2814018
+published_by: /domains/games/orgs/virgin-interactive
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/SNES_The_Mask_cover_art.jpg"

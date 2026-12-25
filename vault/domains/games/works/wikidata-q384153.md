@@ -9,6 +9,7 @@ genres: [sports]
 genres_source: ["sports video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q384153
+developer: "The Bitmap Brothers"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/81/Speedball_video_game_cover.jpg"

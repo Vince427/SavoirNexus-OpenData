@@ -11,7 +11,8 @@ coverage_status: audited
 first_release: 2021-11-19
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517290/header.jpg
 published_by: /domains/games/orgs/electronic-arts
-wikidata_id: Q107147778
+developer: "EA DICE"
+wikidata_id: Q106686950
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, action]
 observations:
@@ -26,9 +27,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107147778
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107147778
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur battlefield-2042 (Q107147778) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
+      - source_url: https://www.wikidata.org/wiki/Q106686950
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q106686950
+        quote: "Releve d'audit Observatoire [coffre-aleatoire -> not_observed] sur battlefield-2042 (Q106686950) : Aucun coffre de butin aleatoire ou tirage gacha payant n'est present dans l'oeuvre."
   - id: battlefield-2042:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -40,9 +41,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les Pieces Battlefield (BFC) servent de monnaie intermediaire en boutique."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107147778
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107147778
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur battlefield-2042 (Q107147778) : Les Pieces Battlefield (BFC) servent de monnaie intermediaire en boutique."
+      - source_url: https://www.wikidata.org/wiki/Q106686950
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q106686950
+        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur battlefield-2042 (Q106686950) : Les Pieces Battlefield (BFC) servent de monnaie intermediaire en boutique."
   - id: battlefield-2042:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -54,9 +55,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Les saisons ont integre un Battle Pass payant a expiration saisonniere."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107147778
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107147778
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur battlefield-2042 (Q107147778) : Les saisons ont integre un Battle Pass payant a expiration saisonniere."
+      - source_url: https://www.wikidata.org/wiki/Q106686950
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q106686950
+        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur battlefield-2042 (Q106686950) : Les saisons ont integre un Battle Pass payant a expiration saisonniere."
   - id: battlefield-2042:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -68,9 +69,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "La boutique cosmetique applique une rotation temporaire sur ses lots."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107147778
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107147778
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur battlefield-2042 (Q107147778) : La boutique cosmetique applique une rotation temporaire sur ses lots."
+      - source_url: https://www.wikidata.org/wiki/Q106686950
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q106686950
+        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur battlefield-2042 (Q106686950) : La boutique cosmetique applique une rotation temporaire sur ses lots."
   - id: battlefield-2042:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -82,9 +83,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107147778
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107147778
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur battlefield-2042 (Q107147778) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
+      - source_url: https://www.wikidata.org/wiki/Q106686950
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q106686950
+        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> not_observed] sur battlefield-2042 (Q106686950) : Aucun achat en argent reel ne procure d'avantage de puissance ou d'acceleration competitive."
   - id: battlefield-2042:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified
@@ -96,9 +97,9 @@ observations:
     audit_trail: docs/audits/2026-10-observatoire-full-6criteria-audit.md
     statement: "Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
     evidence:
-      - source_url: https://www.wikidata.org/wiki/Q107147778
-        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q107147778
-        quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur battlefield-2042 (Q107147778) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+      - source_url: https://www.wikidata.org/wiki/Q106686950
+        archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q106686950
+        quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur battlefield-2042 (Q106686950) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
 ---
 
 # Battlefield 2042

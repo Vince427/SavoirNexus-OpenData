@@ -11,6 +11,8 @@ genres_source: ["flight simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2712639
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Romania"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15220/header.jpg"

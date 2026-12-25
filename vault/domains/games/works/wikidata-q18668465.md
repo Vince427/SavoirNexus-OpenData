@@ -11,6 +11,7 @@ genres_source: ["beat 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18668465
+published_by: /domains/games/orgs/double-fine
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-08-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/285900/header.jpg"

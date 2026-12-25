@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2536656
 title: "Earth 2150"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2536656
+published_by: /domains/games/orgs/1c-company
+developer: "TopWare Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-05-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253880/header.jpg"

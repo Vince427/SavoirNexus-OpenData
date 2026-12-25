@@ -9,6 +9,8 @@ genres: [action, hack-and-slash]
 genres_source: ["action game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q1865060
+published_by: /domains/games/orgs/atari
+developer: "Atari Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/Gauntlet_II_game_flyer.png"

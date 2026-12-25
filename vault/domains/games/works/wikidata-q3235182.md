@@ -9,6 +9,7 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3235182
+developer: "Artix Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/commons/4/44/AdventureQuest_logo.png"

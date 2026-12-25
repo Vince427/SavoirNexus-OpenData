@@ -115,10 +115,52 @@ observations:
       - source_url: https://genshin.hoyoverse.com/fr/
         archive_url: https://web.archive.org/web/20241015000000/https://genshin.hoyoverse.com/fr/
         quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur genshin-impact : Le Passe de bataille (Chant de la Perle) dure 6 semaines et ses récompenses non débloquées expirent à chaque changement de version."
+  - id: genshin-impact:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les paliers d'achat de Cristaux primaires (60, 300+30, 980+110, 1 980+260, 3 280+600, 6 480+1 600) ne correspondent pas aux multiples exacts d'un vœu (160 Primo-gemmes) ni d'un lot de 10 (1 600), laissant un solde résiduel et entretenant la conversion multi-niveaux visée par le règlement FTC / DOJ de janvier 2025."
+    evidence:
+      - source_url: https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental
+        archive_url: https://web.archive.org/web/20261212101613/https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental
+        quote: "Audit Palier 2 [paquet-force -> observed] sur genshin-impact : paliers de Cristaux primaires (60 à 6 480+1 600) décalés du coût de 160/1 600 par tirage et conversion multi-couches dénoncée par la FTC en janvier 2025."
+  - id: genshin-impact:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "L'écran Détails de chaque bannière de vœux affiche explicitement avant dépense les probabilités exactes (0,6 % de base pour un 5 étoiles, 5,1 % pour un 4 étoiles, taux consolidé de 1,6 %) ainsi que la règle complète de garantie (pity à 90 tirages et règle 50/50)."
+    evidence:
+      - source_url: https://genshin.hoyoverse.com/en/home
+        archive_url: https://web.archive.org/web/20261209070657/https://genshin.hoyoverse.com/en/home
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur genshin-impact : affichage en jeu des taux exacts (0,6 % de base, 1,6 % consolidé) et des règles de pity avant chaque tirage."
+  - id: genshin-impact:obs-recompense-quotidienne-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "La Faveur de l'astre de la nuit (pass payant de 30 jours) octroie 90 Primo-gemmes par jour uniquement sur connexion quotidienne, chaque journée manquée étant définitivement perdue sans report, en complément du calendrier de connexion mensuel HoYoLAB."
+    evidence:
+      - source_url: https://genshin.hoyoverse.com/en/home
+        archive_url: https://web.archive.org/web/20261209070657/https://genshin.hoyoverse.com/en/home
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur genshin-impact : perte définitive des 90 Primo-gemmes journalières de la Faveur de l'astre de la nuit en cas de journée sans connexion."
 
 ---
 
 # Genshin Impact
 
-Action-RPG en monde ouvert avec mÃ©caniques de collection de personnages (gacha) dÃ©veloppÃ© par HoYoverse.
+Action-RPG en monde ouvert avec mécaniques de collection de personnages (gacha) développé par HoYoverse.
 

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "extraction shooter", "tactical shooter"
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q64743240
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2022-01-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379390/header.jpg"

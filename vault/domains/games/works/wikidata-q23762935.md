@@ -9,6 +9,8 @@ genres_source: ["American football video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q23762935
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Orlando"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-08-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/61/Madden_NFL_17_cover.jpeg

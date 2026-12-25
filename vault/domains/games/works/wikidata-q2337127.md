@@ -11,6 +11,7 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2337127
+developer: "Game Republic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7e/DB_Origins_Cover.PNG

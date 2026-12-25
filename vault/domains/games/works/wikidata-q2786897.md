@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q2786897
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/77/Victory_Road_Flyer.png"

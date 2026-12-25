@@ -10,6 +10,8 @@ genres_source: ["construction and management simulation", "survival game", "post
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q20116199
+published_by: /domains/games/orgs/bethesda
+developer: "Bethesda Game Studios, Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-06-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/588430/header.jpg"

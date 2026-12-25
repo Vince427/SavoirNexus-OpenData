@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2452625
 title: "Commandos 3 : Destination Berlin"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2452625
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Pyro Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6840/header.jpg"

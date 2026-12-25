@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "action-adventure game", "science fictio
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q96240037
+published_by: /domains/games/orgs/bethesda
+developer: "Arkane Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-09-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1252330/header.jpg"

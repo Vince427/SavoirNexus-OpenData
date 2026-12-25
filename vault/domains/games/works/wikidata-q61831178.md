@@ -10,6 +10,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q61831178
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-06-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c7/Super_Mario_Maker_2.jpg

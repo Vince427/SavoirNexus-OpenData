@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2240236
+published_by: /domains/games/orgs/origin-systems
+developer: "Richard Garriott"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-08-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/Ultima_III_Exodus_cover.jpg"

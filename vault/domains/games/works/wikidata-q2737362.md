@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2737362
 title: "Jumpman"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2737362
+published_by: /domains/games/orgs/epyx
+developer: "Epyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462970/header.jpg"

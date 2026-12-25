@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q23992
+published_by: /domains/games/orgs/sega
+developer: "Sega Sports R&D"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Gunvalkyriecover.jpg"

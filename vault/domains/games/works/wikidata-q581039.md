@@ -10,6 +10,7 @@ monetization_model: premium-plus-mtx
 publication_status: early-access
 coverage_status: audited
 wikidata_id: Q581039
+developer: "Cloud Imperium Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-29
 tags: [jeu, audited, early-access, mmo, shooter, simulation]

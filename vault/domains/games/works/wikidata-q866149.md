@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q866149
+published_by: /domains/games/orgs/kid
+developer: "KID"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/Remember_11_cover.jpg"

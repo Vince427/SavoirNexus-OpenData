@@ -99,6 +99,34 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q542036
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q542036
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur roblox (Q542036) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: roblox:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Robux sont vendus par paliers forfaitaires (400, 800, 1 700, 4 500, 10 000 Robux) décalés des tarifs variables des objets du Marketplace et des Game Passes (ex. 75, 149, 499 ou 799 Robux), créant un solde résiduel captif — pratique citée dans la plainte européenne du BEUC (septembre 2024)."
+    evidence:
+      - source_url: https://www.roblox.com/
+        archive_url: https://web.archive.org/web/20261224073249/https://www.roblox.com/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur roblox : paliers fixes de Robux (400 à 10 000) incommensurables avec les prix unitaires du Marketplace et des expériences."
+  - id: roblox:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "La politique plateforme Paid Random Items de Roblox impose aux créateurs d'expériences proposant des tirages aléatoires payants (en Robux ou devise achetée en Robux) d'afficher numériquement avant achat toutes les probabilités exactes dont la somme égale 100 %."
+    evidence:
+      - source_url: https://create.roblox.com/docs/production/monetization/paid-random-items
+        archive_url: https://web.archive.org/web/20261206233358/https://create.roblox.com/docs/production/monetization/paid-random-items
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur roblox : politique officielle Paid Random Items imposant la divulgation numérique préalable des probabilités exactes (somme à 100 %)."
 ---
 
 # Roblox

@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2907889
+published_by: /domains/games/orgs/thq
+developer: "THQ"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/SpongeBob_SquarePants_-_Lights%21%2C_Camera%21%2C_Pants%21_Coverart.png"

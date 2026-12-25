@@ -11,6 +11,8 @@ genres_source: ["science fiction video game", "Metroidvania", "roguelite"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16267832
+published_by: /domains/games/orgs/chucklefish
+developer: "Hopoo Games, LLC"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-11-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/248820/header.jpg"

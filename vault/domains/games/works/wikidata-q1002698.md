@@ -11,6 +11,8 @@ genres_source: ["strategy video game", "grand strategy wargame", "turn-based str
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1002698
+published_by: /domains/games/orgs/thq
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/628070/header.jpg"

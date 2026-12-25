@@ -8,6 +8,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2020857
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/Pro_Evolution_Soccer.jpg"

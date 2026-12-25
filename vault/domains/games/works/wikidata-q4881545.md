@@ -10,6 +10,8 @@ genres_source: ["puzzle video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q4881545
+published_by: /domains/games/orgs/popcap-games
+developer: "PopCap Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-04-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e6/Bejeweled_Blitz.png

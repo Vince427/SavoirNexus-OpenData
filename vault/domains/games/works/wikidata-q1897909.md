@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1897909
+published_by: /domains/games/orgs/electronic-arts
+developer: "Magic Pockets, Visual Sciences, Image Space Incorporated"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/F1_2002_cover.jpg"

@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1196795
+published_by: /domains/games/orgs/warner-bros-games
+developer: "WB Games Boston"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/206480/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action game", "multiplayer online battle arena", "shooter game"
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2357719
+published_by: /domains/games/orgs/hi-rez-studios
+developer: "Hi-Rez Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/386360/header.jpg"

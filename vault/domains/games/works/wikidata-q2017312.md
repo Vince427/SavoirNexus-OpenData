@@ -9,6 +9,7 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2017312
+developer: "Realtime Associates"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/AaahhRealMonsters.jpg"

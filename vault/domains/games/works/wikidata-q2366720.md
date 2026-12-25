@@ -7,6 +7,8 @@ platforms: [arcade, nintendo-switch, pc, retro]
 genres: [puzzle]
 coverage_status: heritage
 wikidata_id: Q2366720
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e5/Super_Pac-Man_flyer.png"

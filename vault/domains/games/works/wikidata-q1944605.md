@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1944605
 title: "Shadow Ops: Red Mercury"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1944605
+published_by: /domains/games/orgs/atari
+developer: "Zombie Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286770/header.jpg"

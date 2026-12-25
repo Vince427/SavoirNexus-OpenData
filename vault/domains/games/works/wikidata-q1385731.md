@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1385731
 title: "Eye of the Beholder"
@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["role-playing video game", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1385731
+published_by: /domains/games/orgs/strategic-simulations
+developer: "Westwood Studios, Strategic Simulations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1882260/header.jpg"

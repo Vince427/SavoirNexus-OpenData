@@ -11,6 +11,7 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q485212
+developer: "Gravity Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/19/Ragnarok_Online_2_-_The_Gate_of_the_World_logo.jpg

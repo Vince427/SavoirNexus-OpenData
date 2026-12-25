@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3521086
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-02-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/The_Goonies_cover.jpg"

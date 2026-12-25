@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2339631
+published_by: /domains/games/orgs/bandai-namco
+developer: "Ganbarion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-08-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/88/One_Piece_-_Grand_Adventure_Coverart.jpg

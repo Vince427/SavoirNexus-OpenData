@@ -11,6 +11,8 @@ genres_source: ["real-time strategy"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q23759361
+published_by: /domains/games/orgs/stardock
+developer: "Oxide Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-03-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228880/header.jpg"

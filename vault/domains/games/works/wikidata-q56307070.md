@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q56307070
+published_by: /domains/games/orgs/devolver-digital
+developer: "Croteam"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-09-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257420/header.jpg"

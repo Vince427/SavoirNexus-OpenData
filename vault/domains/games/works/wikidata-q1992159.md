@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "historical video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1992159
+published_by: /domains/games/orgs/ubisoft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-02-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f5/Assassin%27s_Creed_Alta%C3%AFr%27s_Chronicles.png

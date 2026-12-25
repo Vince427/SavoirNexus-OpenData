@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "survival horror", "action-adventure gam
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20712663
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Compulsion Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-08-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/320240/header.jpg"

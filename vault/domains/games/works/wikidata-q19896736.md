@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19896736
+published_by: /domains/games/orgs/devolver-digital
+developer: "Acid Nerve"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-04-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/297130/header.jpg"

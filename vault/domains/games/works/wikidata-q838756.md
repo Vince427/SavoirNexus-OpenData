@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q838756
 title: "Wildlife Park"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q838756
+published_by: /domains/games/orgs/deep-silver
+developer: "B-Alive GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311840/header.jpg"

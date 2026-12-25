@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["space flight simulation game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q13390015
+published_by: /domains/games/orgs/origin-systems
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/WingCommanderBox-front.jpg"

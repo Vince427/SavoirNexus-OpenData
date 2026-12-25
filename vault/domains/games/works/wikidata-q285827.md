@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q285827
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "Terminal Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/4x4_EVO_2_Coverart.png"

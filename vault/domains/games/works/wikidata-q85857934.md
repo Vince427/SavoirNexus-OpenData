@@ -11,6 +11,8 @@ genres_source: ["strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q85857934
+published_by: /domains/games/orgs/ndemic-creations
+developer: "Ndemic Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-12-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088790/header.jpg"

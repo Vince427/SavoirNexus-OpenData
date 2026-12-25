@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2521888
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/19/White_Knight_Chronicles.jpg

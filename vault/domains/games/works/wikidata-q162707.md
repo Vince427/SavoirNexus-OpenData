@@ -11,6 +11,8 @@ genres_source: ["racing video game", "crossover fiction", "mascot racer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q162707
+published_by: /domains/games/orgs/sega
+developer: "Sumo Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34190/header.jpg"

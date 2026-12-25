@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1184959
+published_by: /domains/games/orgs/broderbund
+developer: "MicroGraphic Image"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-12-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/Spelunker_originalcover.png"

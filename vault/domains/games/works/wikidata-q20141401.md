@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20141401
+published_by: /domains/games/orgs/nintendo
+developer: "Next Level Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-08-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c3/MetroidPrimeFederationForceBoxartNorthAmerica.png

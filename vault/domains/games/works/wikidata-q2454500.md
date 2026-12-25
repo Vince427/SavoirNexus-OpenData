@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "action-adventure game", "action game", 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2454500
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Sonic_and_the_Black_Knight_Cover.jpg

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1117741
+published_by: /domains/games/orgs/electronic-arts
+developer: "Budcat Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/87/Medal_of_Honor_Vanguard.jpg

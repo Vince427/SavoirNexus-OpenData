@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q3334212
+published_by: /domains/games/orgs/sega
+developer: "Visual Concepts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/NBA_2K3_frontcover.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q217423
 title: "Quake"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q217423
+published_by: /domains/games/orgs/atari
+developer: "id Software, Nightdive Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-06-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2310/header.jpg"

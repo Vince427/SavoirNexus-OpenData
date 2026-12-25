@@ -7,6 +7,8 @@ platforms: [arcade, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q1665781
+published_by: /domains/games/orgs/williams-electronics
+developer: "Irem"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/MoonPatrol_arcadeflyer.png"

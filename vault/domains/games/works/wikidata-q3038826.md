@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3038826
 title: "Dragons of Flame"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3038826
+published_by: /domains/games/orgs/strategic-simulations
+developer: "U.S. Gold"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2350512/header.jpg"

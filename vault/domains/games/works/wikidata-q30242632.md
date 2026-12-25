@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "interactive film", "graphic adventure g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30242632
+published_by: /domains/games/orgs/square-enix
+developer: "Deck Nine"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-08-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/554620/header.jpg"

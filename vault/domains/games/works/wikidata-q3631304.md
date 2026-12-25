@@ -11,6 +11,8 @@ genres_source: ["action game", "platformer", "multiplayer online battle arena"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q3631304
+published_by: /domains/games/orgs/dtp-entertainment
+developer: "Ronimo Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-05-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204300/header.jpg"

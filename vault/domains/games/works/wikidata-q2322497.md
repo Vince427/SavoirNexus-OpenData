@@ -11,6 +11,8 @@ genres_source: ["video game with LGBT character", "tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2322497
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d4/Fire_Emblem_Radiant_Dawn_Box_Art.jpg

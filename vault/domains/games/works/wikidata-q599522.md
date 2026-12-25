@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["space flight simulation game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q599522
+published_by: /domains/games/orgs/origin-systems
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/WingIIbiglogo.jpg"

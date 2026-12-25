@@ -9,6 +9,8 @@ genres_source: ["puzzle video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q20025226
+published_by: /domains/games/orgs/rovio-entertainment
+developer: "Rovio Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/38/Angry_Birds_Fight.png

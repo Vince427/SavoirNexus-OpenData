@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1129452
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Santa Monica Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8b/God_of_War_III_cover_art.jpg

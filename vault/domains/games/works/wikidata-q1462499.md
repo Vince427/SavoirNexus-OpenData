@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["strategy video game", "role-playing video game", "space opera video game", "space trading and combat game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1462499
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-08-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1c/Starflight_cover.jpg"

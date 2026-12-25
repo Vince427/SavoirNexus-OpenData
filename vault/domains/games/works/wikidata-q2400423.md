@@ -8,6 +8,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2400423
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/ISS_Pro_Evolution_2.jpg"

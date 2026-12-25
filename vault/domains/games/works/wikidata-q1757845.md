@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1757845
 title: "Sacred"
@@ -9,6 +9,7 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1757845
+developer: "Ascaron"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12320/header.jpg"

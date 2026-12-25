@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["strategy video game", "real-time tactics", "simulation video game", "space opera video game", "space flight simulation game", "real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q3139711
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Rockstar Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/Homeworld_-_Cataclysm_Coverart.png"

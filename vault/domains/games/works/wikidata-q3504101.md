@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q3504101
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Super_Adventure_Island_II.jpg"

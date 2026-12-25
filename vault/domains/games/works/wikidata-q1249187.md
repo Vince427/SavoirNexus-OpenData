@@ -9,6 +9,7 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1249187
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/Final_Fantasy_Mystic_US_boxart.jpg"

@@ -9,6 +9,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: heritage
 wikidata_id: Q1604644
+developer: "Microsoft Home"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-09
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Microsoft_3D_Movie_Maker_640x480.png/500px-Microsoft_3D_Movie_Maker_640x480.png"

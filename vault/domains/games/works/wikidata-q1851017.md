@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1851017
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/ISS_snes_cover.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2623474
 title: "Astérix et Obélix XXL 2 : Mission Las Vegum"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2623474
+published_by: /domains/games/orgs/atari
+developer: "Étranges Libellules"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/887060/header.jpg"

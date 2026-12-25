@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q3569363
+published_by: /domains/games/orgs/ubisoft
+developer: "Doki Denki Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/Tigger%27s_Honey_Hunt_Coverart.png"

@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1149927
+published_by: /domains/games/orgs/nintendo
+developer: "iNiS"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/26/Ouendan2.jpg

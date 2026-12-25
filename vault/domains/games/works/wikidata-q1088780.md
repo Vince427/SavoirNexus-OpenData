@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1088780
 title: "Final Doom"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1088780
+published_by: /domains/games/orgs/atari
+developer: "id Software, TeamTNT"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290/header.jpg"

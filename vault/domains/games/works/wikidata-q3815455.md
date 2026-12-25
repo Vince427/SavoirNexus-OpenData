@@ -11,6 +11,7 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3815455
+published_by: /domains/games/orgs/square-enix
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c5/Kingdom_Hearts_HD_1.5_ReMIX_box_art.jpg

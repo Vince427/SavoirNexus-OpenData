@@ -11,6 +11,7 @@ publication_status: released
 coverage_status: audited
 first_release: 2012-05-24
 wikidata_id: Q9176944
+developer: "Kiloo, SYBO Games"
 cover_url: https://thumb.wikimedia.org/wikipedia/fr/thumb/0/0d/589a3bf75aa6293a4aac489f.png/960px-589a3bf75aa6293a4aac489f.png
 published_by: /domains/games/orgs/sybo-games
 storefronts: [app-store]

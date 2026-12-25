@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1075246
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development, Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c9/WarioWare_Smooth_Moves_NA_Cover.jpg

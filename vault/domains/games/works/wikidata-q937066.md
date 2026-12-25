@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["science fiction video game", "space flight simulation game", "space trading and combat game"]
 coverage_status: heritage
 wikidata_id: Q937066
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Digital Anvil"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Fl_box.jpg"

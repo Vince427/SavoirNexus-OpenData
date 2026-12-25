@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1045444
+published_by: /domains/games/orgs/sega
+developer: "Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648580/header.jpg"

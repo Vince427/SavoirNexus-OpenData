@@ -11,6 +11,8 @@ genres_source: ["government simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1997449
+published_by: /domains/games/orgs/mindscape
+developer: "Eversim"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f8/Commander_in_Chief.jpg

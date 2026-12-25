@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q372493
+published_by: /domains/games/orgs/nintendo
+developer: "Arika"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/ba/Endless_Ocean_Blue_World.jpg

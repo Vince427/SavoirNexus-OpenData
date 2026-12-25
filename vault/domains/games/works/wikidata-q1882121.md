@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q1882121
+published_by: /domains/games/orgs/warner-bros-games
+developer: "The Lego Group, NetDevil"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21140/header.jpg"

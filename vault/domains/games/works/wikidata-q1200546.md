@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1200546
 title: "Descent"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1200546
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Parallax Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273570/header.jpg"

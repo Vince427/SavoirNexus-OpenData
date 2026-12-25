@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q657753
 title: "Rune"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q657753
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "Human Head Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/210950/header.jpg"

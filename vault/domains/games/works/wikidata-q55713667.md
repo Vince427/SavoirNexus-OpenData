@@ -11,6 +11,8 @@ genres_source: ["simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q55713667
+published_by: /domains/games/orgs/team17
+developer: "Ghost Town Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728880/header.jpg"

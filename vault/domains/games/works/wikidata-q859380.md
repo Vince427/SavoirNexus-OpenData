@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["fantasy sports video game"]
 coverage_status: heritage
 wikidata_id: Q859380
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/Harry_Potter_-_Quidditch_World_Cup_Coverart.png"

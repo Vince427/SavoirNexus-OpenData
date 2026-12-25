@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3050673
+developer: "Technosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Elemental_Master_1990_Cover.jpg"

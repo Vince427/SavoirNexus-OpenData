@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["real-time strategy", "strategy video game", "simulation video game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q1331028
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Relic Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/Homeworld_2_%28video_game%29_box_art.jpg"

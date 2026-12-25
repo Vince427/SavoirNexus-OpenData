@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["4X"]
 coverage_status: heritage
 wikidata_id: Q527009
+developer: "Geoff the Medio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-06
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/FreeOrion-production.png/500px-FreeOrion-production.png"

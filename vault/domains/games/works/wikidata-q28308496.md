@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "puzzle video game", "survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28308496
+developer: "Red Candle Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/555220/header.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3280214
+published_by: /domains/games/orgs/atari
+developer: "Sunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Arabian_Flyer.png"

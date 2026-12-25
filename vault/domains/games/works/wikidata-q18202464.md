@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q18202464
+developer: "Zachary Barth"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-29
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Infiniminer_cave_scene.png/960px-Infiniminer_cave_scene.png

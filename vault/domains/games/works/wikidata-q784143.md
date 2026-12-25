@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q784143
+published_by: /domains/games/orgs/activision
+developer: "Treyarch, Gray Matter Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Cod2bre.jpg"

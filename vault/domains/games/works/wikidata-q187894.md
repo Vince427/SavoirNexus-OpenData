@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q187894
 title: "Robin Hood : La Légende de Sherwood"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q187894
+published_by: /domains/games/orgs/mindscape
+developer: "Strategy First"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/46560/header.jpg"

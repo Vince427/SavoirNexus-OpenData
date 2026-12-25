@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q692715
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/X-Men_COTA_arcade_flyer.jpg"

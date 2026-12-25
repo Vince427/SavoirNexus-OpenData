@@ -10,6 +10,8 @@ genres_source: ["first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1028054
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4d/Brothers_in_Arms_2.jpg

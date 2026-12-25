@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q55257
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/81/Mastersbox.jpg"

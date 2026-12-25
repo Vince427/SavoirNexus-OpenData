@@ -14,6 +14,7 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/16
 published_by: /domains/games/orgs/pocketpair
 storefronts: [steam, psn, xbox-store]
 wikidata_id: Q113989188
+developer: "Pocketpair"
 metadata_provenance: "Wikidata (CC0) / Steam Storefront API (App 1623730)"
 tags: [jeu, premium, survival, adventure]
 observations:

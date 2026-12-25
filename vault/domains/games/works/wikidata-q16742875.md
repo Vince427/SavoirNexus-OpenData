@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "puzzle video game", "action-adventure g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16742875
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Tequila Works, Tantalus Media"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-05-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/493200/header.jpg"

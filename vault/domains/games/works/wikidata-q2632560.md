@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "visual novel"]
 coverage_status: heritage
 wikidata_id: Q2632560
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/PC-98_Policenauts_box.jpg"

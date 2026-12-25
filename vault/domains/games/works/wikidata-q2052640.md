@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2052640
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Tmnt2cover.jpg"

@@ -9,6 +9,8 @@ genres: [platformer, strategy]
 genres_source: ["strategy video game", "platformer", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q2909714
+published_by: /domains/games/orgs/nintendo
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/Bomberman_64.jpg"

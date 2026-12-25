@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["construction and management simulation", "business simulation game"]
 coverage_status: heritage
 wikidata_id: Q2609037
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/SimSafari_Coverart.jpg"

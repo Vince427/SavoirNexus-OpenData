@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game", "visual novel", "survival game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q56027827
+published_by: /domains/games/orgs/bandai-namco
+developer: "Hyde"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2022-07-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/871980/header.jpg"

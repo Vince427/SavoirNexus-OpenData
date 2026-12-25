@@ -9,6 +9,8 @@ genres_source: ["sports video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q42568165
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-02-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fc/EA_Sports_UFC_3_Official_Boxart.jpg

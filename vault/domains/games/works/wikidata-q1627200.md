@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1627200
+published_by: /domains/games/orgs/sega
+developer: "Three Rings Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-04-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/99900/header.jpg"

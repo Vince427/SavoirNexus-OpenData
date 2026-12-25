@@ -11,6 +11,7 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q65040626
+published_by: /domains/games/orgs/annapurna-interactive
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-08-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1097200/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2451161
 title: "Atlantis II"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q2451161
+published_by: /domains/games/orgs/cryo-interactive
+developer: "Cryo Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/362920/header.jpg"

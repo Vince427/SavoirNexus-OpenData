@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "strategy video game", "simulation video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7200554
+published_by: /domains/games/orgs/ndemic-creations
+developer: "Ndemic Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-05-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b3/Plague_Inc._app_icon.png

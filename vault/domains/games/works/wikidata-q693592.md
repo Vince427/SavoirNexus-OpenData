@@ -10,6 +10,8 @@ genres_source: ["sim racing"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q693592
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Turn 10 Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c9/Forzamotorsport2cover.png

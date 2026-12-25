@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3038754
+published_by: /domains/games/orgs/square-enix
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Tarasbox.jpg"

@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q488144
+published_by: /domains/games/orgs/ncsoft
+developer: "Team Bloodlust"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-06-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bc/Blade_%26_Soul.jpg

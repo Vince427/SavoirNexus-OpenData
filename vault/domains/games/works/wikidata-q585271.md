@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q585271
+published_by: /domains/games/orgs/techland
+developer: "Techland"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3020/header.jpg"

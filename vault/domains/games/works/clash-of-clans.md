@@ -101,6 +101,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q13399098
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q13399098
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur clash-of-clans (Q13399098) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: clash-of-clans:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Gemmes sont vendues en paquets fixes (80, 500, 1 200, 2 500, 6 500, 14 000 Gemmes) décalés des tarifs des skins de héros (1 500 Gemmes) et objets magiques, imposant un surplus et un solde résiduel — pratique ciblée par la plainte BEUC (2024) et l'action coordonnée CPC (septembre 2026)."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur clash-of-clans : paliers de Gemmes (80 à 14 000) incommensurables avec le prix des skins (1 500 Gemmes) et objets boutique."
+  - id: clash-of-clans:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Supercell publie sur son portail d'assistance officiel les taux exacts des coffres au trésor (58 % Commun, 32 % Rare, 8 % Épique, 2 % Légendaire) ainsi que la distribution détaillée des récompenses par niveau d'Hôtel de Ville."
+    evidence:
+      - source_url: https://support.supercell.com/clash-of-clans/en/articles/chest-drop-chances.html
+        archive_url: https://web.archive.org/web/20261021193308/https://support.supercell.com/clash-of-clans/en/articles/chest-drop-chances.html
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur clash-of-clans : publication officielle des chances des coffres au trésor (58 % / 32 % / 8 % / 2 %) et tables détaillées."
+  - id: clash-of-clans:obs-prix-barre-fictif-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les offres promotionnelles de la boutique affichent des multiplicateurs d'accroche (« 5x Value », « 10x Value ») calculés par rapport à un coût théorique d'achat instantané en Gemmes plutôt qu'à un prix antérieur réellement pratiqué."
+    evidence:
+      - source_url: https://supercell.com/en/games/clashofclans/
+        archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur clash-of-clans : badges promotionnels « 5x / 10x Value » adossés à des valorisations théoriques en Gemmes non pratiquées."
 ---
 
 # Clash of Clans

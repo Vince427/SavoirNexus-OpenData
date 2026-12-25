@@ -9,6 +9,8 @@ genres: [party]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q1211015
+published_by: /domains/games/orgs/nintendo
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/Mario_Party_6_Coverart.png"

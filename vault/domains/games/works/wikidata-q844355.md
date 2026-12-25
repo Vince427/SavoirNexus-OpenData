@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q844355
 title: "Space Empires IV"
@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q844355
+developer: "Malfador Machinations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1610/header.jpg"

@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q2333387
+published_by: /domains/games/orgs/atari
+developer: "Atari Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d7/Hard_Drivin_arcade_flyer.jpg"

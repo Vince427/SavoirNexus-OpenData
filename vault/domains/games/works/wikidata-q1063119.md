@@ -9,6 +9,8 @@ genres: [action, rpg, strategy]
 genres_source: ["action role-playing game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1063119
+published_by: /domains/games/orgs/nintendo
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-03-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/SuperMarioRPGSNESCoverArtUS.jpg"

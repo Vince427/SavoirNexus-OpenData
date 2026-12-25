@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2410458
 title: "Virtua Fighter 2"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q2410458
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71115/header.jpg"

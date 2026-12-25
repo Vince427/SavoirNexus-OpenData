@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1187259
+published_by: /domains/games/orgs/nintendo
+developer: "Creatures"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/85/Pok%C3%A9mon_Ranger_Guardian_Signs_Cover.jpg

@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2748656
+published_by: /domains/games/orgs/capcom
+developer: "Backbone Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7e/1942jointstrike.jpg

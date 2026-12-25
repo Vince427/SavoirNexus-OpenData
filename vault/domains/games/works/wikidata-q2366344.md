@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2366344
+published_by: /domains/games/orgs/sega
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-04-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Knuckles%27_Chaotix_Coverart.png"

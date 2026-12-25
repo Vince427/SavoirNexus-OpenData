@@ -11,6 +11,8 @@ genres_source: ["sports video game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2706730
+published_by: /domains/games/orgs/nintendo
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/02/Mario_Sports_Mix_Box_Art.jpg

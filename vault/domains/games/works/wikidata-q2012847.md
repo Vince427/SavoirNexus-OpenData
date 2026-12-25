@@ -6,6 +6,8 @@ lang: fr
 platforms: [playstation]
 coverage_status: heritage
 wikidata_id: Q2012847
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-17
 tags: [jeu, heritage]

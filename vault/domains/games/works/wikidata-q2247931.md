@@ -8,6 +8,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2247931
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-09-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Haunted_Castle_flyer.jpg"

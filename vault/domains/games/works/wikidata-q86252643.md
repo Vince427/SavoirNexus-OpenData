@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "role-playing video game", "science fict
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q86252643
+published_by: /domains/games/orgs/square-enix
+developer: "People Can Fly"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-02-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/680420/header.jpg"

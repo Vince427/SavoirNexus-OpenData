@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q71932
+published_by: /domains/games/orgs/activision
+developer: "nStigate Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/ce/Call_of_Duty_Black_Ops_Declassified_cover.jpg

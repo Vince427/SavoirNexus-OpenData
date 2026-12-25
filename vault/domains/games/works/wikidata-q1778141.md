@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["interactive fiction"]
 coverage_status: heritage
 wikidata_id: Q1778141
+published_by: /domains/games/orgs/krome-studios-melbourne
+developer: "Veronika Megler"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Hobbit_adventure_packaging.jpg"

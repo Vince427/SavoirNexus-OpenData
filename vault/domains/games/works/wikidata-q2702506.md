@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q2702506
+published_by: /domains/games/orgs/natsume
+developer: "Marvelous Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-02-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Harvest_Moon_64_Coverart.png"

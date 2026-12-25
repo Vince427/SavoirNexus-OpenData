@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1608476
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Yakuza-sega.jpg"

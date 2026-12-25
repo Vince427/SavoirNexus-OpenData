@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1071278
 title: "Doom 64"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1071278
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1148590/header.jpg"

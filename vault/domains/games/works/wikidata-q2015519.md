@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2015519
+published_by: /domains/games/orgs/ocean-software
+developer: "Twilight"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/WWF_WrestleMania_%28Amiga%29_-_Front_Cover.jpg"

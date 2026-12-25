@@ -11,6 +11,7 @@ genres_source: ["action-adventure game", "side-scrolling video game", "hack and 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q573768
+developer: "Javaground"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e5/God_of_War_Betrayal_-_promo_image.jpg

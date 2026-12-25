@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q5156776
+published_by: /domains/games/orgs/2k
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ec/WWE_2K14_cover.jpg

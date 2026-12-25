@@ -12,6 +12,7 @@ cover_url: https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_
 first_release: 2021-07-21
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q96622951
+developer: "TiMi Studio Group"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, free-to-play, strategy, action]
 observations:

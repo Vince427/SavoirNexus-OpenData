@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["strategy video game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q936008
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Elixir Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Republic_-_The_Revolution.jpg"

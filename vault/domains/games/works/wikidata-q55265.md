@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q55265
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Star_Wars_-_Yoda_Stories_Coverart.png"

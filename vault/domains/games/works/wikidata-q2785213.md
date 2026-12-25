@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2785213
 title: "Streets of Rage 3"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["side-scrolling beat 'em up", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q2785213
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211206/header.jpg"

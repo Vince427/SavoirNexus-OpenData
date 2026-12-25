@@ -10,6 +10,8 @@ genres_source: ["combat flight simulator game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3331137
+published_by: /domains/games/orgs/electronic-arts
+developer: "Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8f/MySims_SkyHeroes.jpg

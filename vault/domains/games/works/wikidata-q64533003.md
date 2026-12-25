@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q64533003
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris, Ubisoft Pune, Ubisoft Shanghai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-11-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4e/Just_Dance_2020.jpg

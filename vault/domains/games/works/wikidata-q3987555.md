@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3987555
+published_by: /domains/games/orgs/ubisoft
+developer: "iNiS"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/40/The_Hip_Hop_Dance_Experience_cover.jpg

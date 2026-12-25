@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q4893630
+published_by: /domains/games/orgs/bandai-namco
+developer: "Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/Famicomjump2capa.jpg"

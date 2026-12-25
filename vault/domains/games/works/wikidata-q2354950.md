@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2354950
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/af/RabbitsCover2.png

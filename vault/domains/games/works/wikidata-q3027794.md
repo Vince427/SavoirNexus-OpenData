@@ -10,6 +10,8 @@ genres_source: ["role-playing video game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3027794
+published_by: /domains/games/orgs/bandai-namco
+developer: "tri-Crescendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-07-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/67/Digimon_World_ReDigitize_boxart.jpg

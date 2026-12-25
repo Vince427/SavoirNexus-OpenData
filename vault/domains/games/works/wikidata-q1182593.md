@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1182593
+published_by: /domains/games/orgs/atari
+developer: "WMS Industries"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/Defender_red_label.flyer.png"

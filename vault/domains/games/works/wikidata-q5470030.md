@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q5470030
+published_by: /domains/games/orgs/jaleco
+developer: "Jaleco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Formation_Z_arcade_flyer.jpg"

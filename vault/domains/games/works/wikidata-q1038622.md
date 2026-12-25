@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1038622
+published_by: /domains/games/orgs/bandai-namco
+developer: "Nihon Falcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Legend_of_Heroes_Song_of_the_Ocean_cover.jpg"

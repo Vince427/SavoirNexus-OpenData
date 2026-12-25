@@ -11,6 +11,8 @@ genres_source: ["road movie", "action-adventure game", "graphic adventure game",
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30010677
+published_by: /domains/games/orgs/square-enix
+developer: "Don’t Nod"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-09-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/532210/header.jpg"

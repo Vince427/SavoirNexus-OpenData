@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game", "turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q2398028
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-08-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Gemfire_NES_Box_Art.jpg"

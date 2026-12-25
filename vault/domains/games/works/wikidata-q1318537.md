@@ -11,6 +11,8 @@ genres_source: ["visual novel", "otome game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1318537
+published_by: /domains/games/orgs/nippon-ichi-software
+developer: "Broccoli"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-06-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/48/Uta_no_Prince-sama_PSP_cover.jpg

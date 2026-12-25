@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1159321
 title: "Cosmo's Cosmic Adventure"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1159321
+published_by: /domains/games/orgs/3d-realms
+developer: "Apogee Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-03-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/358250/header.jpg"

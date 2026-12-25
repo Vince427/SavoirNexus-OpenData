@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2543862
+developer: "Harmonix Music Systems, Backbone Emeryville"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3b/Rock_Band_3_Game_Cover.jpg

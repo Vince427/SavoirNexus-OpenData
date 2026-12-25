@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [casual]
 coverage_status: heritage
 wikidata_id: Q290136
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/Space_Channel_5.PNG"

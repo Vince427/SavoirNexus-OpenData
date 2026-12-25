@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3016352
 title: "Darkstalkers: The Night Warriors"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["video game with LGBT character", "gothic video game", "2D fighting game"]
 coverage_status: heritage
 wikidata_id: Q3016352
+published_by: /domains/games/orgs/capcom
+developer: "Capcom, Psygnosis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1842971/header.jpg"

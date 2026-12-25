@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "action game", "science fiction video game
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1653815
+published_by: /domains/games/orgs/bohemia-interactive
+developer: "Bohemia Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-09-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/65740/header.jpg"

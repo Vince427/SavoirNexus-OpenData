@@ -12,6 +12,7 @@ first_release: 2008-11-17
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/500/header.jpg?t=1745368560
 published_by: /domains/games/orgs/valve
 wikidata_id: Q323981
+developer: "Valve Corporation, Turtle Rock Studios"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

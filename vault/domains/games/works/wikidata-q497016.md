@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q497016
+published_by: /domains/games/orgs/neowiz
+developer: "Neowiz, Electronic Arts, DICE"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-25
 cover_url: https://upload.wikimedia.org/wikipedia/commons/9/92/Battlefield_Online_logo.png

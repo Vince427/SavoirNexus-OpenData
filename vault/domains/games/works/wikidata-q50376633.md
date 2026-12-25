@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "battle royale game", "science fiction v
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q50376633
+published_by: /domains/games/orgs/activision
+developer: "Treyarch, Beenox, Raven Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-10-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1c/Call_of_Duty_Black_Ops_4_official_box_art.jpg

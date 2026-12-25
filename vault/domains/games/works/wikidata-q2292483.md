@@ -9,6 +9,8 @@ genres: [platformer, shooter]
 genres_source: ["third-person shooter", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2292483
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/73/Ratchetandclank3box.jpg"

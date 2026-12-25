@@ -11,6 +11,7 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1136769
+developer: "Press Play"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/50820/header.jpg"

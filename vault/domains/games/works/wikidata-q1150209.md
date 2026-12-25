@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1150209
+published_by: /domains/games/orgs/bandai-namco
+developer: "CyberConnect2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Naruto_Ultimate_Ninja_2_cover.jpg"

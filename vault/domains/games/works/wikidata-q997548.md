@@ -11,6 +11,7 @@ genres_source: ["visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q997548
+developer: "KID"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3e/12Riven_cover.jpg

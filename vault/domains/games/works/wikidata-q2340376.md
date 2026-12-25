@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q2340376
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e8/Advance_Wars_DS_cover_art.jpg"

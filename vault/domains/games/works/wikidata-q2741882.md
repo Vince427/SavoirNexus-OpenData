@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2741882
+published_by: /domains/games/orgs/ocean-software
+developer: "Ocean Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Addams_Family_Values_Coverart.png"

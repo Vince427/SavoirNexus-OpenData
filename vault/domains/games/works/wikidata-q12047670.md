@@ -10,6 +10,7 @@ genres_source: ["racing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q12047670
+developer: "Nosotek"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e5/Pyongyang_Racer_logo.png

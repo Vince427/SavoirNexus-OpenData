@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2836836
+published_by: /domains/games/orgs/fox-interactive
+developer: "Argonaut Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3a/Alien_Resurrection_VG_cover_art.jpg"

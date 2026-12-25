@@ -10,6 +10,7 @@ genres_source: ["visual novel", "bishōjo game", "harem", "eroge", "romance adve
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1205695
+developer: "Feng"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/73/Akaneiro_ni_Somaru_Saka_game_cover.jpg

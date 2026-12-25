@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["simulation video game", "farming simulation game"]
 coverage_status: heritage
 wikidata_id: Q7146181
+developer: "Pack-In-Video"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Harvest_Moon_Coverart.png"

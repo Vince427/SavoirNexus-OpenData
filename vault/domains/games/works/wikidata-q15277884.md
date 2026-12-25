@@ -11,6 +11,7 @@ genres_source: ["biological simulation video game", "survival game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15277884
+developer: "Might and Delight"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/244710/header.jpg"

@@ -10,6 +10,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q47208788
+published_by: /domains/games/orgs/nintendo
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-06-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/13/Mario_Tennis_Aces.jpg

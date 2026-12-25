@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1881315
 title: "MDK"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1881315
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Shiny Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-05-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/38450/header.jpg"

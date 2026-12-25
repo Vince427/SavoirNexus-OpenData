@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2588591
 title: "Myst III: Exile"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["graphic adventure game"]
 coverage_status: heritage
 wikidata_id: Q2588591
+published_by: /domains/games/orgs/ubisoft
+developer: "Presto Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-05-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/925930/header.jpg"

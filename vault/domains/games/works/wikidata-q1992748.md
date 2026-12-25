@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["cyberpunk video game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1992748
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Shin_Megami_Tensei_II.jpg"

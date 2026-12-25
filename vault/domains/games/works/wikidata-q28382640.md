@@ -9,6 +9,8 @@ genres_source: ["tactical role-playing game", "gacha game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q28382640
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems, Nintendo Entertainment Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-02-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f6/Fire_Emblem_Heroes_logo.png

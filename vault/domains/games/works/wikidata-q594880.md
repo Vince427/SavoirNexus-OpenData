@@ -9,6 +9,7 @@ genres: [action, adventure, rpg]
 genres_source: ["action-adventure game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q594880
+developer: "Robinson Technologies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Dinksmallwoodlogo.png/500px-Dinksmallwoodlogo.png"

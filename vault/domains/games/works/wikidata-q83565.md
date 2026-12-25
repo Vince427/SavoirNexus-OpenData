@@ -11,6 +11,8 @@ genres_source: ["platformer", "post-apocalyptic video game", "crossover fiction"
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q83565
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Blitz Games Studios, Junction Point Studios, Heavy Iron Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/245300/header.jpg"

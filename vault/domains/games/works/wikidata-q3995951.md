@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3995951
+published_by: /domains/games/orgs/empire-interactive
+developer: "Razorworks"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/Total_Immersion_Racing_Coverart.jpg"

@@ -11,6 +11,8 @@ genres_source: ["kart racing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q13427106
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-05-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b5/MarioKart8Boxart.jpg

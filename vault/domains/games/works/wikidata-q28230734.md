@@ -11,6 +11,8 @@ genres_source: ["survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28230734
+published_by: /domains/games/orgs/deep-silver
+developer: "Madmind Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-05-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/487720/header.jpg"

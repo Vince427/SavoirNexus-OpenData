@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q375962
+published_by: /domains/games/orgs/activision
+developer: "Raven Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/SOF2gamecover.jpg"

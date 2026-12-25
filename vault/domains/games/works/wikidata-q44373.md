@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q44373
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3e/Nintendo_Land_box_artwork.png

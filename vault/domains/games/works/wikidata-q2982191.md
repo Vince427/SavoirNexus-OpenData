@@ -10,6 +10,8 @@ monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2982191
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/34/Fight_Night_Champion.jpg

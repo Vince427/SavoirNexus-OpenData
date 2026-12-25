@@ -8,6 +8,8 @@ genres: [card-game, strategy]
 genres_source: ["strategy video game", "collectible card video game"]
 coverage_status: heritage
 wikidata_id: Q3027783
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Digimondigitalcardbattle.jpg"

@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q863600
+published_by: /domains/games/orgs/snk
+developer: "Noise Factory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/55/Metal_Slug_Advance.jpg"

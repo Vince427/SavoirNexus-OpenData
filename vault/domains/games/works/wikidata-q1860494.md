@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1860494
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "SingleTrac"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f3/Jet_Moto_Coverart.png"

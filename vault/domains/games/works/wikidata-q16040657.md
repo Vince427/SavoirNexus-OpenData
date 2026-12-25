@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16040657
+published_by: /domains/games/orgs/nintendo
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-07-25
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2015%2C_by_Mike_Mozart_of_TheToyChannel_and_JeepersMedia_on_YouTube_-Dave_-Busters_-_16281230799.jpg/960px-2015%2C_by_Mike_Mozart_of_TheToyChannel_and_JeepersMedia_on_YouTube_-Dave_-Busters_-_16281230799.jpg

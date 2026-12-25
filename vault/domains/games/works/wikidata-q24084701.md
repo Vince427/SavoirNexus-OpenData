@@ -10,6 +10,8 @@ monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
 wikidata_id: Q24084701
+published_by: /domains/games/orgs/bandai-namco
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg"

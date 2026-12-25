@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q499257
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Shivers-PC-Box.jpg"

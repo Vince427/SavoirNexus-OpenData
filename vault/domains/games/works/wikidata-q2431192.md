@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2431192
+published_by: /domains/games/orgs/sega
+developer: "Sega AM3"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Crazy_Taxi_3_-_High_Roller_Coverart.png"

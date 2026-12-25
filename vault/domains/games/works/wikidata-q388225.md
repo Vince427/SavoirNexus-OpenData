@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q388225
 title: "Command and Conquer : Alerte rouge"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q388225
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229840/header.jpg"

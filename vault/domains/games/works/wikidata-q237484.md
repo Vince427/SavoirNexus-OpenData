@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q237484
+published_by: /domains/games/orgs/electronic-arts
+developer: "Crytek"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17300/header.jpg"

@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q445295
+published_by: /domains/games/orgs/broderbund
+developer: "Broderbund"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Wings_of_Fury_Coverart.png"

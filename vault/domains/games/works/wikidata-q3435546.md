@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3435546
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/02/UEFA_Champions_League_2006-2007_Coverart.jpg

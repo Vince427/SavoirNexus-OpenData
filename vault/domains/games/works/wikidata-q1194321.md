@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1194321
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a5/ElebitsCA.jpg

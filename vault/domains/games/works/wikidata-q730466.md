@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "action game", "action-adventure game", 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q730466
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1580790/header.jpg"

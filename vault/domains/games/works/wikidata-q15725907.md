@@ -11,6 +11,7 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15725907
+developer: "Messhof"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/94400/header.jpg"

@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q54325
+developer: "Parker Brothers"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0e/Star_Wars_-_The_Empire_Strikes_Back_-_Atari_2600.jpg"

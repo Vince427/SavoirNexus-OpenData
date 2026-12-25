@@ -11,6 +11,7 @@ genres_source: ["real-time strategy", "massively multiplayer online game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q39073579
+developer: "Siege Camp"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-07-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/505460/header.jpg"

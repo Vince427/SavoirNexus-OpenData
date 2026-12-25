@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q518987
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Donkey_Kong_Country_SNES_cover.png"

@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["falling block puzzle game"]
 coverage_status: heritage
 wikidata_id: Q3362109
+published_by: /domains/games/orgs/snk
+developer: "Hudson Soft, Eighting"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/BombermanPanicBomber_frontcover.png"

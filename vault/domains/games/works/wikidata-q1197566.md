@@ -9,6 +9,8 @@ genres: [platformer, puzzle]
 genres_source: ["puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1197566
+published_by: /domains/games/orgs/broderbund
+developer: "Douglas E. Smith"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-06-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/Lode_Runner_Coverart.png"

@@ -11,6 +11,8 @@ genres_source: ["tennis video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q736887
+published_by: /domains/games/orgs/sega
+developer: "Sega AM3"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-04-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71390/header.jpg"

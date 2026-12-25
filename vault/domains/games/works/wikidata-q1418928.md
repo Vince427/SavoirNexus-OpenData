@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1418928
 title: "Silent Service"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["submarine simulator"]
 coverage_status: heritage
 wikidata_id: Q1418928
+published_by: /domains/games/orgs/microprose
+developer: "MicroProse"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/329660/header.jpg"

@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q741716
+published_by: /domains/games/orgs/blizzard-entertainment
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/Warcraft-2-Tides-Of-Darkness-Pc.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1383776
 title: "Exhumed"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1383776
+developer: "Lobotomy Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1260020/header.jpg"

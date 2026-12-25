@@ -7,6 +7,8 @@ platforms: [playstation]
 genres: [action]
 coverage_status: heritage
 wikidata_id: Q2517274
+published_by: /domains/games/orgs/konami
+developer: "Kojima Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/MGA2_box.jpg"

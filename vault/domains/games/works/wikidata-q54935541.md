@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q54935541
+published_by: /domains/games/orgs/ubisoft
+developer: "RedLynx, Ubisoft Kyiv"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-02-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/641080/header.jpg"

@@ -10,6 +10,7 @@ genres_source: ["harem", "visual novel", "drama anime and manga", "eroge", "LGBT
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1073480
+developer: "Overflow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/06/CrossDaysCover.png

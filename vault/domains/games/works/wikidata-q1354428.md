@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1354428
 title: "FreeSpace 2"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["science fiction video game", "space flight simulation game"]
 coverage_status: heritage
 wikidata_id: Q1354428
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Volition"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273620/header.jpg"

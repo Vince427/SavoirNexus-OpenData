@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q751167
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/No_One_Lives_Forever_2_cover.png"

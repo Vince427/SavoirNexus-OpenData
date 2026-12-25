@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3047547
+developer: "Two Tribes, Mobigame"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/38740/header.jpg"

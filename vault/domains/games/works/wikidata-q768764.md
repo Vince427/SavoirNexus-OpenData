@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q768764
+published_by: /domains/games/orgs/valve
+developer: "Nuclearvision Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-17
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Orange_lambda.svg/500px-Orange_lambda.svg.png"

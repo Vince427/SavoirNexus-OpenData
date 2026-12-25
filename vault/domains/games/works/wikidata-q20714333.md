@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q20714333
+developer: "Hyper Hippo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-05-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/346900/header.jpg"

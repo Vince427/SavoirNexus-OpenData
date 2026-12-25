@@ -10,6 +10,8 @@ monetization_model: subscription
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2334014
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Disney Interactive Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/14/POTCO_logo.png

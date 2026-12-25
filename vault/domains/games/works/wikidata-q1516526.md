@@ -10,6 +10,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1516526
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Punchline"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d8/RuleofRose.jpg

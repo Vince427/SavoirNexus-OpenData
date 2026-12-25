@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2389272
 title: "Star Wars: Rebellion"
@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q2389272
+published_by: /domains/games/orgs/lucasarts
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/441550/header.jpg"

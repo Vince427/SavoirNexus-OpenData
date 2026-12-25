@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1626988
 title: "Schizm: Mysterious Journey"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1626988
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "LK Avalon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1709550/header.jpg"

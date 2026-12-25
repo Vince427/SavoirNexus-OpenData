@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "adventure video game"]
 coverage_status: heritage
 wikidata_id: Q840733
+published_by: /domains/games/orgs/agetec
+developer: "Irem"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9a/Disaster_Report_Coverart.png"

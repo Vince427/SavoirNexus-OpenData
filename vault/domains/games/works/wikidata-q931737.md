@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q931737
 title: "Dark Project : La Guilde des voleurs"
@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["first-person shooter", "action-adventure game", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q931737
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Looking Glass Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211600/header.jpg"

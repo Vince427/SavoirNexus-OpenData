@@ -11,6 +11,7 @@ genres_source: ["strategy video game", "turn-based tactics", "science fiction vi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4053382
+developer: "Goldhawk Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-06-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/223830/header.jpg"

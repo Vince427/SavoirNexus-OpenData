@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q7578979
+published_by: /domains/games/orgs/thq
+developer: "Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/SpongeBob_SquarePants_-_Legend_of_the_Lost_Spatula_Coverart.png"

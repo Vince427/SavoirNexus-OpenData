@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q5206006
+developer: "Nitro chiral"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1481080/header.jpg"

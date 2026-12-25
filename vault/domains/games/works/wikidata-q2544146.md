@@ -11,6 +11,8 @@ genres_source: ["ship simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2544146
+published_by: /domains/games/orgs/lighthouse-interactive
+developer: "VSTEP"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-08-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0a/Ship_Simulator_2006.jpg

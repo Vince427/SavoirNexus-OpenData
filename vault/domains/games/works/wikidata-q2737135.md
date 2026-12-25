@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2737135
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco Hometek Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/Pac-Man_World_2_Coverart.png"

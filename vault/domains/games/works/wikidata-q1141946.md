@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q1141946
+published_by: /domains/games/orgs/us-gold
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-11-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Final_Fight_Promo_Poster.png"

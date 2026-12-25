@@ -11,6 +11,8 @@ genres_source: ["beat 'em up", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q640567
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "The Behemoth"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204360/header.jpg"

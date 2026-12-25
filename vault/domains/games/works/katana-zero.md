@@ -12,6 +12,7 @@ first_release: 2019-04-18
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460950/header.jpg
 published_by: /domains/games/orgs/devolver-digital
 wikidata_id: Q33101548
+developer: "askiisoft"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, platformer]
 observations:

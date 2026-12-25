@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1330428
+published_by: /domains/games/orgs/electronic-arts
+developer: "Westwood Pacific"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Nox_%28video_game_-_box_art%29.jpg"

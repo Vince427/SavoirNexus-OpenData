@@ -11,6 +11,7 @@ genres_source: ["historical video game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2274510
+published_by: /domains/games/orgs/warner-bros-games
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/53/300_Box_art.jpg

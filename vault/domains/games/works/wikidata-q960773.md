@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q960773
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-05-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/00/ApeEscapeNACover.jpg"

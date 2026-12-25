@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q843143
 title: "The Legend of Heroes: Trails in the Sky"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q843143
+published_by: /domains/games/orgs/falcom
+developer: "Nihon Falcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/251150/header.jpg"

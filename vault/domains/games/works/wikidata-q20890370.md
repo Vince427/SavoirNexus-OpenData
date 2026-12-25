@@ -10,6 +10,8 @@ monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
 wikidata_id: Q20890370
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-02-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/53/DeadOrAliveXtreme3.jpg

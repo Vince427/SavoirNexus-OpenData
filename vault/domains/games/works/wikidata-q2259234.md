@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2259234
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/fr/0/05/Mortal_Kombat_Tournament_Edition_Logo.png"

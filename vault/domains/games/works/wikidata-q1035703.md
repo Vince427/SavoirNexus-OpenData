@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1035703
+published_by: /domains/games/orgs/the-3do-company
+developer: "New World Computing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/77/HoMM3_Shadow_of_Death_box_art.jpg"

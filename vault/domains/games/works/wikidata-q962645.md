@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q962645
 title: "Second Sight"
@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["third-person shooter", "action-adventure game", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q962645
+published_by: /domains/games/orgs/codemasters
+developer: "Crytek UK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/11550/header.jpg"

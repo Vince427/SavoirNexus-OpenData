@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q1939440
+published_by: /domains/games/orgs/microprose
+developer: "MicroProse"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d2/Formula_One_Grand_Prix_Coverart.png"

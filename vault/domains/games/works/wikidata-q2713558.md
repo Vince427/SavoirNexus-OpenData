@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2713558
+published_by: /domains/games/orgs/bandai-namco
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/32/Dynasty_Warriors_Gundam_decalless_cover_art.jpg

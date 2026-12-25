@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2322709
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/2002_FIFA_World_Cup_Coverart.jpg"

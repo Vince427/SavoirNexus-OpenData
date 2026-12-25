@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["ice hockey video game"]
 coverage_status: heritage
 wikidata_id: Q927730
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/NHL_2001_Coverart.jpg"

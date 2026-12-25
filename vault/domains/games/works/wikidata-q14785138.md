@@ -10,6 +10,7 @@ genres_source: ["science fiction video game", "ship personification", "collectib
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q14785138
+developer: "Kadokawa Key-Process, C2Praparat"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/02/Kantai_Collection_logo.png

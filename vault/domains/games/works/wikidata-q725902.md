@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q725902
 title: "Star Wars: Knights of the Old Republic"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q725902
+published_by: /domains/games/orgs/lucasarts
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2311180
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Titan Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-07-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6c/PS3_Fat_Princess_logo.png

@@ -11,6 +11,7 @@ genres_source: ["strategy video game", "tactical role-playing game", "science fi
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q24834490
+developer: "Sunborn Network Technology"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-05-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/60/Girlsfrontline.png

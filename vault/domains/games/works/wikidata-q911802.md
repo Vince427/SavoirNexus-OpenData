@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q911802
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Parodius_NES.jpg"

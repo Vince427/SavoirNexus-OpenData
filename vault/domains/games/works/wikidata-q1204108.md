@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1204108
+published_by: /domains/games/orgs/taito
+developer: "Valve Corporation, Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/25/Half-Life_2_cover.jpg

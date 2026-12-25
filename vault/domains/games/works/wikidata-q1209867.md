@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1209867
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Samurai_Shodown_arcade_flyer.jpg"

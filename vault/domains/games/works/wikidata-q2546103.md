@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2546103
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Game Republic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/de/Folklore_%28videogame%29_boxart.jpg

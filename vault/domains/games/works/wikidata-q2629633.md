@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2629633
+published_by: /domains/games/orgs/sunsoft
+developer: "Acclaim Studios Austin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Aero_the_Acro-Bat_2_Coverart.png"

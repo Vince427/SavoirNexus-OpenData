@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q1989219
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/NBA_Live_99.jpg"

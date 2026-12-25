@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1538087
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Avalanche Studios Group"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6880/header.jpg"

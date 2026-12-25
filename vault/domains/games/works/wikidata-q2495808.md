@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2495808
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-08-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fd/Crisis_Force_Box_Cover.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q680816
 title: "Worms World Party"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["artillery game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q680816
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/270910/header.jpg"

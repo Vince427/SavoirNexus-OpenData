@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["ice hockey video game"]
 coverage_status: heritage
 wikidata_id: Q3088202
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/NHL_06_Coverart.png"

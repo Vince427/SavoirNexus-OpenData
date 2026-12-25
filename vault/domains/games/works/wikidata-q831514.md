@@ -9,6 +9,7 @@ genres: [adventure, strategy]
 genres_source: ["adventure video game", "real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q831514
+developer: "Digital Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Reunion_Coverart.png"

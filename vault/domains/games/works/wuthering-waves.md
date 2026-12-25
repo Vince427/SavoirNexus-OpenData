@@ -2,6 +2,7 @@
 type: game
 id: wuthering-waves
 wikidata_id: Q117750031
+developer: "Kuro Games"
 title: "Wuthering Waves"
 lang: fr
 platforms: [pc, ios, android, playstation, xbox]

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "fighting game", "science fiction video
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18782224
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-12-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d9/Godzilla_video_game_2014_cover_art.jpg

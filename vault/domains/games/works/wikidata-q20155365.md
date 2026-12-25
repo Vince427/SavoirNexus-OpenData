@@ -11,6 +11,8 @@ genres_source: ["tactical shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20155365
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris, Ubisoft Annecy, Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-03-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460930/header.jpg"

@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1196400
+published_by: /domains/games/orgs/majesco-entertainment
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f1/Mega_Man_X_Coverart.png"

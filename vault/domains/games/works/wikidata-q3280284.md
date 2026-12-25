@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "maze video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q3280284
+published_by: /domains/games/orgs/hudson-soft
+developer: "Produce!"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-04-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/SFC_Super_Bomberman_4_cover_art.jpg"

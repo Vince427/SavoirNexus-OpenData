@@ -11,6 +11,7 @@ genres_source: ["chess video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1370646
+published_by: /domains/games/orgs/xbox-game-studios
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Chess_Titans_7.png

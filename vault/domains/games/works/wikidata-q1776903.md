@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1776903
 title: "M.A.X.: Mechanized Assault and Exploration"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1776903
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Interplay Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/615250/header.jpg"

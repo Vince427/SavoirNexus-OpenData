@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1414295
 title: "Stronghold 2"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1414295
+published_by: /domains/games/orgs/2k
+developer: "Firefly Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/901735/header.jpg"

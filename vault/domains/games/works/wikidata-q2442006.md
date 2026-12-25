@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2442006
+published_by: /domains/games/orgs/nippon-ichi-software
+developer: "Gust Co. Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/Azoth.jpg"

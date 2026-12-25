@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "turn-based strategy video game", "real-ti
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q29061507
+published_by: /domains/games/orgs/sega
+developer: "Creative Assembly"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-09-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/594570/header.jpg"

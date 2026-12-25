@@ -11,6 +11,8 @@ genres_source: ["visual novel", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3234480
+published_by: /domains/games/orgs/nintendo
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d2/Trauma_Center_New_Blood_cover_art.jpg

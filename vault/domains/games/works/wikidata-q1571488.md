@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1571488
 title: "Déjà Vu"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1571488
+published_by: /domains/games/orgs/mindscape
+developer: "ICOM Simulations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-09-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/343820/header.jpg"

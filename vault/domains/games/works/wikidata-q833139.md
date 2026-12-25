@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q833139
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/32/Crisis_Core.png

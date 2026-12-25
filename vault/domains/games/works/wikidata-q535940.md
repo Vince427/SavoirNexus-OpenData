@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q535940
 title: "Final Fantasy VI"
@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q535940
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-04-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/382900/header.jpg"

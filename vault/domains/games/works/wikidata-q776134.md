@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q776134
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal, Ubisoft Montpellier, RFX Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/Tonic_Trouble.jpg"

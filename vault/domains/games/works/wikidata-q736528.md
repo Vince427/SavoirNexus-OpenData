@@ -9,6 +9,8 @@ genres: [action, adventure, fighting, shooter]
 genres_source: ["action game", "beat 'em up", "action-adventure game", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q736528
+published_by: /domains/games/orgs/atari
+developer: "Shiny Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Enter_the_Matrix_Coverart.png"

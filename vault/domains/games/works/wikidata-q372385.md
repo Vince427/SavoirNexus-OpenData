@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q372385
+published_by: /domains/games/orgs/electronic-arts
+developer: "Visceral Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/95/Thirdagebox.jpg"

@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [sports]
 coverage_status: heritage
 wikidata_id: Q2757019
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-07-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Volleyball_Cover.png"

@@ -11,6 +11,8 @@ genres_source: ["visual novel", "otome game", "steampunk video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19841161
+published_by: /domains/games/orgs/idea-factory
+developer: "Design Factory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-11-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/95/Crguardian.jpg

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18643716
+published_by: /domains/games/orgs/warner-bros-games
+developer: "TT Fusion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-03-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f7/Lego_Ninjago_Shadow_of_Ronin_cover_art.webp

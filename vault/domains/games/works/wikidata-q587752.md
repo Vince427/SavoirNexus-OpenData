@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q587752
+published_by: /domains/games/orgs/bandai-namco
+developer: "Dimps, Pyramid, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cb/Dbzbox.jpg"

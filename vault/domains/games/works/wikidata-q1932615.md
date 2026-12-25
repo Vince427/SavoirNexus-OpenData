@@ -11,6 +11,8 @@ genres_source: ["real-time tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1932615
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-08-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d1/Bladestorm_The_Hundred_Years_War_decalless_cover_art.jpg

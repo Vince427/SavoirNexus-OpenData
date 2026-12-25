@@ -10,6 +10,8 @@ genres_source: ["fighting game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15926552
+published_by: /domains/games/orgs/sega
+developer: "Ecole Software, French-Bread"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/20/Dengeki_Bunko_Fighting_Climax.jpg

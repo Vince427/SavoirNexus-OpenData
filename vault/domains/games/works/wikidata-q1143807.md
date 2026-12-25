@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1143807
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Black Isle Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cd/Icewind_dale_II_box_shot_211.jpg"

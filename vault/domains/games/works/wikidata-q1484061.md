@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1484061
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "SCE Studio Liverpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/G-Police_Coverart.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1340068
 title: "Enclave"
@@ -9,6 +9,8 @@ genres: [action, adventure, rpg, shooter]
 genres_source: ["role-playing video game", "third-person shooter", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1340068
+published_by: /domains/games/orgs/vivendi-games
+developer: "Starbreeze Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253980/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "action role-playing game", "video ga
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q940775
+published_by: /domains/games/orgs/electronic-arts
+developer: "38 Studios, Big Huge Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-02-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/102500/header.jpg"

@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "business simulation game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q21450467
+published_by: /domains/games/orgs/raw-fury
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368230/header.jpg"

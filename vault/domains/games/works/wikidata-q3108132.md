@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3108132
+published_by: /domains/games/orgs/atari
+developer: "Dimps, Pyramid, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/07/Dragon_Ball_Z_Budokai_2_cover.jpg"

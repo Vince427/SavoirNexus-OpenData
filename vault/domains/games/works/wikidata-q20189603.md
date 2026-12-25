@@ -11,6 +11,8 @@ genres_source: ["action game", "hack and slash", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20189603
+published_by: /domains/games/orgs/activision
+developer: "PlatinumGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/338930/header.jpg"

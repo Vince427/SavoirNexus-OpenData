@@ -11,6 +11,8 @@ genres_source: ["sports video game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1141627
+published_by: /domains/games/orgs/nintendo
+developer: "Sega Sports R&D"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/05/Mario_and_Sonic_at_the_Olympic_Games_box_art.png

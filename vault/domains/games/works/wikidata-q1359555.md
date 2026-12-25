@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1359555
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/31/Red-steel-20060926031145442.jpg

@@ -12,6 +12,7 @@ first_release: 2023-06-02
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg
 published_by: /domains/games/orgs/capcom
 wikidata_id: Q110999026
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "SF6"

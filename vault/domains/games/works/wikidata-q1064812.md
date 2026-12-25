@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1064812
+published_by: /domains/games/orgs/marvelous
+developer: "Neverland"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-08-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5e/Rune_Factory_DS_cover_art.png

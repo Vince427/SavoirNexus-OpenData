@@ -11,6 +11,8 @@ genres_source: ["survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3936461
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1c/RiseOfNightmares.jpg

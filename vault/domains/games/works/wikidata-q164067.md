@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q164067
+published_by: /domains/games/orgs/sega
+developer: "Technosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/HerzogZwei-Cover.png"

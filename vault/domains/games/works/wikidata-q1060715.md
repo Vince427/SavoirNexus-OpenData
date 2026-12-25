@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q1060715
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Soulcalibur_flyer.png"

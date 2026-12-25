@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "stealth game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1403142
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Bend Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d2/Syphon_Filter_Logan%27s_Shadow_NA_version_front_cover.jpg

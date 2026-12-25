@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "crossover fiction", "turn-based Japa
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20128243
+published_by: /domains/games/orgs/sega
+developer: "AlphaDream"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-12-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5d/MarioandLuigiPaperJambros_BoxartPAL.png

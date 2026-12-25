@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3280422
+published_by: /domains/games/orgs/sega
+developer: "Sega AM3"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c0/Segagagaboxarttemp.jpg"

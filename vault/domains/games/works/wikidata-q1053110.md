@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1053110
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Shanghai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Pandora_Tomorrow_box_art.jpg"

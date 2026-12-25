@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q837931
+published_by: /domains/games/orgs/electronic-arts
+developer: "Criterion Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/47870/header.jpg"

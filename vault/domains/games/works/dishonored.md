@@ -12,6 +12,7 @@ first_release: 2012-10-08
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/205100/08e23dc25023aac81f2b40e35785e01de64dd171/header.jpg?t=1789050056
 published_by: /domains/games/orgs/bethesda-softworks
 wikidata_id: Q323264
+developer: "Arkane Studios"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure]

@@ -11,6 +11,7 @@ genres_source: ["bus simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q98283523
+developer: "stillalive studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-09-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976590/header.jpg"

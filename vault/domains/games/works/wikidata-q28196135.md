@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28196135
+published_by: /domains/games/orgs/electronic-arts
+developer: "Jo-Mei Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-07-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225590/header.jpg"

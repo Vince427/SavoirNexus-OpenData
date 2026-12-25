@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q3529218
+published_by: /domains/games/orgs/infogrames
+developer: "Infogrames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Tintin_in_Tibet_PC_game.png"

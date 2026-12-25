@@ -9,6 +9,7 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2334340
+developer: "Marti Wong"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Lf2_logo.png"

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2619370
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-09-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Kirbydreamcourse.jpg"

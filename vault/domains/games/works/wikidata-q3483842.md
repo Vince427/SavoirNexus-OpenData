@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3483842
 title: "Silent Hunter III"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["submarine simulator"]
 coverage_status: heritage
 wikidata_id: Q3483842
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Romania"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15210/header.jpg"

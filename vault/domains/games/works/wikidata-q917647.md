@@ -11,6 +11,8 @@ genres_source: ["city-building game", "massively multiplayer online game", "cons
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q917647
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5f/SimCity_2013_Limited_Edition_cover.png

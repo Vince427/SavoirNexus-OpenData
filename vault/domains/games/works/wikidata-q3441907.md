@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3441907
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Legends_of_Wrestling_Coverart.jpg"

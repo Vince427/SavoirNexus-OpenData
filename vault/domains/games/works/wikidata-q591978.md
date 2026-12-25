@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q591978
+published_by: /domains/games/orgs/codemasters
+developer: "Oliver Twins"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Cover-of-the-fantastic-adventures-of-dizzy.jpg"

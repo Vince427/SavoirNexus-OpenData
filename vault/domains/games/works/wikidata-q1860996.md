@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1860996
+published_by: /domains/games/orgs/thq
+developer: "Terraglyph Interactive Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/Scoobydoo64.JPG"

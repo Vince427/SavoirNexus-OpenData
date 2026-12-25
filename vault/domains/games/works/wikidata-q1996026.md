@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1996026
+published_by: /domains/games/orgs/d3-publisher
+developer: "Papaya Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c3/Ben10VA_Xbox_Cover.jpg

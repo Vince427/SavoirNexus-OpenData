@@ -11,6 +11,8 @@ genres_source: ["fighting game", "video game with LGBT character"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q17118361
+published_by: /domains/games/orgs/warner-bros-games
+developer: "NetherRealm Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-04-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/307780/header.jpg"

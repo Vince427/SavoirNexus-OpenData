@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2601847
+published_by: /domains/games/orgs/thq
+developer: "Halfbrick Studios, THQ Studio Australia, Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e5/Avatar_Wii.JPG

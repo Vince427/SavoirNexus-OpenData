@@ -7,6 +7,8 @@ platforms: [arcade, nintendo-switch, retro]
 genres: [puzzle]
 coverage_status: heritage
 wikidata_id: Q1224575
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-03-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Dig_Dug_II_arcade_flyer.png"

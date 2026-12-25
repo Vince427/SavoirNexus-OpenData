@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1195476
+published_by: /domains/games/orgs/nintendo
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1b/Professor_Layton_and_the_Curious_Village_NA_Boxart.JPG

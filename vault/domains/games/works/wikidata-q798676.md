@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q798676
 title: "Bad Dudes"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q798676
+published_by: /domains/games/orgs/imagine-software
+developer: "Data East"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497680/header.jpg"

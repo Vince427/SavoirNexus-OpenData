@@ -9,6 +9,8 @@ genres: [racing, simulation]
 genres_source: ["vehicle simulation game", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q3016113
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Rainbow Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/Motocross_Madness_cover.jpg"

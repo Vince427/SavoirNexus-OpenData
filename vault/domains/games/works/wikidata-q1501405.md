@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1501405
+published_by: /domains/games/orgs/atari
+developer: "Epic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c8/Unreal_Tournament_2003_cover.png"

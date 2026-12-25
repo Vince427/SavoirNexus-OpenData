@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "graphic adventure game", "art game", "poin
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q856950
+published_by: /domains/games/orgs/amanita-design
+developer: "Amanita Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40700/header.jpg"

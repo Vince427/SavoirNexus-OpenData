@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "third-person shooter", "stealth game",
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q846167
+published_by: /domains/games/orgs/konami
+developer: "Kojima Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4b/Mgs4us_cover_small.jpg

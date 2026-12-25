@@ -9,6 +9,8 @@ genres: [action, platformer, simulation]
 genres_source: ["action game", "platformer", "biological simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2628712
+published_by: /domains/games/orgs/square-enix
+developer: "Givro"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/E.V.O._-_Search_for_Eden_Coverart.png"

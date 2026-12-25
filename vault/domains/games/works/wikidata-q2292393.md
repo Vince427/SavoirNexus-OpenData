@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2292393
 title: "Rayman 2: The Great Escape"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["3D platform game"]
 coverage_status: heritage
 wikidata_id: Q2292393
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15060/header.jpg"

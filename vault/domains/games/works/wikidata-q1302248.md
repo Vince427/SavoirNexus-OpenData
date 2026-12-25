@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1302248
+published_by: /domains/games/orgs/capcom
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-04-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/43/SuperSF4.jpg

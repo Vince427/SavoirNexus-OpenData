@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q373305
+published_by: /domains/games/orgs/konami
+developer: "Hudson Soft, Eighting"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Bloody_Roar_4_cover_art.jpg"

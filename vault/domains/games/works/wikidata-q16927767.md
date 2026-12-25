@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "quiz video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q16927767
+developer: "Plain Vanilla Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-06
 cover_url: https://upload.wikimedia.org/wikipedia/commons/8/85/QuizUp_Logo.png

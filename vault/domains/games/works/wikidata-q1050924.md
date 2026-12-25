@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["business simulation game", "real-time strategy", "construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q1050924
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "PopTop Software, Feral Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Tropico_Coverart.png"

@@ -8,6 +8,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1206519
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/KatamariDamacybox.jpg"

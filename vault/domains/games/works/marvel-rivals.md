@@ -12,6 +12,7 @@ first_release: 2024-12-06
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/header.jpg
 published_by: /domains/games/orgs/netease-games
 wikidata_id: Q125175413
+developer: "NetEase Games"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, free-to-play, shooter, action]
 observations:

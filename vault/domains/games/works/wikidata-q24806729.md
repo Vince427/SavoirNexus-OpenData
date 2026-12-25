@@ -9,6 +9,8 @@ genres_source: ["shooter game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q24806729
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix Montréal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-06-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/21/Hitman_Sniper.png

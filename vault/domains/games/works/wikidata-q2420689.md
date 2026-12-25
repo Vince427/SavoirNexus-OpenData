@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2420689
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-05-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/45750/header.jpg"

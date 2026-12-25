@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1345124
+published_by: /domains/games/orgs/nintendo
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3a/Last_specter_box.png

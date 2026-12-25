@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2609107
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cb/Megamanbattlenetwork_boxshot.jpg"

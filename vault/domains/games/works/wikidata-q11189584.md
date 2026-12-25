@@ -10,6 +10,8 @@ genres_source: ["vehicle simulation game", "third-person shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q11189584
+published_by: /domains/games/orgs/bandai-namco
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-09-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/74/Armored_Core_Verdict_Day_cover.jpg

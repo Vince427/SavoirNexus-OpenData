@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["maze video game", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q5231241
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-07-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/TheTowerofDruaga_arcadeflyer.png"

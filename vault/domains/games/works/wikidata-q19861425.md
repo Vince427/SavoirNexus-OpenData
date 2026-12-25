@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19861425
+published_by: /domains/games/orgs/activision
+developer: "Robomodo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-09-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ee/THPS5_Box_Art.png

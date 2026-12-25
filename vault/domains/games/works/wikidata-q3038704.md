@@ -10,6 +10,7 @@ monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3038704
+developer: "Bandai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/32/Dragonball_Heroes_cover.png

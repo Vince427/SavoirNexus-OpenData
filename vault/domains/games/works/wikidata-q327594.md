@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q327594
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/27/Final_Fantasy_XII_Box_Art.png

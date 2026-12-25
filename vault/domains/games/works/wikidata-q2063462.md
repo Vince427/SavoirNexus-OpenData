@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2063462
+published_by: /domains/games/orgs/2k
+developer: "Firefly Studios, Firaxis Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-07-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3980/header.jpg"

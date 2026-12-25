@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2112232
 title: "Judge Dredd"
@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2112232
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios London"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690250/header.jpg"

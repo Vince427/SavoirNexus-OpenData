@@ -11,6 +11,7 @@ genres_source: ["battle royale game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q62290546
+developer: "Proletariat"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-09-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1399780/header.jpg"

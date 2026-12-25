@@ -10,6 +10,8 @@ genres_source: ["action-adventure game", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q13427968
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Ready at Dawn"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-02-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/00/The_Order_1886_Cover_Art.png

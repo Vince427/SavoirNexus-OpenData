@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2452389
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Rage_of_the_Dragons_arcade_flyer.jpg"

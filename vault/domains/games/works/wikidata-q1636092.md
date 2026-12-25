@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["science fiction video game", "space flight simulation game"]
 coverage_status: heritage
 wikidata_id: Q1636092
+published_by: /domains/games/orgs/electronic-arts
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-02-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/30/Wing_Commander_IV_-_The_Price_of_Freedom_Coverart.png"

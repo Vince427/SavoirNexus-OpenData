@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q781169
+published_by: /domains/games/orgs/activision
+developer: "High Moon Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-08-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/213120/header.jpg"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["light-gun shooter", "vampire video game"]
 coverage_status: heritage
 wikidata_id: Q850587
+published_by: /domains/games/orgs/bandai-namco
+developer: "Sega Wow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Vampire_Night_Flyer.jpeg"

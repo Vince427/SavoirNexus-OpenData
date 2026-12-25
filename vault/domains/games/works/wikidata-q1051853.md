@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1051853
 title: "Cave Story"
@@ -9,6 +9,8 @@ genres: [platformer, shooter]
 genres_source: ["platformer", "shooter game", "Metroidvania", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1051853
+published_by: /domains/games/orgs/nicalis-inc
+developer: "Daisuke Amaya"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200900/header.jpg"

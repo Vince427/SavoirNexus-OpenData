@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q184816
 title: "Les Sims"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["life simulation game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q184816
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314060/header.jpg"

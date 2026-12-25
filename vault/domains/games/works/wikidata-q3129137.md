@@ -7,6 +7,8 @@ platforms: [arcade, nintendo-switch, pc, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q3129137
+published_by: /domains/games/orgs/data-east
+developer: "Data East"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Heavy_barrel_arcadeflyer.png"

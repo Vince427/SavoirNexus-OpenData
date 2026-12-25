@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q2716211
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/Yoshis_Safari_Box_Art.jpeg"

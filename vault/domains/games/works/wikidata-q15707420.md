@@ -10,6 +10,7 @@ genres_source: ["action game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q15707420
+developer: "DotGEARS"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-05-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0a/Flappy_Bird_icon.png

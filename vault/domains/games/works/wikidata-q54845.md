@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q54845
+published_by: /domains/games/orgs/thq
+developer: "Helixe"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/NewDroidArmyBoxart.jpg"

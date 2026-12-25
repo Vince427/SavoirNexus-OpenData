@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2984235
+published_by: /domains/games/orgs/thq
+developer: "Double Fine"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/115110/header.jpg"

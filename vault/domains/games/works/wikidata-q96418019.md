@@ -11,6 +11,8 @@ genres_source: ["platformer", "horror video game", "reverse horror video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q96418019
+published_by: /domains/games/orgs/devolver-digital
+developer: "Phobia Game Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-07-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/953490/header.jpg"

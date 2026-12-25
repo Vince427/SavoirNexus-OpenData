@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q33439224
+published_by: /domains/games/orgs/nintendo
+developer: "Arzest"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-07-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8d/Hey_Pikmin_3DS.jpg

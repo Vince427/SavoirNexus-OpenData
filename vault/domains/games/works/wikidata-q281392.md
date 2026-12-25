@@ -11,6 +11,8 @@ genres_source: ["action game", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q281392
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Guerrilla Games, Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/52/Kzlboxart.jpg

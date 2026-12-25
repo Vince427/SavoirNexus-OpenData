@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time strategy", "historical video game", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q1087235
+developer: "Haemimont Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/Imperivm_RTC_-_Great_Battles_of_Rome_Coverart.png"

@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "first-person shooter", "walking simulat
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18693102
+published_by: /domains/games/orgs/505-games
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-03-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/300060/header.jpg"

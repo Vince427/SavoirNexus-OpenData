@@ -11,6 +11,8 @@ genres_source: ["life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1608742
+published_by: /domains/games/orgs/thq
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a9/Viva_Pi%C3%B1ata_Pocket_Paradise_Box_Artwork.jpg

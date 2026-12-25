@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q20154696
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/JustDance2016_NAboxart.png

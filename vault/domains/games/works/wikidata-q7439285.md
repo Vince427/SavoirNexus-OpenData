@@ -10,6 +10,8 @@ genres_source: ["role-playing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q7439285
+published_by: /domains/games/orgs/mojang-studios
+developer: "Mojang Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-06-03
 cover_url: https://thumb.wikimedia.org/wikipedia/fr/thumb/7/77/Scrolls_Logo.png/960px-Scrolls_Logo.png

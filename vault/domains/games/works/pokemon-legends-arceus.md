@@ -12,6 +12,7 @@ first_release: 2022-01-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9c/Pokemon_Legends_Arceus_cover.jpg
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q105688771
+developer: "Game Freak"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Légendes Pokémon : Arceus"

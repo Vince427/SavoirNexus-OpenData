@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1114413
+published_by: /domains/games/orgs/ocean-software
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0e/Wdc-amiga-cover.jpg"

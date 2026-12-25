@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1099159
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Claw_Coverart.png"

@@ -10,6 +10,8 @@ genres_source: ["action-adventure game", "science fiction video game", "superher
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q25340029
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-09-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e1/Spider-Man_PS4_cover.jpg

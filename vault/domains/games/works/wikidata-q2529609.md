@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["business simulation game"]
 coverage_status: heritage
 wikidata_id: Q2529609
+published_by: /domains/games/orgs/maxis
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/SimHealth_cover.jpg"

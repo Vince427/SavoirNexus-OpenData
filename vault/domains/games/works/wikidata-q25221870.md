@@ -11,6 +11,8 @@ genres_source: ["action game", "action role-playing game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q25221870
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Omega Force"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-02-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502280/header.jpg"

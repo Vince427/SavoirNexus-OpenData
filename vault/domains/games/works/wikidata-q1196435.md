@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1196435
+published_by: /domains/games/orgs/electronic-arts
+developer: "Danger Close Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-05-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9d/Boomblox_box.jpg

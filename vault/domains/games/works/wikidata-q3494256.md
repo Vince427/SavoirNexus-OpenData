@@ -11,6 +11,8 @@ genres_source: ["ice hockey video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3494256
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/70/NHL_07_Coverart.jpg

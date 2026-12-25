@@ -9,6 +9,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: heritage
 wikidata_id: Q664795
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1842973/header.jpg"

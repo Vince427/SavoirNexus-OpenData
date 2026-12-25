@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1764451
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/55/Pro_Evolution_Soccer_2008.png

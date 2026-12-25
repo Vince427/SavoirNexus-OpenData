@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2032494
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Volatile Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-08-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/419360/header.jpg"

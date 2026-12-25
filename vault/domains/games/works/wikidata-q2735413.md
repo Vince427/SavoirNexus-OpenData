@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2735413
 title: "Celtic Kings: Rage of War"
@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["real-time strategy", "role-playing video game", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q2735413
+published_by: /domains/games/orgs/strategy-first
+developer: "Haemimont Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/827000/header.jpg"

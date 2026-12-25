@@ -10,6 +10,8 @@ genres_source: ["survival horror", "psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2288026
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Project Siren, Japan Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/91/R_cover.jpg

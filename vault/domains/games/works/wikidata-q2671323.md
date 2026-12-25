@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2671323
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a8/Patapon2Box.jpg

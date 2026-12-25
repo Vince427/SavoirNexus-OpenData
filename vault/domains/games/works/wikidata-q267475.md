@@ -8,6 +8,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q267475
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bb/Issproevo.jpg"

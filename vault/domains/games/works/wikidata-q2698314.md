@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["tennis video game"]
 coverage_status: heritage
 wikidata_id: Q2698314
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Mario%27s_Tennis.jpg"

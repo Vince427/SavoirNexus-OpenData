@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q426939
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f5/Fifa11_Game_Cover.jpg

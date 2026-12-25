@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2629908
+published_by: /domains/games/orgs/sammy-corporation
+developer: "Arc System Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/GuiltyGearXCover.jpg"

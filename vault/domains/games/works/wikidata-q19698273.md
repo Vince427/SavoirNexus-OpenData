@@ -11,6 +11,7 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19698273
+developer: "Milestone S.r.l."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-03-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345660/header.jpg"

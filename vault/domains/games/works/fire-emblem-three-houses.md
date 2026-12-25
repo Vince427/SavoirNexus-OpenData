@@ -12,6 +12,7 @@ first_release: 2019-07-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/16/Fire_Emblem_Three_Houses.jpg
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q54960673
+developer: "Intelligent Systems, Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy, rpg]
 observations:

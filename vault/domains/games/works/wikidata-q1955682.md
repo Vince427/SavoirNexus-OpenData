@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1955682
+published_by: /domains/games/orgs/activision
+developer: "Neversoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/77/Guitar_Hero_5_Game_Cover.jpg

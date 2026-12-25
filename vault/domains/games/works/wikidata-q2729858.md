@@ -11,6 +11,8 @@ genres_source: ["tennis video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2729858
+published_by: /domains/games/orgs/nintendo
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-05-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/40/Mariotennis.jpg

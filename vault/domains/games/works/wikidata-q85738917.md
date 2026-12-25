@@ -11,6 +11,7 @@ genres_source: ["fantasy video game", "cyberpunk video game", "role-playing vide
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q85738917
+developer: "Nick Walton"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-12-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1519310/header.jpg"

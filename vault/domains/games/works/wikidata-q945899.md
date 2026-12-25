@@ -9,6 +9,7 @@ genres: [action, adventure, party]
 genres_source: ["action game", "action-adventure game", "party video game"]
 coverage_status: heritage
 wikidata_id: Q945899
+developer: "First Star Software, Aackosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/21/Spy_vs_Spy_cover.jpg"

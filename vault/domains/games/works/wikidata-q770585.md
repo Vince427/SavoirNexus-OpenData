@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q770585
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/Virtua_Fighter_3_flyer.jpg"

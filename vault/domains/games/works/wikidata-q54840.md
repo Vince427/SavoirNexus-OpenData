@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q54840
+published_by: /domains/games/orgs/lucasarts
+developer: "Factor 5, Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Star_Wars_Battle_for_Naboo_Nintendo64.jpg"

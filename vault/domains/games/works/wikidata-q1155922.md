@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1155922
+published_by: /domains/games/orgs/codemasters
+developer: "Firebrand Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f6/Race_Driver_Create_%26_Race.png

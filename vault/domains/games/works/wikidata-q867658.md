@@ -11,6 +11,8 @@ genres_source: ["city-building game", "business simulation game", "traffic simul
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q867658
+published_by: /domains/games/orgs/paradox-interactive
+developer: "Colossal Order"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/73010/header.jpg"

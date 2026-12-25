@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2480473
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Bits Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/The_Itchy_and_Scratchy_Game_Coverart.png"

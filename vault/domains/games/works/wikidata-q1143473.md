@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel", "eroge", "romance adventure game"]
 coverage_status: heritage
 wikidata_id: Q1143473
+published_by: /domains/games/orgs/august
+developer: "August"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Yoake_Mae_yori_Ruriiro_na_game_cover.jpg"

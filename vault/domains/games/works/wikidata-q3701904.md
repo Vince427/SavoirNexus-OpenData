@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "2.5D platform game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3701904
+published_by: /domains/games/orgs/sega
+developer: "Double Fine"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221810/header.jpg"

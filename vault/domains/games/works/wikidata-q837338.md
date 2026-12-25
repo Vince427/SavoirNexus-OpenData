@@ -9,6 +9,8 @@ genres: [horror]
 genres_source: ["psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q837338
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Sh3_boxart.jpg"

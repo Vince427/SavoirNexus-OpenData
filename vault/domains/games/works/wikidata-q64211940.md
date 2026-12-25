@@ -10,6 +10,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q64211940
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "London Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-05-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6c/Blood_and_Truth_cover_art.jpg

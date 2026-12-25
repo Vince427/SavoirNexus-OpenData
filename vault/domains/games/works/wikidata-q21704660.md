@@ -11,6 +11,8 @@ genres_source: ["combat flight simulator game", "action game", "flight simulatio
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q21704660
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Studios, Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502500/header.jpg"

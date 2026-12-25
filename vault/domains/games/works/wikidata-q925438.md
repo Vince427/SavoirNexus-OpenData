@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q925438
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Rebellion Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-05-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7020/header.jpg"

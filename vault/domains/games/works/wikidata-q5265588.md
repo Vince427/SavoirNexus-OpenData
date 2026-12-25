@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q5265588
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-02-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Detana%21%21_TwinBee_arcade_flyer.jpg"

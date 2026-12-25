@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q861203
 title: "BloodRayne 2"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "vampire video game"]
 coverage_status: heritage
 wikidata_id: Q861203
+published_by: /domains/games/orgs/majesco-entertainment
+developer: "Terminal Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3820/header.jpg"

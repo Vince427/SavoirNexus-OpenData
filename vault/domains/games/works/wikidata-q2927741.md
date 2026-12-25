@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2927741
+published_by: /domains/games/orgs/sunsoft
+developer: "Viacom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Bugs_Bunny_Rabbit_Rampage_Coverart.png"

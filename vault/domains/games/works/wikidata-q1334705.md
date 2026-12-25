@@ -7,6 +7,8 @@ platforms: [pc, playstation, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q1334705
+published_by: /domains/games/orgs/d4-enterprise
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/250180/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q22635280
+published_by: /domains/games/orgs/the-pokemon-company
+developer: "Creatures"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9d/Detective_Pikachu.jpg

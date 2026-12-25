@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["train simulator"]
 coverage_status: heritage
 wikidata_id: Q384055
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Kuju Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/MSTrainSimcover.jpg"

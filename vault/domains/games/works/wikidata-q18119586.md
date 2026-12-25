@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online game", "tower defense"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q18119586
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Xbox Game Studios, Smoking Gun Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/55/Age_of_Empires_Castle_Siege_logo.png

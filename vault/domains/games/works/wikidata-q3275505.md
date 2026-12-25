@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["American football video game"]
 coverage_status: heritage
 wikidata_id: Q3275505
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Orlando"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Madden_NFL_2005_Coverart.png"

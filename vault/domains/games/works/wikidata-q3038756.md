@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3038756
+published_by: /domains/games/orgs/square-enix
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-04-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a2/Dragon_Quest_Monsters_Joker_2_Game_Cover.jpg

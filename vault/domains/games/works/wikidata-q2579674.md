@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "city-building game"]
 coverage_status: heritage
 wikidata_id: Q2579674
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Blue Byte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a4/Settlers_3_cover.jpg"

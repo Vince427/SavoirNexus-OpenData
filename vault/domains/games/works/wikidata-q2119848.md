@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2119848
+published_by: /domains/games/orgs/atari
+developer: "Krome Studios Melbourne"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Transformers_%282004%29_Coverart.png"

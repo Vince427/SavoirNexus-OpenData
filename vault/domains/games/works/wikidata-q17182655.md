@@ -9,6 +9,7 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q17182655
+developer: "Games by Apollo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/96/Lost_Luggage_box.jpg"

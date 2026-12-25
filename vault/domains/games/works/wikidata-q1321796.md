@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action game", "action-adventure game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1321796
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/Doraemon_Famicomboxart.png"

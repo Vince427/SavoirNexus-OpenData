@@ -12,6 +12,7 @@ first_release: 2016-09-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/409720/header.jpg
 published_by: /domains/games/orgs/2k
 wikidata_id: Q115562412
+developer: "2K Marin, 2K China, Digital Extremes"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, action, rpg]
 observations:

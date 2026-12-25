@@ -10,6 +10,7 @@ genres_source: ["visual novel", "eroge"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q285449
+developer: "Minori"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4f/Ef_-_a_fairy_tale_of_the_two_cover.jpg

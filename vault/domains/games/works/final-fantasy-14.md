@@ -12,6 +12,7 @@ first_release: 2013-08-27
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39210/header.jpg
 published_by: /domains/games/orgs/square-enix
 wikidata_id: Q868389
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "FFXIV"

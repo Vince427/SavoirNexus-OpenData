@@ -10,6 +10,7 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28426089
+developer: "Shin'en Multimedia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Fast_RMX_video_game_logo_2017.png/960px-Fast_RMX_video_game_logo_2017.png

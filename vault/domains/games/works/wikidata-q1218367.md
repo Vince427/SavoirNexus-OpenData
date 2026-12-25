@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1218367
+published_by: /domains/games/orgs/tinybuild
+developer: "tinyBuild"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-08-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/227280/header.jpg"

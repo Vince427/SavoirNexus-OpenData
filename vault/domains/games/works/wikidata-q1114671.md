@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1114671
 title: "Leisure Suit Larry: Magna Cum Laude"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1114671
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "High Voltage Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/765900/header.jpg"

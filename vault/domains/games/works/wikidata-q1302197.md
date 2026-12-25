@@ -11,6 +11,7 @@ genres_source: ["visual novel", "eroge", "romance adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1302197
+developer: "Ricotta"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/10/Prilover-cover.jpg

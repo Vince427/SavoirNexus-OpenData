@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "eroge", "bishōjo game"]
 coverage_status: heritage
 wikidata_id: Q1544618
+developer: "GROOVER"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Green_Green_%28visual_novel%29_cover.jpg"

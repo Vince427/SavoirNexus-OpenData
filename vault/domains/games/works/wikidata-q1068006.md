@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1068006
 title: "Darklands"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1068006
+published_by: /domains/games/orgs/microprose
+developer: "MicroProse"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/327930/header.jpg"

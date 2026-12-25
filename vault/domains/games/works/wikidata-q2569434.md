@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q2569434
+published_by: /domains/games/orgs/hasbro-interactive
+developer: "MicroProse"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Grand_Prix_3_Coverart.png"

@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1714101
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/50/Just_Dance_%28Wii%29_boxart.jpg

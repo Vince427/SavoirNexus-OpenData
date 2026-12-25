@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1464617
+published_by: /domains/games/orgs/sega
+developer: "Eutechnyx, Infogrames, Atari"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/74/Test_Drive_Le_Mans_Coverart.png"

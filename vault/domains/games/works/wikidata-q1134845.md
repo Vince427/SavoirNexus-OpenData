@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1134845
 title: "EverQuest"
@@ -9,6 +9,8 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1134845
+published_by: /domains/games/orgs/daybreak-game-company
+developer: "Daybreak Game Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205710/header.jpg"

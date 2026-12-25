@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4691493
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Black Lantern Studios, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/81/Agatha_Christie_-_The_ABC_Murders_Coverart.png

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q841712
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/Conkersbfdbox.jpg"

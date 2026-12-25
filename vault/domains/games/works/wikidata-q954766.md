@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q954766
 title: "Ever 17: The Out of Infinity"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q954766
+published_by: /domains/games/orgs/kid
+developer: "KID"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2392500/header.jpg"

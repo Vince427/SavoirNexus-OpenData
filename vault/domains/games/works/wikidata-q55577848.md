@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "survival game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q55577848
+published_by: /domains/games/orgs/epic-games
+developer: "Epic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-06-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ae/Fortnite_Save_The_World.jpg

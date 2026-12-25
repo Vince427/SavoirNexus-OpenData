@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["science fiction video game", "interactive fiction"]
 coverage_status: heritage
 wikidata_id: Q1671179
+published_by: /domains/games/orgs/infocom
+developer: "Infocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-07-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Leather_Goddesses_of_Phobos_boxart.jpg"

@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3271336
+published_by: /domains/games/orgs/sunsoft
+developer: "Sunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Batman_The_Video_Game_NES_NA_Cover.jpg"

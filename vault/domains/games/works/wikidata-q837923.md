@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "sandbox game", "physics game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q837923
+published_by: /domains/games/orgs/valve
+developer: "Facepunch Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg"

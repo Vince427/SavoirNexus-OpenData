@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q392707
+published_by: /domains/games/orgs/thq
+developer: "Kaos Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-02-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9460/header.jpg"

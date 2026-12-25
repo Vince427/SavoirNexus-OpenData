@@ -9,6 +9,8 @@ genres: [action, puzzle]
 genres_source: ["puzzle video game", "action game"]
 coverage_status: heritage
 wikidata_id: Q3263157
+published_by: /domains/games/orgs/gremlin-interactive
+developer: "Vortex Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Deflektor.png"

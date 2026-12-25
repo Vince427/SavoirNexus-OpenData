@@ -8,6 +8,8 @@ genres: [hack-and-slash]
 genres_source: ["hack and slash", "crowd-combat video game"]
 coverage_status: heritage
 wikidata_id: Q9290366
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Omega Force"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/DW2_front-1-.jpg"

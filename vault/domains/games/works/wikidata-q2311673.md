@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2311673
+published_by: /domains/games/orgs/capcom
+developer: "Inti Creates"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bb/Mega_Man_10_Virtual_Cover.png

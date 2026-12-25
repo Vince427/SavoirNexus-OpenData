@@ -12,6 +12,7 @@ first_release: 2023-02-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1649240/header.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q96240947
+developer: "Housemarque"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, roguelike, action]
 observations:

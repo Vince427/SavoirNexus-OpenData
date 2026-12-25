@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q3133608
+published_by: /domains/games/orgs/activision
+developer: "Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/Spider-Man_2_Enter_Electro_US_Cover.jpg"

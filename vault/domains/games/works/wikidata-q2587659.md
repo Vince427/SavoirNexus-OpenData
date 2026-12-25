@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2587659
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/cc/FFCC_Dark_Lord_logo.jpg

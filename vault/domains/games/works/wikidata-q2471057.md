@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2471057
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/Garfield_-_Caught_in_the_Act_Coverart.jpg"

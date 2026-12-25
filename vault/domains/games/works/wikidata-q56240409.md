@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "tactical shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q56240409
+published_by: /domains/games/orgs/focus-entertainment
+developer: "New World Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-09-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581320/header.jpg"

@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1835004
+published_by: /domains/games/orgs/ubisoft
+developer: "Radical Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/CSI_-_Crime_Scene_Investigation_Coverart.png"

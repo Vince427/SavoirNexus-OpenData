@@ -10,6 +10,8 @@ genres_source: ["third-person shooter", "action role-playing game", "Christmas v
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2531910
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix, HexaDrive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-12-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a1/The_3rd_Birthday_Cover.png

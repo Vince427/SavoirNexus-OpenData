@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "strategy video game", "science fiction video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q386632
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Warzone 2100 Project, Pivotal Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/Warzone_2100_cover.png"

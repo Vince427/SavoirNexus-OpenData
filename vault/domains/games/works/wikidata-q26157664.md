@@ -8,6 +8,8 @@ genres: [action, fighting]
 genres_source: ["action game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q26157664
+published_by: /domains/games/orgs/thq
+developer: "Griptonite Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Daredevil_GBA.jpg"

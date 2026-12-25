@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q738740
 title: "The Nomad Soul"
@@ -9,6 +9,8 @@ genres: [action, adventure, fighting, rpg, shooter]
 genres_source: ["adventure video game", "first-person shooter", "fighting game", "action-adventure game", "role-playing video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q738740
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Quantic Dream"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/243000/header.jpg"

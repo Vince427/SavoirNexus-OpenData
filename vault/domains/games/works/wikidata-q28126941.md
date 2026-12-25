@@ -11,6 +11,8 @@ genres_source: ["crowd-combat video game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28126941
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Omega Force"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-02-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730310/header.jpg"

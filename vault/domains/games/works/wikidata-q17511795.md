@@ -11,6 +11,8 @@ genres_source: ["turn-based strategy video game", "video game with LGBT characte
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17511795
+published_by: /domains/games/orgs/ubisoft
+developer: "Limbic Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-09-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/321960/header.jpg"

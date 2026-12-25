@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "first-person shooter", "action role-playi
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1015266
+published_by: /domains/games/orgs/s2-games
+developer: "S2 Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13700/header.jpg"

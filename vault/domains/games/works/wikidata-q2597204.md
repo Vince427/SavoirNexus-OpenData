@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2597204
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Nippon Ichi Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9f/Disgaea2NAcover.jpg

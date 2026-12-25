@@ -12,6 +12,7 @@ first_release: 2016-11-17
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/493340/header.jpg
 published_by: /domains/games/orgs/frontier-developments
 wikidata_id: Q19744696
+developer: "Frontier Developments"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, simulation, strategy]
 observations:

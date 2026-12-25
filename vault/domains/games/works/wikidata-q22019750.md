@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q22019750
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Don’t Nod"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-06-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427290/header.jpg"

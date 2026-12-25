@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q4353245
+published_by: /domains/games/orgs/square-enix
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Alcahest_cover_art.png"

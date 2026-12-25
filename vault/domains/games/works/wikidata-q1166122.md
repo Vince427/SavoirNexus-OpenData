@@ -11,6 +11,7 @@ genres_source: ["massively multiplayer online role-playing game", "massively mul
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1166122
+developer: "Bigpoint GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e7/DarkOrbit_Logo.png

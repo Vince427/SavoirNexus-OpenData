@@ -11,6 +11,8 @@ genres_source: ["sports video game", "party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2066948
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d5/Go_Vacation_NA_box_art.jpg

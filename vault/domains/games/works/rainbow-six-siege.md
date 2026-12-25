@@ -12,6 +12,7 @@ first_release: 2015-12-01
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/header.jpg
 published_by: /domains/games/orgs/ubisoft
 wikidata_id: Q17183996
+developer: "Ubisoft Montreal, Ubisoft Toronto, Ubisoft Shanghai"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "R6 Siege"

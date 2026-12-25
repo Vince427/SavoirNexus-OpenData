@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q2271365
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7f/NBA_Street_V3_Coverart.png"

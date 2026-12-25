@@ -12,6 +12,7 @@ first_release: 2014-04-04
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/306130/header.jpg
 published_by: /domains/games/orgs/bethesda
 wikidata_id: Q1188904
+developer: "ZeniMax Online Studios"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, mmo, rpg]
 observations:

@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2197533
+developer: "Namco Tales Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-09-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/El_Viento.png"

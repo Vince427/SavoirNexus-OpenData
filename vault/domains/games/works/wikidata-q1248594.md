@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q1248594
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-03-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/Resident_Evil_1_cover.png"

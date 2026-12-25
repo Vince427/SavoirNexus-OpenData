@@ -11,6 +11,7 @@ genres_source: ["stealth game", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q60222289
+developer: "Noble Muffins"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-11-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/704850/header.jpg"

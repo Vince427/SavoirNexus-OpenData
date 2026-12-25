@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2440
 title: "Freedom Force vs. The 3rd Reich"
@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["tactical role-playing game", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2440
+published_by: /domains/games/orgs/electronic-arts
+developer: "Irrational Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8890/header.jpg"

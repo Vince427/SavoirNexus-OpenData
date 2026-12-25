@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2361841
+published_by: /domains/games/orgs/vivendi-games
+developer: "Stormfront Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/38/Eragon_video_game.jpg

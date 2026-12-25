@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q4940645
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bc/Bombermanjetterscover1.jpg"

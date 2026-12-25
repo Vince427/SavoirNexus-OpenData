@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2270653
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/Sonic_the_Fighters.png"

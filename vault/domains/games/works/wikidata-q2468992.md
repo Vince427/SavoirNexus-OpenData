@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2468992
+published_by: /domains/games/orgs/nintendo
+developer: "Vanpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/17/Freshly-Picked_Tingle%27s_Rosy_Rupeeland_Coverart.png

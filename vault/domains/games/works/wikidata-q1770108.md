@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1770108
 title: "Aliens versus Predator"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1770108
+published_by: /domains/games/orgs/fox-interactive
+developer: "Rebellion Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3730/header.jpg"

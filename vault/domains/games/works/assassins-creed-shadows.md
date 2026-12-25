@@ -12,6 +12,7 @@ cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/31
 first_release: 2025-02-14
 published_by: /domains/games/orgs/ubisoft
 wikidata_id: Q117716202
+developer: "Ubisoft Quebec, Ubisoft Belgrade, Ubisoft Bordeaux"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium-plus-mtx, action, rpg, adventure]
 observations:

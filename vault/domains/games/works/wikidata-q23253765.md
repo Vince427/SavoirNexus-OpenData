@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q23253765
+published_by: /domains/games/orgs/stardock
+developer: "Mohawk Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-04-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271240/header.jpg"

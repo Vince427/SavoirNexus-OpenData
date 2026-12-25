@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2439071
 title: "Bandit Kings of Ancient China"
@@ -9,6 +9,8 @@ genres: [rpg, simulation, strategy]
 genres_source: ["turn-based strategy video game", "tactical role-playing game", "simulation video game", "turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q2439071
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/521680/header.jpg"

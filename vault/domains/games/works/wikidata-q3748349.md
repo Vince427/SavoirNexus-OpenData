@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3748349
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Studio 33"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/Formula_One_2001_Coverart.png"

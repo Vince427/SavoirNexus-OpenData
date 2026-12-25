@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1759045
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Saber Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10130/header.jpg"

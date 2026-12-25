@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q948387
+published_by: /domains/games/orgs/mindscape
+developer: "Data East, Realtime Associates"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/99/Captain_America_and_The_Avengers.jpg"

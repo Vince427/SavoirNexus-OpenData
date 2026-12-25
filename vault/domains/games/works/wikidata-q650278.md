@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q650278
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Tecmo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-04-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/MightyBombJack.jpg"

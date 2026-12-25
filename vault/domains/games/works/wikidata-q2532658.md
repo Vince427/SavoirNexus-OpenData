@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2532658
+published_by: /domains/games/orgs/square-enix
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Breath_of_Fire_cover_art.png"

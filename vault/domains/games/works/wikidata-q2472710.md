@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2472710
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Étranges Libellules"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/316030/header.jpg"

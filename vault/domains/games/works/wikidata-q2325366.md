@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2325366
+published_by: /domains/games/orgs/hasbro-interactive
+developer: "MicroProse"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/Civilization_2_Test_of_Time_cover.jpg"

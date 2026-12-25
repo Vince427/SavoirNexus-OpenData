@@ -11,6 +11,8 @@ genres_source: ["hack and slash", "crowd-combat video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15041081
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/348470/header.jpg"

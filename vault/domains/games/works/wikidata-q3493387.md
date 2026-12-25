@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3493387
 title: "Sphinx et la Malédiction de la momie"
@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3493387
+published_by: /domains/games/orgs/thq
+developer: "Eurocom, THQ Nordic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/606710/header.jpg"

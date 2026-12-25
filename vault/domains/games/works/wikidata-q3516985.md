@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q3516985
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Tecmo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-04-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/TecmoCupSoccerGame.jpg"

@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q842498
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Devsum.jpg"

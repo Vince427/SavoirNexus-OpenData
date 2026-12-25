@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q586736
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-04-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3b/2010_FIFA_World_Cup_Video_Game.jpg

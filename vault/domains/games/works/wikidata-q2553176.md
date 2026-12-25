@@ -11,6 +11,8 @@ genres_source: ["action game", "action-adventure game", "science fiction video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2553176
+published_by: /domains/games/orgs/capcom
+developer: "Clover Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-14
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/God_Hand_logo_black.svg/960px-God_Hand_logo_black.svg.png

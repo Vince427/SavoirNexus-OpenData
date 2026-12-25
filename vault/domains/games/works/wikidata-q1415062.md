@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1415062
 title: "Medieval: Total War"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "real-time tactics", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1415062
+published_by: /domains/games/orgs/activision
+developer: "Creative Assembly"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345260/header.jpg"

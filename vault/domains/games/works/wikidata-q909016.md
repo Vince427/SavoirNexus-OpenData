@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q909016
+published_by: /domains/games/orgs/electronic-arts
+developer: "id Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f6/Doom_II_RPG_cover.jpg

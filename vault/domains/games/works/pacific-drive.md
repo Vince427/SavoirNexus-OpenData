@@ -12,6 +12,7 @@ first_release: 2024-02-22
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1458140/header.jpg
 published_by: /domains/games/orgs/kepler-interactive
 wikidata_id: Q113959701
+developer: "Ironwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, survival, adventure, simulation]
 observations:

@@ -9,6 +9,8 @@ genres_source: ["first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q15624061
+published_by: /domains/games/orgs/madfinger-games
+developer: "Madfinger Games, DECA Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ab/Dead_Trigger_2_iTunes_App_Store_Icon.png

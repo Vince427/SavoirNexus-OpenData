@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q549466
 title: "Harvester"
@@ -9,6 +9,8 @@ genres: [adventure, horror]
 genres_source: ["full motion video", "horror video game", "point-and-click adventure", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q549466
+published_by: /domains/games/orgs/virgin-interactive
+developer: "DigiFX Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287020/header.jpg"

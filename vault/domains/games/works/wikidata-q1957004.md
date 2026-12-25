@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1957004
+published_by: /domains/games/orgs/activision
+developer: "Raven Software, Barking Lizards Technologies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/X-Men_Legends_Coverart.png"

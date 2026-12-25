@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "action game"]
 coverage_status: heritage
 wikidata_id: Q153423
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Radical Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/The_Incredible_Hulk_-_Ultimate_Destruction_%28game_box_art%29.jpg"

@@ -12,6 +12,7 @@ first_release: 2010-10-21
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876
 published_by: /domains/games/orgs/bethesda-softworks
 wikidata_id: Q753749
+developer: "Obsidian Entertainment"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, rpg]

@@ -11,6 +11,7 @@ genres_source: ["third-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q484602
+developer: "Aeria Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/fr/2/28/S4_League_Logo.jpg

@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2049867
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/Teenage_Mutant_Ninja_Turtles_3_-_Mutant_Nightmare_Coverart.png"

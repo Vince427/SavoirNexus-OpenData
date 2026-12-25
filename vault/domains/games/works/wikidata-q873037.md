@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q873037
 title: "Wolfenstein: Enemy Territory"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q873037
+published_by: /domains/games/orgs/activision
+developer: "Splash Damage"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1873030/header.jpg"

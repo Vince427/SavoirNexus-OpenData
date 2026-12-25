@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2221461
+published_by: /domains/games/orgs/nintendo
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-07-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bb/DragonQuestIXBoxArtJP.png

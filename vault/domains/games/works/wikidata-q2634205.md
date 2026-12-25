@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2634205
 title: "Stubbs the Zombie in Rebel Without a Pulse"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2634205
+published_by: /domains/games/orgs/aspyr
+developer: "Wideload Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7800/header.jpg"

@@ -10,6 +10,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3503169
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1b/SuikodenV_cover.jpg

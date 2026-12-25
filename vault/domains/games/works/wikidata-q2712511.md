@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q2712511
+published_by: /domains/games/orgs/bandai-namco
+developer: "Griptonite Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/Digimon_Racing_Coverart.png"

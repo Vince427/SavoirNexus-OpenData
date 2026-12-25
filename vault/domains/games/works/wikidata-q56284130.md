@@ -9,6 +9,8 @@ genres_source: ["ice hockey video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q56284130
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-09-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/10/NHL_19_cover.jpg

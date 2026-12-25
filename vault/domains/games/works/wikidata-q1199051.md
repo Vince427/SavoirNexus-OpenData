@@ -10,6 +10,8 @@ genres_source: ["shooter game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1199051
+published_by: /domains/games/orgs/sega
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ec/MetalSlug6.jpg

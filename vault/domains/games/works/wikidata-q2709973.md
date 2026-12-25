@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2709973
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e5/Ratchet_and_Clank_All_4_One.png

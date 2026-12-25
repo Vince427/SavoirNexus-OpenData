@@ -11,6 +11,8 @@ genres_source: ["action game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1633714
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/87/Sonic_and_the_Secret_Rings_coverart.png

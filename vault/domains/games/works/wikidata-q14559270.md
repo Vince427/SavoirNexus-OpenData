@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q14559270
+published_by: /domains/games/orgs/larian-studios
+developer: "Larian Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/243950/header.jpg"

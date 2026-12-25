@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1123794
 title: "Tomb Raider III"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1123794
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/225320/header.jpg"

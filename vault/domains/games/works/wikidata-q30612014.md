@@ -10,6 +10,8 @@ genres_source: ["action-adventure game", "interactive film"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30612014
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Supermassive Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-10-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/52/Hidden_Agenda_cover_art.jpg

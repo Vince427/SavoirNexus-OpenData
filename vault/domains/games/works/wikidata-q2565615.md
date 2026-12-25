@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2565615
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/Fire_Emblem_Mystery_of_the_Emblem_cover.png"

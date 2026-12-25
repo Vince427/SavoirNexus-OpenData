@@ -9,6 +9,7 @@ genres_source: ["role-playing video game", "match-three video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q11280991
+developer: "GungHo Online Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-02-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/43/Puzzle_%26_Dragons_logo.jpg

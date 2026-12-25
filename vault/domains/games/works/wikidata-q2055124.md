@@ -8,6 +8,8 @@ genres: [horror, survival]
 genres_source: ["survival horror", "post-apocalyptic video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2055124
+published_by: /domains/games/orgs/ascii-corporation
+developer: "Polygon Magic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Galerians_Coverart.png"

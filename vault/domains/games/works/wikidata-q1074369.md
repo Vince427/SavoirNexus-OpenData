@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1074369
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-09-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Fatal_Fury_Special_arcade_flyer.jpg"

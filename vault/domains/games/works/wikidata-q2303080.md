@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2303080
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-08-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Black_Tiger_game_flyer.png"

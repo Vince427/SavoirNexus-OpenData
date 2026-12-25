@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q850740
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Kizuna_Encounter_Arcade_Flyer.png"

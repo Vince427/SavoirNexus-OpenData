@@ -12,6 +12,7 @@ first_release: 2024-02-02
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg
 published_by: /domains/games/orgs/sega
 wikidata_id: Q119294958
+developer: "Atlus, P-Studio"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "P3R"

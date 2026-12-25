@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["futuristic racing game"]
 coverage_status: heritage
 wikidata_id: Q1198491
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-11-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/SNES_F-Zero_boxart.jpg"

@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q5228334
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Zoom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/Mister_Mosquito_Coverart.png"

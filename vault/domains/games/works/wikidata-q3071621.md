@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3071621
+published_by: /domains/games/orgs/vivendi-games
+developer: "Genuine Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Fight_Club_Coverart.png"

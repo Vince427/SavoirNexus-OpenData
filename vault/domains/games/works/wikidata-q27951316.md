@@ -11,6 +11,8 @@ genres_source: ["hack and slash", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q27951316
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Omega Force"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/610190/header.jpg"

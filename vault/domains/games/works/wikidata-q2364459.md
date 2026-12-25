@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2364459
+published_by: /domains/games/orgs/nippon-ichi-software
+developer: "Nippon Ichi Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b8/Disgaea_3-_Absence_of_Justice.jpg

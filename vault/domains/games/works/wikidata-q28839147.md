@@ -11,6 +11,7 @@ genres_source: ["fighting game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q28839147
+developer: "Nekki"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5d/Shadow_Fight_2_Cover_Art.png

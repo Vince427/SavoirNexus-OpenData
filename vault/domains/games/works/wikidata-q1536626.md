@@ -8,6 +8,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1536626
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Vagrantstorybox.jpg"

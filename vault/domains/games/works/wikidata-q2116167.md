@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2116167
+published_by: /domains/games/orgs/ocean-software
+developer: "SETA Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-02-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bd/F1_ROC_-_Race_Of_Champions_Coverart.png"

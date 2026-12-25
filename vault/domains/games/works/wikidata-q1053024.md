@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up", "rail shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1053024
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b5/Resident_Evil%2C_The_Umbrella_Chronicles_%282007_video_game%29.jpg

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q55239
+published_by: /domains/games/orgs/lucasarts
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/79/Lego_star_wars_II-box_art.png

@@ -11,6 +11,7 @@ genres_source: ["first-person shooter", "twitch shooter", "post-apocalyptic vide
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2053047
+developer: "Flying Wild Hog"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/98400/header.jpg"

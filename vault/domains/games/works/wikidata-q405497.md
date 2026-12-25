@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q405497
 title: "Air"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "eroge", "romance adventure game"]
 coverage_status: heritage
 wikidata_id: Q405497
+developer: "Key"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2983250/header.jpg"

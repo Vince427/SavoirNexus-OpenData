@@ -11,6 +11,8 @@ genres_source: ["combat flight simulator game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1255402
+published_by: /domains/games/orgs/1c-company
+developer: "1C Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/63950/header.jpg"

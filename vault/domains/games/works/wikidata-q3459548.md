@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3459548
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252230/header.jpg"

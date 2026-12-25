@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19601604
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-08-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/33/Etrian_Odyssey_V_cover.png

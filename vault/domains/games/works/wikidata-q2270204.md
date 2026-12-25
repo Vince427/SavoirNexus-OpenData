@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2270204
 title: "X2: The Threat"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["space trading and combat game", "space opera video game", "space simulator"]
 coverage_status: heritage
 wikidata_id: Q2270204
+published_by: /domains/games/orgs/deep-silver
+developer: "Egosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2800/header.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1481597
+published_by: /domains/games/orgs/psygnosis
+developer: "Ubisoft Reflections"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Shadow_of_the_beast_cover_art.jpg"

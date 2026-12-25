@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game", "post-apoc
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2080720
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/21/Resistance_2_cover_art.png

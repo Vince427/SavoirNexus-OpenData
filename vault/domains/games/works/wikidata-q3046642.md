@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3046642
+published_by: /domains/games/orgs/d3-publisher
+developer: "Vicious Cycle Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-02-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c2/Eat_Lead.jpg

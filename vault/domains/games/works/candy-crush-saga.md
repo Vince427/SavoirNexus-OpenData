@@ -128,6 +128,48 @@ observations:
       - source_url: https://www.king.com/game/candycrush
         archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
         quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur candy-crush-saga : Présence de passes d'événements saisonniers temporaires dont les paliers expirent à la fin de l'événement."
+  - id: candy-crush-saga:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les lingots d'or (Gold Bars) sont vendus par lots fixes (10, 60, 120, 225, 500, 1 000) décalés du prix de plusieurs dépenses en jeu (recharge de vies à 9 lingots, boosters entre 9 et 39 lingots), créant un solde résiduel captif — pratique visée par la plainte BEUC (2024) et l'action coordonnée CPC (septembre 2026)."
+    evidence:
+      - source_url: https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
+        quote: "Audit Palier 2 [paquet-force -> observed] sur candy-crush-saga : lots forfaitaires de Gold Bars (10 à 1 000) décalés des achats unitaires (9 à 39 lingots) laissant un reliquat."
+  - id: candy-crush-saga:obs-recompense-quotidienne-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "La Machine à friandises quotidienne (Daily Treat Machine) repose sur une série de 30 jours divisée en 6 paliers croissants dont toute journée manquée rétrograde le niveau ou réinitialise la progression au jour 1."
+    evidence:
+      - source_url: https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur candy-crush-saga : série Daily Treat Machine de 30 jours avec rétrogradation ou réinitialisation en cas de jour manqué."
+  - id: candy-crush-saga:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les achats de lingots d'or et de boosters dans la boutique Candy Crush Saga portent sur des lots déterministes sans coffres aléatoires payants."
+    evidence:
+      - source_url: https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur candy-crush-saga : boutique à contenu défini sans loterie payante."
 
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1974580
 title: "Le Livre de la jungle"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1974580
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Virgin Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/561110/header.jpg"

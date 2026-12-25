@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q54322
+published_by: /domains/games/orgs/jvc
+developer: "Sculptured Software, Lucasfilm Games, Code Mystics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Super_Star_Wars_box_art.jpg"

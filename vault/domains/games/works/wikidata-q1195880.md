@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1195880
+published_by: /domains/games/orgs/electronic-arts
+developer: "Black Ops Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Tomorrow_Never_Dies_Coverart.png"

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "tactical shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q865251
+published_by: /domains/games/orgs/ubisoft
+developer: "Gearbox Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/46/Biadd_box.jpg

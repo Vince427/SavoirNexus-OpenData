@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q2015785
+published_by: /domains/games/orgs/thq
+developer: "Locomotive Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d4/WWE_Crush_Hour_Coverart.png"

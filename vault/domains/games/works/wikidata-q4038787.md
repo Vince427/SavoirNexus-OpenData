@@ -10,6 +10,8 @@ genres_source: ["puzzle video game", "tile-matching video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q4038787
+published_by: /domains/games/orgs/playrix
+developer: "Playrix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e2/Fishdom_Logo.png

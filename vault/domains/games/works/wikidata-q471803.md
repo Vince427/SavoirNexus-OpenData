@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q471803
 title: "Rome: Total War"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "turn-based strategy video game", "real-time tactics", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q471803
+published_by: /domains/games/orgs/activision
+developer: "Creative Assembly, Feral Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4760/header.jpg"

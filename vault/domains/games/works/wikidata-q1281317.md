@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1281317
+published_by: /domains/games/orgs/the-game-factory
+developer: "Neko Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/04/Codelyokoquestforinfinity.JPG

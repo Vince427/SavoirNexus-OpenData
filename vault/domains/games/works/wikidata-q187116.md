@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q187116
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/On-Line_Systems_-_Time_Zone.jpg/500px-On-Line_Systems_-_Time_Zone.jpg"

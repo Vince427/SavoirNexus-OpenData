@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "LGBT-themed video game", "video game w
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q822849
+published_by: /domains/games/orgs/rockstar-games
+developer: "Rockstar Vancouver, Rockstar New England, Rockstar Toronto"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12200/header.jpg"

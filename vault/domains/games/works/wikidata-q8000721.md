@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q8000721
 title: "Wild Metal Country"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q8000721
+published_by: /domains/games/orgs/gremlin-interactive
+developer: "Rockstar North"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12190/header.jpg"

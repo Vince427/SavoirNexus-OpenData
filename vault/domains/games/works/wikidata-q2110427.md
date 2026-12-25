@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2110427
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-08-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2d/Super_Monaco_GP_Coverart.png"

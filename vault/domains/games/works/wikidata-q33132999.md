@@ -9,6 +9,8 @@ genres_source: ["puzzle video game", "tile-matching video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q33132999
+published_by: /domains/games/orgs/rovio-entertainment
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e0/Angry_Birds_Blast.jpg

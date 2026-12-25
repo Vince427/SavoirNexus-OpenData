@@ -11,6 +11,8 @@ genres_source: ["sandbox game", "action game", "survival game", "adventure video
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q6016926
+published_by: /domains/games/orgs/mojang-studios
+developer: "Mojang Studios, Xbox Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-09
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Minecraft_Logo_%28higher_quality%29.png/960px-Minecraft_Logo_%28higher_quality%29.png

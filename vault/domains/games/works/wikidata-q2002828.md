@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [puzzle]
 coverage_status: heritage
 wikidata_id: Q2002828
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3a/Bomberman2Cover.jpg"

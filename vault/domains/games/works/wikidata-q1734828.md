@@ -10,6 +10,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1734828
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-08-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/39/Modern_Combat_Sandstorm.png

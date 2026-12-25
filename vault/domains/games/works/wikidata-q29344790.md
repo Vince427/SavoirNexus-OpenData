@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q29344790
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Avalanche Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/88/Cars_3_Driven_to_Win.jpg

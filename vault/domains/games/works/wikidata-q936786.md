@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q936786
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Teenage_Mutant_Ninja_Turtles_II_-_Back_from_the_Sewers_Coverart.png"

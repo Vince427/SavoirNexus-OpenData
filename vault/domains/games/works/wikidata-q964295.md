@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q964295
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/09/Sexy_Parodius.jpg"

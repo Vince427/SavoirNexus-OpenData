@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2392119
 title: "Soldiers: Heroes of World War II"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2392119
+published_by: /domains/games/orgs/codemasters
+developer: "Best Way"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/11480/header.jpg"

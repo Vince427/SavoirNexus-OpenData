@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q9089201
+published_by: /domains/games/orgs/jaleco
+developer: "Aicom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Totally_Rad_cover_NES.jpg"

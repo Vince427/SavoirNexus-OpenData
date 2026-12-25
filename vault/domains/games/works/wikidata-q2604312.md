@@ -8,6 +8,8 @@ genres: [action, simulation]
 genres_source: ["action game", "combat flight simulator game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2604312
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-06-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/Air_Combat_cover.jpg"

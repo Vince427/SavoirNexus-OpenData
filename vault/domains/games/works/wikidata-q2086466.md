@@ -9,6 +9,8 @@ genres: [rpg, sports]
 genres_source: ["role-playing video game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q2086466
+published_by: /domains/games/orgs/nintendo
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Advance_Tour_Cover.jpg"

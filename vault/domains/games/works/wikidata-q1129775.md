@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["action game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1129775
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Guerrilla Games, Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Killzonecoverart.jpg"

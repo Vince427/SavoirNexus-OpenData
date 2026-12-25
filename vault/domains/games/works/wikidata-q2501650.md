@@ -11,6 +11,8 @@ genres_source: ["3D fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2501650
+published_by: /domains/games/orgs/bandai-namco
+developer: "Project Soul"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a7/SoulcaliburV.png

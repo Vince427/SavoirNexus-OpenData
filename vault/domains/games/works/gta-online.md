@@ -13,6 +13,7 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/27
 first_release: 2013-10-01
 published_by: /domains/games/orgs/rockstar-games
 wikidata_id: Q14594724
+developer: "Rockstar North"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "GTAO"

@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2574957
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Threads_of_Fate_Coverart.png"

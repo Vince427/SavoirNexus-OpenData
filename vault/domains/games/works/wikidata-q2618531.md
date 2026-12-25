@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2618531
+published_by: /domains/games/orgs/deep-silver
+developer: "ZootFly"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b8/Prison_Break_The_Conspiracy.jpg

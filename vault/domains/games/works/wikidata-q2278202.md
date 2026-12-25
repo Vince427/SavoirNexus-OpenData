@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2278202
 title: "Commandos : Derrière les lignes ennemies"
@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["real-time tactics", "multiple perspectives role-playing"]
 coverage_status: heritage
 wikidata_id: Q2278202
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Pyro Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-07-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6800/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q863419
 title: "Romancing SaGa 2"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q863419
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/606370/header.jpg"

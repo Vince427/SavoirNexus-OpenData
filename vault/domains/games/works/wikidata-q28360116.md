@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q28360116
+published_by: /domains/games/orgs/tencent
+developer: "TiMi Studio Group"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-11-26
 cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/7/7d/Honor_of_Kings_logo.png/960px-Honor_of_Kings_logo.png

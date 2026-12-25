@@ -11,6 +11,7 @@ genres_source: ["platformer", "construction and management simulation"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q80533334
+developer: "Thunder Lotus Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-08-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/972660/header.jpg"

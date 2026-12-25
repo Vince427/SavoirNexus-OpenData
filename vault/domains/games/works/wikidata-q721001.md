@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q721001
 title: "Phantasy Star II"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q721001
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-03-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211203/header.jpg"

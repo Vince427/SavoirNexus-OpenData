@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2475051
+published_by: /domains/games/orgs/lucasarts
+developer: "Big Ape Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-07-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Herc%27s_adventures_sega_saturn.jpg"

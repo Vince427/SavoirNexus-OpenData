@@ -11,6 +11,7 @@ genres_source: ["life simulation game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q195739
+developer: "Metaversum GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-05
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Twinity_logo.png/960px-Twinity_logo.png

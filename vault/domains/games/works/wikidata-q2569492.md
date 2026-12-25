@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2569492
+developer: "Harmonix Music Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/01/Rock_Band_2_Game_Cover.JPG

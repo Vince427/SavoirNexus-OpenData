@@ -10,6 +10,8 @@ genres_source: ["dungeon crawl"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1527546
+published_by: /domains/games/orgs/the-pokemon-company
+developer: "Spike Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/55/PMD_MIL_boxart.png

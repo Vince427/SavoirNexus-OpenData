@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2319900
 title: "Descent 3"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2319900
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Outrage Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273590/header.jpg"

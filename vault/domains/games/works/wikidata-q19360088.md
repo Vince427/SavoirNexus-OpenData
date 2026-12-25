@@ -11,6 +11,7 @@ genres_source: ["strategy video game", "Christmas video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19360088
+published_by: /domains/games/orgs/team17
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-08-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/298630/header.jpg"

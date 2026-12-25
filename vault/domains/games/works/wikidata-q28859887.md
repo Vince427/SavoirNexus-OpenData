@@ -10,6 +10,8 @@ genres_source: ["action-adventure game", "action role-playing game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q28859887
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-10-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/356190/header.jpg"

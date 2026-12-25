@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1371603
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development, Q-Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-07-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/00/Star_Fox_64_3D_cover.jpg

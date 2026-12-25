@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online real-time strategy game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q34920
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Robot Entertainment, Wargaming Seattle"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-08-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105430/header.jpg"

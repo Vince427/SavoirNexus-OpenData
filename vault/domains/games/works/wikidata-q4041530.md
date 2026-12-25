@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q4041530
+published_by: /domains/games/orgs/activision
+developer: "Activision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bf/Interstate_82_Cover.PNG"

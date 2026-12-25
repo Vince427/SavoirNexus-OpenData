@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2031634
+published_by: /domains/games/orgs/electronic-arts
+developer: "Fox Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/The_Simpsons_Road_Rage.jpg"

@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2059084
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Media.Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/Wild_ARMs_2_Cover_Art.jpg"

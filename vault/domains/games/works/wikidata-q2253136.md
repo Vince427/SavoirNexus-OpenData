@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2253136
 title: "Patrician III"
@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["business simulation game"]
 coverage_status: heritage
 wikidata_id: Q2253136
+developer: "Ascaron"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33570/header.jpg"

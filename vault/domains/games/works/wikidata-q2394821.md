@@ -9,6 +9,7 @@ genres: [platformer, shooter]
 genres_source: ["platformer", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q2394821
+developer: "Handheld Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b9/Going_Mobile_Cover.JPG"

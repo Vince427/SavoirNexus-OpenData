@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2717834
+published_by: /domains/games/orgs/sir-tech
+developer: "Sir-Tech"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Wizardry_II_-_The_Knight_of_Diamonds_Coverart.png"

@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3284042
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Climax Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/Ed%2C_Edd_n_Eddy_-_Jawbreakers_%28cover_art%29.jpg"

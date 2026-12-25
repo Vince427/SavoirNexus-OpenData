@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q583386
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/55/The_last_guy_SCEJ_logo.png

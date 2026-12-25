@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1413167
+published_by: /domains/games/orgs/sega
+developer: "Imageepoch"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/27/7th_Dragon.jpg

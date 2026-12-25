@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1707918
+published_by: /domains/games/orgs/ubisoft
+developer: "Obsidian Entertainment, South Park Digital Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/213670/header.jpg"

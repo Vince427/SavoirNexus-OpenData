@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["platformer", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3905830
+published_by: /domains/games/orgs/activision
+developer: "Edge of Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-02-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/Pitfall_-_The_Lost_Expedition_Coverart.jpg"

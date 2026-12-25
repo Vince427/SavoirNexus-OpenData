@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q54913731
+published_by: /domains/games/orgs/bethesda
+developer: "Bethesda Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-05-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/db/The_Elder_Scrolls_Blades.png

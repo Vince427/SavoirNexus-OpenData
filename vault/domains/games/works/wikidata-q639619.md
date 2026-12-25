@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q639619
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-10-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Super_Mario_Bros._3_coverart.png"

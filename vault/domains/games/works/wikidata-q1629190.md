@@ -8,6 +8,7 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1629190
+developer: "CyberConnect2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Tail_Concerto_Coverart.png"

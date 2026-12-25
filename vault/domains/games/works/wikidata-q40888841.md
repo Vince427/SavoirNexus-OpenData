@@ -10,6 +10,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q40888841
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/65/Kirby_Star_Allies.jpg

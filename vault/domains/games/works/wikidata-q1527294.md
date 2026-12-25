@@ -10,6 +10,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1527294
+published_by: /domains/games/orgs/2k
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9b/Army_Men_Major_Malfunction.jpg

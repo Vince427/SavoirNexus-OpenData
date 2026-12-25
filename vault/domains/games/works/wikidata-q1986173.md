@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1986173
 title: "Master of Orion III"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q1986173
+published_by: /domains/games/orgs/infogrames
+developer: "Quicksilver Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/410990/header.jpg"

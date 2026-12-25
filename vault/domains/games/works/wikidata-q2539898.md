@@ -11,6 +11,8 @@ genres_source: ["association football video game", "association football managem
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2539898
+published_by: /domains/games/orgs/sega
+developer: "Sports Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2c/FM07Boxart.jpg

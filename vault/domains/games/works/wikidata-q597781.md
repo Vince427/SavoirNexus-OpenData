@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q597781
+published_by: /domains/games/orgs/tradewest
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e8/Battletoads_Coverart.png"

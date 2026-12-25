@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q1125773
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-02-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0d/Congo_Bongo_arcade_flyer.jpg"

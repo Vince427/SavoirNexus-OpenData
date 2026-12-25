@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2408104
+published_by: /domains/games/orgs/ubisoft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f4/Asphalt_3D_cover_art.jpg

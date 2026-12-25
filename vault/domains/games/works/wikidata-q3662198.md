@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3662198
+published_by: /domains/games/orgs/warner-bros-games
+developer: "TT Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/249130/header.jpg"

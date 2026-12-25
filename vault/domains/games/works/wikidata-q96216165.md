@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "Christmas video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q96216165
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-11-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817190/header.jpg"

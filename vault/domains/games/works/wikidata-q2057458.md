@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2057458
+published_by: /domains/games/orgs/atari
+developer: "Paradigm Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Mission_Impossible_Operation_Surma_cover.jpg"

@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q2067756
+published_by: /domains/games/orgs/microprose
+developer: "MicroProse"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Box_F15SE_500.jpg"

@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2322873
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/92/Ratchet_%26_Clank_Future_Tools_of_Destruction_North_American_cover.png

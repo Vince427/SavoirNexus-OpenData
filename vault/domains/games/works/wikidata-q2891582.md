@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2891582
+published_by: /domains/games/orgs/ubisoft
+developer: "Kemco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c0/Batman_Beyond_-_Return_of_the_Joker_Coverart.png"

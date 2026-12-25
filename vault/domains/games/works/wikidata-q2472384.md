@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "drama television series"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2472384
+published_by: /domains/games/orgs/sega
+developer: "Syn Sophia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/eb/Yakuza_PSP.jpg

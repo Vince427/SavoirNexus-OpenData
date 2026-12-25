@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "tactical shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2790195
+published_by: /domains/games/orgs/ci-games
+developer: "CI Games S.A."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34870/header.jpg"

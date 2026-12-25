@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q602642
+published_by: /domains/games/orgs/thq
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cd/Banjopilotboxart.jpg"

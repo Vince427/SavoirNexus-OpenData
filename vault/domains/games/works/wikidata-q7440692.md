@@ -8,6 +8,8 @@ genres: [simulation]
 genres_source: ["biological simulation video game", "virtual pet video game"]
 coverage_status: heritage
 wikidata_id: Q7440692
+published_by: /domains/games/orgs/sega
+developer: "Vivarium Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/Seaman_Coverart.png"

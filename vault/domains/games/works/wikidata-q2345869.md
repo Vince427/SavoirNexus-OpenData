@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2345869
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "SCE Studio Liverpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/Foormula103cover.jpg"

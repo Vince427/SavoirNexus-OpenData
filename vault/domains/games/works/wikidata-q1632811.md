@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1632811
+published_by: /domains/games/orgs/midway-games
+developer: "Atari Games, Handheld Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Rush2049box.jpg"

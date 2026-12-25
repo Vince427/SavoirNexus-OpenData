@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1430706
 title: "Sam and Max Hit the Road"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1430706
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/355170/header.jpg"

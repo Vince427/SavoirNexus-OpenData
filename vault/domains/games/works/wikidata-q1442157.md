@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1442157
 title: "Tom Clancy's Rainbow Six: Lockdown"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1442157
+published_by: /domains/games/orgs/ubisoft
+developer: "Red Storm Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15000/header.jpg"

@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["vehicular combat game", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q869522
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Radical Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/TagTeamCover.jpg"

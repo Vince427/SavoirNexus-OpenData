@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "harem", "eroge", "drama anime and manga"]
 coverage_status: heritage
 wikidata_id: Q1141878
+developer: "Leaf, Aquaplus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-05-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/WhiteAlbum-Leaf.gif"

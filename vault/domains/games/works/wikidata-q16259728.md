@@ -11,6 +11,8 @@ genres_source: ["platformer", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16259728
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Asobo Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/579490/header.jpg"

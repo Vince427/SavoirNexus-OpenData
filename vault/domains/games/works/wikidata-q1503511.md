@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1503511
 title: "Street Fighter"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1503511
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-08-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1842964/header.jpg"

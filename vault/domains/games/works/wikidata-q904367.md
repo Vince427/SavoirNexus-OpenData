@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q904367
 title: "Desperados: Wanted Dead or Alive"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q904367
+published_by: /domains/games/orgs/infogrames
+developer: "Spellbound Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/260730/header.jpg"

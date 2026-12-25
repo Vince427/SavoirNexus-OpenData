@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game", "crossover fiction", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2140297
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Rock_N%27_Roll_Racing_Cover.jpg"

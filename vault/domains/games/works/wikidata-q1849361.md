@@ -11,6 +11,7 @@ genres_source: ["massively multiplayer online game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q1849361
+developer: "Code Club AB"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1179680/header.jpg"

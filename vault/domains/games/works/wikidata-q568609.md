@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "LGBT-themed video game", "video game
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q568609
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/10/Shin_Megami_Tensei_Persona_4.jpg

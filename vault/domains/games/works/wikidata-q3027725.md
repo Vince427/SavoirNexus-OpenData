@@ -9,6 +9,8 @@ genres: [action, puzzle]
 genres_source: ["puzzle video game", "action game"]
 coverage_status: heritage
 wikidata_id: Q3027725
+published_by: /domains/games/orgs/bandai-namco
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Dig_Dug_Digging_Strike.jpg"

@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: early-access
 coverage_status: audited
 wikidata_id: Q20670394
+developer: "YandereDev"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-31
 tags: [jeu, audited, early-access, action]

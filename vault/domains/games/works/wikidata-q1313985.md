@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q1313985
+published_by: /domains/games/orgs/marvelous
+developer: "Marvelous Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/Harvest_Moon-_FoMT.jpg"

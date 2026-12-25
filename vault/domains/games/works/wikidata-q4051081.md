@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q4051081
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-08-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/TheFlintstonesSNESBoxArtJP.jpg"

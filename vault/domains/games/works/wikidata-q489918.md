@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [mmo, puzzle]
 coverage_status: heritage
 wikidata_id: Q489918
+published_by: /domains/games/orgs/nexon
+developer: "Nexon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/BnB-map.png/500px-BnB-map.png"

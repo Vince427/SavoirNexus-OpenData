@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2089087
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Ready at Dawn"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c9/Daxter_with_rating.jpg

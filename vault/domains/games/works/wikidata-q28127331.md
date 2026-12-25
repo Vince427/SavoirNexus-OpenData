@@ -10,6 +10,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28127331
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Japan Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3e/Knack_II_Boxart.jpg

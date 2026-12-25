@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1639864
+published_by: /domains/games/orgs/nippon-ichi-software
+developer: "Nippon Ichi Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d2/Disgaea_Hour_of_Darkness.jpg"

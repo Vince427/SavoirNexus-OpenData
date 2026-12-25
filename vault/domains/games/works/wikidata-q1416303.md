@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1416303
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix, h.a.n.d., Jupiter"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-07-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fb/The_World_Ends_With_You.jpg

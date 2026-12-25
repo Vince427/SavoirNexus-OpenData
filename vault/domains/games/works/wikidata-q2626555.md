@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2626555
 title: "Guilty Gear"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2626555
+published_by: /domains/games/orgs/atlus
+developer: "Arc System Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-05-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/850980/header.jpg"

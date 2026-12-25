@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4460747
+published_by: /domains/games/orgs/atlus
+developer: "Career Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-07-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c3/Devil_Survivor_2_cover.jpg

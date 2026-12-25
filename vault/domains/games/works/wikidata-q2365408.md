@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2365408
 title: "Blitzkrieg 2"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2365408
+published_by: /domains/games/orgs/cdv-software-entertainment
+developer: "Nival"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/313500/header.jpg"

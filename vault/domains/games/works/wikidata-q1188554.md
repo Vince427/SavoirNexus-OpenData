@@ -11,6 +11,8 @@ genres_source: ["turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1188554
+published_by: /domains/games/orgs/majesco-entertainment
+developer: "Backbone Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/73/Age_of_Empires_-_The_Age_of_Kings_Coverart.png

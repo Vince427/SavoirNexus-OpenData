@@ -11,6 +11,7 @@ genres_source: ["simulation video game", "arcade"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1186770
+developer: "Dejobaan Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15520/header.jpg"

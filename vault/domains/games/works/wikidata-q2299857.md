@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2299857
+published_by: /domains/games/orgs/electronic-arts
+developer: "Visceral Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c6/Dante%27s_Inferno.jpg

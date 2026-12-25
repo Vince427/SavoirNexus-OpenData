@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2662088
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-04-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/99890/header.jpg"

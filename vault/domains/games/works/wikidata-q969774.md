@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q969774
+published_by: /domains/games/orgs/vivendi-games
+developer: "Radical Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/80/Hulk_Coverart.png"

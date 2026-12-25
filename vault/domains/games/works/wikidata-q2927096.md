@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2927096
+published_by: /domains/games/orgs/gametek
+developer: "GameTek"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Brutal_-_Paws_of_Fury_Coverart.png"

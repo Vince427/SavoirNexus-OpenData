@@ -11,6 +11,8 @@ genres_source: ["action game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3459453
+published_by: /domains/games/orgs/mojang-studios
+developer: "Fatshark"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-02-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/357340/header.jpg"

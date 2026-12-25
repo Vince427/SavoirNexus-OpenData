@@ -101,6 +101,34 @@ observations:
       - source_url: https://www.ea.com/games/ea-sports-fc/fc-27
         archive_url: https://web.archive.org/web/20261001000000/https://www.ea.com/games/ea-sports-fc/fc-27
         quote: "Audit Palier 1 [systeme-energie -> not_observed] sur EA SPORTS FC 27 : matchs en ligne et hors ligne illimités."
+  - id: ea-sports-fc-27:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Points FC restent vendus par paliers forfaitaires (100 à 12 000 Points FC) décalés des tarifs des packs et du passe saisonnier Ultimate Team, laissant un solde résiduel captif."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc/fc-27
+        archive_url: https://web.archive.org/web/20261217224814/https://www.ea.com/games/ea-sports-fc/fc-27
+        quote: "Audit Palier 2 [paquet-force -> observed] sur ea-sports-fc-27 : paliers de Points FC (100 à 12 000) décalés des prix des packs Ultimate Team et créant un reliquat."
+  - id: ea-sports-fc-27:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les probabilités affichées des packs Ultimate Team demeurent agrégées par paliers de note globale (seuils « < 1 % » pour les cartes phares) sans exposer le poids individuel de chaque joueur."
+    evidence:
+      - source_url: https://www.ea.com/games/ea-sports-fc/news/fc-pack-probabilities
+        archive_url: https://web.archive.org/web/20260909091236/https://www.ea.com/games/ea-sports-fc/news/fc-pack-probabilities
+        quote: "Audit Palier 2 [probabilites-opaques -> observed] sur ea-sports-fc-27 : probabilités Ultimate Team limitées à des tranches agrégées (< 1 %) sans pondération par carte."
 ---
 
 # EA SPORTS FC 27

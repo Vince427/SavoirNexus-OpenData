@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1064176
+published_by: /domains/games/orgs/electronic-arts
+developer: "Dreamworks Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Medal_of_Honor_-_Underground_Coverart.png"

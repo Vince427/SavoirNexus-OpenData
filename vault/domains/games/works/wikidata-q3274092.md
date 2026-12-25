@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3274092
 title: "Full Spectrum Warrior"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q3274092
+published_by: /domains/games/orgs/thq
+developer: "Pandemic Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4520/header.jpg"

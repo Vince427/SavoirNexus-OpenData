@@ -13,6 +13,7 @@ first_release: 2021-03-26
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg
 published_by: /domains/games/orgs/electronic-arts
 wikidata_id: Q105038239
+developer: "Hazelight Studios"
 metadata_provenance: "Wikidata (CC0) / Steam API"
 storefronts: [steam, epic, psn, xbox-store, nintendo-eshop]
 tags: [jeu, audited, released, premium, action, adventure, platformer]

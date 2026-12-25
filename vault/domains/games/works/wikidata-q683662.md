@@ -11,6 +11,7 @@ genres_source: ["action game", "post-apocalyptic video game", "survival game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q683662
+published_by: /domains/games/orgs/sony-interactive-entertainment
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-06-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8b/Tokyo_Jungle_Official_Cover_Art.png

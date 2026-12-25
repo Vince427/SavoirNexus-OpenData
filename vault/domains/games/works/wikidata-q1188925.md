@@ -11,6 +11,7 @@ genres_source: ["visual novel", "urban fantasy video game", "Chuunige"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1188925
+developer: "Type‐Moon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-04-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2052410/header.jpg"

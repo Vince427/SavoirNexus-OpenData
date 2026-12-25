@@ -10,6 +10,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2331727
+published_by: /domains/games/orgs/empire-interactive
+developer: "Sidhe, Sensory Sweep Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7c/Jackass_Game_front.jpg

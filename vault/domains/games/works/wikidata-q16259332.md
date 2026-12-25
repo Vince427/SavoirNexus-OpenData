@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16259332
+published_by: /domains/games/orgs/sega
+developer: "Amusement Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b0/Super_Monkey_Ball_3D_BoxCover.jpg

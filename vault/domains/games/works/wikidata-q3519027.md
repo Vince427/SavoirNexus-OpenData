@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3519027
+published_by: /domains/games/orgs/accolade
+developer: "Elite Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-02-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c5/Test_Drive_Off-Road.jpg"

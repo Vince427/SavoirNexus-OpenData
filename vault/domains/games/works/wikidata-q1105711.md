@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1105711
 title: "Codename: Panzers - Phase One"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q1105711
+published_by: /domains/games/orgs/cdv-software-entertainment
+developer: "StormRegion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/411310/header.jpg"

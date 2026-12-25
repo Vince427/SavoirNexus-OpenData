@@ -8,6 +8,8 @@ genres: [action, hack-and-slash]
 genres_source: ["hack and slash", "action game"]
 coverage_status: heritage
 wikidata_id: Q2001228
+published_by: /domains/games/orgs/nintendo
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/DynastyWarriorsAdvance.jpg"

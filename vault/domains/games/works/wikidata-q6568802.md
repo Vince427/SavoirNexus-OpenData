@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "science fiction video game", "post-a
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q6568802
+published_by: /domains/games/orgs/techland
+developer: "inXile entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-02-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/272270/header.jpg"

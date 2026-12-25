@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2378952
 title: "Vectorman"
@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2378952
+published_by: /domains/games/orgs/sega
+developer: "BlueSky Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34280/header.jpg"

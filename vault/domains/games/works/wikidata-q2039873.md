@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2039873
+published_by: /domains/games/orgs/toaplan
+developer: "Compile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/MUSHA.jpg"

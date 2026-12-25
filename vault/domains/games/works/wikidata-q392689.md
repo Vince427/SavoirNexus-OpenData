@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q392689
+published_by: /domains/games/orgs/konami
+developer: "Zombie Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a9/Saw_II_Flesh_%26_Blood.JPG

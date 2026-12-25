@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q932788
+published_by: /domains/games/orgs/topware-interactive
+developer: "Reality Pump Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7520/header.jpg"

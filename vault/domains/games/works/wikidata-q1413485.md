@@ -9,6 +9,7 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1413485
+developer: "Quest"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/SFC_Tactics_Ogre_-_Let_Us_Cling_Together_cover_art.jpg"

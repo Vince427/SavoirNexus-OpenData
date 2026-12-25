@@ -10,6 +10,7 @@ genres_source: ["racing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q496566
+developer: "RHAON"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-02-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/328060/header.jpg"

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2507740
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-22
 cover_url: "https://upload.wikimedia.org/wikipedia/commons/5/50/FIFA_Manager_series_logo.png"

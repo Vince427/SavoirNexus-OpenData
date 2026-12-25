@@ -11,6 +11,8 @@ genres_source: ["action game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2070170
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-07-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319170/header.jpg"

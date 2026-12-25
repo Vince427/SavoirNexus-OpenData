@@ -11,6 +11,8 @@ genres_source: ["beat 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2614977
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Tecmo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-03-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/be/Kens_Rage.jpg

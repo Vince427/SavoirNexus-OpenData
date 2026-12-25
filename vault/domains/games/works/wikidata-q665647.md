@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q665647
+developer: "Google"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fc/Google_Lively.png

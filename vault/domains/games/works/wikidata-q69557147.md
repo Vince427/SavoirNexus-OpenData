@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q69557147
+published_by: /domains/games/orgs/nintendo
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-10-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0e/Ringfitadventure.jpg

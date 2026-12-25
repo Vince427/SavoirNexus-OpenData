@@ -9,6 +9,7 @@ genres_source: ["augmented reality", "survival horror"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q70600636
+developer: "Illumix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-11-25
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Five_Nights_at_Freddy%27s.svg/960px-Five_Nights_at_Freddy%27s.svg.png

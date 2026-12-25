@@ -12,6 +12,8 @@ monetization_model: premium
 coverage_status: audited
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ab/Quantum_of_Solace_Cover_Art.PNG
 wikidata_id: Q1070821
+published_by: /domains/games/orgs/activision
+developer: "Treyarch"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-31
 tags: [jeu, audited, shooter]

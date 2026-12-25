@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q7446148
+published_by: /domains/games/orgs/sega
+developer: "Sega Wow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/Sega_GT_2002_Coverart.png"

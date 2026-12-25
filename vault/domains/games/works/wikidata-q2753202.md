@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2753202
+published_by: /domains/games/orgs/us-gold
+developer: "Epyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/43/Summer_Games_2_cover.jpg

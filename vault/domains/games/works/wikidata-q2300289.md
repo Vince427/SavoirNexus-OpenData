@@ -8,6 +8,8 @@ genres: [action, simulation]
 genres_source: ["action game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2300289
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-05-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/Ace_Combat_3_cover.jpg"

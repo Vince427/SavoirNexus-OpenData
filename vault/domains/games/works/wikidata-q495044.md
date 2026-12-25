@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 coverage_status: heritage
 wikidata_id: Q495044
+developer: "Noah System, Mgame"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389430/header.jpg"

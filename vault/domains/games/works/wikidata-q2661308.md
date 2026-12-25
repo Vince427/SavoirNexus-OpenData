@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2661308
+published_by: /domains/games/orgs/square-enix
+developer: "tri-Ace"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6d/Valkyrie_Profile_Silmeria_logo.jpeg

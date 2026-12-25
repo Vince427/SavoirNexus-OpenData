@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q909219
 title: "Strife"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q909219
+developer: "Rogue Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/317040/header.jpg"

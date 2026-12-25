@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1189721
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Bright Light"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-07-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/74/DeathlyHallowsGame2cover.jpg

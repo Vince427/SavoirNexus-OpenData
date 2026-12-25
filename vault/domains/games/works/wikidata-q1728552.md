@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1728552
+published_by: /domains/games/orgs/d3-publisher
+developer: "Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/PSP-WorkTimeFun-USVersion-FrontCover.jpg"

@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q20712444
+published_by: /domains/games/orgs/the-pokemon-company
+developer: "Dire Wolf Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-24
 cover_url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Pok%C3%A9mon_TCG_Online_Logo.png

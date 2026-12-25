@@ -7,6 +7,8 @@ platforms: [arcade, nintendo-switch, retro]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q1439988
+published_by: /domains/games/orgs/data-east
+developer: "Technōs Japan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Karate_Champ_flyer.png"

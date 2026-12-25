@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q76122450
+published_by: /domains/games/orgs/annapurna-interactive
+developer: "Simogo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-09-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1122720/header.jpg"

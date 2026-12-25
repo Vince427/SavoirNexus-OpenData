@@ -8,6 +8,7 @@ genres: [rpg]
 genres_source: ["role-playing video game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q2660498
+published_by: /domains/games/orgs/square-enix
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-07-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/SaGa_Frontier_US_box_art.jpg"

@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["2D fighting game"]
 coverage_status: heritage
 wikidata_id: Q973459
+published_by: /domains/games/orgs/midway-games
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d7/Killer_Instinct_flyer.jpg"

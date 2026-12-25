@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1091127
 title: "Oddworld : L'Odyssée de Munch"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1091127
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Oddworld Inhabitants"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15740/header.jpg"

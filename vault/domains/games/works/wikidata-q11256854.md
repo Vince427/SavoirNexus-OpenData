@@ -11,6 +11,8 @@ genres_source: ["association football video game", "simulation video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q11256854
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-09-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/FIFA_14.jpeg

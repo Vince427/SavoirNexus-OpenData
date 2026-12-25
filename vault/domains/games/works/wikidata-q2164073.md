@@ -7,6 +7,8 @@ platforms: [arcade]
 genres: [casual]
 coverage_status: heritage
 wikidata_id: Q2164073
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "NanaOn-Sha"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/UmJammer_Lammy_Coverart.png"

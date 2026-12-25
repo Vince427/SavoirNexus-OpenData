@@ -11,6 +11,8 @@ genres_source: ["tennis video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q663968
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "San Diego Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/75/Sports_Champions_2_cover.jpg

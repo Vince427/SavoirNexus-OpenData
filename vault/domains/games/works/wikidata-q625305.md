@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q625305
 title: "Golden Axe III"
@@ -9,6 +9,8 @@ genres: [fighting, hack-and-slash]
 genres_source: ["side-scrolling beat 'em up", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q625305
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211202/header.jpg"

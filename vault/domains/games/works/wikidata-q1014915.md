@@ -9,6 +9,8 @@ genres: [platformer, puzzle]
 genres_source: ["puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1014915
+published_by: /domains/games/orgs/data-east
+developer: "Data East"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/BurgerTime_arcadeflyer.png"

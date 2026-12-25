@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q582419
 title: "SpellForce: The Order of Dawn"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q582419
+published_by: /domains/games/orgs/jowood-entertainment
+developer: "EA Phenomic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39540/header.jpg"

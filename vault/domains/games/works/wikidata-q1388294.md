@@ -10,6 +10,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1388294
+published_by: /domains/games/orgs/level-5
+developer: "Matrix Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-09-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f7/Mystery_Room_Logo.png

@@ -2,6 +2,7 @@
 type: game
 id: final-fantasy-xvi
 wikidata_id: Q99397792
+developer: "Square Enix"
 title: "Final Fantasy XVI"
 lang: fr
 platforms: [playstation, pc]

@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2761032
+published_by: /domains/games/orgs/bandai-namco
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a2/Dragonball_Evolution_Cover.jpg

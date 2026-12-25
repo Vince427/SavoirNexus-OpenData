@@ -10,6 +10,8 @@ genres_source: ["action-adventure game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q54463463
+published_by: /domains/games/orgs/nintendo
+developer: "Game Freak"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-05-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b5/Pok%C3%A9mon_Quest.jpg

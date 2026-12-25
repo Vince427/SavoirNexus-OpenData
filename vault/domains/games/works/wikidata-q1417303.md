@@ -9,6 +9,8 @@ genres: [action, adventure, hack-and-slash]
 genres_source: ["action-adventure game", "historical video game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q1417303
+published_by: /domains/games/orgs/sega
+developer: "Creative Assembly"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/SpartanTWbox.jpg"

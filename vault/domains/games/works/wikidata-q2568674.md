@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action game", "visual novel", "eroge", "Chuunige"]
 coverage_status: heritage
 wikidata_id: Q2568674
+published_by: /domains/games/orgs/nitroplus
+developer: "Nitroplus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/Phantom_of_Inferno_DVD_Cover.jpg"

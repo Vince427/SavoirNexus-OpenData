@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3070290
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "SCE Studio Liverpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/93/Wipeout_2048_Boxart.jpg

@@ -10,6 +10,8 @@ genres_source: ["puzzle video game", "strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1190348
+published_by: /domains/games/orgs/rovio-entertainment
+developer: "Rovio Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-07-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/61/Amazing_Alex_Official_Logo.png

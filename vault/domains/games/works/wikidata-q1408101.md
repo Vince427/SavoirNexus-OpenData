@@ -11,6 +11,8 @@ genres_source: ["real-time tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1408101
+published_by: /domains/games/orgs/atari
+developer: "Spellbound Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9710/header.jpg"

@@ -8,6 +8,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q3283613
+published_by: /domains/games/orgs/2k
+developer: "Visual Concepts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/NBA_2K6_cover_art.jpg"

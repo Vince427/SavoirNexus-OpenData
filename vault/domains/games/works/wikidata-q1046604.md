@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["kart racing game"]
 coverage_status: heritage
 wikidata_id: Q1046604
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Mario_Kart_64.jpg"

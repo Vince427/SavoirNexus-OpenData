@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3059230
 title: "Eternal Champions"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3059230
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34288/header.jpg"

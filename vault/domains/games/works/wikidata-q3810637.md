@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q3810637
+published_by: /domains/games/orgs/sunsoft
+developer: "Tokai Engineering"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-08-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f1/Journey_to_Silius_box.jpg"

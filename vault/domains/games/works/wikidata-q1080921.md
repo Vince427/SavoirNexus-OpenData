@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1080921
+published_by: /domains/games/orgs/the-3do-company
+developer: "New World Computing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/Might_and_Magic_VIII_-_Day_of_the_Destroyer_Coverart.png"

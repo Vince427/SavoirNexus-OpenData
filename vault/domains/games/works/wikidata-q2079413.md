@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2079413
+published_by: /domains/games/orgs/williams-electronics
+developer: "Irem"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e2/MotoraceUSA_arcadeflyer.png"

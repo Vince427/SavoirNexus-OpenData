@@ -11,6 +11,8 @@ genres_source: ["action game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q951568
+published_by: /domains/games/orgs/marvelous
+developer: "Grasshopper Manufacture"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1420300/header.jpg"

@@ -7,6 +7,8 @@ platforms: [pc, retro]
 genres: [board-game]
 coverage_status: heritage
 wikidata_id: Q674213
+published_by: /domains/games/orgs/maxis
+developer: "Cinematronics, LLC"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Full_Tilt%21_Pinball_coverart.png"

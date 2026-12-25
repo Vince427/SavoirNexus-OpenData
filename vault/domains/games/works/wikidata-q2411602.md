@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2411602
 title: "Fun Tracks"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2411602
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Unique Development Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/577990/header.jpg"

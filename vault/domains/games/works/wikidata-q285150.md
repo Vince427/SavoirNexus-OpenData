@@ -7,6 +7,7 @@ platforms: [pc]
 genres: [casual]
 coverage_status: heritage
 wikidata_id: Q285150
+published_by: /domains/games/orgs/crave-entertainment
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/EJay_Clubworld_Cover.jpg"

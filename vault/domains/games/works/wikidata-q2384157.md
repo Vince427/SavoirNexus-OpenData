@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2384157
 title: "Disciples II"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2384157
+published_by: /domains/games/orgs/infogrames
+developer: "Strategy First"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1640/header.jpg"

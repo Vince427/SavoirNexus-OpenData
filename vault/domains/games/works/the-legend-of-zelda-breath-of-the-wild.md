@@ -12,6 +12,7 @@ cover_url: https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_
 first_release: 2017-03-03
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q17185964
+developer: "Nintendo Entertainment Planning & Development, Monolith Soft Inc."
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Zelda BOTW"

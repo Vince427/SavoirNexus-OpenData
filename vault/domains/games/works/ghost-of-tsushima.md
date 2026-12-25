@@ -12,6 +12,7 @@ first_release: 2020-07-17
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q42564798
+developer: "Sucker Punch Productions"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 observations:

@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "Japanese role-playing video game", "
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2463432
+published_by: /domains/games/orgs/nintendo
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-01-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868180/header.jpg"

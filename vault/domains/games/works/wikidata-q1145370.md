@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1145370
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/40/The_Mercenaries_3D.jpg

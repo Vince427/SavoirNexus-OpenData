@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2745925
 title: "The Revenge of Shinobi"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2745925
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211207/header.jpg"

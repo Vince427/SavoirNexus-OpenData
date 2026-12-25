@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2324928
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Polyphony Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/86/Gran_Turismo_5_Prologue.jpg

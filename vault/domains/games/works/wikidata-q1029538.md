@@ -9,6 +9,7 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1029538
+published_by: /domains/games/orgs/ocean-software
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Batman_Caped_Crusader.jpg"

@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q11955503
+published_by: /domains/games/orgs/nintendo
+developer: "Good-Feel"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-06-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b9/UK_box_art_of_Yoshi%27s_Woolly_World.jpg

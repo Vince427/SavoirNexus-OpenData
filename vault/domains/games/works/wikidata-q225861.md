@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "puzzle video game", "science fiction vi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q225861
+published_by: /domains/games/orgs/nintendo
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7b/Professor_Layton_and_the_Unwound_Future.png

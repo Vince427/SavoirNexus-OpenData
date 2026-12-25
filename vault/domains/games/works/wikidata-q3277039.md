@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3277039
+published_by: /domains/games/orgs/nintendo
+developer: "Ubisoft Milan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1a/Just_Dance_video_game_cover.jpg

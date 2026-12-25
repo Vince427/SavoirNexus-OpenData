@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q755186
 title: "Doom II"
@@ -9,6 +9,8 @@ genres: [action, horror, shooter]
 genres_source: ["first-person shooter", "action game", "horror video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q755186
+published_by: /domains/games/orgs/atari
+developer: "id Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2300/header.jpg"

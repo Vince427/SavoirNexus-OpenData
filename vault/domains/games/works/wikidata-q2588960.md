@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2588960
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1977-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/Combatatarigamepack.jpg"

@@ -11,6 +11,7 @@ genres_source: ["business simulation game", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5962782
+developer: "EasyGameStation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70400/header.jpg"

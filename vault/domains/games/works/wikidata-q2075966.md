@@ -9,6 +9,8 @@ genres: [action, adventure, horror, survival]
 genres_source: ["survival horror", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2075966
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/Hauntedhouse_atari.jpg"

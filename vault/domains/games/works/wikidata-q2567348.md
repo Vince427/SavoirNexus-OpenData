@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2567348
 title: "Les Chevaliers de Baphomet : Le Manuscrit de Voynich"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2567348
+published_by: /domains/games/orgs/thq
+developer: "Revolution Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33610/header.jpg"

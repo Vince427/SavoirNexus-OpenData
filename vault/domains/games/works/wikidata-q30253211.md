@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "action game", "action-adventure game", 
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30253211
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Singapore, Ubisoft Berlin, Ubisoft Chengdu"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2024-02-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853730/header.jpg"

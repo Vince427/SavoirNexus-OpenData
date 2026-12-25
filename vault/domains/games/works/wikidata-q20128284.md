@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20128284
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Planning & Development, Grezzo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/db/The_Legend_of_Zelda_Tri_Force_Heroes_Boxart.jpg

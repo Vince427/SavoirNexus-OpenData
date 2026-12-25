@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q811018
+published_by: /domains/games/orgs/electronic-arts
+developer: "DICE"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-07-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/af/Battlefield_1943_Coverart.png

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4048037
+published_by: /domains/games/orgs/topware-interactive
+developer: "Reality Pump Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281130/header.jpg"

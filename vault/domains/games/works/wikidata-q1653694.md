@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1653694
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Jawbreaker"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-05-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/84/Skate-3-Boxart.jpg

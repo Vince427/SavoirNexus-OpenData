@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2527532
 title: "Leisure Suit Larry VI : Tu t'accroches ou tu décroches !"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2527532
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/765910/header.jpg"

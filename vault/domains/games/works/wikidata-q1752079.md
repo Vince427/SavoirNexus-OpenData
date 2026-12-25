@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q1752079
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/Virtuacop2.jpg"

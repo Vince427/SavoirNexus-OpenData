@@ -11,6 +11,8 @@ genres_source: ["4X", "turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1071001
+published_by: /domains/games/orgs/2k
+developer: "Firaxis Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/16810/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game", "post-apoc
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q811024
+published_by: /domains/games/orgs/electronic-arts
+developer: "DICE"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/30/Battlefield_2142_box_art.jpg

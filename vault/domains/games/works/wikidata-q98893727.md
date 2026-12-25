@@ -9,6 +9,8 @@ genres_source: ["platformer", "battle royale game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q98893727
+published_by: /domains/games/orgs/nintendo
+developer: "Arika"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-10-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/13/Super_Mario_Bros_35.png

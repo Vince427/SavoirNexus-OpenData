@@ -11,6 +11,8 @@ genres_source: ["real-time tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28127391
+published_by: /domains/games/orgs/kalypso-media
+developer: "Kite Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-08-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373930/header.jpg"

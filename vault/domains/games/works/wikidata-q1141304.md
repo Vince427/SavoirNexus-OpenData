@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1141304
+published_by: /domains/games/orgs/infogrames
+developer: "Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Bugs_and_Taz_Time_Busters_Game_Cover.jpg"

@@ -8,6 +8,7 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1131694
+published_by: /domains/games/orgs/bandai-namco
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/fi/thumb/5/5e/Naruto_uzumaki_chronicles.jpg/500px-Naruto_uzumaki_chronicles.jpg"

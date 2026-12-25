@@ -9,6 +9,8 @@ genres_source: ["role-playing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q15957041
+published_by: /domains/games/orgs/rovio-entertainment
+developer: "Chimera Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/44/Angry_birds_epic.png

@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15260509
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/237630/header.jpg"

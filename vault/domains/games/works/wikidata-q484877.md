@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q484877
+published_by: /domains/games/orgs/ncsoft
+developer: "Zepetto"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-12-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/57/Pointblanklogo.jpg

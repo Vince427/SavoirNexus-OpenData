@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q909350
 title: "Symphonic Rain"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "music video game"]
 coverage_status: heritage
 wikidata_id: Q909350
+developer: "Kogado Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/629650/header.jpg"

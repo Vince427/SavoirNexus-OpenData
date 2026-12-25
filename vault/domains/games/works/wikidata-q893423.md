@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "video game with LGBT character", "post-
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q893423
+published_by: /domains/games/orgs/2k
+developer: "Gearbox Software, Feral Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8980/header.jpg"

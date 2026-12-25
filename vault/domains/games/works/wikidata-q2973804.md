@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2973804
+published_by: /domains/games/orgs/nintendo
+developer: "Arika"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b7/Dr._Mario_Express_Coverart.png

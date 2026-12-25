@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2562085
+published_by: /domains/games/orgs/sega
+developer: "Sega Technical Institute"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/The_Ooze_Cover_art.JPG"

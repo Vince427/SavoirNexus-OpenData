@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1187558
 title: "Insaniquarium"
@@ -9,6 +9,8 @@ genres: [action, adventure, puzzle]
 genres_source: ["action-adventure game", "puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1187558
+published_by: /domains/games/orgs/popcap-games
+developer: "PopCap Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3320/header.jpg"

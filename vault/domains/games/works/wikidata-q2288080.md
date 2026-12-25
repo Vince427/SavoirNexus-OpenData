@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2288080
+published_by: /domains/games/orgs/d3-publisher
+developer: "High Voltage Software, 1st Playable Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c7/Ben_10-videogame.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q577926
 title: "Earthworm Jim 2"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "run and gun"]
 coverage_status: heritage
 wikidata_id: Q577926
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Shiny Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/38490/header.jpg"

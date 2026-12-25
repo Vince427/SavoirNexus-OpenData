@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q936968
+published_by: /domains/games/orgs/fox-interactive
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/No_one_lives_forever_video_game_PC_cover_scan.jpg"

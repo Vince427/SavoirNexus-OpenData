@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "business simulation game", "life sim
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2352364
+published_by: /domains/games/orgs/jowood-entertainment
+developer: "Cranberry Production"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39650/header.jpg"

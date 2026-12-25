@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1168166
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/14/G-Darius_arcade_flyer.jpg"

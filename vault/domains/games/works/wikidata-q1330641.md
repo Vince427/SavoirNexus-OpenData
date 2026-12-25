@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1330641
+published_by: /domains/games/orgs/hal-laboratory
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/BoxArtLolo1%28US%29.jpg"

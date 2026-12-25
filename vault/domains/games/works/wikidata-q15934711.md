@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "platformer", "collect-a-thon platforme
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15934711
+published_by: /domains/games/orgs/humble-games
+developer: "Gears for Breakfast"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253230/header.jpg"

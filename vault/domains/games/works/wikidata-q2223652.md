@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q2223652
+published_by: /domains/games/orgs/tradewest
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/RC_Pro_Am_2_cover.jpg"

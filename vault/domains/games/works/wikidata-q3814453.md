@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q3814453
+published_by: /domains/games/orgs/epic-games
+developer: "Ken Silverman"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Kens_Labyrinth_boxart.jpg"

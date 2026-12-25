@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q976995
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/Ninja_Gaiden_%282004_video_game%29.png"

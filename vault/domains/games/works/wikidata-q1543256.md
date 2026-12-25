@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1543256
+published_by: /domains/games/orgs/sega
+developer: "Technosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-06-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Thunder_Force_III_cover.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "crowd-combat video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q65123089
+published_by: /domains/games/orgs/bandai-namco
+developer: "Koei Tecmo Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-03-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1089090/header.jpg"

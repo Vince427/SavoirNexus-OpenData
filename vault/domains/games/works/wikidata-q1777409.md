@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1777409
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-02-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/16450/header.jpg"

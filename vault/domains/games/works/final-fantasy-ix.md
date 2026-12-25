@@ -12,6 +12,7 @@ first_release: 2000-07-07
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377840/header.jpg
 published_by: /domains/games/orgs/square-enix
 wikidata_id: Q474573
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "FF9"

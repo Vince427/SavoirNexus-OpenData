@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "action-adventure game", "stealth game",
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q211735
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/header.jpg"

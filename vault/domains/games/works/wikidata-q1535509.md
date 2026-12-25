@@ -9,6 +9,8 @@ genres: [puzzle, strategy]
 genres_source: ["puzzle video game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1535509
+published_by: /domains/games/orgs/atari
+developer: "Atari Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Rampart_Cover.jpg"

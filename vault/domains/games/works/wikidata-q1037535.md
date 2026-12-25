@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["management", "association football video game"]
 coverage_status: heritage
 wikidata_id: Q1037535
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Sports Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Championship_Manager_01_02_cover.jpg"

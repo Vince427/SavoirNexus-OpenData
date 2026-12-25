@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2700365
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "SCE Studio Liverpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/af/Wipeout_HD_Fury_cover.jpg

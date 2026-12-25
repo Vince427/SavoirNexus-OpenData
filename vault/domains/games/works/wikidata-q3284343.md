@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3284343
 title: "Samurai Shodown V Special"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3284343
+published_by: /domains/games/orgs/snk
+developer: "Yuki Enterprise"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076550/header.jpg"

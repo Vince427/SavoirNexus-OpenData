@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["strategy video game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q1422943
+published_by: /domains/games/orgs/vivendi-games
+developer: "Blue Tongue Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Jurassic_Park_Operation_Genesis_Cover.jpg"

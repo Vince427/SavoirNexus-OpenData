@@ -11,6 +11,8 @@ genres_source: ["hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q22131519
+published_by: /domains/games/orgs/square-enix
+developer: "Omega Force"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-04-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/574050/header.jpg"

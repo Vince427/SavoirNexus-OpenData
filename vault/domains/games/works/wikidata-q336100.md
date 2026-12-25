@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q336100
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco Tales Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Todbox.jpeg"

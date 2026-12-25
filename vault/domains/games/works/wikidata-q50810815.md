@@ -9,6 +9,8 @@ genres_source: ["fighting game", "gacha game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q50810815
+published_by: /domains/games/orgs/bandai-namco
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-05-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5a/Dragon_Ball_Legends.png

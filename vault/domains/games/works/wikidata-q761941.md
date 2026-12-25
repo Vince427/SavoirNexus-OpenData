@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "shoot 'em up", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q761941
+published_by: /domains/games/orgs/fox-interactive
+developer: "Acclaim Studios London"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/Die_Hard_Trilogy_Coverart.png"

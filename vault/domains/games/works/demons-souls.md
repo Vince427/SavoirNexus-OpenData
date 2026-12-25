@@ -2,6 +2,7 @@
 type: game
 id: demons-souls
 wikidata_id: Q1153708
+developer: "FromSoftware"
 wikidata_status: verified
 title: "Demon's Souls"
 lang: fr

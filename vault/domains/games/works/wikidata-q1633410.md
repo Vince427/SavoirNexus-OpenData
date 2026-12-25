@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "science fiction video game", "post-a
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1633410
+published_by: /domains/games/orgs/inxile-entertainment
+developer: "inXile entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/240760/header.jpg"

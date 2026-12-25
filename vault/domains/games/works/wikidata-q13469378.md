@@ -10,6 +10,8 @@ genres_source: ["first-person shooter", "action role-playing game", "cyberpunk v
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q13469378
+published_by: /domains/games/orgs/square-enix
+developer: "Eidos Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-07-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/258180/header.jpg"

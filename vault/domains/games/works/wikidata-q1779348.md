@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1779348
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Étranges Libellules, The Mighty Troglodytes"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/Spyro_Dawn_of_the_DragonCover.webp

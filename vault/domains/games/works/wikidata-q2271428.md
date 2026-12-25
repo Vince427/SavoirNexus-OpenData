@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2271428
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Tequila Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-08-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211400/header.jpg"

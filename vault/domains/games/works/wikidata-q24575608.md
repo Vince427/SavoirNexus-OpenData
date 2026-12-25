@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "arena shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q24575608
+published_by: /domains/games/orgs/bethesda
+developer: "id Software, Saber Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/611500/header.jpg"

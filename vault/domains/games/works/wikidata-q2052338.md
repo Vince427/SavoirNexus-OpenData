@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2052338
+published_by: /domains/games/orgs/natsume
+developer: "Winning Entertainment Group"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Pocky_%26_Rocky_box.jpg"

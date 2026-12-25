@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2818866
+published_by: /domains/games/orgs/activision
+developer: "Parsoft Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/A-10_Cuba%21_Coverart.png"

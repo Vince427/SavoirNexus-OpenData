@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "mascot racer"]
 coverage_status: heritage
 wikidata_id: Q663711
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Rayman_M_Coverart.png"

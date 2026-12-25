@@ -10,6 +10,8 @@ genres_source: ["puzzle video game", "science fiction video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q1188898
+published_by: /domains/games/orgs/rovio-entertainment
+developer: "Rovio Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/210550/header.jpg"

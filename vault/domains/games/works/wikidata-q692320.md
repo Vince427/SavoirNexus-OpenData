@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q692320
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Bend Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Syphon_Filter_3.jpg"

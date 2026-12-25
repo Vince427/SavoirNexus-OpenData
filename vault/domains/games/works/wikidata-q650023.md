@@ -11,6 +11,8 @@ genres_source: ["shooter game", "science fiction video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q650023
+published_by: /domains/games/orgs/valve
+developer: "Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-07-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/630/header.jpg"

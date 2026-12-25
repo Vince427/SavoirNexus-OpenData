@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q3091529
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cb/Mega_Man_Battle_Network_2_Coverart.png"

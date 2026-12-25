@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2458718
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/The_Lord_of_the_Rings_-_Tactics.jpg"

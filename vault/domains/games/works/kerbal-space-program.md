@@ -12,6 +12,7 @@ first_release: 2015-04-27
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220200/header.jpg
 published_by: /domains/games/orgs/private-division
 wikidata_id: Q1471545
+developer: "Squad"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "KSP"

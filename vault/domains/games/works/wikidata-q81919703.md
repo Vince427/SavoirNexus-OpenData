@@ -9,6 +9,8 @@ genres_source: ["action game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q81919703
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/ce/Super_Kirby_Clash_cover.jpg

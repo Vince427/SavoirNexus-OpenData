@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2000583
+published_by: /domains/games/orgs/warner-bros-games
+developer: "5th Cell"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3a/Scribblenauts_cover.jpg

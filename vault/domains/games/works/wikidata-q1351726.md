@@ -11,6 +11,7 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1351726
+developer: "King Art Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/215160/header.jpg"

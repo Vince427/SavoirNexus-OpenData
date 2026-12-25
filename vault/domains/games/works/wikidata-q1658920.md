@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["role-playing video game", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1658920
+published_by: /domains/games/orgs/square-enix
+developer: "Quintet"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Iogbox.jpg"

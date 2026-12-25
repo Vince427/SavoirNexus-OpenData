@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [platformer]
 coverage_status: heritage
 wikidata_id: Q2748771
+published_by: /domains/games/orgs/pony-canyon
+developer: "Pony Canyon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-06-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Drchaos_boxart.jpg"

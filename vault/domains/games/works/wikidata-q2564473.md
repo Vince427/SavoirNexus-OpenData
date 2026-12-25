@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2564473
+published_by: /domains/games/orgs/bethesda
+developer: "Rebellion Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-12-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22310/header.jpg"

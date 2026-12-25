@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q791432
+published_by: /domains/games/orgs/electronic-arts
+developer: "DICE"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-04-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9b/Battlefield_play4free_cover.jpg

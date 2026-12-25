@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2825390
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1d/Adventure_Island_The_Beginning.jpg

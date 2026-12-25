@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1043534
 title: "Galaga"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1043534
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403430/header.jpg"

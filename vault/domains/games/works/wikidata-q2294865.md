@@ -8,6 +8,8 @@ genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2294865
+published_by: /domains/games/orgs/square-enix
+developer: "Heartbeat"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Dragonwarrior7cover.jpg"

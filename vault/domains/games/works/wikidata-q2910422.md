@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2910422
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Interplay Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Boogerman_-_A_Pick_and_Flick_Adventure_Coverart.png"

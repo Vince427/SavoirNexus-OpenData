@@ -9,6 +9,7 @@ genres: [action, platformer, puzzle]
 genres_source: ["puzzle video game", "platformer", "action puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1565343
+developer: "Atari"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-12-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Q%2Abert_Arcade_Flyer.png"

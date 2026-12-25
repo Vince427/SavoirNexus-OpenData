@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q483919
+published_by: /domains/games/orgs/valve
+developer: "Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/56/CounterStrikeOnlineCover.jpg

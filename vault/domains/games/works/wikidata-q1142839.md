@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["role-playing video game", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1142839
+published_by: /domains/games/orgs/falcom
+developer: "Nihon Falcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-06-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b4/Ys_I_Ancient_Ys_Vanished.jpg"

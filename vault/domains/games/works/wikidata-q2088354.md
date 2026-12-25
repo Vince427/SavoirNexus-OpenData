@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2088354
+published_by: /domains/games/orgs/nintendo
+developer: "Genius Sonority"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Pok%C3%A9mon_XD-_Gale_of_Darkness_Coverart.png"

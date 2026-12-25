@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q287600
 title: "Eye of the Beholder II: The Legend of Darkmoon"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q287600
+published_by: /domains/games/orgs/strategic-simulations
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1882261/header.jpg"

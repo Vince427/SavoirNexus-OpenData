@@ -10,6 +10,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20059613
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Naughty Dog"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c9/Nathan_Drake_Collection_cover_art.png

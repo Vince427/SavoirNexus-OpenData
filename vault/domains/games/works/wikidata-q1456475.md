@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q1456475
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Neocontra_cover.jpg"

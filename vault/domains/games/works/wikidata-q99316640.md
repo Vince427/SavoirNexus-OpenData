@@ -11,6 +11,8 @@ genres_source: ["extreme sports video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q99316640
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Annecy, Ubisoft Berlin, Ubisoft Kyiv"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-10-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/header.jpg"

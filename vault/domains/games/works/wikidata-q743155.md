@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q743155
 title: "Prince of Persia : L'Âme du guerrier"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q743155
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13500/header.jpg"

@@ -10,6 +10,8 @@ genres_source: ["action-adventure game", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q94397518
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-07-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/59/Paper_Mario_The_Origami_King.jpg

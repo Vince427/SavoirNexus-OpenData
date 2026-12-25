@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1093995
 title: "Prehistorik 2"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1093995
+published_by: /domains/games/orgs/titus-interactive
+developer: "Titus Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/749140/header.jpg"

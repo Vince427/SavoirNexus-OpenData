@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2610950
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Autumn Moon Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/313870/header.jpg"

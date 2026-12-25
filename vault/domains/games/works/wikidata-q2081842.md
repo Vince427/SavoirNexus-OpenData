@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2081842
+published_by: /domains/games/orgs/konami
+developer: "TT Fusion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1d/Guinness_World_Records-The_Video_Game.jpg

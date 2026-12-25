@@ -9,6 +9,8 @@ genres: [hack-and-slash, shooter]
 genres_source: ["third-person shooter", "hack and slash", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q2711870
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8b/Zone_of_the_Enders_Cover.jpg"

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2731595
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo, Aackosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Golf_Coverart.png"

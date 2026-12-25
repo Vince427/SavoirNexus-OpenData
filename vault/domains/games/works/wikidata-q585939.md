@@ -11,6 +11,8 @@ genres_source: ["2D platform game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q585939
+published_by: /domains/games/orgs/nintendo
+developer: "Retro Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1f/Donkeykongcountryreturns.jpg

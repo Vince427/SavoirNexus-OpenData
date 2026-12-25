@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q905308
+published_by: /domains/games/orgs/jowood-entertainment
+developer: "JoWooD Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/92/Neighbors_from_Hell_Coverart.png"

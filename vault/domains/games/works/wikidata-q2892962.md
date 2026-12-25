@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "music video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2892962
+published_by: /domains/games/orgs/rockstar-games
+developer: "Rockstar Leeds"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ea/Beaterator_cover.jpg

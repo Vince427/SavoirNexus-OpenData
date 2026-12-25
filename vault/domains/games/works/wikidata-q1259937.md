@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1259937
 title: "Men of Valor"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1259937
+published_by: /domains/games/orgs/vivendi-games
+developer: "2015, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/411330/header.jpg"

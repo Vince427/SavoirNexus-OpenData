@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "interactive fiction", "interactive film
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7766240
+developer: "Davey Wreden"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221910/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "post-apocalyptic video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q54497595
+published_by: /domains/games/orgs/bethesda
+developer: "Bethesda Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-11-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1151340/header.jpg"

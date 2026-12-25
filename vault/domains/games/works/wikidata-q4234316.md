@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4234316
 title: "Sea Dogs"
@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q4234316
+published_by: /domains/games/orgs/bethesda
+developer: "Akella"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/764670/header.jpg"

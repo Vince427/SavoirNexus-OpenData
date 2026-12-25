@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2291864
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Game Republic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6c/Genji_-_Dawn_of_the_Samurai_Coverart.png"

@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3278677
+published_by: /domains/games/orgs/electronic-arts
+developer: "Delphine Software International"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/ShaqFu_logo.png"

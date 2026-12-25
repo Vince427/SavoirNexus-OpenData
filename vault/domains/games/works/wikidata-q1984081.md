@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1984081
 title: "First Samurai"
@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "adventure video game", "action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1984081
+published_by: /domains/games/orgs/image-works
+developer: "Vivid Image"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672350/header.jpg"

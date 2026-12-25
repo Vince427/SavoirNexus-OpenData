@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q2084884
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-08-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c2/Phantasy_Star_Universe_box_US.jpg

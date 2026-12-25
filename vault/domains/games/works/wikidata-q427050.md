@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q427050
 title: "Witchaven"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter", "dark fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q427050
+developer: "Capstone Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1655410/header.jpg"

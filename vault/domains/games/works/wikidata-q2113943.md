@@ -7,6 +7,8 @@ platforms: [retro]
 genres: [adventure]
 coverage_status: heritage
 wikidata_id: Q2113943
+published_by: /domains/games/orgs/data-east
+developer: "Data East"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-08-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/81/Road_Blaster_flyer.jpg"

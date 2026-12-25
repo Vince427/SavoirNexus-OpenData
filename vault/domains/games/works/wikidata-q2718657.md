@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2718657
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-06-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/Donkey_Kong_Land_Coverart.png"

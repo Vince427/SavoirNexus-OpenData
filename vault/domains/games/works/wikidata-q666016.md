@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "arcade"]
 coverage_status: heritage
 wikidata_id: Q666016
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-11-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nintendo_Radar_Scope_-_May_15th_1981_Play_Meter_advert_-_page_01.jpg/500px-Nintendo_Radar_Scope_-_May_15th_1981_Play_Meter_advert_-_page_01.jpg"

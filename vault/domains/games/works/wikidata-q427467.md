@@ -10,6 +10,8 @@ genres_source: ["fighting game", "fantasy anime and manga"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q427467
+published_by: /domains/games/orgs/capcom
+developer: "Type‐Moon, Eighting, Cavia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5d/Fate-unlimited_codes_arcade_flyer.jpg

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q1758447
+published_by: /domains/games/orgs/nintendo
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/Mario_Golf_box.jpg"

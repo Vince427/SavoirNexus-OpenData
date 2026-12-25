@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1114985
 title: "Comix Zone"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1114985
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-07-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34272/header.jpg"

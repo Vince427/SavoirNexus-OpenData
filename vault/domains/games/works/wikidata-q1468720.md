@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1468720
+published_by: /domains/games/orgs/universal-entertainment
+developer: "Universal Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/26/Space-panic-arcade-flyer.jpg"

@@ -11,6 +11,8 @@ genres_source: ["sim racing"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q31086405
+published_by: /domains/games/orgs/bandai-namco
+developer: "Slightly Mad Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-09-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/378860/header.jpg"

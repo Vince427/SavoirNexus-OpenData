@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q3939307
+published_by: /domains/games/orgs/data-east
+developer: "Painting by Numbers, Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/RoboCop_2_game_cover.jpg"

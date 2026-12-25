@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1194246
+published_by: /domains/games/orgs/electronic-arts
+developer: "Pandemic Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-01-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/74/LOTR_Conquest.jpg

@@ -9,6 +9,8 @@ genres: [action, adventure, fighting]
 genres_source: ["action-adventure game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1974230
+published_by: /domains/games/orgs/rockstar-games
+developer: "Rockstar Toronto, Rockstar Leeds"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Thewarriorscover.jpg"

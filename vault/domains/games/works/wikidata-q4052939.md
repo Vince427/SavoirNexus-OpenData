@@ -11,6 +11,7 @@ genres_source: ["action game", "massively multiplayer online game", "tank simula
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q4052939
+developer: "Gaijin Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg"

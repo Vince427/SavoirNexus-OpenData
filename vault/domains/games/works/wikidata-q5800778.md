@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5800778
 title: "RollerCoaster Tycoon"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q5800778
+published_by: /domains/games/orgs/hasbro-interactive
+developer: "Frontier Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/285310/header.jpg"

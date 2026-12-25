@@ -11,6 +11,8 @@ genres_source: ["collectible card video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q50380516
+published_by: /domains/games/orgs/valve
+developer: "Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-11-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/583950/header.jpg"

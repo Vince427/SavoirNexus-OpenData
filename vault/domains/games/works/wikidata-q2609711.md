@@ -8,6 +8,7 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2609711
+developer: "Sacnoth"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1e/Koudelka_cover.jpg"

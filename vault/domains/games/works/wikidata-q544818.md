@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q544818
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Revolution Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bc/Broken_Sword_2_cover.png"

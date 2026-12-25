@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "hack and slas
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q21029108
+published_by: /domains/games/orgs/tencent
+developer: "Smilegate, Tripod Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599340/header.jpg"

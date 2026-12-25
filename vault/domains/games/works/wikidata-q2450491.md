@@ -9,6 +9,7 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2450491
+developer: "Nihon Falcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d8/Ys_5_cover.png"

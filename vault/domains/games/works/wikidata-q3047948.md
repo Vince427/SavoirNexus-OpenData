@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3047948
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/SonsonCover.jpg"

@@ -9,6 +9,8 @@ genres: [platformer, puzzle]
 genres_source: ["puzzle-platformer"]
 coverage_status: heritage
 wikidata_id: Q3521668
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/Lost_Vikings_2_Boxshot.jpg"

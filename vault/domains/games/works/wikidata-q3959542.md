@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "turn-based Japanese role-playing gam
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3959542
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-05-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f0/Shin_Megami_Tensei_IV.jpg

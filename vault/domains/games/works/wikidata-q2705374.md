@@ -8,6 +8,8 @@ genres: [action, adventure, fighting]
 genres_source: ["action game", "action-adventure game", "fighting game"]
 coverage_status: heritage
 wikidata_id: Q2705374
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d5/Shadow_of_Rome_cover.png"

@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q488692
+published_by: /domains/games/orgs/midway-games
+developer: "Dave Nutting"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-06-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/Wizard_of_Wor_arcade_flyer.png"

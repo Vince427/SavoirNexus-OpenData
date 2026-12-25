@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55225
 title: "Star Wars: Starfighter"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q55225
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32350/header.jpg"

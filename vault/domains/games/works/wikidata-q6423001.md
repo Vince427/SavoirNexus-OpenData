@@ -11,6 +11,8 @@ genres_source: ["business simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q6423001
+published_by: /domains/games/orgs/kalypso-media
+developer: "Gaming Minds Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/57620/header.jpg"

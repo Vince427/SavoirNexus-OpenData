@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1750461
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios Teesside"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Shadow_Man_Second_Coming.jpg"

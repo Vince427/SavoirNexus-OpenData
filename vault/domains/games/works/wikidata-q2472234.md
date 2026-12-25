@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2472234
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Polyphony Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8d/GT_HD_Concept.PNG

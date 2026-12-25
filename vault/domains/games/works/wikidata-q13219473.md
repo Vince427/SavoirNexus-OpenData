@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q13219473
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Rayman_1_cover.png"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2666042
+published_by: /domains/games/orgs/nintendo
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Assaultbox.jpg"

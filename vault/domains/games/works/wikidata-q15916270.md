@@ -11,6 +11,8 @@ genres_source: ["racing video game", "vehicular combat game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15916270
+published_by: /domains/games/orgs/thq-nordic
+developer: "Bugbear Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-06-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228380/header.jpg"

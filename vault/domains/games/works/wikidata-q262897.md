@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "action-adventure game", "fighting game"
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q262897
+published_by: /domains/games/orgs/bandai-namco
+developer: "Ganbarion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-04-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5a/One_Piece_Unlimited_Adventure_cover.png

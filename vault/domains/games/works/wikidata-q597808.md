@@ -9,6 +9,8 @@ genres: [party]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q597808
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/68/CrashBashCover.png"

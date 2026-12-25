@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["tube shooter"]
 coverage_status: heritage
 wikidata_id: Q917503
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-11-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/Gyruss_arcadeflyer.png"

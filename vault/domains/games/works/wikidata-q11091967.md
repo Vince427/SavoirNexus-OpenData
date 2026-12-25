@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q11091967
+published_by: /domains/games/orgs/falcom
+developer: "Nihon Falcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/Loh1_Dragon_Slayer_The_Legend_of_Heroes.jpg"

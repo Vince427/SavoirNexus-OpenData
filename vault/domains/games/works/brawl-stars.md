@@ -111,6 +111,48 @@ observations:
       - source_url: https://supercell.com/en/games/brawlstars/
         archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
         quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur brawl-stars : La boutique affiche quotidiennement des offres spéciales et packs promotionnels soumis à un compte à rebours d'expiration."
+  - id: brawl-stars:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Gemmes sont vendues en paquets forfaitaires (30, 80, 170, 360, 950, 2 000 Gemmes) systématiquement décalés des prix boutique (skins à 29, 79, 149, 199 ou 299 Gemmes ; brawlers à 169, 349 ou 699 Gemmes), générant un solde résiduel captif — pratique visée par la plainte BEUC de septembre 2024."
+    evidence:
+      - source_url: https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur brawl-stars : paliers de Gemmes (30 à 2 000) décalés des tarifs des skins (29 à 299) et brawlers (169 à 699) créant un reliquat."
+  - id: brawl-stars:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Supercell publie sur son portail d'assistance officiel les probabilités exactes des Prix Starr (50 % Rare, 28 % Super rare, 15 % Épique, 5 % Mythique, 2 % Légendaire) ainsi que les taux détaillés par catégorie de récompense."
+    evidence:
+      - source_url: https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur brawl-stars : publication officielle des taux des Prix Starr (50 % à 2 %) et distributions par palier."
+  - id: brawl-stars:obs-recompense-quotidienne-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Brawl Stars intègre un compteur de série de connexions quotidiennes (Daily Streak) dont le compteur retombe au jour 1 dès qu'une journée de connexion est manquée, incitant à l'ouverture quotidienne de l'application."
+    evidence:
+      - source_url: https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur brawl-stars : série quotidienne Daily Streak dont le compteur est réinitialisé au jour 1 en cas d'absence."
 
 ---
 

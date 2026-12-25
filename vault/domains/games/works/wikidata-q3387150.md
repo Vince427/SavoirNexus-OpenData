@@ -8,6 +8,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3387150
+published_by: /domains/games/orgs/sega
+developer: "SIMS Co., Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Master_of_Darkness_Coverart.png"

@@ -11,6 +11,8 @@ genres_source: ["2D fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1050981
+published_by: /domains/games/orgs/sega
+developer: "Treasure"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/34/BLEACH_DS_2nd.jpg

@@ -11,6 +11,8 @@ genres_source: ["real-time tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16683155
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Eugen Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/251060/header.jpg"

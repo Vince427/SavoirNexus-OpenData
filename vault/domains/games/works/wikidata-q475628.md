@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q475628
 title: "Ragnarök Online"
@@ -9,6 +9,7 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q475628
+developer: "Gravity Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/250740/header.jpg"

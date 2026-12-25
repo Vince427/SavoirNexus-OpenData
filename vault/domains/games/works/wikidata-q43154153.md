@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "simulation video game", "Christmas v
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q43154153
+published_by: /domains/games/orgs/team17
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-08-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/641990/header.jpg"

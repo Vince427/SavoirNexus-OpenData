@@ -11,6 +11,8 @@ genres_source: ["table tennis video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2337354
+published_by: /domains/games/orgs/rockstar-games
+developer: "Rockstar San Diego"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-05-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/33/Rockstar_Table_Tennis_Game_Cover.jpg

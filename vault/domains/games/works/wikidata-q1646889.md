@@ -6,6 +6,8 @@ lang: fr
 platforms: [pc]
 coverage_status: heritage
 wikidata_id: Q1646889
+published_by: /domains/games/orgs/empire-interactive
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ad/Taitolegends.jpg"

@@ -7,6 +7,8 @@ platforms: [nintendo-switch, pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q3062635
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios London"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582260/header.jpg"

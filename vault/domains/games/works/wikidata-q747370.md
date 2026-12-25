@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q747370
+published_by: /domains/games/orgs/2k
+developer: "Climax Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/Serious_Sam_Next_Encounter.jpg"

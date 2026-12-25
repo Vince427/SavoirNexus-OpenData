@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2573145
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Coktel Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/The_Bizarre_Adventures_of_Woodruff_and_the_Schnibble.jpg"

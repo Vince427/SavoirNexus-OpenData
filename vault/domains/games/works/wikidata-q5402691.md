@@ -8,6 +8,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q5402691
+published_by: /domains/games/orgs/fromsoftware
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/EternalRing_front-1-.jpg"

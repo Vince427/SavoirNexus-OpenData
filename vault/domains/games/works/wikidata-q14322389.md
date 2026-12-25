@@ -11,6 +11,8 @@ genres_source: ["visual novel", "romance adventure game", "psychological horror 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q14322389
+published_by: /domains/games/orgs/nitroplus
+developer: "Nitroplus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-06-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1293820/header.jpg"

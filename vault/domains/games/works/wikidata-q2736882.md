@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2736882
 title: "Ghost Master"
@@ -9,6 +9,7 @@ genres: [puzzle, strategy]
 genres_source: ["puzzle video game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2736882
+published_by: /domains/games/orgs/empire-interactive
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6200/header.jpg"

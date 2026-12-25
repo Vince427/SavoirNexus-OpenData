@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["strategy video game", "educational video game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2291646
+published_by: /domains/games/orgs/maxis
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/SimPark_Coverart.jpg"

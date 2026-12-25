@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q625278
+published_by: /domains/games/orgs/nintendo
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Pocket_Bomberman_cover.jpg"

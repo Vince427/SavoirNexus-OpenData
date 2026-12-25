@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror", "LGBT-themed video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q3094583
+published_by: /domains/games/orgs/enterbrain
+developer: "Polygon Magic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Galerians_-_Ash_Coverart.png"

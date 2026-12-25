@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2079498
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-12-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/BinaryLandBoxShotNES.jpg"

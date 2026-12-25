@@ -12,6 +12,7 @@ first_release: 2021-11-09
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg
 published_by: /domains/games/orgs/xbox-game-studios
 wikidata_id: Q107214683
+developer: "Playground Games"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "FH5"

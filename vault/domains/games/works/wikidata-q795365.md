@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q795365
 title: "Dark Project 2 : L'Âge de métal"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q795365
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Looking Glass Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/211740/header.jpg"

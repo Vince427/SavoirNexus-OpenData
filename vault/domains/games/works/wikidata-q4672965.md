@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q4672965
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-12-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/da/Ace_Combat_Xi_Skies_of_Incursion_logo.jpg

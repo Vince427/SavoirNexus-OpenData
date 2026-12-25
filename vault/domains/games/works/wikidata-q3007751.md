@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3007751
 title: "Curse of the Azure Bonds"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "tactical role-playing game", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q3007751
+published_by: /domains/games/orgs/strategic-simulations
+developer: "Strategic Simulations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904520/header.jpg"

@@ -10,6 +10,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28325024
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-05-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/34/Ultra_street_fighter_II_art.jpg

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shooter game"]
 coverage_status: heritage
 wikidata_id: Q2825608
+published_by: /domains/games/orgs/snk
+developer: "Video System"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Aero_Fighters_3_arcade_flyer.jpg"

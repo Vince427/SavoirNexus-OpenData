@@ -11,6 +11,8 @@ genres_source: ["survival horror", "third-person shooter", "action game", "zombi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q56218638
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Saber Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-04-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699130/header.jpg"

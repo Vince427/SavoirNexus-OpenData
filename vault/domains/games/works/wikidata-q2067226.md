@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2067226
+published_by: /domains/games/orgs/electronic-arts
+developer: "Mindscape"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Warhammer_Dark_Omen_cover.jpg"

@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["graphic adventure game", "neo-noir video game"]
 coverage_status: heritage
 wikidata_id: Q592507
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Grim_Fandango_artwork.jpg"

@@ -11,6 +11,7 @@ genres_source: ["interactive fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17985365
+developer: "Inkle"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381780/header.jpg"

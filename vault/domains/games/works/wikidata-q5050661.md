@@ -11,6 +11,7 @@ genres_source: ["light-gun shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5050661
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/73/CastlevaniaTheArcade2009UKFlyer.jpg

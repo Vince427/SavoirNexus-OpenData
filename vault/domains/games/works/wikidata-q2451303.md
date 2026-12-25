@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2451303
+published_by: /domains/games/orgs/agetec
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-04-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Armored_Core_2_-_Another_Age.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "dark fantasy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q67482292
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-03-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1325200/header.jpg"

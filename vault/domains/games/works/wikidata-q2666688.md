@@ -10,6 +10,8 @@ genres_source: ["role-playing video game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2666688
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2d/Mass_Effect_Galaxy_logo.PNG

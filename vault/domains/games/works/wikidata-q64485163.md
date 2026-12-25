@@ -11,6 +11,8 @@ genres_source: ["simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q64485163
+published_by: /domains/games/orgs/bandai-namco
+developer: "Brownies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/965230/header.jpg"

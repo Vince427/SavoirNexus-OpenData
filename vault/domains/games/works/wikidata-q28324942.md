@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q28324942
+published_by: /domains/games/orgs/google
+developer: "Google"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-11-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0b/Quick%2C_Draw%21_cover.png

@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q207885
+published_by: /domains/games/orgs/blizzard-entertainment
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Warcraft_-_Orcs_%26_Humans_Coverart.png"

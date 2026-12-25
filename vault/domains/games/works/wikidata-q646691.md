@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q646691
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/TMTN3_CoverArt.jpg"

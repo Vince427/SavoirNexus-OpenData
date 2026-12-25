@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "Metroidvania"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2552029
+published_by: /domains/games/orgs/frontier-developments
+developer: "Frontier Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/447780/header.jpg"

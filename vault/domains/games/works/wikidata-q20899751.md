@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "Japanese role-playing video game", "
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20899751
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-08-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/429660/header.jpg"

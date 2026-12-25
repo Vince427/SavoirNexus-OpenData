@@ -10,6 +10,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18536882
+published_by: /domains/games/orgs/sega
+developer: "Sanzaru Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-11-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/74/Sonic_Boom_Shattered_Crystal_boxart.png

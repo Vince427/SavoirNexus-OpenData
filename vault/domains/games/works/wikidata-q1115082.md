@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1115082
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bullfrog Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Syndicate_Wars_Coverart.png"

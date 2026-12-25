@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3861001
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-09-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/39/Monster-Hunter_4Boxart.png

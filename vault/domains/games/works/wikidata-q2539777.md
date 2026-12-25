@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2539777
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Jupiter"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/05/Spectrobes.jpg

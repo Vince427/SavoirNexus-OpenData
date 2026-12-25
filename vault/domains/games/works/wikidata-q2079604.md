@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2079604
+published_by: /domains/games/orgs/electronic-arts
+developer: "Criterion Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Burnout_3_-_Takedown_Coverart.jpg"

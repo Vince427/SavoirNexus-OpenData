@@ -10,6 +10,8 @@ genres_source: ["racing video game", "massively multiplayer online game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1074405
+published_by: /domains/games/orgs/aeria-games
+developer: "Invictus Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-04-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7b/ProjectTorqueLogo.jpg

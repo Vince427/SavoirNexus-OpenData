@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2294303
 title: "Legacy of Kain: Defiance"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2294303
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Crystal Dynamics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/224300/header.jpg"

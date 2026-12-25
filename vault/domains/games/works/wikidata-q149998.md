@@ -9,6 +9,8 @@ genres: [platformer, rpg]
 genres_source: ["platformer", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q149998
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Papermario.jpg"

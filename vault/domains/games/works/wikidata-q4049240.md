@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q4049240
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Her Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/Secrets_Can_Kill_Coverart.png"

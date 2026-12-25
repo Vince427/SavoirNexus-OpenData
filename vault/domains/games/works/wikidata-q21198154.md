@@ -11,6 +11,8 @@ genres_source: ["platformer", "roguelike", "shooter game", "vertically scrolling
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q21198154
+published_by: /domains/games/orgs/devolver-digital
+developer: "Moppin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/360740/header.jpg"

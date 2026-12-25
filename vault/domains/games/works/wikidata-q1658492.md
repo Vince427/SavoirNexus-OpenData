@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1658492
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Tecmo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/Ninja_Gaiden_II-_The_Dark_Sword_of_Chaos_boxart.jpg"

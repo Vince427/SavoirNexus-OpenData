@@ -7,6 +7,8 @@ platforms: [arcade, pc, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q2819321
+published_by: /domains/games/orgs/atari
+developer: "Atari Games, Tengen"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/A.P.B.Identify.jpg"

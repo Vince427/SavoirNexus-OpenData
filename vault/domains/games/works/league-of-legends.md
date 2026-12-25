@@ -101,8 +101,36 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q223341
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q223341
         quote: "Releve d'audit Observatoire [systeme-energie -> not_observed] sur league-of-legends (Q223341) : Aucune jauge d'energie, de vies ou d'endurance ne bride la duree des sessions de jeu."
+  - id: league-of-legends:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Riot Points (RP) sont vendus par paliers forfaitaires (575, 1 380, 2 800, 4 500, 6 500, 13 500 RP) décalés des tarifs standards des skins (975, 1 350, 1 820 ou 3 250 RP), produisant systématiquement un solde résiduel captif."
+    evidence:
+      - source_url: https://www.leagueoflegends.com/en-us/
+        archive_url: https://web.archive.org/web/20261224012717/https://www.leagueoflegends.com/en-us/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur league-of-legends : paliers de Riot Points (575 à 13 500 RP) incommensurables avec les prix des skins (975 à 3 250 RP) laissant un solde résiduel."
+  - id: league-of-legends:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Le client League of Legends propose un affichage direct des taux d'obtention avant achat pour les Coffres Hextech, capsules et bannières du Sanctuaire (ex. 0,5 % rang S, 10 % rang A, 89,5 % rang B et garantie à 80 tirages)."
+    evidence:
+      - source_url: https://www.leagueoflegends.com/en-us/
+        archive_url: https://web.archive.org/web/20261224012717/https://www.leagueoflegends.com/en-us/
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur league-of-legends : affichage in-client des probabilités détaillées et garanties avant l'achat de coffres et tirages du Sanctuaire."
 ---
 
 # League of Legends
 
-Arne de combat en ligne multijoueur (MOBA) majeure dite par Riot Games.
+Arène de combat en ligne multijoueur (MOBA) majeure éditée par Riot Games.

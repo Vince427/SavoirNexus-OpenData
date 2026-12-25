@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q969899
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Sculptured Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/Virtual_Bart.jpg"

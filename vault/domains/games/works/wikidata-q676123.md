@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "third-person shooter", "tactical shoote
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q676123
+published_by: /domains/games/orgs/bohemia-interactive
+developer: "Bohemia Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-09-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/107410/header.jpg"

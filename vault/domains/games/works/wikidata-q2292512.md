@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2292512
+published_by: /domains/games/orgs/fox-interactive
+developer: "Argonaut Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Croc_Legend_of_the_Gobbos.jpg"

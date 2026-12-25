@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shooter game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q5358604
+published_by: /domains/games/orgs/jaleco
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-07-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/FieldCombatFlyer.jpg"

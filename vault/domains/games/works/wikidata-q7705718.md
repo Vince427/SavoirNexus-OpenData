@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q7705718
+published_by: /domains/games/orgs/infogrames
+developer: "Rockstar San Diego"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-08-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Test_Drive_Off-Road_Wide_Open_downscaled_cover_art.jpg"

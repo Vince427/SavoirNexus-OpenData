@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q945187
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-01-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b0/MIDevilSurvivor_cover.JPG

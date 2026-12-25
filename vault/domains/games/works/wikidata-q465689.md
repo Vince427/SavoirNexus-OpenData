@@ -9,6 +9,8 @@ genres: [horror, shooter]
 genres_source: ["psychological horror fiction", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q465689
+published_by: /domains/games/orgs/electronic-arts
+developer: "Rogue Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/American_McGee_Alice_cover.png"

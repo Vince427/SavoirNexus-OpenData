@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1487484
 title: "Gun"
@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1487484
+published_by: /domains/games/orgs/activision
+developer: "Neversoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610/header.jpg"

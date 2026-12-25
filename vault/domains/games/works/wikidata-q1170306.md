@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1170306
+published_by: /domains/games/orgs/dtp-entertainment
+developer: "Nebula Device"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12640/header.jpg"

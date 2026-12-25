@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q642526
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development, Grezzo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-12-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/30/The_Legend_of_Zelda_Ocarina_of_Time_3D_box_art.png

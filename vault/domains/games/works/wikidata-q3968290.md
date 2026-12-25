@@ -9,6 +9,8 @@ genres: [adventure, shooter]
 genres_source: ["adventure video game", "shoot 'em up", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q3968290
+published_by: /domains/games/orgs/accolade
+developer: "Toys for Bob"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/Star_Control_II_cover.jpg"

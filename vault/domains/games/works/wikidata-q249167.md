@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q249167
+published_by: /domains/games/orgs/atari
+developer: "Eden Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f2/V-Rally_3_Coverart.png"

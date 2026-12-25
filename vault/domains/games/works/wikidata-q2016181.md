@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q2016181
+published_by: /domains/games/orgs/thq
+developer: "Asmik Ace Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/69/Wwfwrestlemania2000n64.jpg"

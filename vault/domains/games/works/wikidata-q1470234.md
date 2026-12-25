@@ -9,6 +9,8 @@ genres: [action, simulation]
 genres_source: ["action game", "space flight simulation game", "space trading and combat game"]
 coverage_status: heritage
 wikidata_id: Q1470234
+published_by: /domains/games/orgs/gametek
+developer: "GameTek"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Frontier_elite2_box.jpg"

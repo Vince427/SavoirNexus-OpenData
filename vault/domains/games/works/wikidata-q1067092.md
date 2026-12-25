@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1067092
 title: "Runaway: A Road Adventure"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1067092
+developer: "Pendulo Studios, S.L."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-07-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7210/header.jpg"

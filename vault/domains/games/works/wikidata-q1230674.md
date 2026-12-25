@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1230674
 title: "Divine Divinity"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q1230674
+published_by: /domains/games/orgs/cdv-software-entertainment
+developer: "Larian Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214170/header.jpg"

@@ -12,6 +12,7 @@ first_release: 2021-10-28
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/header.jpg?t=1780854334
 published_by: /domains/games/orgs/xbox-game-studios
 wikidata_id: Q55154676
+developer: "Relic Entertainment"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 aliases:

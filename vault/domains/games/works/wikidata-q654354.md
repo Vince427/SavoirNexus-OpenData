@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q654354
 title: "Shenmue"
@@ -9,6 +9,8 @@ genres: [action, adventure, rpg]
 genres_source: ["action-adventure game", "role-playing video game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q654354
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/758330/header.jpg"

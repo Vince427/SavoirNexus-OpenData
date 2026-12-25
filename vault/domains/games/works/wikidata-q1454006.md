@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1454006
 title: "Master of Magic"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["4X"]
 coverage_status: heritage
 wikidata_id: Q1454006
+published_by: /domains/games/orgs/microprose
+developer: "Simtex"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1146370/header.jpg"

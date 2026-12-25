@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1185322
+published_by: /domains/games/orgs/southpeak-games
+developer: "Renegade Kid"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-05-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/217100/header.jpg"

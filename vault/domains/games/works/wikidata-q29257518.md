@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q29257518
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Deck13 Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-05-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/378540/header.jpg"

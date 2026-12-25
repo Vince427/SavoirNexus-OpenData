@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q845645
 title: "Day of the Tentacle"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["graphic adventure game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q845645
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388210/header.jpg"

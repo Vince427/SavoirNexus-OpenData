@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q65056983
+published_by: /domains/games/orgs/blizzard-entertainment
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-08-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4f/World_of_Warcraft_Classic_logo.png

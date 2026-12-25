@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "side-scrolling video game", "platformer", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q1366813
+published_by: /domains/games/orgs/epic-games
+developer: "Epic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/Jazz-cover.jpg"

@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q16927637
+developer: "Cheetah Mobile, Clean Master Games, Umoni"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-28
 cover_url: https://upload.wikimedia.org/wikipedia/commons/1/13/Don%27t_Tap_the_White_Tile_screenshot.png

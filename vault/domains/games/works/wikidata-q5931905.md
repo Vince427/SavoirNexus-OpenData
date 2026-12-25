@@ -11,6 +11,8 @@ genres_source: ["post-apocalyptic video game", "adventure video game", "visual n
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5931905
+published_by: /domains/games/orgs/spike-chunsoft
+developer: "Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-02-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Virtue%27s_Last_Reward_3DS_Boxart.jpg

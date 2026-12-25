@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2987019
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/60/Megamanibox.jpg"

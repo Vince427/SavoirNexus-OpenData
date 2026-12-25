@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q1987129
+published_by: /domains/games/orgs/electronic-arts
+developer: "Big Ape Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/The_Simpsons_Wrestling_Coverart.png"

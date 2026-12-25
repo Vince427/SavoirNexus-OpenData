@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q17510608
+published_by: /domains/games/orgs/nexon
+developer: "Boss Key Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/350280/header.jpg"

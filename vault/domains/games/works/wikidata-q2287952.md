@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2287952
+published_by: /domains/games/orgs/activision
+developer: "Shaba Games, Neversoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8c/Tony_Hawk%27s_Project_8_cover.jpg

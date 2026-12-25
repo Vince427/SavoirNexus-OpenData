@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5385821
 title: "Star Trek: Starfleet Academy"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["space flight simulation game"]
 coverage_status: heritage
 wikidata_id: Q5385821
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Interplay Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/364810/header.jpg"

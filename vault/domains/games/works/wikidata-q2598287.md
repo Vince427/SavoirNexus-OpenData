@@ -10,6 +10,8 @@ genres_source: ["third-person shooter", "biopunk"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2598287
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Rockstar Dundee"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-07-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/31/Crackdown2Cover.jpg

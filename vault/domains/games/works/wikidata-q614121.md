@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q614121
 title: "Planetarian ～chiisana hoshi no yume～"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel", "kinetic novel", "post-apocalyptic video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q614121
+published_by: /domains/games/orgs/sekai-project
+developer: "Key"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/316720/header.jpg"

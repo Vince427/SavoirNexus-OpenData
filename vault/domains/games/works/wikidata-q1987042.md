@@ -9,6 +9,7 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1987042
+published_by: /domains/games/orgs/sony-interactive-entertainment
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e7/3_Ninjas_Kick_Back_Coverart.jpg"

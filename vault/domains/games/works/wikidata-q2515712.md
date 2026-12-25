@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2515712
 title: "The 11th Hour"
@@ -9,6 +9,8 @@ genres: [adventure, puzzle]
 genres_source: ["puzzle video game", "adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2515712
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Trilobyte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/255940/header.jpg"

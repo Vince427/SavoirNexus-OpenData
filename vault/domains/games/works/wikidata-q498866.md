@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "online game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q498866
+published_by: /domains/games/orgs/neowiz
+developer: "Smilegate"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bd/CrossFire_%28video_game%29_logo.png

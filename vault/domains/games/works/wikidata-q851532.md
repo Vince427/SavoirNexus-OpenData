@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q851532
+published_by: /domains/games/orgs/jaleco
+developer: "Jaleco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-10-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Momoko_120%25_Arcade_Flyer.png"

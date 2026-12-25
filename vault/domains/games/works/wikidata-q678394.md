@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q678394
 title: "Final Fantasy XI"
@@ -9,6 +9,8 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q678394
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230330/header.jpg"

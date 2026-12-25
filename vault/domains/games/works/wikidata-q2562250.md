@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2562250
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sony Interactive Entertainment, Japan Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Legend_of_Dragoon.jpg"

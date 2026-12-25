@@ -11,6 +11,8 @@ genres_source: ["science fiction video game", "action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1287714
+published_by: /domains/games/orgs/nintendo
+developer: "Monolith Soft Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-06-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d9/Xenoblade_box_artwork.png

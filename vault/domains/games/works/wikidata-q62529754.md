@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "interactive film"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q62529754
+published_by: /domains/games/orgs/annapurna-interactive
+developer: "Half Mermaid Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-08-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/762830/header.jpg"

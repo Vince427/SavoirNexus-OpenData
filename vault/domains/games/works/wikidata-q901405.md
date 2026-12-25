@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q901405
 title: "RollerCoaster Tycoon 3"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q901405
+published_by: /domains/games/orgs/atari
+developer: "Frontier Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2700/header.jpg"

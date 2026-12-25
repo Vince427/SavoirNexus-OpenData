@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q281246
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Jawbreaker"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7c/Needforspeedtheruncover.jpg

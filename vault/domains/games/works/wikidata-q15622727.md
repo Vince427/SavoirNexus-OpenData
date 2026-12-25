@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q15622727
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-11-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/ff/FIFA_World_Version_8_title_screen.jpg

@@ -10,6 +10,7 @@ publication_status: cancelled
 coverage_status: cataloged
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/31/Sadness_wii_logo.jpg
 wikidata_id: Q2725648
+developer: "Nibris"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, cancelled, horror]
 ---

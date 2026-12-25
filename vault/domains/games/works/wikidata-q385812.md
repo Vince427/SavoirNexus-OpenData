@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q385812
 title: "Prisoner of Ice"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q385812
+published_by: /domains/games/orgs/infogrames
+developer: "Infogrames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359620/header.jpg"

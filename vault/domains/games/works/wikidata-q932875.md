@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q932875
+published_by: /domains/games/orgs/core-design
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c6/Jaguar_XJ220_Amiga.jpg"

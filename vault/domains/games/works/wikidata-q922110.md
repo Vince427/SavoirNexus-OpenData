@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q922110
 title: "Tomoyo After: It's a Wonderful Life"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "eroge"]
 coverage_status: heritage
 wikidata_id: Q922110
+developer: "Key"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/462990/header.jpg"

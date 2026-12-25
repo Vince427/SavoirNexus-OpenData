@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1751789
+published_by: /domains/games/orgs/strategic-simulations
+developer: "Strategic Simulations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Panzer_General_Coverart.png"

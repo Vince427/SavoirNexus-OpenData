@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2560167
+published_by: /domains/games/orgs/thq
+developer: "Volition"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/55110/header.jpg"

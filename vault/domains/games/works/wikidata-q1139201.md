@@ -11,6 +11,7 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1139201
+developer: "Petri Purho"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-01-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/26900/header.jpg"

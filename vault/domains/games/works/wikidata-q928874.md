@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q928874
 title: "RollerCoaster Tycoon 2"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
 wikidata_id: Q928874
+published_by: /domains/games/orgs/infogrames
+developer: "Chris Sawyer"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/285330/header.jpg"

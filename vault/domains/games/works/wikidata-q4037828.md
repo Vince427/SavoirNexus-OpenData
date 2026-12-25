@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4037828
 title: "ESWAT Cyber Police — City Under Siege"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q4037828
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-06-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71110/header.jpg"

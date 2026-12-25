@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q63994801
+published_by: /domains/games/orgs/annapurna-interactive
+developer: "Giant Squid"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-11-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1492680/header.jpg"

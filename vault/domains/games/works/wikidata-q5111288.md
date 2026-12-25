@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5111288
 title: "Bejeweled 2"
@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q5111288
+published_by: /domains/games/orgs/popcap-games
+developer: "PopCap Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3300/header.jpg"

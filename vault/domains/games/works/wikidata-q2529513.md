@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q2529513
+published_by: /domains/games/orgs/konami
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Rumble_Roses.jpg"

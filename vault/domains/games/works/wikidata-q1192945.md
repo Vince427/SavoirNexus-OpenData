@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1192945
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/SierraOnLine-Box-DaggerofAmonRa.jpg/500px-SierraOnLine-Box-DaggerofAmonRa.jpg"

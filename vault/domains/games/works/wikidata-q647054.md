@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q647054
+published_by: /domains/games/orgs/d3-publisher
+developer: "Vblank Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204630/header.jpg"

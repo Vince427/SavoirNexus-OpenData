@@ -9,6 +9,8 @@ genres: [horror, rpg]
 genres_source: ["psychological horror fiction", "role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1523333
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Sweet_Home_Japanese_Famicom_box_art.jpg"

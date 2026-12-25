@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "tabletop game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20712110
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix Montréal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427820/header.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2385982
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/Kirby_Canvas_Curse_Game_Cover.jpg"

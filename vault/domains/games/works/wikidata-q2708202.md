@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2708202
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/97/Ridge_Racer_7_Coverart.png

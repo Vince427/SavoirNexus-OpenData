@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: heritage
 wikidata_id: Q3850787
+published_by: /domains/games/orgs/empire-interactive
+developer: "Supersonic Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281280/header.jpg"

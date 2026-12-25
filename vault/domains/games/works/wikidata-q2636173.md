@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2636173
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios Austin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/South_Park_N64.jpg"

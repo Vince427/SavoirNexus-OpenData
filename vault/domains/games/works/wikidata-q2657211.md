@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2657211
 title: "Dark Fall : Rencontres avec l'au-delà"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2657211
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Darkling Room"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/260690/header.jpg"

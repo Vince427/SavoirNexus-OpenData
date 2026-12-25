@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q796776
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Gearbox Software, Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Half-Life_Decay_title.jpg"

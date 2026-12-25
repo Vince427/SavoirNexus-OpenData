@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online game", "space flight simulation ga
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q4980843
+published_by: /domains/games/orgs/frontier-developments
+developer: "Frontier Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-12-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359320/header.jpg"

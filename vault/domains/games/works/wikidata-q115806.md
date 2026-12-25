@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q115806
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "Ritual Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/Heavymetalfakk2box.jpg"

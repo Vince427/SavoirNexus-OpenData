@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1125377
 title: "Descent: FreeSpace - The Great War"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["space flight simulation game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1125377
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Volition"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273600/header.jpg"

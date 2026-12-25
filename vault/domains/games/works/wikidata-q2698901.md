@@ -10,6 +10,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2698901
+published_by: /domains/games/orgs/banpresto
+developer: "Gust Co. Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a9/Ar_tonelico.jpg

@@ -9,6 +9,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: heritage
 wikidata_id: Q867385
+published_by: /domains/games/orgs/xbox-game-studios
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/FreeCell_7.png"

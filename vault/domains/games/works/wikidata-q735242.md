@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q735242
+published_by: /domains/games/orgs/bandai-namco
+developer: "Spike"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6f/Raging_Blast_2.jpg

@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2025577
+published_by: /domains/games/orgs/thq
+developer: "Locomotive Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-02-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/94/Big_Willy_Unleashed.jpg

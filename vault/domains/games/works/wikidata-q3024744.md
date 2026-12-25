@@ -11,6 +11,7 @@ genres_source: ["third-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3024744
+published_by: /domains/games/orgs/thq
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bb/Destroy_All_Humans%21_Path_of_the_Furon_cover.jpg

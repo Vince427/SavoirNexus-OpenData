@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1213047
 title: "Europa 1400 : Les Marchands du Moyen Âge"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["life simulation game"]
 coverage_status: heritage
 wikidata_id: Q1213047
+published_by: /domains/games/orgs/jowood-entertainment
+developer: "Cranberry Production"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39520/header.jpg"

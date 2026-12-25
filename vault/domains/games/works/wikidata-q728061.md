@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q728061
 title: "Duke Nukem 3D"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q728061
+published_by: /domains/games/orgs/atari
+developer: "3D Realms, Gearbox Software, Nerve Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/225140/header.jpg"

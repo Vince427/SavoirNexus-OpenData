@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q546444
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bizarre Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-04-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e8/Boomboomrocketlogo.jpg

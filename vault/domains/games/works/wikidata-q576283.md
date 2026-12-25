@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q576283
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sucker Punch Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5e/Infamous_-_Festival_of_Blood_Promo_Poster.jpg

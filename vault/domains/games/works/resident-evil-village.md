@@ -12,6 +12,7 @@ first_release: 2021-05-07
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg
 published_by: /domains/games/orgs/capcom
 wikidata_id: Q96216515
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "RE8"

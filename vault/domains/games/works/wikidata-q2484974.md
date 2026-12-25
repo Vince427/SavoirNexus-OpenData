@@ -9,6 +9,8 @@ genres: [fighting, sports]
 genres_source: ["fighting game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q2484974
+published_by: /domains/games/orgs/thq
+developer: "Asmik Ace Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/NoMercyGameBox.jpg"

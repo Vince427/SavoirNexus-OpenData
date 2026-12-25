@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: mario-plus-rabbids-sparks-of-hope
 title: "Mario + Rabbids Sparks of Hope"
@@ -12,6 +12,7 @@ coverage_status: audited
 first_release: 2022-10-20
 published_by: /domains/games/orgs/ubisoft
 wikidata_id: Q107208619
+developer: "Ubisoft Milan, Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy]
 observations:

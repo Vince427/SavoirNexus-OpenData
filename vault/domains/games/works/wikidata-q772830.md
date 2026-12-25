@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q772830
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Ninja Theory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/37/Heavenly_Sword_Game_Cover.jpg

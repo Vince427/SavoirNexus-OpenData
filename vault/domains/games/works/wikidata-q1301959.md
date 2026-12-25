@@ -11,6 +11,8 @@ genres_source: ["real-time strategy"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1301959
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Keen Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/39/Anno_1701_Dawn_of_Discovery_cover.jpg

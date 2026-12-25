@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [platformer]
 coverage_status: heritage
 wikidata_id: Q2562228
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c5/Castlevania_CotM_boxart.jpg"

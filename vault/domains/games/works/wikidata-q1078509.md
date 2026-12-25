@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1078509
+published_by: /domains/games/orgs/bandai-namco
+developer: "Ganbarion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/One_Piece_Grand_Battle.jpg"

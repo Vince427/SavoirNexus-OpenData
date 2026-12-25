@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2337769
+published_by: /domains/games/orgs/activision
+developer: "Blizzard Albany, Treyarch"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-05-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/15/Spider-Man_3_%28video_game%29_cover.png

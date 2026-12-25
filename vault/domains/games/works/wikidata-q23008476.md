@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q23008476
+published_by: /domains/games/orgs/nintendo
+developer: "Tantalus Media, Nintendo Entertainment Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-03-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg

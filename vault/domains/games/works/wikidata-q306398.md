@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q306398
+developer: "Christopher Lees"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-23
 cover_url: https://upload.wikimedia.org/wikipedia/commons/9/9c/OpenBVE_logo.png

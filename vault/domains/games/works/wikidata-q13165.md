@@ -11,6 +11,7 @@ genres_source: ["third-person shooter", "stealth game", "shooter game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q13165
+published_by: /domains/games/orgs/1c-company
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9800/header.jpg"

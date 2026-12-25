@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1061708
 title: "Warhammer 40,000: Dawn of War"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1061708
+published_by: /domains/games/orgs/thq
+developer: "Relic Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4570/header.jpg"

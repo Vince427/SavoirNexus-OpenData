@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "science fiction video game", "cyberpun
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2351397
+published_by: /domains/games/orgs/capcom
+developer: "Don’t Nod"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-06-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228300/header.jpg"

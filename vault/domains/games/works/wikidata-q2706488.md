@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2706488
+published_by: /domains/games/orgs/nintendo
+developer: "Ganbarion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Jump_Super_Stars_Coverart.png"

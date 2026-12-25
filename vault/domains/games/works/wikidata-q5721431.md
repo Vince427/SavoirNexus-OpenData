@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["vehicular combat game", "kart racing game"]
 coverage_status: heritage
 wikidata_id: Q5721431
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Mario_Kart_Double_Dash.jpg"

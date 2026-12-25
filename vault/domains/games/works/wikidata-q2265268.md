@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q2265268
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Streets_of_SimCity_cover.png"

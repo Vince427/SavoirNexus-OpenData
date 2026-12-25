@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3959795
+published_by: /domains/games/orgs/take-two
+developer: "DICE"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Shrek_Coverart.png"

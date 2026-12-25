@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2248863
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/42/Sonic_Drift_cover_art.jpg"

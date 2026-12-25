@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q292089
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Southend Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b0/Ilomilo_logo.jpg

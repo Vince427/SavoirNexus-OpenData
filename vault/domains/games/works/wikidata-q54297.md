@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q54297
 title: "Star Wars: Rogue Squadron"
@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["action game", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q54297
+published_by: /domains/games/orgs/lucasarts
+developer: "Factor 5, Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/455910/header.jpg"

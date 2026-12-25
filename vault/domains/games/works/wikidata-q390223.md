@@ -9,6 +9,8 @@ genres: [mmo]
 genres_source: ["massively multiplayer online game"]
 coverage_status: heritage
 wikidata_id: Q390223
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Disney Online Studios Canada"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-24
 cover_url: "https://upload.wikimedia.org/wikipedia/commons/7/78/Club_Penguin_Logo_2012_-_2017.png"

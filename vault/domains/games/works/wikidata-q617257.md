@@ -10,6 +10,7 @@ genres_source: ["role-playing video game", "action role-playing game", "video ga
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q617257
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7c/Devilsummoner2.jpg

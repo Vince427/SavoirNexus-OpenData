@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2426211
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-07-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Brave_Fencer_Musashi.jpg"

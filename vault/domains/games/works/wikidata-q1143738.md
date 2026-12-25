@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1143738
 title: "Jade Empire"
@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["LGBT-themed video game", "video game with LGBT character", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1143738
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7110/header.jpg"

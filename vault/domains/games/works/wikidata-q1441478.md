@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1441478
 title: "Tom Clancy's Rainbow Six 3: Raven Shield"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q1441478
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal, Ubisoft Milan, Red Storm Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/19830/header.jpg"

@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "science fiction video game", "cinematic platformer"]
 coverage_status: heritage
 wikidata_id: Q257469
+published_by: /domains/games/orgs/us-gold
+developer: "Delphine Software International"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b9/Another_World_Coverart.png"

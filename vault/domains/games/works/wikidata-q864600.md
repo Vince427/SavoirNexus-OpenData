@@ -11,6 +11,8 @@ genres_source: ["visual novel", "eroge", "romance adventure game", "science fict
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q864600
+published_by: /domains/games/orgs/sekai-project
+developer: "Favorite"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/715580/header.jpg"

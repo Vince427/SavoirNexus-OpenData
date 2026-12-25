@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q43304591
+developer: "Polyarc"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-02-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/846470/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q483454
 title: "Anachronox"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "cyberpunk video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q483454
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Ion Storm"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg"

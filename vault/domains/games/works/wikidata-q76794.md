@@ -11,6 +11,7 @@ genres_source: ["city-building game", "construction and management simulation"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q76794
+developer: "Zynga"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-12-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/70/Cityville_zynga.jpg

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["tennis video game"]
 coverage_status: heritage
 wikidata_id: Q1861162
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "PAM Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/TopSpin_front-1-.jpg"

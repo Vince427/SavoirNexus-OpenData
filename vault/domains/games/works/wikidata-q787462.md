@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q787462
 title: "Golden Axe II"
@@ -9,6 +9,8 @@ genres: [fighting, hack-and-slash]
 genres_source: ["hack and slash", "side-scrolling beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q787462
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71112/header.jpg"

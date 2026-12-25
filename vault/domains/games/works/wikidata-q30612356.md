@@ -10,6 +10,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30612356
+published_by: /domains/games/orgs/nintendo
+developer: "Good-Feel"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-03-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/38/Yoshi%27s_Crafted_World.jpg

@@ -8,6 +8,8 @@ genres: [action, rpg]
 genres_source: ["tactical role-playing game", "action role-playing game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2375548
+published_by: /domains/games/orgs/bandai-namco
+developer: "Monolith Soft Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/Namco_capcom.jpg"

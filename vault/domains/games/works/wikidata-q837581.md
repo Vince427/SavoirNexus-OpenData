@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "historical video game", "computer wargame", "grand strategy wargame"]
 coverage_status: heritage
 wikidata_id: Q837581
+published_by: /domains/games/orgs/ubisoft
+developer: "Paradox Development Studio, Paradox Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/EuropaUniversalisBox.jpg"

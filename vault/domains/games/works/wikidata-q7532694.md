@@ -11,6 +11,7 @@ genres_source: ["tactical shooter", "first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7532694
+developer: "Highwire Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2023-06-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1548850/header.jpg"

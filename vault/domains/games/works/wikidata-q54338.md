@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q54338
+published_by: /domains/games/orgs/lucasarts
+developer: "Big Ape Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/The_phantom_menace_video_game.jpg"

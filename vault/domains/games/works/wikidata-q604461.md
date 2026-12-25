@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q604461
+published_by: /domains/games/orgs/capcom
+developer: "Airtight Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/45710/header.jpg"

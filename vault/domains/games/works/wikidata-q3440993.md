@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3440993
 title: "Romance of the Three Kingdoms IV: Wall of Fire"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q3440993
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/521730/header.jpg"

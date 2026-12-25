@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["boxing video game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q2413273
+published_by: /domains/games/orgs/mindscape
+developer: "Distinctive Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-06-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/4D_Sports_Boxing_cover.png"

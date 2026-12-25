@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "adventure video game", "dating sim"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q95000088
+developer: "Łukasz Piskorz"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-05-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1289310/header.jpg"

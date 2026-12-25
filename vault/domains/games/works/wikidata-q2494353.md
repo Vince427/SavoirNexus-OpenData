@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "platformer", "adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2494353
+published_by: /domains/games/orgs/vivendi-games
+developer: "Midway Austin, Fizz Factor"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/TheHobbit.jpg"

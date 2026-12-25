@@ -11,6 +11,8 @@ genres_source: ["platformer", "fighting game", "side-scrolling video game", "mas
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q486189
+published_by: /domains/games/orgs/nexon
+developer: "KOG Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/237310/header.jpg"

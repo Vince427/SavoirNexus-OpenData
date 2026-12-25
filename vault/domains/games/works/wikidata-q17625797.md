@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q17625797
+developer: "Etermax"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-18
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Trivia_Crack_Logo.png/960px-Trivia_Crack_Logo.png

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2005546
+published_by: /domains/games/orgs/activision
+developer: "Neversoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/63/Tony_Hawk%27s_American_Wasteland_coverart.jpg"

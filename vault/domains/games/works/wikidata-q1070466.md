@@ -11,6 +11,8 @@ genres_source: ["action game", "first-person shooter", "strategy video game", "s
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1070466
+published_by: /domains/games/orgs/activision
+developer: "Splash Damage"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/12/Enemy_Territory_Quake_Wars_Game_Cover.jpg

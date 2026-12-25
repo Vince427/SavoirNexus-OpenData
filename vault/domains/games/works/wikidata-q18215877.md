@@ -9,6 +9,7 @@ genres_source: ["association football video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q18215877
+developer: "First Touch Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-05-04
 cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/cf/46/efcf4627-228a-4214-56a4-f5dcbd3274b8/AppIcon-Default-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg

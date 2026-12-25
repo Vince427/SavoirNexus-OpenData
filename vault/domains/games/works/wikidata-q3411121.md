@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q3411121
+published_by: /domains/games/orgs/compile
+developer: "Compile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/Puyopuyosun.jpg"

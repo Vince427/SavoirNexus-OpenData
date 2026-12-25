@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2442485
+published_by: /domains/games/orgs/3d-realms
+developer: "Mountain King Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Raptor_Call_of_the_Shadows_cover.jpg"

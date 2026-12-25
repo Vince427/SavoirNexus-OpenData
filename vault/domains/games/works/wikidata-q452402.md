@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q452402
+published_by: /domains/games/orgs/enterbrain
+developer: "Enterbrain"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6d/Amagami.jpg

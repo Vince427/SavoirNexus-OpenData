@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2081774
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Super_Baseball_2020_arcade_flyer.jpg"

@@ -9,6 +9,8 @@ genres: [racing, sports]
 genres_source: ["sports video game", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q2377020
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/SSX_Tricky.jpg"

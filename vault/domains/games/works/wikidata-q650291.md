@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game", "post-apoc
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q650291
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "nStigate Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-05-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/79/Resistance_Burning_Skies_boxart.jpg

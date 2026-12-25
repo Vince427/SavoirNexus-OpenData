@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3065585
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-12-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Asphalt_6_cover_art.jpg

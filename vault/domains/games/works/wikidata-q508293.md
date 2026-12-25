@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q508293
+published_by: /domains/games/orgs/atari
+developer: "Imagitec Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Bubsy_Jaguar_cover.png"

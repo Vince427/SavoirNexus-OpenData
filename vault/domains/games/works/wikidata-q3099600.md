@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "rail shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q3099600
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1, Treasure"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/68/N64_-_Sin_%26_Punishment.jpg"

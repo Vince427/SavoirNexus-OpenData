@@ -11,6 +11,7 @@ genres_source: ["survival horror", "sandbox game", "zombie video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q17501827
+developer: "Smartly Dressed Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-07-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304930/header.jpg"

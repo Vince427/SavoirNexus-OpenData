@@ -11,6 +11,7 @@ genres_source: ["business simulation game", "life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q24228232
+developer: "U-Play Online"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-05-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/428690/header.jpg"

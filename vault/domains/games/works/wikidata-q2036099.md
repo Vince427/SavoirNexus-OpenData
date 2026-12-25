@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2036099
 title: "MegaRace"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2036099
+published_by: /domains/games/orgs/mindscape
+developer: "Cryo Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730580/header.jpg"

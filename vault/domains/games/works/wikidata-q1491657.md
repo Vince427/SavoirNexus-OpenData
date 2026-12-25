@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1491657
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Galaga_88_flyer.jpg"

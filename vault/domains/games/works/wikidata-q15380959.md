@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15380959
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development, Arika"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-12-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bb/Dr_Luigi_cover.png

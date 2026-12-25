@@ -9,6 +9,8 @@ genres: [racing, sports]
 genres_source: ["racing video game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q2444507
+published_by: /domains/games/orgs/accolade
+developer: "Distinctive Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9e/Grand_Prix_Circuit_cover.jpg"

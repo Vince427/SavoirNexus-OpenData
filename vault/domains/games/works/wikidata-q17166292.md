@@ -11,6 +11,8 @@ genres_source: ["turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17166292
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/66/Codename_St.jpg

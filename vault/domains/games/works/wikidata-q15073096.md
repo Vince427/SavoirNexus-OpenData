@@ -11,6 +11,8 @@ genres_source: ["hack and slash", "dark fantasy video game", "action role-playin
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15073096
+published_by: /domains/games/orgs/square-enix
+developer: "Access Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-12-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8a/Drakengard_3_boxart.png

@@ -11,6 +11,8 @@ genres_source: ["simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q46992919
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Saber Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/675010/header.jpg"

@@ -10,6 +10,8 @@ genres_source: ["beat 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3737907
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Lionhead Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-05-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6a/Fable_Heroes_Box_Art.jpg

@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1998860
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Gbtgntscboxart.jpg"

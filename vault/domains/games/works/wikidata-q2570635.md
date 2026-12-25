@@ -9,6 +9,8 @@ genres: [action, adventure, fighting]
 genres_source: ["action-adventure game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2570635
+published_by: /domains/games/orgs/atari
+developer: "Avalanche Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e8/Dbzsaga.jpg"

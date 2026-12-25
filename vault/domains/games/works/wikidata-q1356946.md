@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1356946
+published_by: /domains/games/orgs/spike-chunsoft
+developer: "Acquire"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/11/Way_of_the_Samurai_Coverart.png"

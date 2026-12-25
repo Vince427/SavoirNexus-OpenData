@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1201015
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Klonoa_playstation_front.jpg"

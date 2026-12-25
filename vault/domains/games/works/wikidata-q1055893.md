@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["ecchi", "visual novel", "harem", "eroge"]
 coverage_status: heritage
 wikidata_id: Q1055893
+developer: "Overflow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/SchoolDays.png"

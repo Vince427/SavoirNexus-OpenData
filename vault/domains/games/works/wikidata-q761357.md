@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q761357
+published_by: /domains/games/orgs/bandai-namco
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/dc/InuYasha_FFT_PSX_Cover.PNG"

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "role-playing video game", "action role
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q24807252
+published_by: /domains/games/orgs/nintendo
+developer: "Grezzo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c9/Ever_Oasis_NA_and_PAL_Cover_Artwork.png

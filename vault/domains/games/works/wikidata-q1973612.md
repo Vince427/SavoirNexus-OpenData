@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1973612
+published_by: /domains/games/orgs/hewson-consultants
+developer: "Triffix Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Nebulusinlay.jpg"

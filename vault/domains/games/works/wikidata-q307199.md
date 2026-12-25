@@ -11,6 +11,8 @@ genres_source: ["visual novel", "eroge", "science fiction video game", "science 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q307199
+published_by: /domains/games/orgs/mangagamer
+developer: "Minori"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315810/header.jpg"

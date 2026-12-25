@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q278771
 title: "Worms"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["artillery game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q278771
+published_by: /domains/games/orgs/ocean-software
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-06-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70640/header.jpg"

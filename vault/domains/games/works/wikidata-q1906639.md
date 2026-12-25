@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1906639
 title: "Myst V: End of Ages"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1906639
+published_by: /domains/games/orgs/ubisoft
+developer: "Cyan Worlds"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208110/header.jpg"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q2517411
+published_by: /domains/games/orgs/activision
+developer: "Raven Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/48/Star_Trek_Voyager_Elite_Force.jpg"

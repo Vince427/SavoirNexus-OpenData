@@ -10,6 +10,8 @@ genres_source: ["third-person shooter", "post-apocalyptic video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q3281061
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Epic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/00/Gears_of_War-_Judgment_cover.jpg

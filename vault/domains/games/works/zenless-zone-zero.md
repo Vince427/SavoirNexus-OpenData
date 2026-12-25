@@ -101,6 +101,48 @@ observations:
       - source_url: https://www.wikidata.org/wiki/Q111983519
         archive_url: https://web.archive.org/web/20241001000000/https://www.wikidata.org/wiki/Q111983519
         quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur zenless-zone-zero (Q111983519) : La Charge de batterie plafonnee a 240 limite le nombre de combats d'entrainement quotidiens."
+  - id: zenless-zone-zero:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les paliers d'achat de Monochromes (60, 300+30, 980+110, 1 980+260, 3 280+600, 6 480+1 600) ne correspondent pas aux multiples exacts de 160 Polychromes par Recherche de signal (1 600 par série de 10), laissant un solde résiduel captif."
+    evidence:
+      - source_url: https://zenless.hoyoverse.com/en-us/main
+        archive_url: https://web.archive.org/web/20261222154028/https://zenless.hoyoverse.com/en-us/main
+        quote: "Audit Palier 2 [paquet-force -> observed] sur zenless-zone-zero : paliers de Monochromes (60 à 6 480+1 600) décalés du tarif exact de 160/1 600 Polychromes par tirage."
+  - id: zenless-zone-zero:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "L'écran Détails de chaque canal de Recherche de signal publie explicitement avant dépense les probabilités exactes (0,6 % Agent rang S, 1,0 % Moteur-Ampli rang S, taux consolidé 1,6 %) et les seuils de garantie à 90 et 80 tirages."
+    evidence:
+      - source_url: https://zenless.hoyoverse.com/en-us/main
+        archive_url: https://web.archive.org/web/20261222154028/https://zenless.hoyoverse.com/en-us/main
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur zenless-zone-zero : publication en jeu des probabilités détaillées (0,6 % / 1,0 % de base) et règles de pity avant achat."
+  - id: zenless-zone-zero:obs-recompense-quotidienne-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/recompense-quotidienne
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "L'Abonnement Inter-Nœud (30 jours) subordonne le versement quotidien de 90 Polychromes à une connexion chaque jour, tout jour manqué entraînant la perte définitive de la récompense, complété par le calendrier quotidien HoYoLAB."
+    evidence:
+      - source_url: https://zenless.hoyoverse.com/en-us/main
+        archive_url: https://web.archive.org/web/20261222154028/https://zenless.hoyoverse.com/en-us/main
+        quote: "Audit Palier 2 [recompense-quotidienne -> observed] sur zenless-zone-zero : perte définitive des 90 Polychromes journaliers de l'Abonnement Inter-Nœud en cas de journée non connectée."
 ---
 
 # Zenless Zone Zero

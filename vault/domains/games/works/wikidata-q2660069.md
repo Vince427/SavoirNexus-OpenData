@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2660069
 title: "Sword of Vermilion"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2660069
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71114/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "massively multiplayer online first-pers
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q333367
+published_by: /domains/games/orgs/daybreak-game-company
+developer: "Daybreak Game Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/218230/header.jpg"

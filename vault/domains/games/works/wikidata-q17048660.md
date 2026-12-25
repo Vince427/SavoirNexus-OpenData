@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "city-building game"]
 coverage_status: heritage
 wikidata_id: Q17048660
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Blue Byte, Massive Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/Settlers_boxscan_amiga.jpg"

@@ -9,6 +9,8 @@ genres_source: ["action-adventure game", "historical video game", "stealth game"
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q18711530
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Blue Byte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-02-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/33/Assassins_Creed_Identity_Cover.jpg

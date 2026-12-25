@@ -11,6 +11,8 @@ genres_source: ["platformer", "Metroidvania"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q50296706
+published_by: /domains/games/orgs/raw-fury
+developer: "Long Hat House"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-02-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/612390/header.jpg"

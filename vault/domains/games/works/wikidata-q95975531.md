@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q95975531
+published_by: /domains/games/orgs/bandai-namco
+developer: "Slightly Mad Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/678030/header.jpg"

@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter", "hero shooter"]
 coverage_status: heritage
 wikidata_id: Q2164966
+developer: "Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Team_Fortress_Classic_box.jpg"

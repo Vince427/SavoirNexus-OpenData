@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "Metroidvania"]
 coverage_status: heritage
 wikidata_id: Q2197045
+published_by: /domains/games/orgs/codemasters
+developer: "Oliver Twins"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Treasure_Island_Dizzy_Coverart.png"

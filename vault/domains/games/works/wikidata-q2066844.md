@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2066844
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d2/Hatsune_Miku_and_Future_Stars_Project_Mirai.jpg

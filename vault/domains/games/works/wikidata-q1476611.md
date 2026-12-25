@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1476611
+published_by: /domains/games/orgs/activision
+developer: "Luxoflux"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5f/True_Crime_-_New_York_City_Coverart.jpg"

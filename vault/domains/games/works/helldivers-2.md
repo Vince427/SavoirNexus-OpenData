@@ -12,6 +12,7 @@ first_release: 2024-02-08
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q118645527
+developer: "Arrowhead Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium-plus-mtx, shooter, action]
 observations:

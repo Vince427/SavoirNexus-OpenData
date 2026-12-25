@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q137977
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-09-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/51/FIFA_13_Global_Cover.jpeg

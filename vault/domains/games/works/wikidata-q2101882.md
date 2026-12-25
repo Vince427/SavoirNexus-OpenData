@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2101882
+published_by: /domains/games/orgs/electronic-arts
+developer: "Syn Sophia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3a/Def_Jam_Fight_for_NY.jpg"

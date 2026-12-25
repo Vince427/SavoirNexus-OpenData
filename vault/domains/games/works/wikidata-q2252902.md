@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2252902
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Integrated Research & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Startropics_box.jpg"

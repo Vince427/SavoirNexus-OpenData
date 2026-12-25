@@ -9,6 +9,8 @@ genres: [shooter, simulation]
 genres_source: ["shooter game", "mech simulation game"]
 coverage_status: heritage
 wikidata_id: Q971862
+published_by: /domains/games/orgs/microprose
+developer: "Zipper Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1c/MechWarrior_3_Coverart.png"

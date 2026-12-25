@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["3D platform game"]
 coverage_status: heritage
 wikidata_id: Q1143139
+published_by: /domains/games/orgs/midway-games
+developer: "Crystal Dynamics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/59/Gex2Cover.jpg"

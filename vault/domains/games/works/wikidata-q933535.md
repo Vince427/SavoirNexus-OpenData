@@ -10,6 +10,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q933535
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Media.Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Wild_Arms_5_US.jpg

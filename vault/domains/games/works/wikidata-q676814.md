@@ -8,6 +8,8 @@ genres: [action, rpg]
 genres_source: ["role-playing video game", "action role-playing game", "high fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q676814
+published_by: /domains/games/orgs/kadokawa-shoten
+developer: "Neverland"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/58/Dreamcast_Record_of_Lodoss_War_-_Advent_of_Cardice_cover_art.jpg"

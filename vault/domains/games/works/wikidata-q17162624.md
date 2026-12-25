@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q17162624
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-10-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b0/Just_Dance_2015.jpg

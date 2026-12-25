@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q74120497
+published_by: /domains/games/orgs/lego-group
+developer: "Light Brick Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-12-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1544360/header.jpg"

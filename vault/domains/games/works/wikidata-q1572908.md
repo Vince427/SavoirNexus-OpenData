@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "video game with LGBT character", "p
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1572908
+published_by: /domains/games/orgs/square-enix
+developer: "Cavia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-04-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/56/Nier_%28game_box_art%29.jpg

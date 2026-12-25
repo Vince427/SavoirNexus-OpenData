@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "action game", "third-person shooter", 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q773661
+published_by: /domains/games/orgs/bethesda
+developer: "Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/98/Wet_game.jpg

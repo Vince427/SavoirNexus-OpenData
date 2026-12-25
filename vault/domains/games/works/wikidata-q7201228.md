@@ -11,6 +11,7 @@ genres_source: ["real-time strategy"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7201228
+developer: "Star Theory Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233250/header.jpg"

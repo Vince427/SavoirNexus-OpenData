@@ -11,6 +11,7 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q2622876
+developer: "Star Vault"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-06-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287920/header.jpg"

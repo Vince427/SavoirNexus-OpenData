@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q77879172
+published_by: /domains/games/orgs/humble-games
+developer: "Crema"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-01-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/745920/header.jpg"

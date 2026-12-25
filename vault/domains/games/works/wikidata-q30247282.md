@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "action role-playing game", "science fic
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30247282
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bioware, Motive Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-02-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/49/Cover_Art_of_Anthem.jpg

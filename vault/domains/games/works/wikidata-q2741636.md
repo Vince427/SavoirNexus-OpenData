@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["baseball video game"]
 coverage_status: heritage
 wikidata_id: Q2741636
+published_by: /domains/games/orgs/kemco
+developer: "Kemco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-09-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d2/Virtual_League_Baseball.jpg"

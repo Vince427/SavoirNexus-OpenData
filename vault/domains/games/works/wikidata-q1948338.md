@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1948338
+published_by: /domains/games/orgs/square-enix
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Dragon_Quest_VIII_Journey_of_the_Cursed_King.jpeg"

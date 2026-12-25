@@ -10,6 +10,8 @@ genres_source: ["action-adventure game", "construction and management simulation
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q806592
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/63/Banjo-Kazooie_Nuts_%26_Bolts_Game_Cover.jpg

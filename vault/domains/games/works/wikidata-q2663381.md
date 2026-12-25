@@ -8,6 +8,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2663381
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Matrix Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/54/Alundra_2.jpg"

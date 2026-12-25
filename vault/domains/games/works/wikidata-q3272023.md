@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3272023
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Terminal Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Monster_Truck_Madness_BoxArt.gif"

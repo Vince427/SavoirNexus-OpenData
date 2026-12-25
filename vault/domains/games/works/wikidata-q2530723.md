@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [platformer]
 coverage_status: heritage
 wikidata_id: Q2530723
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-08-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Metroid_boxart.jpg"

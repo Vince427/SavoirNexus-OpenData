@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [sports, board-game]
 coverage_status: heritage
 wikidata_id: Q2844157
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Indie Built"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f4/Amped_freestyle_snowboarding.jpg"

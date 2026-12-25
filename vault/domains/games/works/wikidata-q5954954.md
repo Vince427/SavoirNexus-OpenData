@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5954954
+published_by: /domains/games/orgs/sega
+developer: "Media.Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-01-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5e/Valkyria_Chronicles_3.jpg

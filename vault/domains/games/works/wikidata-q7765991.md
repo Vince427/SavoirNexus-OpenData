@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q7765991
+published_by: /domains/games/orgs/thq
+developer: "Heavy Iron Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/The_SpongeBob_SquarePants_Movie_Game.jpg"

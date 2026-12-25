@@ -11,6 +11,8 @@ genres_source: ["real-time tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1467431
+published_by: /domains/games/orgs/bandai-namco
+developer: "Black Hole Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9c/Warhammer_-_Mark_of_Chaos_Coverart.jpg

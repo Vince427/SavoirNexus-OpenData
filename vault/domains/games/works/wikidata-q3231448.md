@@ -11,6 +11,8 @@ genres_source: ["graphic adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3231448
+published_by: /domains/games/orgs/revolution-software
+developer: "Revolution Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-09-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/262940/header.jpg"

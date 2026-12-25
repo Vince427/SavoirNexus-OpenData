@@ -11,6 +11,7 @@ genres_source: ["real-time strategy"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2662584
+published_by: /domains/games/orgs/headup-games
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41210/header.jpg"

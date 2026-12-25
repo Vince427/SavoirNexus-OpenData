@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3046442
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco Tales Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/Eevans.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q869511
+published_by: /domains/games/orgs/vivendi-games
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Wrathofcortex_boxart.jpg"

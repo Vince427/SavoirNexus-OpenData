@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1153949
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/Tomb_Raider_-_The_Prophecy.png"

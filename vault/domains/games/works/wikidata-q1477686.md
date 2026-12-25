@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q1477686
+published_by: /domains/games/orgs/ubisoft
+developer: "Eagle Dynamics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Lock_On_Modern_Air_Combat.jpg"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q3007689
+published_by: /domains/games/orgs/vivendi-games
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/65/Disruptor_cover_art.PNG"

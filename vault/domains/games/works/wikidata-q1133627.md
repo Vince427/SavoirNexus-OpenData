@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1133627
 title: "Pool of Radiance"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1133627
+published_by: /domains/games/orgs/pony-canyon
+developer: "Strategic Simulations, Marionette Co., Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1882370/header.jpg"

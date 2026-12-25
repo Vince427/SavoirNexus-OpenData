@@ -9,6 +9,8 @@ genres: [fighting, shooter]
 genres_source: ["beat 'em up", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q5227936
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/46/Zombie_Revenge_Coverart.png"

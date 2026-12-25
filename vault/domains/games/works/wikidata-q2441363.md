@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2441363
+published_by: /domains/games/orgs/ljn
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/30/A_Nightmare_on_Elm_Street_NES_box_art.jpg"

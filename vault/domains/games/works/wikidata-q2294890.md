@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "multidirectional shooter"]
 coverage_status: heritage
 wikidata_id: Q2294890
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Bosconian.jpg"

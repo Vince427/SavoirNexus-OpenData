@@ -11,6 +11,8 @@ genres_source: ["sports video game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q13233160
+published_by: /domains/games/orgs/nintendo
+developer: "Sega Sports R&D"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-11-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a6/Mario_%26_Sonic_Sochi_2014.png

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2094377
 title: "Sherlock Holmes : La Boucle d'argent"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2094377
+published_by: /domains/games/orgs/ubisoft
+developer: "Frogwares"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/11150/header.jpg"

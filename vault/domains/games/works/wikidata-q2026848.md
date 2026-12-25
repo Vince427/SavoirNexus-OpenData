@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2026848
 title: "Wizardry 8"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2026848
+published_by: /domains/games/orgs/sir-tech
+developer: "Sir-Tech"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg"

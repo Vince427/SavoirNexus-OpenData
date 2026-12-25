@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2742946
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/Darius_II_flyer.jpg"

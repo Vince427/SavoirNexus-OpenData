@@ -7,6 +7,8 @@ platforms: [nintendo-switch, pc, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q3273389
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/Alien_Syndrome_Cover.png"

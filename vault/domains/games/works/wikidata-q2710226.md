@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2710226
+published_by: /domains/games/orgs/atari
+developer: "Étranges Libellules"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b2/Asterix_at_the_Olympic_Games_Coverart.png

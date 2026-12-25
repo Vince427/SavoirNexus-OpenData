@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "role-playing video game", "crossove
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q281110
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9a/Kingdom_Hearts_Birth_by_Sleep_Boxart.jpg

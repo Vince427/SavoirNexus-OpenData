@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "arcade"]
 coverage_status: heritage
 wikidata_id: Q1999554
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e2/King_of_the_Monsters_arcade_flyer.jpg"

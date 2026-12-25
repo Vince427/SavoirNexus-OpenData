@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q1428060
+published_by: /domains/games/orgs/electronic-arts
+developer: "Firaxis Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/Sid_Meier%27s_SimGolf_Coverart.png"

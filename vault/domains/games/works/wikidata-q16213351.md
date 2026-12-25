@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q16213351
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Lionhead Studios, Playground Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/46/Fable_Legends.jpg

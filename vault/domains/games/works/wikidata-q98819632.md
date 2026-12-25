@@ -10,6 +10,8 @@ genres_source: ["visual novel", "rhythm game", "gacha game", "science fiction vi
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q98819632
+published_by: /domains/games/orgs/sega
+developer: "Crypton Future Media, Colorful Palette"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-09-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/61/Project_SEKAI_title_screen.png

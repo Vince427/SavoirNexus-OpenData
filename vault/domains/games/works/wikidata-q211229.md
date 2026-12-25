@@ -11,6 +11,7 @@ genres_source: ["first-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q211229
+developer: "Crowbar Collective"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-03-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/362890/header.jpg"

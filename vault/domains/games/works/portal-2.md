@@ -12,6 +12,7 @@ first_release: 2011-04-18
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/header.jpg?t=1745363004
 published_by: /domains/games/orgs/valve
 wikidata_id: Q279446
+developer: "Valve Corporation"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure]

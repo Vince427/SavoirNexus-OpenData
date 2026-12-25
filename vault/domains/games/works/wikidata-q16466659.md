@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "action role-playing game", "LGBT-themed
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16466659
+published_by: /domains/games/orgs/2k
+developer: "2K Australia, Gearbox Software, Aspyr"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-10-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261640/header.jpg"

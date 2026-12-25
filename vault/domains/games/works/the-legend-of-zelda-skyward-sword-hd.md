@@ -12,6 +12,7 @@ first_release: 2021-07-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Legend_of_Zelda_Skyward_Sword_boxart.png
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q105560569
+developer: "Tantalus Media"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 observations:

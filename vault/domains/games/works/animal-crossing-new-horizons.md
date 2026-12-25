@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: animal-crossing-new-horizons
 title: "Animal Crossing: New Horizons"
@@ -11,6 +11,7 @@ coverage_status: audited
 cover_url: /covers/animal-crossing-new-horizons.jpg
 first_release: 2020-03-20
 wikidata_id: Q64566657
+developer: "Nintendo Entertainment Planning & Development"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0)"
 published_by: /domains/games/orgs/nintendo

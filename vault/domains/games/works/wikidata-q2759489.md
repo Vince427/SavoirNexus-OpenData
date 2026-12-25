@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2759489
 title: "Muv-Luv"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "romance adventure game", "science fiction video game", "eroge"]
 coverage_status: heritage
 wikidata_id: Q2759489
+developer: "âge"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/802880/header.jpg"

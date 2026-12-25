@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q307507
+developer: "Makura"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8b/H2O_Footprints_in_the_Sand_game_cover.jpg

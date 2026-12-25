@@ -9,6 +9,8 @@ genres: [adventure, simulation]
 genres_source: ["adventure video game", "simulation video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q88828
+published_by: /domains/games/orgs/infogrames
+developer: "ERE Informatique"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Captain_Blood_front_cover_uk.jpg"

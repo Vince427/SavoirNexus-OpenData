@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2006613
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-06-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Time_Crisis_Arcade_Flyer.jpeg"

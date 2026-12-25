@@ -10,6 +10,7 @@ genres_source: ["role-playing video game", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q29018636
+developer: "Media.Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-12-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/97/Digimon_Story_Cyber_Sleuth_Hacker%27s_Memory.jpg

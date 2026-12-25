@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1368099
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-02-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Contra_III_game_cover.png"

@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game", "board video game"]
 coverage_status: heritage
 wikidata_id: Q2281747
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/Anticipation_nes.jpg"

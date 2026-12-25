@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3553822
 title: "Valis: The Fantasm Soldier"
@@ -9,6 +9,7 @@ genres: [action, adventure]
 genres_source: ["adventure video game", "action-adventure game", "LGBT-themed video game"]
 coverage_status: heritage
 wikidata_id: Q3553822
+developer: "Telenet Japan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-08-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3097600/header.jpg"

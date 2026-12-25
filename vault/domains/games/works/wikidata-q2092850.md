@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2092850
 title: "Screamer"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2092850
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Milestone S.r.l."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/697580/header.jpg"

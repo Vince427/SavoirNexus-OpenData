@@ -11,6 +11,8 @@ genres_source: ["real-time strategy"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q726752
+published_by: /domains/games/orgs/sunflowers-interactive
+developer: "Spieleentwicklungskombinat"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a1/Paraworld.jpg

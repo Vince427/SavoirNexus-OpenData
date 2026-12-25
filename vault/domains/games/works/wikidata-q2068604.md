@@ -11,6 +11,8 @@ genres_source: ["fighting game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2068604
+published_by: /domains/games/orgs/crave-entertainment
+developer: "Papaya Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-06-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/66/Cartoon_Network_Punch_Time_Explosion_cover_art.jpg

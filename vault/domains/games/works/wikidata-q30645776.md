@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30645776
+published_by: /domains/games/orgs/annapurna-interactive
+developer: "Beethoven and Dinosaur"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-09-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1122680/header.jpg"

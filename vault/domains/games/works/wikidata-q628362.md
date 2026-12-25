@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q628362
 title: "Chevaliers et Camelots"
@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q628362
+published_by: /domains/games/orgs/interactive-magic
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253900/header.jpg"

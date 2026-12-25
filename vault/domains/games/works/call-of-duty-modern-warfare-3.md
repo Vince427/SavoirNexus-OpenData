@@ -12,6 +12,7 @@ first_release: 2023-11-10
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2519060/header.jpg
 published_by: /domains/games/orgs/activision
 wikidata_id: Q121295422
+developer: "Sledgehammer Games, Infinity Ward, Beenox"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "MW3"

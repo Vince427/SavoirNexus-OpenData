@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "visual novel"]
 coverage_status: heritage
 wikidata_id: Q567957
+published_by: /domains/games/orgs/nintendo
+developer: "Cing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Another_Code_Two_Memories_cover_art.jpg"

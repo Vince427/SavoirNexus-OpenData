@@ -10,6 +10,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2080522
+published_by: /domains/games/orgs/square-enix
+developer: "Matrix Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c7/Final_Fantasy_Legends_Logo.png

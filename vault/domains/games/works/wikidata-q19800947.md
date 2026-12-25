@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "Japanese role-playing video game", 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19800947
+published_by: /domains/games/orgs/square-enix
+developer: "tri-Ace"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-03-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8d/Star_Ocean_5.png

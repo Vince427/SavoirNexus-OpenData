@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["artillery game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2336957
+published_by: /domains/games/orgs/codemasters
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1c/W4m-ps2-cover.jpg"

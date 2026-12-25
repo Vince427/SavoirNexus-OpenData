@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1070633
 title: "Crusader Kings"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "computer wargame", "grand strategy wargame", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q1070633
+published_by: /domains/games/orgs/paradox-interactive
+developer: "Paradox Development Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204940/header.jpg"

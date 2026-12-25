@@ -7,6 +7,8 @@ platforms: [retro]
 genres: [platformer]
 coverage_status: heritage
 wikidata_id: Q2320111
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-10-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/Vampire_Killer_MSX.jpg"

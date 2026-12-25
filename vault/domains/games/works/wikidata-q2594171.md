@@ -11,6 +11,8 @@ genres_source: ["survival horror", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2594171
+published_by: /domains/games/orgs/utv-ignition-games
+developer: "Mighty Rocket Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/254480/header.jpg"

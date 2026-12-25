@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shooter game"]
 coverage_status: heritage
 wikidata_id: Q2361559
+published_by: /domains/games/orgs/nintendo
+developer: "Cirque Verte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/Totheaf.jpg"

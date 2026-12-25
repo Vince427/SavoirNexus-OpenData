@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1658068
 title: "Ikaruga"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1658068
+published_by: /domains/games/orgs/treasure
+developer: "Treasure"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253750/header.jpg"

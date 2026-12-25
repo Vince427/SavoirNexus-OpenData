@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2443856
+published_by: /domains/games/orgs/virgin-interactive
+developer: "GSC Game World"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/CodenameOutbreakBox.jpg"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q598908
+published_by: /domains/games/orgs/compile
+developer: "Compile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-02-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Aleste_Cover.png"

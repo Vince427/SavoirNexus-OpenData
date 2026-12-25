@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q867999
+published_by: /domains/games/orgs/codemasters
+developer: "MercurySteam"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/24/Clive_Barker_Jericho_Cover.jpg

@@ -8,6 +8,8 @@ genres: [sports]
 genres_source: ["extreme sports video game"]
 coverage_status: heritage
 wikidata_id: Q2828173
+published_by: /domains/games/orgs/bandai-namco
+developer: "Criterion Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Airblade_Coverart.png"

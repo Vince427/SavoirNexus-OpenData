@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q3660479
+developer: "Action Forms"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/80/Carnivores_Ice_Age_cover.jpg"

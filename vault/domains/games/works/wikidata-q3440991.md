@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3440991
 title: "Romance of the Three Kingdoms"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["grand strategy wargame", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q3440991
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/521670/header.jpg"

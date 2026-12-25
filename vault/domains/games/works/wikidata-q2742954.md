@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["ice hockey video game"]
 coverage_status: heritage
 wikidata_id: Q2742954
+published_by: /domains/games/orgs/electronic-arts
+developer: "Park Place Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/NHL_Hockey_Coverart.png"

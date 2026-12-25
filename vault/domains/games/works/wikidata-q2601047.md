@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2601047
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/Final_Fight_3_NA_Cover.png"

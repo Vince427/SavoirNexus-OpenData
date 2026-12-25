@@ -11,6 +11,8 @@ genres_source: ["traditional video game", "chess video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2348788
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/69/Wii_Chess_Coverart.png

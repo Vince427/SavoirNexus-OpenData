@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q914128
+published_by: /domains/games/orgs/atari
+developer: "Perfect Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/05/Discworld_Noir_PC_cover_art.jpg"

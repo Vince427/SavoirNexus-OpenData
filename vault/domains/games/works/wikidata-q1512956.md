@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q1512956
+published_by: /domains/games/orgs/activision
+developer: "Neversoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/THPS4.jpg"

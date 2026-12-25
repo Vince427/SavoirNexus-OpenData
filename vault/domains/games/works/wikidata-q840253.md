@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q840253
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9e/SMTStrangeJourneyJPcover.jpg

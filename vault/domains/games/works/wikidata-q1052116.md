@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q1052116
+published_by: /domains/games/orgs/vivendi-games
+developer: "Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/CrashAndSpyroCovers.png"

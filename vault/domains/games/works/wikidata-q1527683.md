@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1527683
 title: "Indiana Jones et la Machine infernale"
@@ -9,6 +9,8 @@ genres: [action, adventure, puzzle]
 genres_source: ["puzzle video game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1527683
+published_by: /domains/games/orgs/thq
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/904540/header.jpg"

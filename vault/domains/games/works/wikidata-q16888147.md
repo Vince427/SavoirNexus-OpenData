@@ -10,6 +10,8 @@ genres_source: ["first-person shooter", "science fiction video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q16888147
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Halo Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/68/Halo_Guardians.png

@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["adventure video game", "action game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2373154
+published_by: /domains/games/orgs/sega
+developer: "Tectoy"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-08-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7b/Taz_in_Escape_from_Mars.jpg"

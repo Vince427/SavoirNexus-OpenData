@@ -8,6 +8,8 @@ genres: [adventure, fighting]
 genres_source: ["adventure video game", "fighting game"]
 coverage_status: heritage
 wikidata_id: Q610923
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Sonic_Battle_Coverart.png"

@@ -10,6 +10,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2736358
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c3/We_Ski_Coverart.png

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2008751
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Imagineering"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Bartman_Meets_Radioactive_Man_Cover.jpg"

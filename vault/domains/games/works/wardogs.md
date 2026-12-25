@@ -14,6 +14,7 @@ cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/18
 published_by: /domains/games/orgs/team17
 storefronts: [steam]
 wikidata_id: Q138023828
+developer: "Bulkhead"
 metadata_provenance: "Steam Storefront API (App 1867240) & Wikidata (CC0)"
 tags: [jeu, premium, shooter, action, tactical]
 observations:

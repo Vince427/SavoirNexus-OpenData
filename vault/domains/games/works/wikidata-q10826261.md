@@ -11,6 +11,8 @@ genres_source: ["beat 'em up", "stealth game", "action-adventure game", "Christm
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q10826261
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Warner Bros. Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/209000/header.jpg"

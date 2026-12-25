@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q684690
 title: "Un voisin d'enfer ! 2 : En vacances"
@@ -9,6 +9,8 @@ genres: [puzzle, strategy]
 genres_source: ["puzzle video game", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q684690
+published_by: /domains/games/orgs/cinemaware
+developer: "JoWooD Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/260770/header.jpg"

@@ -12,6 +12,7 @@ first_release: 2015-03-10
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg
 published_by: /domains/games/orgs/paradox-interactive
 wikidata_id: Q18149274
+developer: "Colossal Order"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, simulation, management]
 observations:

@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "third-person shooter", "historical video 
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2078645
+published_by: /domains/games/orgs/midway-games
+developer: "Stainless Steel Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3f/RaFCaw-boxart.jpg

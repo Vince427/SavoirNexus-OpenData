@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2423673
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Skate-it-box-cover.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1059847
 title: "Blake Stone: Aliens of Gold"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1059847
+published_by: /domains/games/orgs/3d-realms
+developer: "JAM Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/358190/header.jpg"

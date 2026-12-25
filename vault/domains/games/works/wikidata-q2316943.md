@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2316943
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9c/Tetris_Attack_box_art.png"

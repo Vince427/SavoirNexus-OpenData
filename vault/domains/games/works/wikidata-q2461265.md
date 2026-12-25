@@ -11,6 +11,8 @@ genres_source: ["collectible card video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2461265
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Japan Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/61/The_Eye_of_Judgment_cover.jpg

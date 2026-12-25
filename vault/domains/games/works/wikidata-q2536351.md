@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q2536351
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-08-24
 cover_url: "https://thumb.wikimedia.org/wikipedia/ru/thumb/3/3d/Michael_Jackson%27s_Moonwalker_%28game%29.jpg/500px-Michael_Jackson%27s_Moonwalker_%28game%29.jpg"

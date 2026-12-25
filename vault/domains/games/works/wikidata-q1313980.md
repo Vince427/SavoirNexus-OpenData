@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1313980
+published_by: /domains/games/orgs/williams-electronics
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Ultimate_MK3.png"

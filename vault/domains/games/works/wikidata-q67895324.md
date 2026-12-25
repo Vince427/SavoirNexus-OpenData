@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "dark fantasy video game", "horror video
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q67895324
+developer: "Killmonday Games HB"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-09-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/714120/header.jpg"

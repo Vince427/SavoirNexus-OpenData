@@ -7,6 +7,8 @@ platforms: [arcade, nintendo-switch, retro]
 genres: [sports]
 coverage_status: heritage
 wikidata_id: Q532200
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-05-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Hyper_Sports_Arcade_Flyer.png"

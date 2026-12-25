@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q532912
+published_by: /domains/games/orgs/the-3do-company
+developer: "New World Computing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Heroes_2_cover.jpg"

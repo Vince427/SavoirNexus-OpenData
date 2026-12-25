@@ -8,6 +8,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q945822
+published_by: /domains/games/orgs/electronic-arts
+developer: "Zono"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Aliens_Versus_Predator_Extinction_Cover.jpg"

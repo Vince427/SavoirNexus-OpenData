@@ -10,6 +10,8 @@ genres_source: ["tennis video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2604206
+published_by: /domains/games/orgs/sega
+developer: "Sega AM3"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/54/Virtuatennis3front-1-.jpg

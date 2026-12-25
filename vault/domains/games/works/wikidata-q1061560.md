@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["kart racing game"]
 coverage_status: heritage
 wikidata_id: Q1061560
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-08-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/Supermariokart_box.JPG"

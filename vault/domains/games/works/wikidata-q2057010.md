@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2057010
+published_by: /domains/games/orgs/d3-publisher
+developer: "Monkey Bar Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/36/Ben_10_AF_Wii.jpg

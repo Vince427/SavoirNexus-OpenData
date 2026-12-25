@@ -11,6 +11,7 @@ genres_source: ["simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q65050157
+developer: "ProjectMoon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-12-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/568220/header.jpg"

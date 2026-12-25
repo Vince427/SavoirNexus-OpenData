@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1326987
+published_by: /domains/games/orgs/activision
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/94/Transformers_-_The_Game_Coverart.png

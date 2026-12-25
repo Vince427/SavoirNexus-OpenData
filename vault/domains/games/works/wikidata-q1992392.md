@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "educational video game", "typing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1992392
+published_by: /domains/games/orgs/nintendo
+developer: "Genius Sonority"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-04-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8f/LearnWithPokemon.png

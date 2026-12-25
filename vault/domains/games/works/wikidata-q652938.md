@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q652938
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/Nbalive05_cover.jpg"

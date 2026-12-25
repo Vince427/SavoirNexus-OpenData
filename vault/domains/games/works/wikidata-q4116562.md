@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["action game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q4116562
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/Dead_to_Rights_cover_art.jpg"

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "action-adventure game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q30015130
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal, Ubisoft Toronto, Ubisoft Kyiv"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552520/header.jpg"

@@ -7,6 +7,8 @@ platforms: [arcade, nintendo-switch]
 genres: [sports]
 coverage_status: heritage
 wikidata_id: Q812837
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Beach_Spikers_Coverart.png"

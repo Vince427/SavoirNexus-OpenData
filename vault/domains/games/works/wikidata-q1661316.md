@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1661316
 title: "Indiana Jones et le Tombeau de l'empereur"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1661316
+published_by: /domains/games/orgs/lucasarts
+developer: "The Collective"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/560430/header.jpg"

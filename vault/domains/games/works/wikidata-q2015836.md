@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2015836
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Sculptured Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/RITCcover.jpg"

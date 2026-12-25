@@ -7,6 +7,7 @@ platforms: [pc]
 genres: [strategy]
 coverage_status: heritage
 wikidata_id: Q1216490
+developer: "Haemimont Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/433290/header.jpg"

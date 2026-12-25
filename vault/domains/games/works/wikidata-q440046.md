@@ -9,6 +9,8 @@ genres: [action, adventure, hack-and-slash]
 genres_source: ["action-adventure game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q440046
+published_by: /domains/games/orgs/electronic-arts
+developer: "Visceral Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Rotkboxart2.jpg"

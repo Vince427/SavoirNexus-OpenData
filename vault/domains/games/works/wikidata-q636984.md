@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q636984
+developer: "Bennett Foddy"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-01
 cover_url: https://upload.wikimedia.org/wikipedia/commons/c/ca/QWOP_screenshot.jpg

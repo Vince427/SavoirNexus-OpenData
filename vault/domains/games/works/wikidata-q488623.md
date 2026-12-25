@@ -11,6 +11,7 @@ genres_source: ["role-playing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q488623
+published_by: /domains/games/orgs/gameforge
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-01
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Int_4Story_1367x680_Logo.jpg/960px-Int_4Story_1367x680_Logo.jpg

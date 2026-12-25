@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q4992301
+published_by: /domains/games/orgs/mindscape
+developer: "Mindscape"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Lego-island.jpg"

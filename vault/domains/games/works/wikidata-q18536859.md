@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18536859
+published_by: /domains/games/orgs/nintendo
+developer: "Grezzo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d1/Majora%27s_Mask_3D_cover.png

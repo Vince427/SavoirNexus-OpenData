@@ -9,6 +9,8 @@ genres: [action, puzzle]
 genres_source: ["puzzle video game", "action game"]
 coverage_status: heritage
 wikidata_id: Q1137071
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/11/Exit-cover.jpg"

@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [platformer]
 coverage_status: heritage
 wikidata_id: Q2704951
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/Radical-rescue-gameboy-cover-art.jpg"

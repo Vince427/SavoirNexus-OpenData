@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2629901
+published_by: /domains/games/orgs/square-enix
+developer: "indieszero"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-02-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f4/Theatrhythm.png

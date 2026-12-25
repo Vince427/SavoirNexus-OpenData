@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q220174
+published_by: /domains/games/orgs/gremlin-interactive
+developer: "Gremlin Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/Zool_cover.jpg"

@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q20647705
+developer: "Netmarble"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-04-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/38/Marvel_Future_Fight_loading_screen.jpg

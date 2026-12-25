@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1450279
 title: "Flying Shark"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q1450279
+published_by: /domains/games/orgs/taito
+developer: "Toaplan, Software Creations, Bitwave Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-03-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2022990/header.jpg"

@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q1439706
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-08-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/FamicomWarsbox.png"

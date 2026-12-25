@@ -12,6 +12,7 @@ first_release: 2019-03-08
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg
 published_by: /domains/games/orgs/capcom
 wikidata_id: Q55076932
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, hack-and-slash]
 observations:

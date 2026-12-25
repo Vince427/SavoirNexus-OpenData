@@ -11,6 +11,8 @@ genres_source: ["simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3281060
+published_by: /domains/games/orgs/marvelous
+developer: "Neverland"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/45/Rune_Factory_2_-_A_Fantasy_Harvest_Moon_Coverart.png

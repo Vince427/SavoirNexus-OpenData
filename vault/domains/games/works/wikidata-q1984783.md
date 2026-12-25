@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1984783
+published_by: /domains/games/orgs/electronic-arts
+developer: "Argonaut Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/Bionicle_Coverart.png"

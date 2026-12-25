@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q98819629
+published_by: /domains/games/orgs/devolver-digital
+developer: "Flying Wild Hog"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2022-03-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1036890/header.jpg"

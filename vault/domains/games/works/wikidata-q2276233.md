@@ -11,6 +11,8 @@ genres_source: ["platformer", "Metroidvania", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2276233
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Chair Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-08-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f8/Shadow_Complex_cover.jpg

@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game", "crossover fiction", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q2710857
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-07-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/Saturn_Bomberman_cover_art.png"

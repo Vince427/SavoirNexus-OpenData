@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3493437
+published_by: /domains/games/orgs/ljn
+developer: "Bits Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a1/Spiderman_return_of_the_sinister_six_NES.jpg"

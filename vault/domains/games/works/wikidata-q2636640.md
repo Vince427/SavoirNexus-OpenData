@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q2636640
+published_by: /domains/games/orgs/thq
+developer: "Anchor Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e5/WWE_RAW_Coverart.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20856979
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-11-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/23/Monster_hunter_generations_cover_art.jpg

@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17168217
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Planning & Development, PlatinumGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-04-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0a/Star_Fox_Zero.jpg

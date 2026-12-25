@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2521841
+published_by: /domains/games/orgs/origin-systems
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4a/Ultima_6_cover.png"

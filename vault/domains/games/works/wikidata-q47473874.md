@@ -9,6 +9,7 @@ genres_source: ["role-playing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q47473874
+developer: "Jam City"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-04-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0d/Cover_art_for_Hogwarts_Mystery_video_game.jpg

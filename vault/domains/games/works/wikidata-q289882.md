@@ -9,6 +9,8 @@ genres: [action, party, platformer]
 genres_source: ["action game", "platformer", "party video game", "arcade"]
 coverage_status: heritage
 wikidata_id: Q289882
+published_by: /domains/games/orgs/sega
+developer: "Amusement Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/96/Super_Monkey_Ball_Coverart.png"

@@ -9,6 +9,7 @@ genres: [action, shooter]
 genres_source: ["first-person shooter", "action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q160083
+developer: ".theprodukkt, Farbrausch"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/.kkrieger_title_screen.jpg/500px-.kkrieger_title_screen.jpg"

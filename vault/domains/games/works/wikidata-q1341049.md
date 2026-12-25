@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1341049
+published_by: /domains/games/orgs/electronic-arts
+developer: "Eden Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/Need_for_Speed_-_Porsche_Unleashed_Coverart.png"

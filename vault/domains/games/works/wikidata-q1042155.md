@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1042155
+published_by: /domains/games/orgs/team-shanghai-alice
+developer: "Team Shanghai Alice"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/59/Th08cover.jpg"

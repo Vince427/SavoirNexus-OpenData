@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2458046
+developer: "Gamelab"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0e/Diner_Dash_box_art.png"

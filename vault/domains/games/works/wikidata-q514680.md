@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q514680
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Blue Byte"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Battle_Isle_cover.jpg"

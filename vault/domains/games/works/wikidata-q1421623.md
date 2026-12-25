@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1421623
+published_by: /domains/games/orgs/microprose
+developer: "MicroProse"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/Stunt_Car_Racer_Coverart.png"

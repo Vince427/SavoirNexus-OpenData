@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q846818
+published_by: /domains/games/orgs/thq
+developer: "Incinerator Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/13/SpongeBob_SquarePants_featuring_Nicktoons_-_Globs_of_Doom_Coverart.png

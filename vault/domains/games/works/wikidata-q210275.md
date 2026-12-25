@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "action role-playing game", "science fic
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q210275
+published_by: /domains/games/orgs/activision
+developer: "Bungie"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/06/Destiny_XBO.jpg

@@ -11,6 +11,8 @@ genres_source: ["life simulation game", "social simulation game", "video game wi
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q185482
+published_by: /domains/games/orgs/electronic-arts
+developer: "The Sims Studio, Edge of Reality, EA Mobile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/47890/header.jpg"

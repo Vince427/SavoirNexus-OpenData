@@ -8,6 +8,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2137362
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Atomic Planet Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Jackie_Chan_Adventures_Ps2.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q240143
 title: "Maniac Mansion"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q240143
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-10-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/529890/header.jpg"

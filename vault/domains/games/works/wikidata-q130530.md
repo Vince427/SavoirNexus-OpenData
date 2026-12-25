@@ -10,6 +10,7 @@ genres_source: ["first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q130530
+published_by: /domains/games/orgs/tencent
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-09-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/95/Call_Of_Duty_Online_Logo.png

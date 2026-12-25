@@ -11,6 +11,7 @@ genres_source: ["turn-based strategy video game", "card video game", "fantasy vi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17724
+developer: "Apus Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22500/header.jpg"

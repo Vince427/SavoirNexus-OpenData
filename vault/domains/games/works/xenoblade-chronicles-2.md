@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: xenoblade-chronicles-2
 title: "Xenoblade Chronicles 2"
@@ -12,6 +12,7 @@ coverage_status: audited
 first_release: 2017-12-01
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q28312052
+developer: "Monolith Soft Inc."
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg]
 observations:

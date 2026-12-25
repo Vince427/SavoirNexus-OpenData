@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1142419
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/37/Crystal_Warriors_Cover.JPG"

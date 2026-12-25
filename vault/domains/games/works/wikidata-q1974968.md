@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1974968
 title: "Postal²"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter", "self-reflexive video game", "parody video game", "satirical video game", "black comedy video game"]
 coverage_status: heritage
 wikidata_id: Q1974968
+developer: "Running with Scissors"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/223470/header.jpg"

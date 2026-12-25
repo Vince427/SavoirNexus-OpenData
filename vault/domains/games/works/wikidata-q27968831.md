@@ -10,6 +10,8 @@ genres_source: ["first-person shooter", "survival horror", "arcade"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q27968831
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Supermassive Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-10-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/43/UDRushofBlood.png

@@ -10,6 +10,8 @@ genres_source: ["puzzle video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q18822287
+published_by: /domains/games/orgs/nintendo
+developer: "Genius Sonority"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-02-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/42/PokemonF2PShuffle_Logo.jpg

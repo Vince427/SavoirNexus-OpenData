@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q54304
+published_by: /domains/games/orgs/lucasarts
+developer: "Factor 5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/Star_Wars_Rogue_Squadron_III_-_Rebel_Strike_Coverart.png"

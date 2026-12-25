@@ -10,6 +10,8 @@ genres_source: ["platformer", "endless runner game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30325583
+published_by: /domains/games/orgs/gameloft
+developer: "Sonic Team, Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-08-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/af/Sonic_Runners_Adventure_logo.jpg

@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2502055
+published_by: /domains/games/orgs/remedy-entertainment
+developer: "Remedy Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-02-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/202750/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2314853
 title: "Midnight Club II"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "arcade"]
 coverage_status: heritage
 wikidata_id: Q2314853
+published_by: /domains/games/orgs/rockstar-games
+developer: "Rockstar San Diego"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12160/header.jpg"

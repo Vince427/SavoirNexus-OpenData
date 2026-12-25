@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q1089214
+published_by: /domains/games/orgs/electronic-arts
+developer: "Brent Iverson"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/91/Chuck_Yeager%27s_Air_Combat_box_scan.jpg"

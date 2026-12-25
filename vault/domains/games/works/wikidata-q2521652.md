@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2521652
+published_by: /domains/games/orgs/philips
+developer: "Category:Viridis Corporation games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Zeldasadventure_packaging.jpg"

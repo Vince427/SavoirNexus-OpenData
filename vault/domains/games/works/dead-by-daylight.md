@@ -12,6 +12,7 @@ first_release: 2016-06-14
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg
 published_by: /domains/games/orgs/behaviour-interactive
 wikidata_id: Q24514682
+developer: "Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "DBD"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2655540
 title: "Worms Blast"
@@ -9,6 +9,8 @@ genres: [action, puzzle]
 genres_source: ["puzzle video game", "action game"]
 coverage_status: heritage
 wikidata_id: Q2655540
+published_by: /domains/games/orgs/ubisoft
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70650/header.jpg"

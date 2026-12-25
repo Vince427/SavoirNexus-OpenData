@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q1050284
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/RECV_boxart.jpg"

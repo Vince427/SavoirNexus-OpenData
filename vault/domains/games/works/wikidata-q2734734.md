@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2734734
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Artoon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-07
 cover_url: "https://upload.wikimedia.org/wikipedia/commons/d/de/Blinx_the_Time_Sweeper.png"

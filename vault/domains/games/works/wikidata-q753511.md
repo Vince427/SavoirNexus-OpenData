@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "role-playing video game", "science fict
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q753511
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238020/header.jpg"

@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q639840
+published_by: /domains/games/orgs/takara
+developer: "Hasbro Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Transformers_-_Beast_Wars_Coverart.jpg"

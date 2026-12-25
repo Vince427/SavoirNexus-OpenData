@@ -11,6 +11,7 @@ genres_source: ["sports video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1638636
+published_by: /domains/games/orgs/inxile-entertainment
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/25/Line_Rider_Beta_2.PNG

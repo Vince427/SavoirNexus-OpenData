@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["action game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q798519
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/MissionImpossibleNESBoxart.jpg"

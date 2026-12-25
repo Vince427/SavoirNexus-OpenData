@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2731304
+published_by: /domains/games/orgs/d3-publisher
+developer: "Sandlot"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/15/Earth_defense_force_2017_box_art.jpg

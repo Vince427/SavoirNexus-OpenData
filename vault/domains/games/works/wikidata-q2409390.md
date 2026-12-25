@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2409390
+published_by: /domains/games/orgs/nintendo
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2f/Mario_Superstar_Baseball.jpg"

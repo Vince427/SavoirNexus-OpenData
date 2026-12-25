@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3177589
+published_by: /domains/games/orgs/sega
+developer: "Backbone Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-16
 cover_url: https://thumb.wikimedia.org/wikipedia/fr/thumb/5/50/Sega_Mega_Drive_Collection_Logo.jpg/960px-Sega_Mega_Drive_Collection_Logo.jpg

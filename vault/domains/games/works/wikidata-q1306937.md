@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1306937
+published_by: /domains/games/orgs/electronic-arts
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Ultima_IX_-_Ascension_Coverart.png"

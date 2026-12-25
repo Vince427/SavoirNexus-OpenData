@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2483051
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-07-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bd/Ace_Attorney_5_cover.jpg

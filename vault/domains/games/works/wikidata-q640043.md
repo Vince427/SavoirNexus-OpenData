@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q640043
+developer: "Massachusetts Institute of Technology"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-10
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/EyeWire-Logo-Blue.png/960px-EyeWire-Logo-Blue.png

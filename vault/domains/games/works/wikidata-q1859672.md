@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "video game with LGBT character", "po
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1859672
+published_by: /domains/games/orgs/sega
+developer: "tri-Ace"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/645730/header.jpg"

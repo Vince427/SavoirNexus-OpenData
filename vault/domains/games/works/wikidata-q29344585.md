@@ -11,6 +11,8 @@ genres_source: ["graphic adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q29344585
+published_by: /domains/games/orgs/telltale-games
+developer: "Telltale Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-04-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/579950/header.jpg"

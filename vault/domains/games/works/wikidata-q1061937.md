@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "cyberpunk video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1061937
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Shin_Megami_Tensei_The_First.jpg"

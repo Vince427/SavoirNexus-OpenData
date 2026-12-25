@@ -9,6 +9,8 @@ genres: [action, adventure, hack-and-slash]
 genres_source: ["action-adventure game", "hack and slash", "dark fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q1132810
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-03-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f3/Oni2box.jpg"

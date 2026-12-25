@@ -11,6 +11,7 @@ genres_source: ["horror video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q65051470
+developer: "DVloper"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/962400/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2679211
 title: "8 Eyes"
@@ -9,6 +9,7 @@ genres: [action, adventure, platformer]
 genres_source: ["action game", "adventure video game", "action-adventure game", "platformer", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2679211
+developer: "Thinking Rabbit"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-09-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1136080/header.jpg"

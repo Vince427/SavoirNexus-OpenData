@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q220365
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Jawbreaker"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Need_for_Speed_Most_Wanted_Box_Art.jpg"

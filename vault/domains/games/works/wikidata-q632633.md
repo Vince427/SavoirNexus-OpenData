@@ -11,6 +11,8 @@ genres_source: ["beat 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q632633
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/be/KensRage2.jpg

@@ -11,6 +11,8 @@ genres_source: ["post-apocalyptic fiction", "visual novel", "post-apocalyptic vi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q26913032
+published_by: /domains/games/orgs/visual-arts
+developer: "Key"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-09-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/421660/header.jpg"

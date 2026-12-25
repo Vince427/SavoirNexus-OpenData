@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "god game", "city-building game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q343033
+published_by: /domains/games/orgs/square-enix
+developer: "Quintet"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/42/ActRaiser_Coverart.png"

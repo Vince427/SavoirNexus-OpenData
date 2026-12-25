@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q97440998
+published_by: /domains/games/orgs/team17
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-12-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1186040/header.jpg"

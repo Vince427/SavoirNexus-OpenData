@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2761773
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-08-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/ce/CastlevaniaHarmonyofDespair.png

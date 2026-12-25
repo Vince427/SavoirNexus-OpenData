@@ -8,6 +8,7 @@ genres: [action, adventure, simulation]
 genres_source: ["action-adventure game", "walking simulator"]
 coverage_status: heritage
 wikidata_id: Q845417
+developer: "Asmik Ace Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/LSD_Coverart.png"

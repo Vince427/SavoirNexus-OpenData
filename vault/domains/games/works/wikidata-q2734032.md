@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2734032
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0d/Ace_Attorney_Investigations_Miles_Edgeworth_Game_Cover.jpg

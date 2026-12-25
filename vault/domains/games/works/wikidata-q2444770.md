@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2444770
+published_by: /domains/games/orgs/bandai-namco
+developer: "Spike"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d5/Dragon_Ball_Raging_Blast.PNG

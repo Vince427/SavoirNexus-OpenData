@@ -9,6 +9,7 @@ genres: [action]
 genres_source: ["action game", "run and gun"]
 coverage_status: heritage
 wikidata_id: Q2331168
+published_by: /domains/games/orgs/ocean-software
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/Rambo_Ocean_Software_cover.jpg"

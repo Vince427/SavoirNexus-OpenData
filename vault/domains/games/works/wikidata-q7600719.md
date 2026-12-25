@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q7600719
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Star_Force_arcadeflyer.png"

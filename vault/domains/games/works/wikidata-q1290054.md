@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1290054
+published_by: /domains/games/orgs/dotemu
+developer: "Seibu Kaihatsu"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/Raiden_arcadeflyer.png"

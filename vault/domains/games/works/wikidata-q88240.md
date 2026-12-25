@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "skateboarding video game"]
 coverage_status: heritage
 wikidata_id: Q88240
+published_by: /domains/games/orgs/us-gold
+developer: "Atari Games, Tiertex Design Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/720-arcadegame.jpg"

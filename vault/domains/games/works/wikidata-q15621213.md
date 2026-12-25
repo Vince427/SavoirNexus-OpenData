@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15621213
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f2/2014_FIFA_World_Cup_Brazil_game.jpg

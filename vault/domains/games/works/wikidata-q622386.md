@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["crossover fiction", "mascot racer", "racing video game"]
 coverage_status: heritage
 wikidata_id: Q622386
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Konami_Krazy_Racers_box.jpg"

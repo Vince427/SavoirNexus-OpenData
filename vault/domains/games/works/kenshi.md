@@ -12,6 +12,7 @@ first_release: 2018-12-06
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233860/header.jpg
 published_by: /domains/games/orgs/lofi-games
 wikidata_id: Q60770258
+developer: "Lo-Fi Games"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg, sandbox, strategy]
 observations:

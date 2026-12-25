@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2266449
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/96/Cadash_Arcade_Flyer.png"

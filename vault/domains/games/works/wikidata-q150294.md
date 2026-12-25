@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q150294
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Mortal_Kombat_cover.JPG"

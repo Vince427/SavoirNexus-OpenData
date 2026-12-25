@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2602179
+published_by: /domains/games/orgs/atari
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Duke_Nukem_Zero_Hour_box.jpg"

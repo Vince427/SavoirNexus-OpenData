@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "action-adventure game", "beat 'em up", 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1093923
+published_by: /domains/games/orgs/activision
+developer: "Next Level Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Spider-Man_Friend_or_Foe_cover.jpg

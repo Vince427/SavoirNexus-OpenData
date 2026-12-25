@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1166216
+published_by: /domains/games/orgs/activision
+developer: "N3V Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Dark_Reign_-_The_Future_of_War_Coverart.png"

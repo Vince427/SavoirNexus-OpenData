@@ -11,6 +11,8 @@ genres_source: ["simulation video game", "role-playing video game", "action role
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7379808
+published_by: /domains/games/orgs/marvelous
+developer: "Neverland"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-07-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/30/Rune_Factory_4_Box_Art.jpg

@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q5054224
+published_by: /domains/games/orgs/electronic-arts
+developer: "Magic Pockets"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Catwoman_Box_Art.jpg"

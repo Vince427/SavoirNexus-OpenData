@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q912286
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Nesopen.jpg"

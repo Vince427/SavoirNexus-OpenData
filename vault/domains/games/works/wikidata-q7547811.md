@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "stealth game", "tactical shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7547811
+published_by: /domains/games/orgs/rebellion-developments
+developer: "Rebellion Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-07-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238090/header.jpg"

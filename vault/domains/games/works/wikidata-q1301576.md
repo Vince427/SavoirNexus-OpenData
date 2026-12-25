@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "real-time tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1301576
+published_by: /domains/games/orgs/ubisoft
+developer: "Best Way"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-09-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289300/header.jpg"

@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel", "eroge"]
 coverage_status: heritage
 wikidata_id: Q1131234
+published_by: /domains/games/orgs/mangagamer
+developer: "Navel"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Soullink_Cover_PremiumBox.jpg"

@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18646472
+published_by: /domains/games/orgs/bandai-namco
+developer: "CyberConnect2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b6/JoJo_Eyes_of_Heaven.jpg

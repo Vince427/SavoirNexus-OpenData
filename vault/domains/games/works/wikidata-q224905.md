@@ -7,6 +7,8 @@ platforms: [nintendo-switch, pc, retro]
 genres: [puzzle]
 coverage_status: heritage
 wikidata_id: Q224905
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Samegame-macos9.png/500px-Samegame-macos9.png"

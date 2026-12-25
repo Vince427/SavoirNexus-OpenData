@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2440904
+published_by: /domains/games/orgs/hudson-soft
+developer: "Produce!"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/74/Super_Adventure_Island_Coverart.png"

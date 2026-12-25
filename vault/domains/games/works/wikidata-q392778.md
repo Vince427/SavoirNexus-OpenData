@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q392778
+published_by: /domains/games/orgs/electronic-arts
+developer: "Visceral Games, Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/James_Bond_007_-_Agent_Under_Fire_Coverart.png"

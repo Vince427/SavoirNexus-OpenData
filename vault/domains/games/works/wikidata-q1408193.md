@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1408193
+published_by: /domains/games/orgs/ascii-corporation
+developer: "ASCII Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-11-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/SNES_Ardy_Lightfoot_cover_art.jpg"

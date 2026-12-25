@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4794331
+published_by: /domains/games/orgs/electronic-arts
+developer: "Visceral Games, EA Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c4/ArmyOfTwo3.jpg

@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "space opera video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1788949
+published_by: /domains/games/orgs/stardock
+developer: "Ironclad Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201290/header.jpg"

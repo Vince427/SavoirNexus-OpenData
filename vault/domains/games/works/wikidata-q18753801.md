@@ -10,6 +10,8 @@ genres_source: ["racing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q18753801
+published_by: /domains/games/orgs/electronic-arts
+developer: "Firemonkeys Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-09-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/10/Need_for_Speed_No_Limits_cover_art.jpg

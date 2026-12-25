@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q605842
 title: "Zuma"
@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game", "tile-matching video game", "Puzz Loop clone"]
 coverage_status: heritage
 wikidata_id: Q605842
+published_by: /domains/games/orgs/popcap-games
+developer: "Oberon Media, PopCap Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3330/header.jpg"

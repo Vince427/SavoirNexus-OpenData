@@ -11,6 +11,8 @@ genres_source: ["space opera video game", "action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2602138
+published_by: /domains/games/orgs/square-enix
+developer: "tri-Ace"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-02-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/609150/header.jpg"

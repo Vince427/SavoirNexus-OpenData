@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3808860
+developer: "Stainless Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-05-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/249380/header.jpg"

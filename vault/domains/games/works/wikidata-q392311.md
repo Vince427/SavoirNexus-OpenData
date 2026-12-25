@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q392311
+published_by: /domains/games/orgs/konami
+developer: "Zombie Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/84/Saw_Box_Art_6.JPG

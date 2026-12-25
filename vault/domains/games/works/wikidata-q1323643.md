@@ -11,6 +11,8 @@ genres_source: ["visual novel", "harem", "eroge"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1323643
+published_by: /domains/games/orgs/august
+developer: "August"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/25/Fortune_Arterial_game_cover.jpg

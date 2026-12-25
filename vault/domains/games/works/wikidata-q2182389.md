@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q2182389
+published_by: /domains/games/orgs/sega
+developer: "WARP"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Enemy_Zero_cover.jpg"

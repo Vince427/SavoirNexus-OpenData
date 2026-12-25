@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "mascot racer"]
 coverage_status: heritage
 wikidata_id: Q2181182
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/Karbox.jpg"

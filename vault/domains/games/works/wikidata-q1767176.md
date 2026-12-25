@@ -7,6 +7,8 @@ platforms: [nintendo-switch, pc, retro]
 genres: [strategy]
 coverage_status: heritage
 wikidata_id: Q1767176
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis, Full Fat"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d4/SimCity_2000_Coverart.png"

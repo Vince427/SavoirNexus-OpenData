@@ -11,6 +11,8 @@ genres_source: ["construction and management simulation"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5676815
+published_by: /domains/games/orgs/marvelous
+developer: "Marvelous Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0b/Harvest_Moon_Hero_of_Leaf_Valley_Cover.jpg

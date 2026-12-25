@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2575214
+published_by: /domains/games/orgs/nintendo
+developer: "Namco, Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-19
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Mario_Kart_Arcade_GP_cabinet.jpg/500px-Mario_Kart_Arcade_GP_cabinet.jpg"

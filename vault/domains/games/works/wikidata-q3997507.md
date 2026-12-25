@@ -9,6 +9,8 @@ genres: [platformer, shooter]
 genres_source: ["platformer", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3997507
+published_by: /domains/games/orgs/ocean-software
+developer: "Denton Designs"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/90/Transformers_1986_video_game_cover_art.jpg"

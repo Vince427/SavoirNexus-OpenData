@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q55219
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Star_Wars_Bounty_Hunter_PS2.JPG"

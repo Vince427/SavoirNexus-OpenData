@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1765733
+published_by: /domains/games/orgs/nintendo
+developer: "Retro Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg"

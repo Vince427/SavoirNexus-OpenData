@@ -9,6 +9,7 @@ genres: [simulation]
 genres_source: ["simulation video game", "flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q1520905
+developer: "Laminar Research"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/RV-10_Appleton_Airport_in_X-Plane_12.png"

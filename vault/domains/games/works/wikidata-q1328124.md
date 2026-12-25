@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1328124
+published_by: /domains/games/orgs/nintendo
+developer: "Tose Co., Bullet-Proof Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/YoshisCookieSNESBoxArt.jpg"

@@ -10,6 +10,8 @@ genres_source: ["action-adventure game", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28088198
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Naughty Dog"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-08-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/85/Uncharted_The_Lost_Legacy_box_artwork_%28fair_use%29.jpg

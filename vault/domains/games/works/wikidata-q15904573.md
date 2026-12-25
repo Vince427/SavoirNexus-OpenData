@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15904573
+published_by: /domains/games/orgs/warner-bros-games
+developer: "TT Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-02-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/267530/header.jpg"

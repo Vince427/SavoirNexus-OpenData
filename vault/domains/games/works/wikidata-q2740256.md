@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2740256
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/World_Of_Illusion_box_art.jpg"

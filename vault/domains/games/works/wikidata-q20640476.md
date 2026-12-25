@@ -11,6 +11,7 @@ genres_source: ["action game", "shooter game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q20640476
+developer: "Pixonic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/767560/header.jpg"

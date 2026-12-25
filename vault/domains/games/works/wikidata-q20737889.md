@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20737889
+published_by: /domains/games/orgs/2k
+developer: "Hangar 13, 2K Czech, Aspyr"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-10-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg"

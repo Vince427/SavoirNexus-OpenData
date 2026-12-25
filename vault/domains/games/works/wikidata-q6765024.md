@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q6765024
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Technology"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-05-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/52/Mario_and_Donkey_Kong_Minis_on_the_Move.png

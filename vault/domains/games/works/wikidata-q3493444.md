@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q3493444
+published_by: /domains/games/orgs/activision
+developer: "Torus Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-05-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/Spider-Man_2_-_The_Sinister_Six_Coverart.png"

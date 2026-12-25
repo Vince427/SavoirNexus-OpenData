@@ -11,6 +11,7 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2447113
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/55/Dragon_Ball_Z_Burst_Limit.jpg

@@ -11,6 +11,8 @@ genres_source: ["visual novel", "otome game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q182409
+published_by: /domains/games/orgs/idea-factory
+developer: "Otomate"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-08-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359390/header.jpg"

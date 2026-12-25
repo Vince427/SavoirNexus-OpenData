@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "third-person shooter", "tactical shoote
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q590516
+published_by: /domains/games/orgs/505-games
+developer: "Bohemia Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2780/header.jpg"

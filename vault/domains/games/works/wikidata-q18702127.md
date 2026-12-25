@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18702127
+published_by: /domains/games/orgs/atlus
+developer: "Spike Chunsoft, Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-03-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/92/Etrian_Mystery_Dungeon.jpg

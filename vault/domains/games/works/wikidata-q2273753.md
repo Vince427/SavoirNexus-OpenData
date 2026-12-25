@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2273753
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/Kirbys-dream-land-2-gameboy-boxart.png"

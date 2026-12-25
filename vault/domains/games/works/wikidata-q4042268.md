@@ -9,6 +9,8 @@ genres: [action, adventure, hack-and-slash]
 genres_source: ["action-adventure game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q4042268
+published_by: /domains/games/orgs/playlogic-entertainment
+developer: "Cauldron"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/Knights_of_the_Temple_II.jpg"

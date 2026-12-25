@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2339021
+published_by: /domains/games/orgs/strategy-first
+developer: "Team6 Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-12-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201510/header.jpg"

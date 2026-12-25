@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2119476
 title: "Titanic : Une aventure hors du temps"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2119476
+developer: "Cyberflix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/785480/header.jpg"

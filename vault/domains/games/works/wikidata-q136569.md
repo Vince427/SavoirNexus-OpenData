@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game", "game creation system"]
 coverage_status: heritage
 wikidata_id: Q136569
+published_by: /domains/games/orgs/epic-games
+developer: "Tim Sweeney"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/ZZT_Title_screen.gif/500px-ZZT_Title_screen.gif"

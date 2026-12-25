@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2099451
+published_by: /domains/games/orgs/activision
+developer: "Midway Studios – Los Angeles"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/X-Men_-_Next_Dimension_Coverart.jpg"

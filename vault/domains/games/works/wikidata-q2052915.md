@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "yuri game", "LGBT-themed video game", "video game with LGBT character", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2052915
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Kronos Digital Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Fear_effect_2.jpg"

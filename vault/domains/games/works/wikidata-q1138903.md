@@ -11,6 +11,8 @@ genres_source: ["action game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1138903
+published_by: /domains/games/orgs/sega
+developer: "Sega Studios San Francisco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-04-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/be/Iron_Man_2_video_game_cover_art.png

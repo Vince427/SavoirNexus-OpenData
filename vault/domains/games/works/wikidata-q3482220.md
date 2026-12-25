@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q3482220
+published_by: /domains/games/orgs/sega
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/Shining_Force_CD.jpg"

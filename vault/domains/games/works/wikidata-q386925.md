@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q386925
+developer: "Seibu Kaihatsu"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a4/Empire_City_1931_Flyer.png"

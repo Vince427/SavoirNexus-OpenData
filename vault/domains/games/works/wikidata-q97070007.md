@@ -9,6 +9,8 @@ genres_source: ["action game", "endless runner game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q97070007
+published_by: /domains/games/orgs/activision
+developer: "King"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-03-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/13/Crash_Bandicoot_On_the_Run.jpg

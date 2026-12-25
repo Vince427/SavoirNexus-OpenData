@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q2569478
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Aw2box.jpg"

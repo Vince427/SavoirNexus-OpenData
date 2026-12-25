@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q672303
 title: "Chrome"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q672303
+published_by: /domains/games/orgs/strategy-first
+developer: "Techland"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/46420/header.jpg"

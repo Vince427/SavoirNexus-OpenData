@@ -10,6 +10,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q576602
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Bizarre Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/88/PGR4boxart.jpg

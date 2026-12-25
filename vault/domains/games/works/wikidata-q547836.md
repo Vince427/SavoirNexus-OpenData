@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q547836
+published_by: /domains/games/orgs/electronic-arts
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9b/SimCity_Creator_Wii_Game_Cover_Art.jpg

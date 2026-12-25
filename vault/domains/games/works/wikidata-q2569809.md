@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q2569809
+published_by: /domains/games/orgs/vivendi-games
+developer: "Backbone Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ad/Spyro_Attack_of_the_Rhynocs_cover.jpg"

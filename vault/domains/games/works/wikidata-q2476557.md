@@ -7,6 +7,7 @@ platforms: [pc]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q2476557
+developer: "Asmik Ace Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/WCW_vs._the_World.jpg"

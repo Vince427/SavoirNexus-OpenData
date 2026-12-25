@@ -12,6 +12,7 @@ first_release: 2023-04-28
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg
 published_by: /domains/games/orgs/electronic-arts
 wikidata_id: Q112704136
+developer: "Respawn Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 observations:

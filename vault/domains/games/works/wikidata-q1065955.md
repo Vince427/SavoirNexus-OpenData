@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1065955
 title: "Starship Titanic"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1065955
+published_by: /domains/games/orgs/simon-and-schuster
+developer: "The Digital Village, Simon & Schuster"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/467290/header.jpg"

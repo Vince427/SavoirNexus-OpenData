@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1979142
 title: "Light Crusader : Le Mystère de Green Rod"
@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1979142
+published_by: /domains/games/orgs/sega
+developer: "Treasure"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-05-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71119/header.jpg"

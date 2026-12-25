@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3071624
+published_by: /domains/games/orgs/snk
+developer: "SNK, VICCOM"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Fight_Fever_arcade_flyer.jpg"

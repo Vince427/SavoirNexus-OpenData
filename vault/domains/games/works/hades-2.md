@@ -14,6 +14,7 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/11
 published_by: /domains/games/orgs/supergiant-games
 storefronts: [steam, epic, nintendo-eshop, psn, xbox-store]
 wikidata_id: Q115641620
+developer: "Supergiant Games"
 metadata_provenance: "Wikidata (CC0) / Steam Storefront API (App 1145350)"
 tags: [jeu, premium, action, rpg]
 observations:

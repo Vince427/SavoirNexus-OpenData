@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "point-and-click adventure", "graphic adven
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q745374
+published_by: /domains/games/orgs/amanita-design
+developer: "Amanita Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-04-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/207690/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q898171
 title: "Gorky 17"
@@ -9,6 +9,7 @@ genres: [rpg]
 genres_source: ["biopunk", "post-apocalyptic video game", "tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q898171
+developer: "Metropolis Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253920/header.jpg"

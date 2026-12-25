@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2698563
+published_by: /domains/games/orgs/nintendo
+developer: "Intelligent Systems, Alvion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9b/Fire_Emblem_DS.jpg

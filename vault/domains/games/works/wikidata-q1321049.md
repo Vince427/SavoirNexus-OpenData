@@ -11,6 +11,8 @@ genres_source: ["space flight simulation game", "science fiction video game", "s
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1321049
+published_by: /domains/games/orgs/deep-silver
+developer: "Egosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2820/header.jpg"

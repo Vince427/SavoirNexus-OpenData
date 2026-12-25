@@ -10,6 +10,8 @@ genres_source: ["fighting game", "crossover fiction", "video game with LGBT char
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q338486
+published_by: /domains/games/orgs/capcom
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/209120/header.jpg"

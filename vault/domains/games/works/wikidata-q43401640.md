@@ -9,6 +9,8 @@ genres_source: ["puzzle video game", "match-three video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q43401640
+published_by: /domains/games/orgs/playrix
+developer: "Playrix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-07-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/cd/Gardenscapes_icon.png

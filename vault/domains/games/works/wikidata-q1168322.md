@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q1168322
+published_by: /domains/games/orgs/electronic-arts
+developer: "Image Space Incorporated"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-09-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b0/EA_Sports_F1_2001_PS2_Cover.jpg"

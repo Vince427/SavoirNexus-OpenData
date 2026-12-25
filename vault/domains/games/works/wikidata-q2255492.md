@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "2D platform game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2255492
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242550/header.jpg"

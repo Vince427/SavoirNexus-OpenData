@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q840699
+published_by: /domains/games/orgs/konami
+developer: "Climax Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/86/Silent_Hill_Origins.jpg

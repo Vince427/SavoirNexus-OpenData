@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2550114
+published_by: /domains/games/orgs/valve
+developer: "PopCap Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3480/header.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q1072051
+published_by: /domains/games/orgs/nintendo
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c3/DK_Country_2.jpg"

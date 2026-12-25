@@ -12,6 +12,7 @@ first_release: 2019-01-23
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg
 published_by: /domains/games/orgs/mega-crit
 wikidata_id: Q48078440
+developer: "Mega Crit"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "StS"

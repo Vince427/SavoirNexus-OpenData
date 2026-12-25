@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18928705
+published_by: /domains/games/orgs/playism
+developer: "Pixel Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-05-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292500/header.jpg"

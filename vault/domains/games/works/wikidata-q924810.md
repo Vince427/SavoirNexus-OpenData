@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q924810
+published_by: /domains/games/orgs/sega
+developer: "Treasure"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2b/Bleach_The_Blade_of_Fate_cover.png

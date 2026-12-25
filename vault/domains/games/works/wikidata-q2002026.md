@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["side-scrolling video game", "action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2002026
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "Orange Games, Epic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Jazz_Jackrabbit_2.PNG"

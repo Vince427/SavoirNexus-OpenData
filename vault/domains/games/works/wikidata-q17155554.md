@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q17155554
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris, Ubisoft Milan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/17/Just_Dance_Now_cover.jpg

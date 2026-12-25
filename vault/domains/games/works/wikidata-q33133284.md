@@ -9,6 +9,8 @@ genres_source: ["puzzle video game", "gacha game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q33133284
+published_by: /domains/games/orgs/rovio-entertainment
+developer: "Chimera Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-06-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7e/Angry_Birds_Evolution_Poster.jpg

@@ -12,6 +12,7 @@ first_release: 2011-11-11
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/72850/header.jpg
 published_by: /domains/games/orgs/bethesda
 wikidata_id: Q323862
+developer: "Bethesda Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "TES V"

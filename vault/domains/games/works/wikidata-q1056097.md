@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1056097
+published_by: /domains/games/orgs/banpresto
+developer: "Banpresto"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-08
 cover_url: "https://upload.wikimedia.org/wikipedia/it/3/32/Super_Robot_Wars_D.jpg"

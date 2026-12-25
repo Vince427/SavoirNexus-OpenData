@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q285208
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Bend Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-04
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Syphon_Filter_The_Omega_Strain.jpg"

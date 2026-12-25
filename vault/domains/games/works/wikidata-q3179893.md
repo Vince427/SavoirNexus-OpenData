@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q3179893
+published_by: /domains/games/orgs/electronic-arts
+developer: "nStigate Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Marvel_Nemesis.jpg"

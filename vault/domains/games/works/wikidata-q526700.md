@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["science fiction video game", "platformer", "cyberpunk video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q526700
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Naughty Dog"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/JakIIbox.jpg"

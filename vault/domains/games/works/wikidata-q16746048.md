@@ -11,6 +11,7 @@ genres_source: ["role-playing video game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16746048
+published_by: /domains/games/orgs/bandai-namco
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638650/header.jpg"

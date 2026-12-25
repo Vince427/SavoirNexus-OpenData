@@ -11,6 +11,8 @@ genres_source: ["visual novel", "eroge"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q911998
+published_by: /domains/games/orgs/sekai-project
+developer: "Akabeisoft2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-05-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377670/header.jpg"

@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1083081
+published_by: /domains/games/orgs/the-3do-company
+developer: "New World Computing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/MightAndMagic7Box.jpg"

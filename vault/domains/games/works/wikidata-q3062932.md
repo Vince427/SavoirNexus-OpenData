@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3062932
+published_by: /domains/games/orgs/sega
+developer: "Amusement Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/F-Zero_GX_box_artwork.png"

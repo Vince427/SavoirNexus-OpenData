@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1314174
+published_by: /domains/games/orgs/thq
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a9/SmackDown_vs._Raw_2010.jpg

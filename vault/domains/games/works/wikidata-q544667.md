@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["cinematic platformer"]
 coverage_status: heritage
 wikidata_id: Q544667
+published_by: /domains/games/orgs/infogrames
+developer: "Amazing Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-07-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/Heart_of_Darkness_Coverart.png"

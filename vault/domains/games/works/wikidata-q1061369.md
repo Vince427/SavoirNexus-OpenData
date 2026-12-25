@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1061369
+published_by: /domains/games/orgs/new-world-computing
+developer: "New World Computing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Might_and_Magic_IV_cover.jpg"

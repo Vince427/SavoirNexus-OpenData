@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2630920
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Ducktales_2_cover.png"

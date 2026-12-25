@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1142343
 title: "SuperPower 2"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["government simulation game"]
 coverage_status: heritage
 wikidata_id: Q1142343
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "GolemLabs"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282400/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5985049
 title: "Columns III: Revenge of Columns"
@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q5985049
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34317/header.jpg"

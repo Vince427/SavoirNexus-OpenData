@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3259844
+published_by: /domains/games/orgs/konami
+developer: "Matrix Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/87/Lostinblue2.jpg

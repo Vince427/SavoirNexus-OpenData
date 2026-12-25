@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1450787
 title: "Street Hoop"
@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q1450787
+published_by: /domains/games/orgs/d4-enterprise
+developer: "Data East"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1189520/header.jpg"

@@ -8,6 +8,8 @@ genres: [horror, survival]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q3112747
+published_by: /domains/games/orgs/konami
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/Hellnight.jpg"

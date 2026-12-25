@@ -9,6 +9,7 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2372369
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Guttang_Gottong_Arcade_Flyer.png"

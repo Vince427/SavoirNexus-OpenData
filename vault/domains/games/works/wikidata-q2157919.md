@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2157919
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0c/LoTR_Aragorn%27s_Quest.jpg

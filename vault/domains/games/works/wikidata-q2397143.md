@@ -8,6 +8,8 @@ genres: [action, shooter]
 genres_source: ["action game", "shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2397143
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Gremlin Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Loaded_Coverart.png"

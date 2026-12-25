@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2746048
+published_by: /domains/games/orgs/jaleco
+developer: "Jaleco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-10-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Earth_Defense_Force_arcade_flyer.jpg"

@@ -11,6 +11,8 @@ genres_source: ["turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q939500
+published_by: /domains/games/orgs/ubisoft
+developer: "Black Hole Entertainment, Limbic Entertainment, Virtuos"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48220/header.jpg"

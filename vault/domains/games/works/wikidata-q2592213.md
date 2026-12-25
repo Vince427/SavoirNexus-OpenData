@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2592213
 title: "The Immortal"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2592213
+published_by: /domains/games/orgs/electronic-arts
+developer: "Sandcastle"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1539080/header.jpg"

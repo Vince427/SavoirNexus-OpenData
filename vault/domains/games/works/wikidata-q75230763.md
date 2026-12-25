@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q75230763
+published_by: /domains/games/orgs/riot-games
+developer: "Riot Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-10-27
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/League_of_Legends_Wild_Rift_logo.svg/960px-League_of_Legends_Wild_Rift_logo.svg.png

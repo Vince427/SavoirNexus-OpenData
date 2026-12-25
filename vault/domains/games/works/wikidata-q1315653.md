@@ -9,6 +9,8 @@ genres: [hack-and-slash, platformer]
 genres_source: ["platformer", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q1315653
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-10-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/43/Ghouls_and_Ghosts_sales_flyer.png"

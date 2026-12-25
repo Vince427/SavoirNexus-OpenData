@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1300159
+published_by: /domains/games/orgs/electronic-arts
+developer: "Pandemic Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/32/Mercenaries_2_cover_art.jpg

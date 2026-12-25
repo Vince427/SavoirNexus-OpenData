@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q715292
 title: "Prince of Persia : Les Sables du Temps"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["adventure video game", "action game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q715292
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13600/header.jpg"

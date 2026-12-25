@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game", "baseball video game"]
 coverage_status: heritage
 wikidata_id: Q518547
+published_by: /domains/games/orgs/jaleco
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-06-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cb/NES_Bases_Loaded_cover_art.jpg"

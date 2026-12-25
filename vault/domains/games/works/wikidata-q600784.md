@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "role-playing 
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q600784
+published_by: /domains/games/orgs/ncsoft
+developer: "NC"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2023-12-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2429640/header.jpg"

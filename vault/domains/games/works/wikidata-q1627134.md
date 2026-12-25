@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1627134
 title: "Allegiance"
@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["real-time strategy", "space simulator"]
 coverage_status: heritage
 wikidata_id: Q1627134
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Microsoft Research"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/700480/header.jpg"

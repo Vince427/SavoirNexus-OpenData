@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q581502
+published_by: /domains/games/orgs/sega
+developer: "Sunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/Super_Fantasy_Zone.png"

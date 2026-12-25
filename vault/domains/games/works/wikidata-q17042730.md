@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q17042730
+published_by: /domains/games/orgs/ubisoft
+developer: "Visiware, Torus Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/Planet_of_the_apes-game.jpg"

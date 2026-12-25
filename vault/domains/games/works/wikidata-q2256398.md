@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2256398
 title: "Oddworld : La Fureur de l'étranger"
@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["first-person shooter", "third-person shooter", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2256398
+published_by: /domains/games/orgs/electronic-arts
+developer: "Oddworld Inhabitants"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15750/header.jpg"

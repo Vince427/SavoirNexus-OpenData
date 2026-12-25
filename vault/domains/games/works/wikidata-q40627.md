@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q40627
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sucker Punch Productions, Sanzaru Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/SlyCooper2002cover.jpg"

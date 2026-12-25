@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "action game", "third-person shooter", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1573435
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "Bungie"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Oni_Coverart.jpg"

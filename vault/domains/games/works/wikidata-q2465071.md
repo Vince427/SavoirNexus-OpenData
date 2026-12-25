@@ -9,6 +9,7 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2465071
+published_by: /domains/games/orgs/thq
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Evil_Dead_Regeneration.jpg"

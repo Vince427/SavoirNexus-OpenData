@@ -13,6 +13,7 @@ first_release: 2026-11-19
 publication_status: released
 published_by: /domains/games/orgs/rockstar-games
 wikidata_id: Q23648408
+developer: "Rockstar Games"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "GTA 6"

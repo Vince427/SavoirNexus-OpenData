@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2819427
+published_by: /domains/games/orgs/nintendo
+developer: "Mistwalker"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/63/ASH_-_Archaic_Sealed_Heat_Coverart.png

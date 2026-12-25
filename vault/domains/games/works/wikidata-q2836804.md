@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2836804
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios London, Bits Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/Alien3_game_cover_art.jpg"

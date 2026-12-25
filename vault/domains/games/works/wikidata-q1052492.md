@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["combat flight simulator game", "flight simulation video game"]
 coverage_status: heritage
 wikidata_id: Q1052492
+published_by: /domains/games/orgs/microprose
+developer: "Vektor Grafix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/B-17_Flying_Fortress_%28video_game%29.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2242682
 title: "Hotel Giant"
@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["strategy video game", "business simulation game"]
 coverage_status: heritage
 wikidata_id: Q2242682
+published_by: /domains/games/orgs/jowood-entertainment
+developer: "Enlight Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502460/header.jpg"

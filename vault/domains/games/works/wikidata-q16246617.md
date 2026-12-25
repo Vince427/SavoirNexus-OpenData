@@ -10,6 +10,8 @@ genres_source: ["strategy video game", "massively multiplayer online game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q16246617
+published_by: /domains/games/orgs/supercell
+developer: "Supercell"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-03-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9f/Boom_Beach_logo.png

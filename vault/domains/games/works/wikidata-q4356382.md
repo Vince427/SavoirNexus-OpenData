@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q4356382
+published_by: /domains/games/orgs/origin-systems
+developer: "Looking Glass Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Ultima-underworld-II-box.jpg"

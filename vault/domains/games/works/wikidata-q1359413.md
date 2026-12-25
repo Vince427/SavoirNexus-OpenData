@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q1359413
+published_by: /domains/games/orgs/krome-studios-melbourne
+developer: "Krome Studios Melbourne"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/J.R.R._Tolkien%27s_War_in_Middle_Earth_1988_DOS_Cover_Art.jpg"

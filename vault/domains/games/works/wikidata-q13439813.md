@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q13439813
 title: "Sudden Strike"
@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q13439813
+published_by: /domains/games/orgs/cdv-software-entertainment
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/612300/header.jpg"

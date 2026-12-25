@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q149106
 title: "Grand Theft Auto III"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q149106
+published_by: /domains/games/orgs/rockstar-games
+developer: "Rockstar North"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12100/header.jpg"

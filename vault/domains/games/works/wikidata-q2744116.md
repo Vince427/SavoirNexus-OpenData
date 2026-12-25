@@ -9,6 +9,7 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2744116
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Mmx3_box.jpg"

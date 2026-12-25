@@ -14,6 +14,7 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12
 published_by: /domains/games/orgs/new-blood-interactive
 storefronts: [steam]
 wikidata_id: Q107921253
+developer: "Arsi Patala"
 metadata_provenance: "Wikidata (CC0) / Steam Storefront API (App 1229490)"
 tags: [jeu, premium, shooter, action]
 observations:

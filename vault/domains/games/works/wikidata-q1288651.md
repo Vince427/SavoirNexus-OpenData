@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "cyberpunk video game", "Christmas video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1288651
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-11-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/PC88_Snatcher_Front.jpg"

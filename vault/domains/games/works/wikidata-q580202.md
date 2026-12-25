@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q580202
 title: "Syberia"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q580202
+published_by: /domains/games/orgs/microids
+developer: "Microids"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/46500/header.jpg"

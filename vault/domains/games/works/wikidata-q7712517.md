@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q7712517
+published_by: /domains/games/orgs/agetec
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Cookiecreamps2.PNG"

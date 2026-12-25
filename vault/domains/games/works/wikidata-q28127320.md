@@ -11,6 +11,7 @@ genres_source: ["survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28127320
+published_by: /domains/games/orgs/tinybuild
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-12-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/521890/header.jpg"

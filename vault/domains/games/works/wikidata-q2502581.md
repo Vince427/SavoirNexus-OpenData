@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2502581
 title: "Empires : L'Aube d'un monde nouveau"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q2502581
+published_by: /domains/games/orgs/activision
+developer: "Stainless Steel Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2690/header.jpg"

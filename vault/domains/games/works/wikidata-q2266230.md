@@ -9,6 +9,8 @@ genres: [party]
 genres_source: ["party video game"]
 coverage_status: heritage
 wikidata_id: Q2266230
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Nintendo_64_64_de_Hakken%21%21_Tamagotchi_-_Minna_de_Tamagotchi_World_cover_art.jpg"

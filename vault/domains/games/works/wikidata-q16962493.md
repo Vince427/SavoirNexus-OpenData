@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "LGBT-themed video game", "video game wi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16962493
+published_by: /domains/games/orgs/telltale-games
+developer: "Telltale Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-11-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/330830/header.jpg"

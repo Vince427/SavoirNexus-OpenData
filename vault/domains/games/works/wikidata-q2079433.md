@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2079433
+published_by: /domains/games/orgs/strategic-simulations
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0e/Warhammer_40%2C000_-_Chaos_Gate_Coverart.png"

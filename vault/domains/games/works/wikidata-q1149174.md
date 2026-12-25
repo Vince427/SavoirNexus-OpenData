@@ -9,6 +9,8 @@ genres: [rpg, sports]
 genres_source: ["role-playing video game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q1149174
+published_by: /domains/games/orgs/nintendo
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-05-11
 cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/9/90/Mobile_Golf_Logo.png/500px-Mobile_Golf_Logo.png"

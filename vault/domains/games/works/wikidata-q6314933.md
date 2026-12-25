@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q6314933
+published_by: /domains/games/orgs/vivendi-games
+developer: "Vivendi Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/3DO_Jurassic_Park_Interactive_cover_art.jpg"

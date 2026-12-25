@@ -10,6 +10,8 @@ genres_source: ["role-playing video game", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q367135
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/11/Dirgeofcerberususbox.jpg

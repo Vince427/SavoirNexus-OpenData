@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1153454
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-06-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Tekken_Card_Challenge.jpg"

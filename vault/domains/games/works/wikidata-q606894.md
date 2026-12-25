@@ -11,6 +11,8 @@ genres_source: ["2D platform game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q606894
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/207490/header.jpg"

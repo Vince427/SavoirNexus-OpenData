@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["science fiction video game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2883767
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ee/BaRaDuke_arcadeflyer.png"

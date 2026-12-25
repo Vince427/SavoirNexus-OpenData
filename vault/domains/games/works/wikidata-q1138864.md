@@ -11,6 +11,8 @@ genres_source: ["survival horror", "action game", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1138864
+published_by: /domains/games/orgs/capcom
+developer: "Capcom, Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222480/header.jpg"

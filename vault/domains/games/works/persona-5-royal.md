@@ -12,6 +12,7 @@ first_release: 2019-10-31
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg
 published_by: /domains/games/orgs/sega
 wikidata_id: Q63385672
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "P5R"

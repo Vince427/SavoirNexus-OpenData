@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["dungeon crawl", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2399863
+published_by: /domains/games/orgs/gremlin-interactive
+developer: "Gremlin Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2a/Heroquest_C64_boxart.jpg"

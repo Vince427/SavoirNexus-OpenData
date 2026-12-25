@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q247210
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Jawbreaker"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Need_for_Speed_Underground_cover.jpg"

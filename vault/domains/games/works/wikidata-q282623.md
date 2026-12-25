@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q282623
 title: "Legacy of Kain: Soul Reaver"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q282623
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Crystal Dynamics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/224920/header.jpg"

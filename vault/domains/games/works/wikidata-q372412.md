@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q372412
 title: "Sid Meier's Alpha Centauri"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["4X", "turn-based strategy video game", "hard science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q372412
+published_by: /domains/games/orgs/electronic-arts
+developer: "Firaxis Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-02-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2204130/header.jpg"

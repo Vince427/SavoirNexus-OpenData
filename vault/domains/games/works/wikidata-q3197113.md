@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3197113
+published_by: /domains/games/orgs/psygnosis
+developer: "SCE Studio Liverpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/61/Kingsley%27s_Adventure_cover_art.jpg"

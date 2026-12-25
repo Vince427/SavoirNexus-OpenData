@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2053052
+published_by: /domains/games/orgs/codemasters
+developer: "Climax Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9f/OverlordDarkLegend%28Cover%29.jpg

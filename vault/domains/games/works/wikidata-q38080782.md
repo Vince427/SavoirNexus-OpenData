@@ -10,6 +10,8 @@ genres_source: ["action role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q38080782
+published_by: /domains/games/orgs/ubisoft
+developer: "RedLynx, Ubisoft Pune"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-11-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5a/South-Park-Phone-Destroyer.jpg

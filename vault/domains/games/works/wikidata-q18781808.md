@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18781808
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Technology"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-03-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ea/Mario_vs._Donkey_Kong_Tipping_Stars_cover_artwork.jpg

@@ -11,6 +11,7 @@ genres_source: ["walking simulator"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q10354645
+developer: "Twisted Tree Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219680/header.jpg"

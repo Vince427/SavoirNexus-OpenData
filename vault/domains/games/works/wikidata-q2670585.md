@@ -11,6 +11,7 @@ genres_source: ["first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2670585
+developer: "Zombie Panic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17500/header.jpg"

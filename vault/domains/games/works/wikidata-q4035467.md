@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4035467
+published_by: /domains/games/orgs/ubisoft
+developer: "Gearbox Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8f/BIA_Furious_4_logo.jpg

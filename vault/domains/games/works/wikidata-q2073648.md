@@ -8,6 +8,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q2073648
+published_by: /domains/games/orgs/sega
+developer: "Visual Concepts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/ESPN_NBA_2K5_front.jpg"

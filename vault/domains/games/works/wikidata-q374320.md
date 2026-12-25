@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q374320
 title: "Hercule"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q374320
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-06-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/987400/header.jpg"

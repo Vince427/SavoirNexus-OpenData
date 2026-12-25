@@ -10,6 +10,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2734000
+published_by: /domains/games/orgs/sega
+developer: "Stainless Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10470/header.jpg"

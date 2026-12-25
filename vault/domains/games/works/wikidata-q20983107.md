@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20983107
+published_by: /domains/games/orgs/square-enix
+developer: "Tokyo RPG Factory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-02-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/441830/header.jpg"

@@ -11,6 +11,7 @@ genres_source: ["survival horror", "action-adventure game", "psychological horro
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4747564
+developer: "Krillbite Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-05-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/250620/header.jpg"

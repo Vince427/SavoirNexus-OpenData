@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q804628
+published_by: /domains/games/orgs/mindscape
+developer: "Chris Crawford"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Balance_of_Power_Coverart.png"

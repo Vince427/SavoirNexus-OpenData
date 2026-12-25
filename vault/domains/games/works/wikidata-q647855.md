@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "interactive film"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q647855
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Quantic Dream, Virtuos"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960910/header.jpg"

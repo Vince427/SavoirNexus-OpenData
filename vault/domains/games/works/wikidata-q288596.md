@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q288596
+published_by: /domains/games/orgs/konami
+developer: "Vatra Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e2/Silent_Hill_Downpour_box_art.jpg

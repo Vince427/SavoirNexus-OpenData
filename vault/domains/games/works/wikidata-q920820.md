@@ -10,6 +10,8 @@ genres_source: ["role-playing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q920820
+published_by: /domains/games/orgs/innogames
+developer: "InnoGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/de/4/44/The_West_Logo.png

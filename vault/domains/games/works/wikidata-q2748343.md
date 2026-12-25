@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["platformer", "action game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2748343
+published_by: /domains/games/orgs/ljn
+developer: "Software Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Spider-Man_and_the_X-Men_-_Arcade%27s_Revenge_Coverart.png"

@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1191912
+published_by: /domains/games/orgs/nintendo
+developer: "Ambrella"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Pok%C3%A9mon_Dash_Coverart.png"

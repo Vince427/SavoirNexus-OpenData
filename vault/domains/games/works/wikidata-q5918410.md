@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q5918410
+published_by: /domains/games/orgs/nintendo
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-07-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/cd/Just_Dance_Wii_2_2012_Wii_Cover_Art.jpg

@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q25536524
+published_by: /domains/games/orgs/nintendo
+developer: "Game Freak"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-15
 cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/a/af/Pok%C3%A9mon_Red_and_Blue_cover_art.webp/500px-Pok%C3%A9mon_Red_and_Blue_cover_art.webp"

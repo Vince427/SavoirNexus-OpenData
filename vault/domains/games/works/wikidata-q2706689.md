@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2706689
+published_by: /domains/games/orgs/marvelous
+developer: "Cing, Konami Digital Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/390310/header.jpg"

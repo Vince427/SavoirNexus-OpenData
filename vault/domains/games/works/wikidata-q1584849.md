@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1584849
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sucker Punch Productions, Sanzaru Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b8/Sly_2_-_Band_of_Thieves_Coverart.png"

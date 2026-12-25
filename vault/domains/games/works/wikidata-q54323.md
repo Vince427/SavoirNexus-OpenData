@@ -8,6 +8,8 @@ genres: [action, shooter]
 genres_source: ["action game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q54323
+published_by: /domains/games/orgs/sega
+developer: "Sega AM3"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/14/Star_Wars_Arcade_for_Sega_32X.jpg"

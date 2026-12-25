@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q383724
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-07-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f4/Silent_Hill_The_Arcade.jpg

@@ -9,6 +9,7 @@ genres: [action, shooter]
 genres_source: ["action game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1186437
+developer: "Imagic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/Demon_Attack_box_art.jpg"

@@ -11,6 +11,8 @@ genres_source: ["real-time strategy"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q87410571
+published_by: /domains/games/orgs/deep-silver
+developer: "King Art Games"
 metadata_provenance: "Wikidata (CC0)"
 publication_status: released
 first_release: 2020-09-01

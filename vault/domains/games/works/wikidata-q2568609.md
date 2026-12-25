@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2568609
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/Captain_Commando.png"

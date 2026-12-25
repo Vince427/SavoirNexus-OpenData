@@ -6,6 +6,8 @@ lang: fr
 platforms: [pc]
 coverage_status: heritage
 wikidata_id: Q1364881
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Microsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/07/Hover%21_%28video_game_opening_screen%29.png"

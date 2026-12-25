@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q271062
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Ensemble Studios, SkyBox Labs"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/Age_of_Mythology_Liner.jpg"

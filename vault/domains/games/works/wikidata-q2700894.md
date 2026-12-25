@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2700894
 title: "Seven Kingdoms II: The Fryhtan Wars"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q2700894
+published_by: /domains/games/orgs/ubisoft
+developer: "Enlight Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/338800/header.jpg"

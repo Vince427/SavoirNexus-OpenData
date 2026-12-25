@@ -9,6 +9,7 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1989029
+developer: "Career Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-04-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/Warsong_Coverart.png"

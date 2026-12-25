@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2627892
+published_by: /domains/games/orgs/bandai-namco
+developer: "Alfa System"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-06
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1a/Tales_of_Innocence_boxart.jpg

@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q5308263
+published_by: /domains/games/orgs/electronic-arts
+developer: "Attention to Detail"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/08/Lego_Drome_Racers_PS2_Cover.jpg"

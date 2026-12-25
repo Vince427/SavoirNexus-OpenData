@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2941472
+published_by: /domains/games/orgs/konami
+developer: "MercurySteam"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-02-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239250/header.jpg"

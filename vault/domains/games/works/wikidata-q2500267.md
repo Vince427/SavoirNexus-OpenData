@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q2500267
+published_by: /domains/games/orgs/vivendi-games
+developer: "Backbone Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3b/Spyro_Season_of_Ice_Cover.png"

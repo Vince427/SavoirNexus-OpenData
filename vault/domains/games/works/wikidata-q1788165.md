@@ -7,6 +7,8 @@ platforms: [nintendo-switch, pc, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q1788165
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Spy_Hunter_side_art.png"

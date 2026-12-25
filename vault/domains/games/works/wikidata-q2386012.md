@@ -7,6 +7,8 @@ platforms: [nintendo-switch, pc, retro]
 genres: [platformer]
 coverage_status: heritage
 wikidata_id: Q2386012
+published_by: /domains/games/orgs/atari
+developer: "Oddworld Inhabitants"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15710/header.jpg"

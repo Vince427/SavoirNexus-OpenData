@@ -8,6 +8,8 @@ genres: [action, shooter]
 genres_source: ["first-person shooter", "action game"]
 coverage_status: heritage
 wikidata_id: Q524661
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Perfect_Dark_Zero_Coverart.png"

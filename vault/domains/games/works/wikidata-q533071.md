@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q533071
 title: "Chasm: The Rift"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q533071
+published_by: /domains/games/orgs/atari
+developer: "Action Forms"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2061230/header.jpg"

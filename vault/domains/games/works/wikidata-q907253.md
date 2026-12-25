@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q907253
+developer: "Hezbollah"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Special_Force_%282003%29_cover.jpg"

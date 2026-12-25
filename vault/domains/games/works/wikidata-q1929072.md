@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1929072
 title: "Shining Force"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1929072
+published_by: /domains/games/orgs/sega
+developer: "Climax Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-03-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71120/header.jpg"

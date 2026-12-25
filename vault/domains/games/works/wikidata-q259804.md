@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q259804
 title: "Ghost in the Shell"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q259804
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Japan Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-07-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/589880/header.jpg"

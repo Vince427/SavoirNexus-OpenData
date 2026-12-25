@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2881332
+published_by: /domains/games/orgs/ubisoft
+developer: "Egosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3d/Ugh_Computer_Game_Screenshot1.png"

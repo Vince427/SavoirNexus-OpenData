@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q386452
+published_by: /domains/games/orgs/mindscape
+developer: "Frog City Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/Imperialism_Coverart.png"

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q1463730
+published_by: /domains/games/orgs/activision
+developer: "Neversoft, Shaba Games, HotGen"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2b/Tony_Hawk%27s_Pro_Skater_3_Coverart.jpg"

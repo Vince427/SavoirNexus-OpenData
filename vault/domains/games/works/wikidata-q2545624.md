@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2545624
+published_by: /domains/games/orgs/thq
+developer: "Heavy Iron Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/31/Ratatouille_Coverart.png

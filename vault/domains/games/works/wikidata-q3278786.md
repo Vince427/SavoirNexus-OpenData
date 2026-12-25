@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3278786
+published_by: /domains/games/orgs/capcom
+developer: "Atomic Planet Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-06-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/Mmacbox.jpg"

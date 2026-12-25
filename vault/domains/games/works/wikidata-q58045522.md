@@ -11,6 +11,7 @@ genres_source: ["role-playing video game", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q58045522
+developer: "8-4"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671210/header.jpg"

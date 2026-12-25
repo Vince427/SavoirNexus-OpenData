@@ -10,6 +10,8 @@ genres_source: ["location-based game", "sandbox game", "augmented reality video 
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q63927755
+published_by: /domains/games/orgs/mojang-studios
+developer: "Mojang Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bb/Minecraft_Earth.png

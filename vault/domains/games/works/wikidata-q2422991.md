@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action game", "action-adventure game", "platformer", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q2422991
+published_by: /domains/games/orgs/ultimate-play-the-game
+developer: "Stamper brothers, Aackosoft, Rare Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-12-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/Knight_Lore_cover.jpg"

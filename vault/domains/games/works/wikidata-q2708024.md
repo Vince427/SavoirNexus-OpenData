@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2708024
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Richard Garriott"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1982-08-24
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/On-Line-Systems-Ultima2.jpg/500px-On-Line-Systems-Ultima2.jpg"

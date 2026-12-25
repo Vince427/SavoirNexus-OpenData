@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1542234
+published_by: /domains/games/orgs/playlogic-entertainment
+developer: "Metropolis Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7060/header.jpg"

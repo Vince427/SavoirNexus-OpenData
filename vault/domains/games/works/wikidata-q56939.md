@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q56939
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c8/Mega_Man_X_Command_Mission_cover.jpg"

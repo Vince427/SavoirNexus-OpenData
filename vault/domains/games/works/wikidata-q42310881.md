@@ -10,6 +10,8 @@ genres_source: ["gacha game", "social simulation game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q42310881
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Planning & Development, Nintendo Cube"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-10-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a4/Animal_crossing_pocket_camp_art.jpg

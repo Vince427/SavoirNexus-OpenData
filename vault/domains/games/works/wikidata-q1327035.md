@@ -11,6 +11,8 @@ genres_source: ["strategy video game", "post-apocalyptic video game", "science f
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1327035
+published_by: /domains/games/orgs/topware-interactive
+developer: "Altar Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/237950/header.jpg"

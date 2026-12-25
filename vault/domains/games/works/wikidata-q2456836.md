@@ -11,6 +11,7 @@ genres_source: ["massively multiplayer online role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2456836
+developer: "IGG Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/38/Voyage_Century_Online_official_logo.png

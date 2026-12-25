@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2386992
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Software Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a6/TSBB_front-1-.jpg"

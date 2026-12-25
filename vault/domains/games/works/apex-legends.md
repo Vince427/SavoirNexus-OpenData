@@ -113,6 +113,34 @@ observations:
       - source_url: https://www.ea.com/games/apex-legends/about/frequently-asked-questions
         archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
         quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur apex-legends : La boutique en jeu renouvelle ses offres cosmétiques et événements de collection selon un calendrier limité sous compte à rebours."
+  - id: apex-legends:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Pièces Apex sont vendues par lots forfaitaires (500, 1 000, 2 150, 4 350, 6 700, 11 500 Pièces) décalés du prix des skins légendaires (1 800 Pièces), des packs d'événement (700 Pièces) et du passe de combat (950 Pièces), laissant systématiquement un solde résiduel."
+    evidence:
+      - source_url: https://www.ea.com/games/apex-legends/about/frequently-asked-questions
+        archive_url: https://web.archive.org/web/20261110221110/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
+        quote: "Audit Palier 2 [paquet-force -> observed] sur apex-legends : paliers forfaitaires de Pièces Apex (500 à 11 500) incommensurables avec les skins (1 800) et packs d'événement (700)."
+  - id: apex-legends:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "EA publie dans la FAQ officielle d'Apex Legends les probabilités chiffrées des Packs Apex (100 % Rare+, 24,8 % Épique+, 7,4 % Légendaire et 0,045 % pour les Éclats Héritage, mis à jour à la suite de la législation sud-coréenne) ainsi que la garantie à 500 packs."
+    evidence:
+      - source_url: https://www.ea.com/games/apex-legends/about/frequently-asked-questions
+        archive_url: https://web.archive.org/web/20261110221110/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur apex-legends : divulgation officielle des taux des Packs Apex (7,4 % Légendaire, 0,045 % Éclats Héritage) et garantie à 500 packs."
 
 ---
 

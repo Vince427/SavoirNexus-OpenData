@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "action-adventure game", "space flight sim
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q646696
+published_by: /domains/games/orgs/bethesda
+developer: "Rockstar New England"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-05-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fa/Star_Trek-_Legacy_Cover.JPG

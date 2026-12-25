@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["mech simulation game"]
 coverage_status: heritage
 wikidata_id: Q4043876
+published_by: /domains/games/orgs/activision
+developer: "Krome Studios Melbourne"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/MechWarriorJPBoxShotSNES.jpg"

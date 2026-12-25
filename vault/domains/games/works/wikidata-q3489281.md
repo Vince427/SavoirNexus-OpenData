@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q3489281
+published_by: /domains/games/orgs/simon-and-schuster
+developer: "Silver Style Entertainment, Simon & Schuster"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-10-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Soldiers_of_Anarchy_Windows_Cover_Art.jpg"

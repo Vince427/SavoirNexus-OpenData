@@ -11,6 +11,8 @@ genres_source: ["action game", "adventure video game", "action-adventure game", 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2566745
+published_by: /domains/games/orgs/nintendo
+developer: "Grasshopper Manufacture"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2130460/header.jpg"

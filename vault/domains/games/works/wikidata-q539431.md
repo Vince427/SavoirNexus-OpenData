@@ -10,6 +10,8 @@ genres_source: ["association football video game", "construction and management 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q539431
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-03-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/42/Pro_Evolution_Soccer_Management_Cover.png

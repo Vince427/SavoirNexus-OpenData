@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q35627
 title: "Sonic the Hedgehog 2"
@@ -9,6 +9,8 @@ genres: [adventure, platformer]
 genres_source: ["platformer", "adventure"]
 coverage_status: heritage
 wikidata_id: Q35627
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-11-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71163/header.jpg"

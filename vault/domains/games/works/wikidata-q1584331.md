@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1584331
+published_by: /domains/games/orgs/hudson-soft
+developer: "Now Production"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2c/Adventure_Island_2_box_art.jpg"

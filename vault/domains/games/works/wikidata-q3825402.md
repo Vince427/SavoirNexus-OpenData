@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3825402
+published_by: /domains/games/orgs/thq
+developer: "Heavy Iron Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/47/Up_video_game.jpg

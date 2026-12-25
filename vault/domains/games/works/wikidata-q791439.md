@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q791439
+published_by: /domains/games/orgs/electronic-arts
+developer: "DICE"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/Battlefield_1942_Box_Art.jpg"

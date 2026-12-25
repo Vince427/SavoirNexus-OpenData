@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q372083
+developer: "Softnyx"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b2/GunBound_World_Champion_%28title_screen%29.jpg

@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q684629
+published_by: /domains/games/orgs/microprose
+developer: "MicroProse"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/F-15_Strike_Eagle_Coverart.jpg"

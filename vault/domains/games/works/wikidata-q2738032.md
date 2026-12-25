@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2738032
 title: "The Last Blade"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2738032
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-12-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/465840/header.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "Metroidvania"]
 coverage_status: heritage
 wikidata_id: Q147789
+published_by: /domains/games/orgs/codemasters
+developer: "Oliver Twins"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/57/Dizzy_inlay.jpg"

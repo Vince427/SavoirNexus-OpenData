@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q667073
 title: "Uru: Ages Beyond Myst"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q667073
+published_by: /domains/games/orgs/ubisoft
+developer: "Cyan Worlds"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/63650/header.jpg"

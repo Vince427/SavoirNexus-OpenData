@@ -12,6 +12,7 @@ first_release: 2022-02-08
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg
 published_by: /domains/games/orgs/sloclap
 wikidata_id: Q108650420
+developer: "Sloclap"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, fighting]
 observations:

@@ -9,6 +9,8 @@ genres: [adventure, puzzle]
 genres_source: ["puzzle video game", "point-and-click adventure", "graphic adventure game", "art game"]
 coverage_status: heritage
 wikidata_id: Q900555
+published_by: /domains/games/orgs/amanita-design
+developer: "Jakub Dvorský"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Samorost_%28video_game%29.jpg"

@@ -12,6 +12,7 @@ first_release: 2021-05-14
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg?t=1777395134
 published_by: /domains/games/orgs/electronic-arts
 wikidata_id: Q101246186
+developer: "Bioware"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 aliases:

@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1339322
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/23310/header.jpg"

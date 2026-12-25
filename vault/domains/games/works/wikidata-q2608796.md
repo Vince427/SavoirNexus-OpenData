@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["crossover fiction", "science fiction video game", "3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q2608796
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Doa4cover.jpg"

@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q567250
+published_by: /domains/games/orgs/sunflowers-interactive
+developer: "Max Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/32/Anno_1602_-_Creation_of_a_New_World_Coverart.png"

@@ -10,6 +10,8 @@ genres_source: ["survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4305839
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e8/SilentHillTheEscape_cover.png

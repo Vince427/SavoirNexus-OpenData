@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [party]
 coverage_status: heritage
 wikidata_id: Q2290361
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/38/DS_Feel_The_Magic_Art.jpg"

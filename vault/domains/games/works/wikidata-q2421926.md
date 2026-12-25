@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2421926
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/Castlevania_Bloodlines.jpg"

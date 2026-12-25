@@ -11,6 +11,8 @@ genres_source: ["action game", "endless runner game", "side-scrolling video game
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q82235406
+published_by: /domains/games/orgs/google
+developer: "Google"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Chromium_Dinosaur_game.png/960px-Chromium_Dinosaur_game.png

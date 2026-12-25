@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2313010
 title: "Alex Kidd in the Enchanted Castle"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2313010
+published_by: /domains/games/orgs/sega
+developer: "Sega Wow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-02-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34283/header.jpg"

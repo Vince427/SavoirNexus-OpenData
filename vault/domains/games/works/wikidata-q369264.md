@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "science fiction video game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q369264
+published_by: /domains/games/orgs/hudson-soft
+developer: "Hudson Soft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/SNES_Super_Bomberman_3_cover_art.jpg"

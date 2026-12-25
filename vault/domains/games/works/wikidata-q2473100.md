@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2473100
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Technology"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/57/Mario_vs_Donkey_Kong_Mini_Land_Mayhem.jpg

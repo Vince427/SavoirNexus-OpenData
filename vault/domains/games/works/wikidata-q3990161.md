@@ -11,6 +11,8 @@ genres_source: ["life simulation game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q3990161
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Mobile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-12-15
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Sims_FreePlay_logo_%282019%29.svg/960px-The_Sims_FreePlay_logo_%282019%29.svg.png

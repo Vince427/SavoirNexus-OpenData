@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "tactical shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q648128
+published_by: /domains/games/orgs/electronic-arts
+developer: "DICE"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/62/Battlefield_Bad_Company_Game_Cover.png

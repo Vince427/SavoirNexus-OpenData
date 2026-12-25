@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q858391
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/Spyro_the_Dragon.jpg"

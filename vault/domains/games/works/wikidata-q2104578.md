@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2104578
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "London Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-06-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/Porsche_Challenge_Cover.jpg"

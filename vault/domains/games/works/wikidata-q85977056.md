@@ -9,6 +9,8 @@ game_modes: [single-player]
 publication_status: announced
 coverage_status: cataloged
 wikidata_id: Q85977056
+published_by: /domains/games/orgs/pearl-abyss
+developer: "Pearl Abyss"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, announced, action, adventure]
 ---

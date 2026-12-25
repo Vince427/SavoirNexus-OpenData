@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["multidirectional shooter"]
 coverage_status: heritage
 wikidata_id: Q865277
+developer: "Happysoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/Hong_Kong_97_cover.jpg"

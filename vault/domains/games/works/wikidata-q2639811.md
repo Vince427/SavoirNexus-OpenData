@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["fighting game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2639811
+published_by: /domains/games/orgs/atari
+developer: "Pipeworks Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3b/Godzilla_-_Save_the_Earth_Coverart.png"

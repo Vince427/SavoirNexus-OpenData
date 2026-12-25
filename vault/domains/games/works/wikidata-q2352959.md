@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2352959
+published_by: /domains/games/orgs/marvelous
+developer: "Marvelous Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/33/Harvest_Moon_DS_Coverart.png"

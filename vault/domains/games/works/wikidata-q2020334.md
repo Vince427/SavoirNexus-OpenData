@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q2020334
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/WCW_Backstage_Assault_Coverart.png"

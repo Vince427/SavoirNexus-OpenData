@@ -9,6 +9,7 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3093445
+developer: "Walt Disney Imagineering"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Gt64.jpg"

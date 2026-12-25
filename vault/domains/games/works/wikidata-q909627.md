@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [card-game, board-game]
 coverage_status: heritage
 wikidata_id: Q909627
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Wes Cherry"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Solitaire_7.png"

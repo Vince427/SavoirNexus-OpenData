@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1969134
+developer: "Allods Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-06-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381640/header.jpg"

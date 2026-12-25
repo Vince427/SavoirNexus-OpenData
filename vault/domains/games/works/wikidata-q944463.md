@@ -8,6 +8,8 @@ genres: [action, adventure, hack-and-slash]
 genres_source: ["action-adventure game", "hack and slash"]
 coverage_status: heritage
 wikidata_id: Q944463
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Guerrilla Cambridge"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f2/MediEvil_2_Cover.jpg"

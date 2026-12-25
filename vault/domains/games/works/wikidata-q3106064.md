@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3106064
+published_by: /domains/games/orgs/square-enix
+developer: "tri-Ace"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Radiata_Stories.jpg"

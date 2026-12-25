@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q1139287
+published_by: /domains/games/orgs/pony-canyon
+developer: "Compile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-12-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/25/LunarPoolNESBoxart.jpg"

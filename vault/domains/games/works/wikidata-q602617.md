@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q602617
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/RE_Survivor_front.jpg"

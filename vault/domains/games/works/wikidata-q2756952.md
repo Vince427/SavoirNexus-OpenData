@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["tennis video game"]
 coverage_status: heritage
 wikidata_id: Q2756952
+published_by: /domains/games/orgs/nintendo
+developer: "Tokyo Shoseki"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-08-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/SNES_Super_Tennis_cover_art.jpg"

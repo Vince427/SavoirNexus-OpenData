@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q1201000
+published_by: /domains/games/orgs/psygnosis
+developer: "Ubisoft Reflections"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Destruction_Derby_Coverart.png"

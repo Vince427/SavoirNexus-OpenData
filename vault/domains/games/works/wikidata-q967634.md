@@ -11,6 +11,8 @@ genres_source: ["real-time strategy"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q967634
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Big Huge Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-05-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ee/RiseOfLegendsBox.jpg

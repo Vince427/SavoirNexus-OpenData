@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q213217
 title: "Mafia: The City of Lost Heaven"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "third-person shooter", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q213217
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "2K Czech"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40990/header.jpg"

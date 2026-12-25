@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2484999
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Sculptured Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-02-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8b/Warzone_box.jpg

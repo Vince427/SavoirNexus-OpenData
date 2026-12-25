@@ -10,6 +10,8 @@ genres_source: ["role-playing video game", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q44379841
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-11-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bd/Shin_Megami_Tensei_V.png

@@ -11,6 +11,8 @@ genres_source: ["strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q68982718
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-01-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/872410/header.jpg"

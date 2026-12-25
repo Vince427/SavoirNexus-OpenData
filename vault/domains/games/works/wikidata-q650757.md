@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q650757
+published_by: /domains/games/orgs/stern-electronics
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/15/Scramble_arcade_flyer.jpg"

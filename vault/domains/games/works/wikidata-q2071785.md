@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2071785
 title: "Voyage au cœur de la Lune"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q2071785
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Kheops Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/302180/header.jpg"

@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q3546915
+published_by: /domains/games/orgs/midway-games
+developer: "Saffire"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/Justice_League_-_Injustice_for_All_Coverart.png"

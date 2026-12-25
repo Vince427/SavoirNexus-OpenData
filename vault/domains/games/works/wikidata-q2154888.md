@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2154888
 title: "Ristar"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2154888
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-02-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34312/header.jpg"

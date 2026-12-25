@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4051724
 title: "Treasure in the Royal Tower"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q4051724
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Her Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-08-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/615780/header.jpg"

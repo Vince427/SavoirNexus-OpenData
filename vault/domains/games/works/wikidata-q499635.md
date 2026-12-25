@@ -10,6 +10,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q499635
+published_by: /domains/games/orgs/bandai-namco
+developer: "Arika, Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-02-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/11/Tekken3DSPrimeEdition.jpg

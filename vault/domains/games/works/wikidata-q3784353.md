@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3784353
+developer: "London Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6b/BookOfSpells.jpg

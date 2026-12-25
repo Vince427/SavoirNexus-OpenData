@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["2D fighting game"]
 coverage_status: heritage
 wikidata_id: Q198081
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-08-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/The_King_of_Fighters_%2794_arcade_flyer.jpg"

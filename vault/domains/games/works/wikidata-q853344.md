@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q853344
 title: "Manhunt"
@@ -9,6 +9,8 @@ genres: [horror]
 genres_source: ["psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q853344
+published_by: /domains/games/orgs/rockstar-games
+developer: "Rockstar North"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12130/header.jpg"

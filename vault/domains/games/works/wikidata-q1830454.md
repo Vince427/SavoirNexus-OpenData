@@ -9,6 +9,7 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1830454
+developer: "Celsius Online"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/Renaissance_Kingdoms_logo.png"

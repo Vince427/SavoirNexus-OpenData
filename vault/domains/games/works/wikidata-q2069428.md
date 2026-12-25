@@ -11,6 +11,7 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2069428
+developer: "Slightly Mad Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-05-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/234630/header.jpg"

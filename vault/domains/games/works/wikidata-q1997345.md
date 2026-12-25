@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1997345
+published_by: /domains/games/orgs/electronic-arts
+developer: "Delphine Software International"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Moto_Racer_Coverart.png"

@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q432206
+published_by: /domains/games/orgs/hudson-soft
+developer: "Game Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Bomberman_Generation_box.jpg"

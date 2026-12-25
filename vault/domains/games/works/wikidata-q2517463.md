@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [board-game]
 coverage_status: heritage
 wikidata_id: Q2517463
+published_by: /domains/games/orgs/nintendo
+developer: "Jupiter"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/Pokemonpinballrubyandsapphire.png"

@@ -10,6 +10,8 @@ genres_source: ["sim racing"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q31560
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Turn 10 Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f1/Forza_Motorsport_4_cover.jpg

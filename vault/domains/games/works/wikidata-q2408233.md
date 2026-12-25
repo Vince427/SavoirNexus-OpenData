@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2408233
+published_by: /domains/games/orgs/sega
+developer: "Sumo Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/08/OutrunOnline.jpg

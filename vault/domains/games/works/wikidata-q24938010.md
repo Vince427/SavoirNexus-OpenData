@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q24938010
+published_by: /domains/games/orgs/activision
+developer: "Toys for Bob"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/45/Skylanders_Imaginators_cover_art.jpg

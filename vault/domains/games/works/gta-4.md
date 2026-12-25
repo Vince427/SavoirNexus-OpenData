@@ -12,6 +12,7 @@ first_release: 2008-04-29
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12210/header.jpg
 published_by: /domains/games/orgs/rockstar-games
 wikidata_id: Q94797
+developer: "Rockstar North, Rockstar Toronto"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 observations:

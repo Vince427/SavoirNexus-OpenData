@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q187732
 title: "RuneScape"
@@ -9,6 +9,8 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q187732
+published_by: /domains/games/orgs/jagex
+developer: "Jagex"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1343400/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2395204
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-10-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/2e/The_Adventures_of_Tintin_-_The_Game_%282011_video_game%29.jpg

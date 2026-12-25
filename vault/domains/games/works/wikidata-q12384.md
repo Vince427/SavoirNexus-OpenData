@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q12384
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1, Ikegami Tsushinki, Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-07-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/14/Donkey_Kong_flier.jpg"

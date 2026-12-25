@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q207948
+published_by: /domains/games/orgs/blizzard-entertainment
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/WarcraftIII.jpg"

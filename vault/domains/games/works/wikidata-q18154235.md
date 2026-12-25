@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q18154235
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/aa/Spider-Man_Unlimited.png

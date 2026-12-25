@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "adventure video game", "incremental game",
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q87003515
+developer: "Studio Seufz"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-03-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/893850/header.jpg"

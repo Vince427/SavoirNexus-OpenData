@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up", "action role-playing game", "science fiction vid
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q93777745
+published_by: /domains/games/orgs/curve-games
+developer: "Neon Giant"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-07-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979690/header.jpg"

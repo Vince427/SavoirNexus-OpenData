@@ -12,6 +12,7 @@ first_release: 2024-10-11
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2627790/header.jpg
 published_by: /domains/games/orgs/sega
 wikidata_id: Q119362054
+developer: "Atlus, Studio Zero"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg]
 observations:

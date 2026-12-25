@@ -10,6 +10,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1266307
+published_by: /domains/games/orgs/activision
+developer: "Rebellion Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/aa/Final_Fronts_cover.png

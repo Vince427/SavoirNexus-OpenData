@@ -11,6 +11,7 @@ genres_source: ["action-adventure game", "massively multiplayer online role-play
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q61643718
+developer: "Amazon Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-09-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1063730/header.jpg"

@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2301014
+published_by: /domains/games/orgs/square-enix
+developer: "Heartbeat"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Dragon_Quest_VI_Super_Famicom_front_cover.jpg"

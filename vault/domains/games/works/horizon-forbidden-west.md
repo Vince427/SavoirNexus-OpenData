@@ -12,6 +12,7 @@ first_release: 2022-02-18
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420110/header.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q96216443
+developer: "Guerrilla Games, Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, rpg, adventure]
 observations:

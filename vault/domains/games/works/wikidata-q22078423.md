@@ -11,6 +11,8 @@ genres_source: ["visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q22078423
+published_by: /domains/games/orgs/sekai-project
+developer: "Madosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/575480/header.jpg"

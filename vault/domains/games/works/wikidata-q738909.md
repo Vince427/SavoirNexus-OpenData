@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q738909
+published_by: /domains/games/orgs/jowood-entertainment
+developer: "Piranha Bytes"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39500/header.jpg"

@@ -9,6 +9,7 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1784535
+developer: "Danny Ledonne"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Super-columbine-massacre.jpg"

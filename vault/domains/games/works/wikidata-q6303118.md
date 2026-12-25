@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q6303118
+published_by: /domains/games/orgs/activision
+developer: "Blizzard Albany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/77/Skylanders_Swap_Force.jpg

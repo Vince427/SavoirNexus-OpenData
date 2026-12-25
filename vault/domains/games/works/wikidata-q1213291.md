@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q1213291
+published_by: /domains/games/orgs/sega
+developer: "Sega Wow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-07-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bb/Die_Hard_Arcade.jpg"

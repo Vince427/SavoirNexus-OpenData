@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "zombie video game"]
 coverage_status: heritage
 wikidata_id: Q90999
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c1/Zombi_Amstrad_CPC_cover.png"

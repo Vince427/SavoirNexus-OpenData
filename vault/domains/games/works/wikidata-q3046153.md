@@ -8,6 +8,8 @@ genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
 wikidata_id: Q3046153
+published_by: /domains/games/orgs/sega
+developer: "Visual Concepts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7f/ESPN_NBA_Basketball_cover_art.jpg"

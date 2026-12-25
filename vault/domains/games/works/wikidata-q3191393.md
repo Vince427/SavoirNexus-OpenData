@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q3191393
+developer: "Cryo Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/KGB-Box_Art.jpg"

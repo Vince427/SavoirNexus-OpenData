@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2637335
+published_by: /domains/games/orgs/taito
+developer: "Neverland"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Lufia_Fortress_of_Doom.jpg"

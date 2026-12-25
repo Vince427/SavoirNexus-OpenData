@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "point-and-click adventure", "science fi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q816823
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Revolution Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-03-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1368340/header.jpg"

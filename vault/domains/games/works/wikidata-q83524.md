@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q83524
+published_by: /domains/games/orgs/activision
+developer: "Heavy Iron Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9a/Family_guy_back_to_the_multiverse.jpg

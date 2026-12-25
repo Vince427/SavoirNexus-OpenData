@@ -11,6 +11,8 @@ genres_source: ["platformer", "crossover fiction", "post-apocalyptic video game"
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q573760
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Junction Point Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/59/Epic_Mickey.jpg

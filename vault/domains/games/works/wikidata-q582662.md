@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q582662
+published_by: /domains/games/orgs/hudson-soft
+developer: "Red Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-07-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/SNES_Super_Bonk_cover_art.jpg"

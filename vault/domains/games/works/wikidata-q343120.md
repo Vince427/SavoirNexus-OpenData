@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q343120
 title: "Act of War: Direct Action"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q343120
+published_by: /domains/games/orgs/atari
+developer: "Eugen Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2710/header.jpg"

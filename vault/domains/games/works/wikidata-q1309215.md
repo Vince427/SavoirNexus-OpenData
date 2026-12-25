@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1309215
+published_by: /domains/games/orgs/epoch-co
+developer: "Epoch Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-07-28
 cover_url: "https://thumb.wikimedia.org/wikipedia/it/thumb/6/6d/Doraemon_SOS.jpg/500px-Doraemon_SOS.jpg"

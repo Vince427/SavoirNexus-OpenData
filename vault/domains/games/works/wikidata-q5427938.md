@@ -11,6 +11,8 @@ genres_source: ["graphic adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5427938
+published_by: /domains/games/orgs/telltale-games
+developer: "LCG Entertainment, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/250320/header.jpg"

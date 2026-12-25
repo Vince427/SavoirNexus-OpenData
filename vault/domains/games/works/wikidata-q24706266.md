@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q24706266
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Cube"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-10-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/44/Mario_Party_Star_Rush_generic_boxart.png

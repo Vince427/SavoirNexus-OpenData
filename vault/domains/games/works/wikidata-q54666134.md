@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "post-apocalyptic video game", "superhe
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q54666134
+published_by: /domains/games/orgs/square-enix
+developer: "Crystal Dynamics, Eidos Montreal, Nixxes Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-09-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/997070/header.jpg"

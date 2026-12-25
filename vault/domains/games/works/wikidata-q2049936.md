@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2049936
+published_by: /domains/games/orgs/konami
+developer: "Kojima Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0f/Lunar_Knights_Coverart.png

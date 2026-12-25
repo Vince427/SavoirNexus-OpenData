@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1925357
+published_by: /domains/games/orgs/capcom
+developer: "Inti Creates"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/45/Megaman9cover.jpg

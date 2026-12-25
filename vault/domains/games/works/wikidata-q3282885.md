@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3282885
+developer: "KAZe, Empty Clip Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Zombienation.jpg"

@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2617932
+published_by: /domains/games/orgs/take-two
+developer: "Torus Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/DukeAdvance.jpg"

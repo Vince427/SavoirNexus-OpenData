@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2045651
+published_by: /domains/games/orgs/bandai-namco
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-11-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8a/MUSCLE_game.jpg"

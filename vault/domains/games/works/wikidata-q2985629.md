@@ -11,6 +11,8 @@ genres_source: ["visual novel", "eroge", "drama anime and manga", "romance anime
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2985629
+published_by: /domains/games/orgs/visual-arts
+developer: "Key"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/11/Kudwafter_game_cover.jpg

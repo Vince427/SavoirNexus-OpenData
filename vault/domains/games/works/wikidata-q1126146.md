@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1126146
+published_by: /domains/games/orgs/activision
+developer: "Interplay Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/da/Neuromancer1988.jpg"

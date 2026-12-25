@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q444122
+published_by: /domains/games/orgs/deep-silver
+developer: "Silver Style Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/The_Fall_-_Last_Days_of_Gaia.jpg"

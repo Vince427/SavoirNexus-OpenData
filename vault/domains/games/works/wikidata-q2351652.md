@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2351652
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/Puzzle_Fighter_flyer.png"

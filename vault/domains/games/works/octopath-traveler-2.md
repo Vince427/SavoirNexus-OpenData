@@ -12,6 +12,7 @@ first_release: 2023-02-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1971650/header.jpg
 published_by: /domains/games/orgs/square-enix
 wikidata_id: Q113957001
+developer: "Acquire, Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg]
 observations:

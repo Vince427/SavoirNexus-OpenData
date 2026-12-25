@@ -11,6 +11,8 @@ genres_source: ["American football video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q2461216
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Orlando"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-08-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4b/Madden_11_Drew_Brees_cover.jpg

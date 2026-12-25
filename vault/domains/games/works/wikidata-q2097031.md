@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2097031
 title: "Shogo: Mobile Armor Division"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2097031
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/610860/header.jpg"

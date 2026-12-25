@@ -11,6 +11,8 @@ genres_source: ["action game", "third-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2370558
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-08-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/272350/header.jpg"

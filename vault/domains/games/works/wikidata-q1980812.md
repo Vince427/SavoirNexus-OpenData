@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1980812
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/The_Chronicles_of_Narnia-_The_Lion%2C_the_Witch_and_the_Wardrobe.jpg"

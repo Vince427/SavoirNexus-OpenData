@@ -9,6 +9,7 @@ genres_source: ["visual novel", "harem"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1191926
+developer: "Yeti"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/93/Myself_%3B_Yourself_limited_edition_game_cover.jpg

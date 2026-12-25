@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1050387
 title: "Shoot the Bullet"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1050387
+published_by: /domains/games/orgs/team-shanghai-alice
+developer: "Team Shanghai Alice"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1420650/header.jpg"

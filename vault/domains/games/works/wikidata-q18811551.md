@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q18811551
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Turn 10 Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-09-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/44/Forza_Motorsport_6_Cover.jpg

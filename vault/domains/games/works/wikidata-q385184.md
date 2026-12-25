@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q385184
+published_by: /domains/games/orgs/capcom
+developer: "Clover Studio, Ready at Dawn"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/be/OkamiNTSCcoverFinal.jpg

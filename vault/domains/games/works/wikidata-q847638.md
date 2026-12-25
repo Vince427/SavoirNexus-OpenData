@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q847638
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Black Isle Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Planescape-torment-box.jpg"

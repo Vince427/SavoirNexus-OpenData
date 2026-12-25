@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2007139
+published_by: /domains/games/orgs/thq
+developer: "Yuke's"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/75/Nintendo_Gamcube_cover_of_WrestleMania_X8.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3066546
+published_by: /domains/games/orgs/sega
+developer: "Infogrames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Fantasia_coverart_for_Sega_Mega_Drive_game.jpg"

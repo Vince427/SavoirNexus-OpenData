@@ -9,6 +9,7 @@ genres_source: ["puzzle video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q18149304
+developer: "Z Intermediate Global Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-29
 cover_url: https://upload.wikimedia.org/wikipedia/commons/0/09/Disney_Tsum_Tsum_logo.png

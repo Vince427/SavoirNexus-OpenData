@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2558242
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/27/Crystal_Defenders_logo.jpg

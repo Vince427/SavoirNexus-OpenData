@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q898066
 title: "Cross Channel"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "eroge"]
 coverage_status: heritage
 wikidata_id: Q898066
+developer: "Flying Shine"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812560/header.jpg"

@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["beat 'em up", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2626447
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-07-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Blackbeltgame.jpg"

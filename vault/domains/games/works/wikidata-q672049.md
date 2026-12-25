@@ -11,6 +11,8 @@ genres_source: ["science fiction video game", "3D fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q672049
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5c/Tekken_TT2_console.png

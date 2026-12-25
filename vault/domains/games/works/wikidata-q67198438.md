@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["baseball video game"]
 coverage_status: heritage
 wikidata_id: Q67198438
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-12-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/Pro_Yakyuu_Family_Stadium.jpg"

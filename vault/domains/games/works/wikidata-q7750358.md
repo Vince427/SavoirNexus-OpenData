@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q7750358
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "San Diego Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-07-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/db/The_Mark_of_Kri_Coverart.png"

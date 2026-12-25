@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "role-playing video game", "science fict
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q756558
+published_by: /domains/games/orgs/deep-silver
+developer: "GSC Game World"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/header.jpg"

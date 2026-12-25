@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q34869
 title: "Age of Empires III"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q34869
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Ensemble Studios, MacSoft Games, Robot Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105450/header.jpg"

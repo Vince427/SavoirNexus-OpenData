@@ -8,6 +8,8 @@ genres: [horror]
 genres_source: ["psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q2584456
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Tecmo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/de/FatalFrame3Box.jpg"

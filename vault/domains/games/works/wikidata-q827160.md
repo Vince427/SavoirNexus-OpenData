@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q827160
 title: "Stonekeep"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q827160
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Interplay Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-11-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/613240/header.jpg"

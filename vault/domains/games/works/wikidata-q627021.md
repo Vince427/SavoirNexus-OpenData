@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "Metroidvania"]
 coverage_status: heritage
 wikidata_id: Q627021
+published_by: /domains/games/orgs/sega
+developer: "Westone Bit Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-12-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Wonder_Boy_III_-_The_Dragon%27s_Trap_boxart.jpg"

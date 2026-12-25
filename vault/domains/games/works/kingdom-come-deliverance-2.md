@@ -12,6 +12,7 @@ first_release: 2025-02-11
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1771300/header.jpg
 published_by: /domains/games/orgs/deep-silver
 wikidata_id: Q125430996
+developer: "Warhorse Studios"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "KCD2"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5075219
 title: "Alone in the Dark"
@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q5075219
+published_by: /domains/games/orgs/infogrames
+developer: "Infogrames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548090/header.jpg"

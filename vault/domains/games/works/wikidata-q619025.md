@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["science fiction video game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q619025
+published_by: /domains/games/orgs/jaleco
+developer: "Irem"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/R-Type_III_Coverart.png"

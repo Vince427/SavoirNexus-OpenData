@@ -12,6 +12,7 @@ first_release: 2024-09-06
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2878980/header.jpg
 published_by: /domains/games/orgs/take-two
 wikidata_id: Q127328619
+developer: "Visual Concepts"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium-plus-mtx, sports, simulation]
 observations:

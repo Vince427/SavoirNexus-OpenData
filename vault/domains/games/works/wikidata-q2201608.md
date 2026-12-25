@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2201608
+published_by: /domains/games/orgs/electronic-arts
+developer: "Danger Close Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Medal_of_Honor_-_European_Assault_Coverart.jpg"

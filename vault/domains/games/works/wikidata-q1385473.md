@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q1385473
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios London"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/Extreme-G.jpg"

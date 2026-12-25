@@ -10,6 +10,7 @@ genres_source: ["action role-playing game", "beat 'em up", "post-apocalyptic vid
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q47466183
+published_by: /domains/games/orgs/sega
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fd/Fist_of_the_North_Star_Lost_Paradise_cover.png

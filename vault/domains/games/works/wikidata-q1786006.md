@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game", "artillery game"]
 coverage_status: heritage
 wikidata_id: Q1786006
+developer: "Wendell Hicken"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Scorched_Earth_logo.png"

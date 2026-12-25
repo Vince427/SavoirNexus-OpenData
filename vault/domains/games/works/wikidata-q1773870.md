@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1773870
+published_by: /domains/games/orgs/activision
+developer: "XPEC Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-05-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/42660/header.jpg"

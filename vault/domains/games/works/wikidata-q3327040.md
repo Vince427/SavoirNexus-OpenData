@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "maze video game"]
 coverage_status: heritage
 wikidata_id: Q3327040
+published_by: /domains/games/orgs/ultimate-play-the-game
+developer: "Stamper brothers, Ultimate Play the Game"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/68/Sabre_Wulf_cover_art.jpg"

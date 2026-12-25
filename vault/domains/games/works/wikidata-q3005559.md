@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3005559
+published_by: /domains/games/orgs/midway-games
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Cruis%27n_Exotica_Coverart.png"

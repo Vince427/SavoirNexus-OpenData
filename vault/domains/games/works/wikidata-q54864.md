@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "third-person shooter", "grand strategy 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q54864
+published_by: /domains/games/orgs/lucasarts
+developer: "Rebellion Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d3/Star_Wars_Battlefront_-_Renegade_Squadron_Coverart.png

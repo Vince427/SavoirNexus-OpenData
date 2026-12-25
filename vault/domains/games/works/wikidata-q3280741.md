@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q3280741
+published_by: /domains/games/orgs/electronic-arts
+developer: "Image Space Incorporated"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f6/F1_2000_Cover.jpg"

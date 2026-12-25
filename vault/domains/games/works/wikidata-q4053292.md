@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "tactical shooter", "science fiction vid
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4053292
+published_by: /domains/games/orgs/2k
+developer: "2K Marin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/65930/header.jpg"

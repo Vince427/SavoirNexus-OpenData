@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q13361405
+published_by: /domains/games/orgs/electronic-arts
+developer: "Firemonkeys Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-02-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5d/Real_Racing_3.jpg

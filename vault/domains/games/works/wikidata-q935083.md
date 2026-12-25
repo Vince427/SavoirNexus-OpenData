@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q935083
+published_by: /domains/games/orgs/d3-publisher
+developer: "Papaya Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a0/Ben_10_Ultimate_Alien_-_Cosmic_Destruction.png

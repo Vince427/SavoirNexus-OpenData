@@ -11,6 +11,8 @@ genres_source: ["bishōjo game", "shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q22130381
+published_by: /domains/games/orgs/pqube
+developer: "Inti Creates"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/511740/header.jpg"

@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2712722
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/00/Arkanoiddohitagainbox.jpg"

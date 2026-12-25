@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q24646839
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Playground Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-09-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/54/Forza_horizon_3_cover_art.jpg

@@ -12,6 +12,7 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/e/ed/Alan_Wake_2_box_art.jp
 first_release: 2023-10-27
 published_by: /domains/games/orgs/epic-games
 wikidata_id: Q108417001
+developer: "Remedy Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "AW2"

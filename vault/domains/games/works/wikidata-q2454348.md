@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2454348
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/Project_Justice_arcade_flyer.png"

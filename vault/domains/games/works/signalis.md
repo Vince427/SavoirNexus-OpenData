@@ -12,6 +12,7 @@ first_release: 2022-10-27
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1262350/header.jpg
 published_by: /domains/games/orgs/humble-games
 wikidata_id: Q109828410
+developer: "rose-engine"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, horror, survival]
 observations:

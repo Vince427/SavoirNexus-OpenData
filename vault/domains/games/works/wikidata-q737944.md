@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q737944
+published_by: /domains/games/orgs/electronic-arts
+developer: "id Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/94/Wolfenstein_picture_Logo.jpg

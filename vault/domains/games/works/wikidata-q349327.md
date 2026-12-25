@@ -9,6 +9,7 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q349327
+developer: "Winkysoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-02-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cf/NES_Adventures_of_Tom_Sawyer_Box.JPG"

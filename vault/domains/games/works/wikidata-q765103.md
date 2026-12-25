@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "computer wargame", "grand strategy wargame", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q765103
+published_by: /domains/games/orgs/ubisoft
+developer: "Paradox Development Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-12-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/Europa_Universalis_II_Coverart.png"

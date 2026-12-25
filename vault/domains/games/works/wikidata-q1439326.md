@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["sim racing"]
 coverage_status: heritage
 wikidata_id: Q1439326
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Turn 10 Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/Forza_Motorsport_Coverart.png"

@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q5002055
+published_by: /domains/games/orgs/taito
+developer: "Happy Happening"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-06
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/50/Bust-a-Move_DS_Coverart.png"

@@ -10,6 +10,8 @@ genres_source: ["action-adventure game", "third-person shooter", "vehicular comb
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1138424
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Realtime Worlds"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/35/Crackdownfinalbox.jpg

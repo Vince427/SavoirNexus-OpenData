@@ -11,6 +11,7 @@ genres_source: ["survival horror", "point-and-click adventure"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q24060042
+developer: "Scott Cawthon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-10-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/506610/header.jpg"

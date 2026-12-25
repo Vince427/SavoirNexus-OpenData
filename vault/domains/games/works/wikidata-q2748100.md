@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [sports]
 coverage_status: heritage
 wikidata_id: Q2748100
+published_by: /domains/games/orgs/us-gold
+developer: "Silicon Dreams Studios, Tiertex Design Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/Olympic_Summer_Games_Coverart.png"

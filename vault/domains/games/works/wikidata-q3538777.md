@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "action game", "science fiction video ga
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3538777
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/86/Ex_troopers_cover_3ds.jpg

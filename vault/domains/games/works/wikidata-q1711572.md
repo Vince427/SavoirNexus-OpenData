@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "arcade racing game"]
 coverage_status: heritage
 wikidata_id: Q1711572
+published_by: /domains/games/orgs/thq
+developer: "THQ Digital Studios UK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/59/Juiced-win-cover.jpg"

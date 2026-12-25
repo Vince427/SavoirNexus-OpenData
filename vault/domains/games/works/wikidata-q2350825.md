@@ -8,6 +8,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q2350825
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-04-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f8/Ghosthousecard.jpg"

@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3902264
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/84/StreetPass_Mii_Plaza_logo.png

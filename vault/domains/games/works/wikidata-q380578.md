@@ -9,6 +9,8 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q380578
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "WB Games Boston"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/64/Asheron%27s_Call_Coverart.jpg"

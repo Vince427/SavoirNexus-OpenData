@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1755259
+published_by: /domains/games/orgs/electronic-arts
+developer: "Dynamix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-08-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Project_Firestart_Coverart.png"

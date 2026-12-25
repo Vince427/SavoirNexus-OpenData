@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q3006152
+published_by: /domains/games/orgs/hal-laboratory
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-08-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/Metal_Slader_Glory_cover.png"

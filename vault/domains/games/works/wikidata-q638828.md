@@ -9,6 +9,7 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q638828
+developer: "Advance Communication"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-04-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/DrJekyllAndMrHydeNESBoxart.jpg"

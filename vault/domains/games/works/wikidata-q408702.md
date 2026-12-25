@@ -9,6 +9,7 @@ genres: [action, simulation]
 genres_source: ["action game", "combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q408702
+developer: "Unique Development Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Airfix_Dogfighter_Cover.jpeg"

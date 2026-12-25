@@ -2,6 +2,7 @@
 type: game
 id: luigis-mansion-3
 wikidata_id: Q56641109
+developer: "Next Level Games"
 title: "Luigi's Mansion 3"
 lang: fr
 platforms: [nintendo-switch]

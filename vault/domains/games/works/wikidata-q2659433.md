@@ -11,6 +11,8 @@ genres_source: ["turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2659433
+published_by: /domains/games/orgs/thq
+developer: "Griptonite Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8d/Age_of_Empires_-_Mythologies_Coverart.png

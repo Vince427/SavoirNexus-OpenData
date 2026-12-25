@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2521832
+published_by: /domains/games/orgs/origin-systems
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-10-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/Ultima5box.jpg"

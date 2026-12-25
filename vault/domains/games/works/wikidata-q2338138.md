@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2338138
+published_by: /domains/games/orgs/capcom
+developer: "Arika"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-05-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Street_Fighter_EX2_flyer.jpg"

@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["science fiction video game", "space simulator"]
 coverage_status: heritage
 wikidata_id: Q1136685
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1979-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/Star-Raiders-Box-Front.jpg"

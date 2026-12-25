@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q2562672
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/FIFA2000BoxArtUK.jpg"

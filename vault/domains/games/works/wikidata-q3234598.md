@@ -11,6 +11,7 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3234598
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-11-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f7/Mega_Man_Star_Force_2_Cover_Art.png

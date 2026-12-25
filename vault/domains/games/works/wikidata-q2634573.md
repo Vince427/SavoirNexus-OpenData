@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2634573
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/13/Ninja_Gaiden_Dragon_Sword.jpg

@@ -12,6 +12,7 @@ first_release: 2010-09-23
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/header.jpg?t=1724341158
 published_by: /domains/games/orgs/2k
 wikidata_id: Q2385
+developer: "Firaxis Games"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, strategy]

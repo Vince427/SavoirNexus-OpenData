@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q620733
+published_by: /domains/games/orgs/d3-publisher
+developer: "WayForward Technologies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1d/Adventuretimevideogame.jpg

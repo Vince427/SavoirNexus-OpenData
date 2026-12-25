@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [strategy]
 coverage_status: heritage
 wikidata_id: Q2545123
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-02-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Simcity64_boxart.PNG"

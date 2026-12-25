@@ -8,6 +8,8 @@ genres: [sports]
 genres_source: ["tennis video game"]
 coverage_status: heritage
 wikidata_id: Q2631425
+published_by: /domains/games/orgs/sega
+developer: "Sega AM3"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Vt2box.jpg"

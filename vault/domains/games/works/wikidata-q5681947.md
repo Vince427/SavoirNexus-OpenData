@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shooter game"]
 coverage_status: heritage
 wikidata_id: Q5681947
+published_by: /domains/games/orgs/irem
+developer: "Magical Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/Sqoon_boxart.jpg"

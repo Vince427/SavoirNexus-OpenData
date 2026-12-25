@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q13427836
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Ivory Tower, Ubisoft Reflections, Asobo Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241560/header.jpg"

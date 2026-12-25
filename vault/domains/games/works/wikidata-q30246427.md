@@ -10,6 +10,8 @@ genres_source: ["tactical role-playing game", "turn-based tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30246427
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris, Ubisoft Milan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-08-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f5/Mario_%2B_Rabbids_Kingdom_Battle.jpg

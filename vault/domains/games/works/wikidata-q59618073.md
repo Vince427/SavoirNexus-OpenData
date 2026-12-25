@@ -11,6 +11,7 @@ genres_source: ["stealth game", "puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q59618073
+developer: "House House"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-09-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1239244
 title: "Populous"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "god game"]
 coverage_status: heritage
 wikidata_id: Q1239244
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bullfrog Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-06-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2203860/header.jpg"

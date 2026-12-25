@@ -9,6 +9,8 @@ genres: [platformer, shooter]
 genres_source: ["platformer", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q5725706
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a4/Ratchet_and_clank_gc_image.jpg"

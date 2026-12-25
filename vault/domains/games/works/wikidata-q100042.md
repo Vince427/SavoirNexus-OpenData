@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["action game", "shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q100042
+published_by: /domains/games/orgs/image-works
+developer: "Atari Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/Blasteroids_arcade.png"

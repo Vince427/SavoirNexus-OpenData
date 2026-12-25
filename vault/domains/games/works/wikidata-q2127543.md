@@ -8,6 +8,8 @@ genres: [rpg, shooter]
 genres_source: ["first-person shooter", "role-playing video game", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q2127543
+published_by: /domains/games/orgs/psygnosis
+developer: "Rockstar North"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/51/Hired_guns.jpg"

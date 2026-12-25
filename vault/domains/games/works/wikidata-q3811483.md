@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q3811483
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Milan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f2/Just_Dance_4%2C_PS3_Cover.jpg

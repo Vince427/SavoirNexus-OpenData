@@ -9,6 +9,8 @@ genres: [adventure, simulation]
 genres_source: ["visual novel", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q1857761
+published_by: /domains/games/orgs/nintendo
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-06-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/Traumacenterbox.jpg"

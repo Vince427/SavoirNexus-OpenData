@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q912958
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Cyanide"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/216910/header.jpg"

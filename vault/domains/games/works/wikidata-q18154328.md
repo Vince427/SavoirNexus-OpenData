@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18154328
+published_by: /domains/games/orgs/falcom
+developer: "Nihon Falcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/436670/header.jpg"

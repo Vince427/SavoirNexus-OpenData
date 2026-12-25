@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2869286
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/46/Athens_2004.jpg"

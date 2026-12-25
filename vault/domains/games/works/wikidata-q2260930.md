@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2260930
 title: "Baseball Stars 2"
@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2260930
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-04-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/366230/header.jpg"

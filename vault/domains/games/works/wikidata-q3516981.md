@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["American football video game"]
 coverage_status: heritage
 wikidata_id: Q3516981
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Tecmo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9d/TecmoBowl_arcadeflyer.png"

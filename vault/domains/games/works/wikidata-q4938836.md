@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q4938836
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Millennium Kitchen"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b7/Boku_no_Natsuyasumi.png"

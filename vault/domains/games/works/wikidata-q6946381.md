@@ -11,6 +11,7 @@ genres_source: ["simulation video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q6946381
+developer: "Big Blue Bubble"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1419170/header.jpg"

@@ -10,6 +10,8 @@ genres_source: ["fighting game", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1776333
+published_by: /domains/games/orgs/sega
+developer: "Arc System Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-03-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/35/PS2_Hokuto_no_ken.jpg

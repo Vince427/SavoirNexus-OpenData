@@ -9,6 +9,8 @@ genres: [platformer, puzzle]
 genres_source: ["platformer", "puzzle-platformer"]
 coverage_status: heritage
 wikidata_id: Q4037526
+published_by: /domains/games/orgs/square-enix
+developer: "Koichi Nakamura"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Door_door_famicom_cover.png"

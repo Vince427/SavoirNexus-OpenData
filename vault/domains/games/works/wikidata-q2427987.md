@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2427987
+published_by: /domains/games/orgs/electronic-arts
+developer: "Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/61/MySims_Racing.jpg

@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [board-game]
 coverage_status: heritage
 wikidata_id: Q3109832
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-25
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Goemon_Mononoke_Sugoroku_Coverart.png"

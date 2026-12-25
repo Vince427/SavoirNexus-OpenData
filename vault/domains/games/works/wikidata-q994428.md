@@ -8,6 +8,7 @@ genres: [adventure, horror]
 genres_source: ["adventure video game", "yuri", "visual novel", "horror video game", "LGBT-themed video game", "yuri game"]
 coverage_status: heritage
 wikidata_id: Q994428
+developer: "Success"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Akai_Ito.jpg"

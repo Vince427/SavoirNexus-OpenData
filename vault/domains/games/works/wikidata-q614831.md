@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q614831
 title: "Star Control"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q614831
+published_by: /domains/games/orgs/accolade
+developer: "Toys for Bob"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-07-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/358920/header.jpg"

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game", "association football management game"]
 coverage_status: heritage
 wikidata_id: Q2713372
+published_by: /domains/games/orgs/sega
+developer: "Sports Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2a/Fm2005cover.jpg"

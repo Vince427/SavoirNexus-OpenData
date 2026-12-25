@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q2466962
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "989 Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e5/Twisted_Metal_4.jpg"

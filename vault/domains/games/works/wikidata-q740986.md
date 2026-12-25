@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q740986
 title: "L'Amerzone"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game", "Myst-like"]
 coverage_status: heritage
 wikidata_id: Q740986
+developer: "Microids"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/302190/header.jpg"

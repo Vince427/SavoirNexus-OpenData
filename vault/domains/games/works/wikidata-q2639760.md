@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "futuristic racing game"]
 coverage_status: heritage
 wikidata_id: Q2639760
+published_by: /domains/games/orgs/psygnosis
+developer: "Attention to Detail"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c0/RollcageBox.jpg"

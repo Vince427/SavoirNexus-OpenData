@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q19758360
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-06-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/cc/Rhythm_Heaven_Megamix_Cover_Art.png

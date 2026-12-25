@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q965719
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Rockstar San Diego"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fb/Midtown_Madness_2_Coverart.png"

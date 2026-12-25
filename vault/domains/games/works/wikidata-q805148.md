@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q805148
 title: "Ballance"
@@ -9,6 +9,7 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q805148
+published_by: /domains/games/orgs/atari
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-04-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2000770/header.jpg"

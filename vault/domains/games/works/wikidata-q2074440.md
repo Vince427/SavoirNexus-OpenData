@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2074440
+published_by: /domains/games/orgs/bandai-namco
+developer: "CyberConnect2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/234670/header.jpg"

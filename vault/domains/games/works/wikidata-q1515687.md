@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1515687
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Deadline Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-09-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fb/Total_Overdose_Coverart.png"

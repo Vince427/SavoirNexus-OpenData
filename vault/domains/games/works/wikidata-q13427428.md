@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "Metroidvania", "science fiction video game
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q13427428
+developer: "Facepalm Games, Curve Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-05-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/231160/header.jpg"

@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3088033
+published_by: /domains/games/orgs/nintendo
+developer: "Rockstar North"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/SNES_Uniracers_cover_art.jpg"

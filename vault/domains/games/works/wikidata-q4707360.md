@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q4707360
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-07-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/12/The_Legend_of_the_Mystical_Ninja_Coverart.png"

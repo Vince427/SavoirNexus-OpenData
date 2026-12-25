@@ -12,6 +12,7 @@ cover_url: https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_
 first_release: 2017-04-28
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q28321447
+developer: "Nintendo Entertainment Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "MK8D"

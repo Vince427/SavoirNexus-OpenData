@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q7460732
+published_by: /domains/games/orgs/madfinger-games
+developer: "Madfinger Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0c/Shadowgun_icon.png

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q379169
 title: "Carmageddon"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q379169
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Stainless Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282010/header.jpg"

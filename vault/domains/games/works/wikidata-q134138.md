@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q134138
 title: "Le Roi lion"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q134138
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/561120/header.jpg"

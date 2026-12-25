@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q153547
+published_by: /domains/games/orgs/sega
+developer: "Edge of Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1e/The_Incredible_Hulk_video_game_cover_art.png

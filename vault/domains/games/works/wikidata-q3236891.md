@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3236891
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-05-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/42/Lethal_Enforcers_II_-_Gunfighters_Poster.png"

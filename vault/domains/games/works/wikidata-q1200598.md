@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1200598
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cc/Desert_Strike_-_Return_to_the_Gulf_Coverart.png"

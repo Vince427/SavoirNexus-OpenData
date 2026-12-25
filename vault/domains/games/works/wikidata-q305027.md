@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q305027
+published_by: /domains/games/orgs/bigpoint
+developer: "Bigpoint GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_deepolis.png/960px-Logo_deepolis.png

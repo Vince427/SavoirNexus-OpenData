@@ -12,6 +12,7 @@ cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39
 first_release: 2017-07-28
 published_by: /domains/games/orgs/battlestate-games
 wikidata_id: Q23038939
+developer: "Battlestate Games"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "EFT"

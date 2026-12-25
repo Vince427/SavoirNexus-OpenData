@@ -8,6 +8,8 @@ genres: [simulation]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
 wikidata_id: Q2239766
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-05-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Ace_Combat_2.jpg"

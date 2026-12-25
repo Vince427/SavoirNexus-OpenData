@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q390595
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-12-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292120/header.jpg"

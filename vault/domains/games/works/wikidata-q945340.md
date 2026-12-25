@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q945340
 title: "Call of Cthulhu: Dark Corners of the Earth"
@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q945340
+published_by: /domains/games/orgs/bethesda
+developer: "Headfirst Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22340/header.jpg"

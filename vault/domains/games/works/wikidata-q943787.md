@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q943787
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Amaze Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cf/Spyro_DS.jpg"

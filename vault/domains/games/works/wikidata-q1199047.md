@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q1199047
+published_by: /domains/games/orgs/snk
+developer: "Mega Enterprise"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/Metal_Slug_4_arcade_flyer.jpg"

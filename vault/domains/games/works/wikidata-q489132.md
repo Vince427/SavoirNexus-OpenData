@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "dark fantasy video game", "post-apo
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q489132
+published_by: /domains/games/orgs/bandai-namco
+developer: "Flagship Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/939520/header.jpg"

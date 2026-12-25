@@ -13,6 +13,7 @@ first_release: "2026-03-05"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg
 published_by: /domains/games/orgs/mega-crit
 wikidata_id: Q125419457
+developer: "Mega Crit"
 metadata_provenance: "Steam Storefront API (App 2868840) & Wikidata (CC0)"
 aliases:
   - "StS 2"

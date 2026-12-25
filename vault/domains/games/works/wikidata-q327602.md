@@ -10,6 +10,7 @@ genres_source: ["massively multiplayer online game", "strategy video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q327602
+developer: "Gameforge"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e3/Ikariam_Logo.png

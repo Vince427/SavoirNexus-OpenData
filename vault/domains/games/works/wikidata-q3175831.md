@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3175831
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "DICE"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Midtown_Madness_3_Coverart.png"

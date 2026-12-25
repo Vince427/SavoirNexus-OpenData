@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2712379
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Virgin Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Cool_spot_box_art.jpg"

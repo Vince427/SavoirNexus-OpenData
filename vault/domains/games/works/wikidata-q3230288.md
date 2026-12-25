@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3230288
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Crystal Dynamics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5e/102_Dalmatians_-_Puppies_to_the_Rescue_Coverart.png"

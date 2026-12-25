@@ -10,6 +10,8 @@ genres_source: ["artillery game", "strategy video game", "turn-based strategy vi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2046506
+published_by: /domains/games/orgs/team17
+developer: "Team17"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-07-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/28/Worms_2_Armageddon_cover.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1800173
 title: "Secret of Mana"
@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game", "Christmas video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1800173
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/637670/header.jpg"

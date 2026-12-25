@@ -11,6 +11,8 @@ genres_source: ["survival horror", "survival game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30895910
+published_by: /domains/games/orgs/bethesda
+developer: "Tango Gameworks"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-10-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601430/header.jpg"

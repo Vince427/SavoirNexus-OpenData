@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q113106
+published_by: /domains/games/orgs/sega
+developer: "Nex Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-06-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/40/Sega_Genesis_Crusader_of_Centy_cover_art.jpg"

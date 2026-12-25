@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q840167
+published_by: /domains/games/orgs/lucasarts
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-09-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/28/The_Force_Unleashed.jpg

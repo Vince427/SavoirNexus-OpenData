@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1202172
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco Tales Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-12-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4e/TalesofGracesWii.jpg

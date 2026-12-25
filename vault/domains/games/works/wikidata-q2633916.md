@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2633916
+published_by: /domains/games/orgs/capcom
+developer: "Capcom, Sculptured Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-04-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a9/Punisher_game_flyer.png"

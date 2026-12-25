@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q182771
 title: "Les Sims 2"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["life simulation game", "social simulation game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q182771
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314070/header.jpg"

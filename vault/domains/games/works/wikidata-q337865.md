@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q337865
 title: "Far Cry"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q337865
+published_by: /domains/games/orgs/ubisoft
+developer: "Crytek"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13520/header.jpg"

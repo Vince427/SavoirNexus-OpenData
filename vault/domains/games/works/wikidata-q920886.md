@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q920886
+published_by: /domains/games/orgs/takara
+developer: "Takara"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Transformers_Beast_Wars_Transmetals_Nintendo_64_cover.jpg"

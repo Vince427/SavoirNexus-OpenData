@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1092945
+published_by: /domains/games/orgs/electronic-arts
+developer: "DICE"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Battlefield_2_-_Modern_Combat_Coverart.jpg"

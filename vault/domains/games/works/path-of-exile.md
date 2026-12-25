@@ -12,6 +12,7 @@ first_release: 2013-10-23
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238960/header.jpg
 published_by: /domains/games/orgs/grinding-gear-games
 wikidata_id: Q3790509
+developer: "Grinding Gear Games"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "PoE"

@@ -107,6 +107,34 @@ observations:
       - source_url: https://store.steampowered.com/app/1085660/Destiny_2/
         archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1085660/Destiny_2/
         quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur destiny-2 : Rotation hebdomadaire du catalogue mis en avant dans la boutique Everversum."
+  - id: destiny-2:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les lots d'Argentum (500, 1 000+100, 2 000+300, 5 000+1 000) ne correspondent pas au tarif de 1 200 Argentum des passes saisonniers (introduit en mai 2023) ni aux ensembles Everversum à 1 500 ou 2 000 Argentum, obligeant l'achat d'un palier supérieur avec solde résiduel captif."
+    evidence:
+      - source_url: https://www.bungie.net/7/en/Destiny
+        archive_url: https://web.archive.org/web/20261219174957/https://www.bungie.net/7/en/Destiny
+        quote: "Audit Palier 2 [paquet-force -> observed] sur destiny-2 : paliers d'achat d'Argentum (500 à 6 000) décalés du prix de 1 200 Argentum des saisons et 1 500 Argentum des ensembles Everversum."
+  - id: destiny-2:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "La boutique Everversum commercialise des ornements et cosmétiques identifiés à prix ferme sans coffre aléatoire payant."
+    evidence:
+      - source_url: https://www.bungie.net/7/en/Destiny
+        archive_url: https://web.archive.org/web/20261219174957/https://www.bungie.net/7/en/Destiny
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur destiny-2 : achats cosmétiques déterministes dans la boutique Everversum sans tirage payant."
 
 ---
 

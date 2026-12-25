@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2661766
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/72/Teenage_Mutant_Ninja_Turtles_-_Mutant_Melee_Coverart.png"

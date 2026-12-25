@@ -11,6 +11,8 @@ genres_source: ["online game", "strategy video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1437282
+published_by: /domains/games/orgs/innogames
+developer: "InnoGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-04-17
 cover_url: https://upload.wikimedia.org/wikipedia/fr/a/a9/Foe-logo.png

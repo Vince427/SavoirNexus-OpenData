@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q55216
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-03-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/81/Legostarwarsthevideogame.jpg"

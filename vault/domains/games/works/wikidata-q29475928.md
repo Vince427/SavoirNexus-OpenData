@@ -11,6 +11,8 @@ genres_source: ["action role-playing game", "dark fantasy video game", "post-apo
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q29475928
+published_by: /domains/games/orgs/bandai-namco
+developer: "Bandai Namco Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-09-27
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/678960/header.jpg"

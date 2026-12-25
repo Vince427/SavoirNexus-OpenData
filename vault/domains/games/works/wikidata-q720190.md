@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q720190
+published_by: /domains/games/orgs/konami
+developer: "Appaloosa Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/44/Contra_-_Legacy_of_War_Coverart.png"

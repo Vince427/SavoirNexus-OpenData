@@ -11,6 +11,7 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3978028
+developer: "Psyonix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8c/Super_Sonic_Acrobatic_Battle_Cars.png

@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q4117112
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Santa Monica Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8b/Kinetica_cover.jpg"

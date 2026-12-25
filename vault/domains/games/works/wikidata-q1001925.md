@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1001925
 title: "Flashback"
@@ -9,6 +9,8 @@ genres: [action, platformer, puzzle]
 genres_source: ["puzzle video game", "action game", "science fiction video game", "cinematic platformer", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1001925
+published_by: /domains/games/orgs/us-gold
+developer: "Delphine Software International"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/961620/header.jpg"

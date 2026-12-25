@@ -11,6 +11,7 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3283277
+published_by: /domains/games/orgs/konami
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/50/Silent_Hill_Oprhan_3_Cover.jpg

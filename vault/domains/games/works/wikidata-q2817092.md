@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2817092
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "Terminal Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/09/4x4_Evolution_DC.jpg"

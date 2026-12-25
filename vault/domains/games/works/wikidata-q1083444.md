@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1083444
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8e/Kingdom_Hearts_coded_logo.png

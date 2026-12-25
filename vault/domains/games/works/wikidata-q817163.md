@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q817163
 title: "FEAR"
@@ -9,6 +9,8 @@ genres: [horror, shooter]
 genres_source: ["first-person shooter", "psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q817163
+published_by: /domains/games/orgs/vivendi-games
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21090/header.jpg"

@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2877093
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Mmbn5ds.jpg"

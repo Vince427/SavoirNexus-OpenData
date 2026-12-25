@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "roguelike"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1620555
+published_by: /domains/games/orgs/nintendo
+developer: "Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-04-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/63/Explorers_of_Sky_Cover_art.jpg

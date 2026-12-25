@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q1644673
+published_by: /domains/games/orgs/microprose
+developer: "FASA Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-06-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6e/MechCommander_Coverart.jpg"

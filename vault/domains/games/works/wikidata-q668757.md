@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q668757
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-11-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Urban_Champion_cover.jpg"

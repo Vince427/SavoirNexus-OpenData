@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2039766
+developer: "Quest"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/79/Magical_Chase_video_game_cover.jpg"

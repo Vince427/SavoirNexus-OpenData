@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "stealth game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q96603716
+published_by: /domains/games/orgs/ci-games
+developer: "CI Games S.A."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-06-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1338770/header.jpg"

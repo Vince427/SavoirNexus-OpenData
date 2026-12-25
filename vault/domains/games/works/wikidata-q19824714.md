@@ -11,6 +11,7 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q19824714
+developer: "Bossa Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-04-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/327890/header.jpg"

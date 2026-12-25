@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q804850
 title: "Baldur's Gate: Dark Alliance II"
@@ -9,6 +9,8 @@ genres: [action, hack-and-slash, rpg]
 genres_source: ["role-playing video game", "hack and slash", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q804850
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Black Isle Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1889930/header.jpg"

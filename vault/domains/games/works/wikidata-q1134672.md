@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1134672
 title: "Alien Soldier"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1134672
+published_by: /domains/games/orgs/sega
+developer: "Treasure"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-02-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71116/header.jpg"

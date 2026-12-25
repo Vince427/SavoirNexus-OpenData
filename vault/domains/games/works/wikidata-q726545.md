@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q726545
 title: "Quake III Arena"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "arena shooter"]
 coverage_status: heritage
 wikidata_id: Q726545
+published_by: /domains/games/orgs/activision
+developer: "id Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2200/header.jpg"

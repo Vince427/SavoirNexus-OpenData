@@ -11,6 +11,7 @@ genres_source: ["massively multiplayer online game", "video game with LGBT chara
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q9283458
+developer: "Secret Identity Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-06-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/226320/header.jpg"

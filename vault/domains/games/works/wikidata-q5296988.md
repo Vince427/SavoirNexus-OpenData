@@ -11,6 +11,7 @@ genres_source: ["puzzle video game", "alchemy game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q5296988
+developer: "JoyBits"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-06-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/348360/header.jpg"

@@ -8,6 +8,8 @@ genres: [platformer, puzzle]
 genres_source: ["platformer", "puzzle-platformer", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q2197488
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/Sonic_Labyrinth_Coverart.png"

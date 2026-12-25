@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1837967
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Imagineering"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Bart_vs._The_Space_Mutants_cover.jpg"

@@ -9,6 +9,8 @@ genres: [adventure, shooter]
 genres_source: ["adventure video game", "first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q7144890
+published_by: /domains/games/orgs/bungie
+developer: "Bungie"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b9/Pathways_into_darkness-93_box_art.png"

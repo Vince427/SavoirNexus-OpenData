@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q749183
+developer: "Playfish"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bc/PetSocietylogo.png

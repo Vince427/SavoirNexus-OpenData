@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["sports video game"]
 coverage_status: heritage
 wikidata_id: Q2017429
+published_by: /domains/games/orgs/gametek
+developer: "Incredible Technologies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/24/American_Gladiators_Coverart.png"

@@ -9,6 +9,8 @@ genres: [action, adventure, rpg]
 genres_source: ["action-adventure game", "post-apocalyptic video game", "action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q5191424
+published_by: /domains/games/orgs/snk
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Crystalisboxart.jpg"

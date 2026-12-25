@@ -9,6 +9,7 @@ genres: [action, strategy]
 genres_source: ["real-time strategy", "action game", "turn-based strategy video game", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q2264526
+published_by: /domains/games/orgs/electronic-arts
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a7/Centurion_game_cover.jpg"

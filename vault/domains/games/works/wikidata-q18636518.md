@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18636518
+published_by: /domains/games/orgs/bandai-namco
+developer: "Media.Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-03-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b1/Digimon_Story%2C_Cyber_Sleuth.jpeg

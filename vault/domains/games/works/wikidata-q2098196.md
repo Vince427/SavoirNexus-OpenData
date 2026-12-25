@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["interactive fiction", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2098196
+published_by: /domains/games/orgs/infocom
+developer: "Infocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-07-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Planetfall_box_art.jpg"

@@ -10,6 +10,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2057596
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Rocksteady Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-05-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b6/UrbanChaosRiotResponse_ps2.jpg

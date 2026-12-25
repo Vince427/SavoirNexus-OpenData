@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q81841
+published_by: /domains/games/orgs/lucasarts
+developer: "Wargaming Chicago-Baltimore"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-07
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f5/Fracture_front.jpg

@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1046160
+published_by: /domains/games/orgs/crave-entertainment
+developer: "Point of View, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-08-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f2/Brunswick_Pro_Bowling.JPG

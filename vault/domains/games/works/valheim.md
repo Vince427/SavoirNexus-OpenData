@@ -14,6 +14,7 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/89
 published_by: /domains/games/orgs/coffee-stain-publishing
 storefronts: [steam, xbox-store, psn, nintendo-eshop]
 wikidata_id: Q105100327
+developer: "Iron Gate Studio"
 metadata_provenance: "Wikidata (CC0) / Steam Storefront API (App 892970)"
 tags: [jeu, premium, survival, sandbox, action]
 observations:

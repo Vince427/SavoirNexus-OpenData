@@ -11,6 +11,7 @@ genres_source: ["art game", "adventure video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q64547527
+developer: "thatgamecompany"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-07-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2325290/header.jpg"

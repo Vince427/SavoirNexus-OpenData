@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "educational video game", "typing game"]
 coverage_status: heritage
 wikidata_id: Q3141916
+published_by: /domains/games/orgs/sega
+developer: "Sega Wow"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/TTOTD_Packshot.jpeg"

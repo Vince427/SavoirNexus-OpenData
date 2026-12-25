@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2636763
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Kid_Dracula_%28cover%29.jpg"

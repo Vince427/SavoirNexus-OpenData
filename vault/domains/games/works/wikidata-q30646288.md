@@ -11,6 +11,7 @@ genres_source: ["visual novel", "dating sim", "LGBT-themed video game", "video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q30646288
+developer: "Game Grumps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-07-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/654880/header.jpg"

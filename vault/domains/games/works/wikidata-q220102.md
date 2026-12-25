@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["business simulation game"]
 coverage_status: heritage
 wikidata_id: Q220102
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Blue Fang Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-10-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f9/Zoo_Tycoon_2001_cover.jpg"

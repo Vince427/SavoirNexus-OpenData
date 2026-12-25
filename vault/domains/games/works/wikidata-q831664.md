@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q831664
 title: "Betrayal at Krondor"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q831664
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Dynamix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-06-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/559640/header.jpg"

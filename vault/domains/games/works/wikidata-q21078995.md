@@ -11,6 +11,8 @@ genres_source: ["turn-based Japanese role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q21078995
+published_by: /domains/games/orgs/nintendo
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-07-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b7/Yo-Kai_Watch_NA_Artwork.jpg

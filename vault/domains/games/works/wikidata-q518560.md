@@ -10,6 +10,8 @@ genres_source: ["role-playing video game", "action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q518560
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Monster_Hunter_2_Coverart.png

@@ -8,6 +8,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1153468
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Intelligent Games, Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6f/Dune_2000_Boxart.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2070167
+published_by: /domains/games/orgs/nintendo
+developer: "TT Fusion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578330/header.jpg"

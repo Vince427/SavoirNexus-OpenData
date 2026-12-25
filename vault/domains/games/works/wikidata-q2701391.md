@@ -10,6 +10,8 @@ genres_source: ["visual novel", "science fiction video game", "mecha video game"
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2701391
+published_by: /domains/games/orgs/spike-chunsoft
+developer: "5pb. Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1111380/header.jpg"

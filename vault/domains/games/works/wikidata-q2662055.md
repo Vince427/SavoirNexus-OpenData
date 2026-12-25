@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2662055
+published_by: /domains/games/orgs/jowood-entertainment
+developer: "Piranha Bytes"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/G2-NotR_cover.jpg"

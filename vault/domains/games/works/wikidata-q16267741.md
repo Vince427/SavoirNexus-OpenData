@@ -11,6 +11,8 @@ genres_source: ["graphic adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16267741
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/260230/header.jpg"

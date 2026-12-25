@@ -11,6 +11,8 @@ genres_source: ["beat 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4751684
+published_by: /domains/games/orgs/sega
+developer: "PlatinumGames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-07-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/63/Anarchy_Reigns_box_art.jpg

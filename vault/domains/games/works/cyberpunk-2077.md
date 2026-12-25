@@ -10,6 +10,7 @@ monetization_model: premium
 coverage_status: audited
 first_release: 2020-12-10
 wikidata_id: Q3182559
+developer: "CD Projekt RED"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0)"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg

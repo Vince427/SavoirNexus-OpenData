@@ -11,6 +11,8 @@ genres_source: ["association football video game", "association football managem
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2454626
+published_by: /domains/games/orgs/sega
+developer: "Sports Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10540/header.jpg"

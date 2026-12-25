@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "eroge", "psychological thriller video game", "Chuunige", "dark fantasy video game", "urban fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q857823
+developer: "Type‐Moon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d4/Fate-stay_night.jpg"

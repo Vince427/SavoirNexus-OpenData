@@ -11,6 +11,8 @@ genres_source: ["real-time tactics"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1933112
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Pyro Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-05-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/277450/header.jpg"

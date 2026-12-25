@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1171293
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/A_Bug%27s_Life_Coverart.png"

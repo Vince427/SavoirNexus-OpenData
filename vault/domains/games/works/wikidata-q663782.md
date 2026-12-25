@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q663782
+published_by: /domains/games/orgs/take-two
+developer: "Synetic GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/M-B_World_Racing.jpg"

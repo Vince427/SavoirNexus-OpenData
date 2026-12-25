@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1418814
+published_by: /domains/games/orgs/renegade-software
+developer: "Graftgold"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/Fire_and_Ice_cover_art_%28Atari_ST%29.jpg"

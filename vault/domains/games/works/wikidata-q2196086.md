@@ -9,6 +9,8 @@ genres: [action, shooter, strategy]
 genres_source: ["action game", "shoot 'em up", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2196086
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Sensible Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d2/Cannon_Fodder_2_cover_art.png"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q943377
+published_by: /domains/games/orgs/vivendi-games
+developer: "Check Six Studios, Equinoxe Digital Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/83/Spyro-_Enter_the_Dragonfly_NTSC_PS2_coverart.jpg"

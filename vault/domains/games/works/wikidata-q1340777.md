@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1340777
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Microsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/InkBall_Vista.png"

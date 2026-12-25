@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q17190863
 title: "Genghis Khan"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q17190863
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/521650/header.jpg"

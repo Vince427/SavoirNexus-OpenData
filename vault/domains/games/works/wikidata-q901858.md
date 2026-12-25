@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q901858
 title: "Imperium Galactica II: Alliances"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["4X", "real-time tactics", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q901858
+published_by: /domains/games/orgs/atari
+developer: "Digital Reality"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-12-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/490370/header.jpg"

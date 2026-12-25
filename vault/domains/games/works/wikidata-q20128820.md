@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20128820
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Planning & Development, Nintendo Cube"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/df/Animal_Crossing_amiibo_Festival.jpg

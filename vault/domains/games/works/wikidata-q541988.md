@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q541988
+published_by: /domains/games/orgs/pony-canyon
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-09-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Ultima_IV_box.jpg"

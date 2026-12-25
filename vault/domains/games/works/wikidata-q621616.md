@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q621616
 title: "Tomb Raider : L'Ange des ténèbres"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q621616
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Core Design"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/225020/header.jpg"

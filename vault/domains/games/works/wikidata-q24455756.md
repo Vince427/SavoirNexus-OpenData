@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "stealth game", "cyberpunk video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q24455756
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal, Ubisoft Toronto, Ubisoft Kyiv"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-11-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/447040/header.jpg"

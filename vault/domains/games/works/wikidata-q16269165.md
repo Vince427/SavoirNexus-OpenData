@@ -11,6 +11,8 @@ genres_source: ["life simulation game", "social simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16269165
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/TomodachiLifeBoxartNA.jpg

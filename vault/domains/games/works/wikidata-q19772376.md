@@ -10,6 +10,8 @@ genres_source: ["action role-playing game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q19772376
+published_by: /domains/games/orgs/the-pokemon-company
+developer: "Ambrella"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-04-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/ba/Pokemon_Rumble_World.png

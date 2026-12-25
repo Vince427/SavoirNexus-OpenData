@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3142187
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/SSX_on_Tour.jpg"

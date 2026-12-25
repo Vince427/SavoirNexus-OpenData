@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q2595755
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/31/ASP_cover_art.jpg"

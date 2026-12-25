@@ -11,6 +11,7 @@ coverage_status: audited
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70/header.jpg
 published_by: /domains/games/orgs/valve
 wikidata_id: Q279744
+developer: "Valve Corporation, Gearbox Software"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

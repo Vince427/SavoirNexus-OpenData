@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q245006
 title: "Final Fantasy VIII"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q245006
+published_by: /domains/games/orgs/square-enix
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-02-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39150/header.jpg"

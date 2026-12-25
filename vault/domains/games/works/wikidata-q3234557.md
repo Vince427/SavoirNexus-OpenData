@@ -11,6 +11,8 @@ genres_source: ["visual novel", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3234557
+published_by: /domains/games/orgs/atlus
+developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/21/Trauma_Center_-_Under_the_Knife_2_Coverart.png

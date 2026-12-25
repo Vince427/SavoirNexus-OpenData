@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "science fiction video game", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q3031079
+published_by: /domains/games/orgs/rare
+developer: "Stamper brothers, Aackosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5b/Alien_8_Coverart.png"

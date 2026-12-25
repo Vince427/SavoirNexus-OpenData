@@ -11,6 +11,8 @@ genres_source: ["graphic adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1544045
+published_by: /domains/games/orgs/dtp-entertainment
+developer: "Wizarbox"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/260570/header.jpg"

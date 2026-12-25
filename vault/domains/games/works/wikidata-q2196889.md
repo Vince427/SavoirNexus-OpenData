@@ -9,6 +9,8 @@ genres: [action, fighting]
 genres_source: ["action game", "beat 'em up"]
 coverage_status: heritage
 wikidata_id: Q2196889
+published_by: /domains/games/orgs/konami
+developer: "Konami Computer Entertainment Osaka"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-10-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1f/Teenage_Mutant_Ninja_Turtles_%282003%29_Coverart.png"

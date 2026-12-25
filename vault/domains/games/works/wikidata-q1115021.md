@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1115021
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Phenomic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3106530/header.jpg"

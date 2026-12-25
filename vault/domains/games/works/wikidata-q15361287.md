@@ -11,6 +11,8 @@ genres_source: ["action game", "hack and slash"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15361287
+published_by: /domains/games/orgs/nintendo
+developer: "Team Ninja, Omega Force"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-08-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c9/Hyrule_Warriors_NA_game_cover.png

@@ -10,6 +10,8 @@ genres_source: ["action game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5102494
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Japan Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-11-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f2/Knack_%28game_box_art%29.jpg

@@ -10,6 +10,7 @@ monetization_model: premium
 coverage_status: audited
 first_release: 2017-02-24
 wikidata_id: Q29300592
+developer: "Team Cherry"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0)"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg

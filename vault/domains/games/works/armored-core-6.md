@@ -10,6 +10,7 @@ monetization_model: premium
 coverage_status: audited
 first_release: 2023-08-25
 wikidata_id: Q115641899
+developer: "FromSoftware"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0)"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg

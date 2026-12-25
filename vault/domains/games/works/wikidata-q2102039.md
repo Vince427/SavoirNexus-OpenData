@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2102039
 title: "Zork: Grand Inquisitor"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q2102039
+published_by: /domains/games/orgs/activision
+developer: "Activision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570680/header.jpg"

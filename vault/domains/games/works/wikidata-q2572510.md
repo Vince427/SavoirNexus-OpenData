@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2572510
+published_by: /domains/games/orgs/konami
+developer: "WayForward Technologies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/Contra_4_Coverart.png

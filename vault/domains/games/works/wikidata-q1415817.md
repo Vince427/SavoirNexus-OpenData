@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1415817
+published_by: /domains/games/orgs/renegade-software
+developer: "Sensible Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/fr/b/bb/Sensible_Soccer_Logo.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55263
 title: "Star Wars: Shadows of the Empire"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q55263
+published_by: /domains/games/orgs/nintendo
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/560170/header.jpg"

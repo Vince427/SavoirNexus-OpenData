@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "action game", "multiplayer online battle 
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q15139655
+published_by: /domains/games/orgs/blizzard-entertainment
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-06-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/02/Heroes_of_the_Storm_BlizzHeroes_2017_logo.png

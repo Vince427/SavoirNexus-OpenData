@@ -10,6 +10,7 @@ monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
 wikidata_id: Q47493611
+published_by: /domains/games/orgs/bandai-namco
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-04-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6d/Aikatsu_friends_poster.jpg

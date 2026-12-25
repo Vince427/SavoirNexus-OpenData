@@ -11,6 +11,7 @@ genres_source: ["action game", "crossover fiction"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1583584
+published_by: /domains/games/orgs/capcom
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/27/Street_Fighter_X_Mega_Man_logo.png

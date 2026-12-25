@@ -11,6 +11,7 @@ genres_source: ["strategy video game", "turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2796462
+developer: "W!Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48950/header.jpg"

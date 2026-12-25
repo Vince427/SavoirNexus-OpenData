@@ -10,6 +10,8 @@ genres_source: ["first-person shooter", "action game", "cyberpunk video game", "
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5087859
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Guerrilla Games, Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-11-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/1e/Killzone_Shadow_Fall_Box.jpg

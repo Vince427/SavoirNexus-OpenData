@@ -11,6 +11,8 @@ genres_source: ["point-and-click adventure", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4658471
+published_by: /domains/games/orgs/deep-silver
+developer: "Daedalic Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105000/header.jpg"

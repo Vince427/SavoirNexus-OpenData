@@ -9,6 +9,7 @@ genres: [racing]
 genres_source: ["racing video game", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q1636289
+developer: "Bluemoon Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e3/SkyRoads_game_screen_and_logo.jpg"

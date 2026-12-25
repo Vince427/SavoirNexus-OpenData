@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1742178
+published_by: /domains/games/orgs/new-world-computing
+developer: "New World Computing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-02-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/97/King%27s_Bounty_Coverart.png"

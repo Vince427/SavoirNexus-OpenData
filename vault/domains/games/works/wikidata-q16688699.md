@@ -11,6 +11,7 @@ genres_source: ["strategy video game", "vehicular combat game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q16688699
+developer: "Freejam"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301520/header.jpg"

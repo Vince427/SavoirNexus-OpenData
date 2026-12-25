@@ -11,6 +11,7 @@ genres_source: ["third-person shooter", "parody video game", "satirical video ga
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q498469
+developer: "Running with Scissors, Trashmasters"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-12-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10220/header.jpg"

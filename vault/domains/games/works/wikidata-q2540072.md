@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q2540072
+published_by: /domains/games/orgs/nintendo
+developer: "Game Freak"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/MariowarioSFC_boxart.jpg"

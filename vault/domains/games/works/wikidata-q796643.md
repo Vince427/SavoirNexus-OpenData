@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q796643
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-12-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/ba/Ganbare_Goemon_2_Kiteretsu_Sh%C5%8Dgun_McGuiness_cover.jpg"

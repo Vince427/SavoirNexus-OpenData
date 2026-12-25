@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2074876
+published_by: /domains/games/orgs/deep-silver
+developer: "Deep Silver Vienna"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-08-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3d/Cursed_Mountain.jpg

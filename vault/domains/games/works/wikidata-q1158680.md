@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["American football video game"]
 coverage_status: heritage
 wikidata_id: Q1158680
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Orlando"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/36/Madden06.jpg"

@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1151827
+published_by: /domains/games/orgs/strategic-simulations
+developer: "GameTek, Sold-Out Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Dark_Colony_Coverart.png"

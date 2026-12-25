@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q4650032
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Paris"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/09/ABBA_You_Can_Dance_box_art.jpg

@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q967424
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montpellier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-05-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33460/header.jpg"

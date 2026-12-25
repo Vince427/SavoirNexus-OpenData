@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["visual novel", "eroge"]
 coverage_status: heritage
 wikidata_id: Q1155238
+developer: "Navel"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/60/Tick%21Tack%21logo.png"

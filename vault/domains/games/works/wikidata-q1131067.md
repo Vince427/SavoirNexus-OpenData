@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1131067
+published_by: /domains/games/orgs/lucasarts
+developer: "The Assembly Line"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d5/Pipe_mania_cover_art.jpg"

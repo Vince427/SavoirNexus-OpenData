@@ -9,6 +9,8 @@ genres: [horror, shooter, survival]
 genres_source: ["first-person shooter", "survival horror"]
 coverage_status: heritage
 wikidata_id: Q1101863
+published_by: /domains/games/orgs/electronic-arts
+developer: "Danger Close Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Undyingcover.jpg"

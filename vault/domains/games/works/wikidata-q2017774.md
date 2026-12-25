@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2017774
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Leland Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Super_Off_Road_Racer_ZX_Spectrum_Inlay.jpg"

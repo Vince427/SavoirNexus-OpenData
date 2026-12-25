@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [puzzle]
 coverage_status: heritage
 wikidata_id: Q427207
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo System Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f4/Brain_Age_2_-_More_Training_in_Minutes_a_Day%21_Coverart.png"

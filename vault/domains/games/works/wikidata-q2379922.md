@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2379922
+published_by: /domains/games/orgs/pony-canyon
+developer: "Compile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-11-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/ZanacBoxArt.jpg"

@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1141794
+published_by: /domains/games/orgs/nintendo
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/56/Pokemon_Nobunaga_Box.png

@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q528376
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development, TNX"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/38/RhythmHeaven.PNG

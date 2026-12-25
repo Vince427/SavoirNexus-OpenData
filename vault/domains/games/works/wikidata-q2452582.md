@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2452582
 title: "Tzar: The Burden of the Crown"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q2452582
+published_by: /domains/games/orgs/take-two
+developer: "Haemimont Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/825730/header.jpg"

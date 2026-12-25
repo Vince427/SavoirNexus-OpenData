@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q684904
 title: "Command and Conquer : Alerte rouge 2"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q684904
+published_by: /domains/games/orgs/electronic-arts
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229850/header.jpg"

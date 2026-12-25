@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q2332808
+published_by: /domains/games/orgs/data-east
+developer: "Crea-Tech"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-05-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Famicom_Metal_Max_cover_art.jpg"

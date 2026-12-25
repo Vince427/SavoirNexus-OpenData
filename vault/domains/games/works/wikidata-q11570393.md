@@ -11,6 +11,8 @@ genres_source: ["simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q11570393
+published_by: /domains/games/orgs/marvelous
+developer: "Marvelous"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-02-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e9/Harvest_Moon_-_A_New_Beginning_Coverart.jpg

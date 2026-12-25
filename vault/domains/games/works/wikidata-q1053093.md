@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "arcade"]
 coverage_status: heritage
 wikidata_id: Q1053093
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/1941_-_Counter_Attack_arcade_flyer.jpg"

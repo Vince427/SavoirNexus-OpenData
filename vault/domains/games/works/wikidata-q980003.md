@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q980003
+published_by: /domains/games/orgs/square-enix
+developer: "h.a.n.d."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/7e/Final_Fantasy_Fables.jpg

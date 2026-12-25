@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2599198
+published_by: /domains/games/orgs/thq
+developer: "THQ"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e5/Avatar_-_The_Last_Airbender_-_The_Burning_Earth_Coverart.png

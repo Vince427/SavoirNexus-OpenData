@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "crowd-combat video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3352626
+published_by: /domains/games/orgs/bandai-namco
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d7/OnePiecePirateWarriors2.jpg

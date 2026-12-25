@@ -11,6 +11,8 @@ genres_source: ["association football video game", "association football managem
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q1794108
+published_by: /domains/games/orgs/sega
+developer: "Sports Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c4/FML_Cover.jpg

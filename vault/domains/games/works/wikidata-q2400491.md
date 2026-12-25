@@ -10,6 +10,8 @@ monetization_model: premium-plus-mtx
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2400491
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f2/Dead_or_Alive_Xtreme_2_Xbox_Game_Cover.jpg

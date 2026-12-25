@@ -11,6 +11,8 @@ genres_source: ["American football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2758526
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Orlando"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6d/Madden_NFL_09_Coverart.jpg

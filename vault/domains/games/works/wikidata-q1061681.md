@@ -9,6 +9,7 @@ genres: [rpg, strategy]
 genres_source: ["role-playing video game", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1061681
+developer: "Asymmetric Publications"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Kingdom_of_Loathing_logo.png"

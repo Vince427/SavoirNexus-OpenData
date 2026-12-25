@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [fighting]
 coverage_status: heritage
 wikidata_id: Q2015488
+published_by: /domains/games/orgs/thq
+developer: "Winning Entertainment Group"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/Wwfroadtowrestlemania.jpg"

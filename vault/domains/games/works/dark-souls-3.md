@@ -12,6 +12,7 @@ first_release: 2016-03-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/header.jpg
 published_by: /domains/games/orgs/bandai-namco
 wikidata_id: Q20112508
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "DS3"

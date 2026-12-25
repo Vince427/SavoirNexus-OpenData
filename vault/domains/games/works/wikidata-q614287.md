@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q614287
+published_by: /domains/games/orgs/atari
+developer: "Atari Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Primal_Rage_flyer.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q847645
 title: "Forgotten Realms: Unlimited Adventures"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "game creation system"]
 coverage_status: heritage
 wikidata_id: Q847645
+published_by: /domains/games/orgs/strategic-simulations
+developer: "Strategic Simulations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-03-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904526/header.jpg"

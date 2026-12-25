@@ -10,6 +10,7 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q601409
+developer: "Andreas Illiger"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/fa/Tiny-wings-icon.jpg

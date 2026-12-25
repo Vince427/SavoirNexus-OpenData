@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q3984434
+published_by: /domains/games/orgs/atari
+developer: "Black Ops Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-08-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Terminator_3-_Rise_of_the_Machines_%28video_game%29.jpg"

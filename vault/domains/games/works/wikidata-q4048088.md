@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q4048088
+developer: "KID"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/27/Summer_Carnival_92_Recca_Japanese_Famicom_box_art.jpg"

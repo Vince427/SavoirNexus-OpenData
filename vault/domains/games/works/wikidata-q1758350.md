@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1758350
+published_by: /domains/games/orgs/broderbund
+developer: "Distinctive Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7c/Stunts-dos-cover.jpg"

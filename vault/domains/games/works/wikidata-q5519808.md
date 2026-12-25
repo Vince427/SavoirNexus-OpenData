@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5519808
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ed/Game_%26_Wario_box_art.jpg

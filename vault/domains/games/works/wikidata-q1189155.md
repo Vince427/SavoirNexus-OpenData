@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1189155
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "High Moon Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a0/The_Bourne_Conspiracy.png

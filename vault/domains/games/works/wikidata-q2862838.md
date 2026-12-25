@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2862838
+developer: "The 3DO Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Army_Men_-_Sarge%27s_War_Coverart.png"

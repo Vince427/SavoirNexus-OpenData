@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q2664169
+published_by: /domains/games/orgs/strategy-first
+developer: "Cabinet Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b6/Two-thrones-cover.jpg"

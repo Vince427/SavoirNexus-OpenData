@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q3282068
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/RESurvivor2CV.jpg"

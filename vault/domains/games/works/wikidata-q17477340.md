@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q17477340
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-07-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/921060/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q191965
 title: "Zero Wing"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up", "horizontally scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q191965
+published_by: /domains/games/orgs/toaplan
+developer: "Toaplan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-07-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2011900/header.jpg"

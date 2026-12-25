@@ -11,6 +11,7 @@ genres_source: ["action game", "beat 'em up", "Metroidvania"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15725934
+developer: "Drinkbox Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-09
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275390/header.jpg"

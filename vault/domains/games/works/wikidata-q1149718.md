@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["computer wargame", "turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q1149718
+published_by: /domains/games/orgs/cdv-software-entertainment
+developer: "Battlefront.com"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/Combat_Mission_-_Beyond_Overlord_Coverart.png"

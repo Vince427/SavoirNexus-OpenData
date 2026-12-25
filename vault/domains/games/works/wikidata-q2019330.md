@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2019330
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "989 Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/3Xtreme_Cover.jpg"

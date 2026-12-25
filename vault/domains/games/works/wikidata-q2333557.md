@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2333557
+published_by: /domains/games/orgs/sunsoft
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-06-08
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Final-Fantasy-Adventure-GameBoy-Boxart.png"

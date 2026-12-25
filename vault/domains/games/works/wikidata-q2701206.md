@@ -11,6 +11,8 @@ genres_source: ["construction and management simulation"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2701206
+published_by: /domains/games/orgs/marvelous
+developer: "Marvelous Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-30
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c8/Harvest_Moon_-_Animal_Parade_Coverart.png

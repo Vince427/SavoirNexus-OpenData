@@ -10,6 +10,8 @@ genres_source: ["third-person shooter", "action game", "post-apocalyptic video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28129061
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Planning & Development, Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-07-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/49/Splatoon_2.jpg

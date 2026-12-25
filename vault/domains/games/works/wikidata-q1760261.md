@@ -9,6 +9,8 @@ genres: [action, adventure, platformer]
 genres_source: ["action-adventure game", "isometric platformer"]
 coverage_status: heritage
 wikidata_id: Q1760261
+published_by: /domains/games/orgs/sega
+developer: "Climax Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/16/Landstalker_us.jpg"

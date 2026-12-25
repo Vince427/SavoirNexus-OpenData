@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2079621
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-08-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/55/Final_Fantasy_Crystal_Chronicles_-_Ring_of_Fates.jpg

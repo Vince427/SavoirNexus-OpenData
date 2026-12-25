@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2758082
+published_by: /domains/games/orgs/natsume
+developer: "Victor Interactive Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-01-25
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f3/Harvest_Moon_3_GBC_Coverart.png

@@ -11,6 +11,8 @@ genres_source: ["simulation video game", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2700027
+published_by: /domains/games/orgs/natsume
+developer: "Marvelous Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-07-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a3/Harvest_Moon_-_The_Tale_of_Two_Towns_Coverart.png

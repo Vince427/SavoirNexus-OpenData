@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1328243
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/12/Zack_%26_Wiki_-_Quest_for_Barbaros%27_Treasure_Coverart.png

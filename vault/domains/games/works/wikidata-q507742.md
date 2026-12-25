@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q507742
+published_by: /domains/games/orgs/vic-tokai
+developer: "Aicom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-12-02
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/Amagon_Cover.png"

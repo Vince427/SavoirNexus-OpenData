@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q663583
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d0/Baldur%27s_Gate_box.PNG"

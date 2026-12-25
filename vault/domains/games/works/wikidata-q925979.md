@@ -11,6 +11,8 @@ genres_source: ["psychological horror fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q925979
+published_by: /domains/games/orgs/sega
+developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-03-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/42/Condemned_2_Bloodshot.jpg

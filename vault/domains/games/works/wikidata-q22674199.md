@@ -9,6 +9,7 @@ genres_source: ["role-playing video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q22674199
+developer: "Tag Games, Pocket Sized Hands"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/dc/Pocket_Mortys.png

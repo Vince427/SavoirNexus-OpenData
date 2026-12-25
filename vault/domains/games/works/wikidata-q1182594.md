@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1182594
+published_by: /domains/games/orgs/cinemaware
+developer: "Cinemaware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1986-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/09/DefenderOfTheCrown.jpg"

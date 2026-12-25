@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1322309
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Incognito Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-08-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f0/Warhawk_cover.jpg

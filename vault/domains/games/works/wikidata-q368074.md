@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q368074
+published_by: /domains/games/orgs/sega
+developer: "High Voltage Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b0/The_Conduit_Box_Art.jpg

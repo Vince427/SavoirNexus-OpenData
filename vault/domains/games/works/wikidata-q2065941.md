@@ -11,6 +11,7 @@ genres_source: ["action-adventure game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2065941
+developer: "5th Cell"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-09-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ec/Drawn_to_Life_coverart.jpg

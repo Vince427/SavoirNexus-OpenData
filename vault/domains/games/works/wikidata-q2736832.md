@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["rail shooter", "light-gun shooter"]
 coverage_status: heritage
 wikidata_id: Q2736832
+published_by: /domains/games/orgs/konami
+developer: "Konami Digital Entertainment, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Lethal_Enforcers.png"

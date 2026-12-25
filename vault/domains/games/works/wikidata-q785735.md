@@ -9,6 +9,7 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q785735
+published_by: /domains/games/orgs/infogrames
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bc/Test_Drive_2001_cover.jpg"

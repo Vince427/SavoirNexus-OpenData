@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q864340
+published_by: /domains/games/orgs/activision
+developer: "Sega, Westone Bit Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-10-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/71/Monster_Land_for_the_Master_System_cover_artwork.jpg"

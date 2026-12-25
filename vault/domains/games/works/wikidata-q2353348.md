@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2353348
+published_by: /domains/games/orgs/broderbund
+developer: "Jordan Mechner"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/Karateka_Coverart.png"

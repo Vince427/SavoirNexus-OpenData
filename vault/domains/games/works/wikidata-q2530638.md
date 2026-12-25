@@ -10,6 +10,7 @@ genres_source: ["hack and slash", "crossover fiction", "crowd-combat video game"
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2530638
+developer: "Koei"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-04-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8c/Warriors_Orochi_2.jpg

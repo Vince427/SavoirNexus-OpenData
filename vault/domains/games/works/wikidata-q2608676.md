@@ -11,6 +11,8 @@ genres_source: ["construction and management simulation", "party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2608676
+published_by: /domains/games/orgs/lucasarts
+developer: "Frontier Developments"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/db/Thrillville.png

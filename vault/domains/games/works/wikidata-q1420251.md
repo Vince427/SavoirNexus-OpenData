@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1420251
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c8/Lands_of_Lore_-_The_Throne_of_Chaos.PNG"

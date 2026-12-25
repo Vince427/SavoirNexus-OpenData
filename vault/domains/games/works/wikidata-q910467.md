@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q910467
+published_by: /domains/games/orgs/konami
+developer: "Nippon Computer Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-12-18
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3e/Cybernator_Coverart.png"

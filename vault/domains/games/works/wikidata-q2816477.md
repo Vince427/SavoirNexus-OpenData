@@ -8,6 +8,7 @@ genres: [sports]
 genres_source: ["baseball video game"]
 coverage_status: heritage
 wikidata_id: Q2816477
+developer: "Crystal Dynamics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5a/3D_Baseball_Coverart.png"

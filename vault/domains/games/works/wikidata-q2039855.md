@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shooter game"]
 coverage_status: heritage
 wikidata_id: Q2039855
+developer: "Kaneko"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/2e/Air_Buster_arcade_flyer.jpg"

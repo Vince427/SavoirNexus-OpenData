@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2734496
 title: "Hidden and Dangerous"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2734496
+published_by: /domains/games/orgs/take-two
+developer: "2K Czech"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/703310/header.jpg"

@@ -9,6 +9,7 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1368183
+published_by: /domains/games/orgs/philips
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-04-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Hotel_Mario.jpg"

@@ -11,6 +11,8 @@ genres_source: ["collectible card video game", "deck-building video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q20538679
+published_by: /domains/games/orgs/bethesda
+developer: "Sparkypants Studios, Dire Wolf Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-05-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/364470/header.jpg"

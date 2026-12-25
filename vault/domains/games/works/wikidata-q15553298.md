@@ -11,6 +11,7 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15553298
+developer: "ustwo Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1927720/header.jpg"

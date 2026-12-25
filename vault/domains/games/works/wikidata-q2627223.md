@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q2627223
+published_by: /domains/games/orgs/ljn
+developer: "Pack-In-Video"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-02-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/be/Friday_the_13th_NES.png"

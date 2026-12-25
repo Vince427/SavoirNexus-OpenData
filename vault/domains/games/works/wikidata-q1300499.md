@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1300499
+published_by: /domains/games/orgs/williams-electronics
+developer: "Avalanche Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/MKTBox.jpg"

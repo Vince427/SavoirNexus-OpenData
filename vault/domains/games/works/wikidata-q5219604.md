@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q5219604
+published_by: /domains/games/orgs/nintendo
+developer: "Suzak Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/F-Zero_GP_Legend_packshot.gif"

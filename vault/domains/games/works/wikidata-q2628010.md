@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2628010
+published_by: /domains/games/orgs/activision
+developer: "Luxoflux"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-06-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/dd/Rotf_game_cover.png

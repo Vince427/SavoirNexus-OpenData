@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q301410
 title: "Shattered Union"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based tactics"]
 coverage_status: heritage
 wikidata_id: Q301410
+published_by: /domains/games/orgs/2k
+developer: "PopTop Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-10-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3960/header.jpg"

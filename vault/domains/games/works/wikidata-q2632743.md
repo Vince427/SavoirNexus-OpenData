@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2632743
 title: "Silent Storm"
@@ -9,6 +9,8 @@ genres: [rpg, strategy]
 genres_source: ["tactical role-playing game", "turn-based tactics", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2632743
+published_by: /domains/games/orgs/1c-company
+developer: "Nival"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/254960/header.jpg"

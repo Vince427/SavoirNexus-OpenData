@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q636246
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-09-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ab/Sparkster_North_American_SNES_box_art.jpg"

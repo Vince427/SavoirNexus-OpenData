@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q129114
+published_by: /domains/games/orgs/tripwire-interactive
+developer: "Teotl Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/35460/header.jpg"

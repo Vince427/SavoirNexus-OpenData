@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["rail shooter"]
 coverage_status: heritage
 wikidata_id: Q515378
+published_by: /domains/games/orgs/sega
+developer: "Sega Sports R&D"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/PanzerDragoon_JeanGiraud.jpg"

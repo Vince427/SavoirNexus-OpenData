@@ -11,6 +11,7 @@ genres_source: ["business simulation game", "survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q46177356
+developer: "Scott Cawthon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-12-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/738060/header.jpg"

@@ -10,6 +10,7 @@ genres_source: ["action game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q15905375
+developer: "Nekki"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-12-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/248970/header.jpg"

@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q15784252
+published_by: /domains/games/orgs/warner-bros-games
+developer: "WB Games Boston"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-03-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345520/header.jpg"

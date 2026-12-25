@@ -11,6 +11,8 @@ genres_source: ["heavy metal music", "real-time strategy", "action-adventure gam
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q580794
+published_by: /domains/games/orgs/electronic-arts
+developer: "Double Fine"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/225260/header.jpg"

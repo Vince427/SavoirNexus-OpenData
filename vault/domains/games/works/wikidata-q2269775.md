@@ -11,6 +11,8 @@ genres_source: ["basketball video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2269775
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Vancouver"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/43/NBA_Street_Homecourt_Coverart.jpg

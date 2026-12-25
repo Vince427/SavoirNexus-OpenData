@@ -7,6 +7,8 @@ platforms: [nintendo-switch]
 genres: [casual]
 coverage_status: heritage
 wikidata_id: Q936272
+published_by: /domains/games/orgs/nintendo
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d1/DDR_Mario_Mix.jpg"

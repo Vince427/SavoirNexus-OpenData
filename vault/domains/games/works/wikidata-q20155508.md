@@ -11,6 +11,7 @@ genres_source: ["science fiction video game", "massively multiplayer online game
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q20155508
+developer: "DMM.com, Nitroplus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-01-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/09/New_Touken_Ranbu_logo.png

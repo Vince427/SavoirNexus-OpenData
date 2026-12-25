@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3086680
 title: "Gunbird 2"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q3086680
+published_by: /domains/games/orgs/capcom
+developer: "Psikyo, Zerodiv, City Connection"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1279410/header.jpg"

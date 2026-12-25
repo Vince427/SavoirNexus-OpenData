@@ -12,6 +12,7 @@ cover_url: https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_
 first_release: 2025-09-01
 published_by: /domains/games/orgs/nintendo
 wikidata_id: Q30749509
+developer: "Retro Studios"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "MP4"

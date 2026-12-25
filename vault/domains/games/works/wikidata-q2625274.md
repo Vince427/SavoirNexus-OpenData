@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2625274
 title: "Dracula : Résurrection"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q2625274
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Index+"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289800/header.jpg"

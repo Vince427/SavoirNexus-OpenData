@@ -9,6 +9,8 @@ genres: [fighting, platformer, puzzle]
 genres_source: ["beat 'em up", "puzzle video game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q3013926
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-10-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b1/SegaClassicArcade-Cover.jpg"

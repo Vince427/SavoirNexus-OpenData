@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q2526022
+published_by: /domains/games/orgs/square-enix
+developer: "G-Craft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-02-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Front_Mission.jpg"

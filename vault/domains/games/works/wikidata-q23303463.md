@@ -11,6 +11,7 @@ genres_source: ["strategy video game", "simulation video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q23303463
+developer: "Madruga Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403190/header.jpg"

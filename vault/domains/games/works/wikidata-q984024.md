@@ -10,6 +10,8 @@ genres_source: ["action role-playing game", "fantasy video game", "video game wi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q984024
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Lionhead Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-08
 cover_url: https://upload.wikimedia.org/wikipedia/commons/a/a4/Fable_II_cover_%28cropped%29.png

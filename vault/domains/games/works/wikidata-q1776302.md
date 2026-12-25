@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [sports]
 coverage_status: heritage
 wikidata_id: Q1776302
+published_by: /domains/games/orgs/koei-tecmo
+developer: "Team Ninja"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Doaxbvbox.jpg"

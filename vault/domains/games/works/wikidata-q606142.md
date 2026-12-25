@@ -8,6 +8,8 @@ genres: [action, adventure, shooter]
 genres_source: ["third-person shooter", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q606142
+published_by: /domains/games/orgs/atari
+developer: "n-Space"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-09-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/86/Duke_Nukem_-_Land_of_the_Babes_Coverart.png"

@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3038752
+published_by: /domains/games/orgs/square-enix
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/93/Caravanheart.jpg"

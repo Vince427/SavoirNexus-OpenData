@@ -11,6 +11,8 @@ genres_source: ["survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q63866855
+published_by: /domains/games/orgs/bandai-namco
+developer: "Supermassive Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-08-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/939850/header.jpg"

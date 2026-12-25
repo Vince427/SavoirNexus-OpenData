@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["action game", "third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2452892
+published_by: /domains/games/orgs/fromsoftware
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-04-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/41/Armored_Core_3.jpg"

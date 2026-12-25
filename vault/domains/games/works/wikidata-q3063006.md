@@ -11,6 +11,7 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3063006
+developer: "WaterMelon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-12-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286220/header.jpg"

@@ -11,6 +11,7 @@ genres_source: ["visual novel"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q3027791
+developer: "Christine Love"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-02-01
 cover_url: https://upload.wikimedia.org/wikipedia/commons/0/0b/Digital_A_Love_Story_logo_with_background.png

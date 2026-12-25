@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2002553
+published_by: /domains/games/orgs/ubisoft
+developer: "Telltale Games, Other Ocean"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9c/CSI_Deadly_Intent.jpg

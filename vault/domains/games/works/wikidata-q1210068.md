@@ -11,6 +11,7 @@ genres_source: ["life simulation game", "eroge"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1210068
+developer: "Illusion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-04-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6a/Rapelay.jpg

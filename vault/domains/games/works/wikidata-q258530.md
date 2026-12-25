@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q258530
 title: "Knights of Honor"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q258530
+published_by: /domains/games/orgs/sunflowers-interactive
+developer: "Creative Assembly Sofia"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/25830/header.jpg"

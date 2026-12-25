@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2369137
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Clap Hanz"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-12-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bb/Everybodys_Golf_6_cover.png

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2998352
 title: "Cossacks: The Art of War"
@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q2998352
+developer: "GSC Game World"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4870/header.jpg"

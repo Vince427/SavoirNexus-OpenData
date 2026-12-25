@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2243689
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ed/Jikky%C5%8D-Oshaberi-Parodius-SFC-cover.jpg"

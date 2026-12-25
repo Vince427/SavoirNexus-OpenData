@@ -11,6 +11,8 @@ genres_source: ["survival horror"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q13426504
+published_by: /domains/games/orgs/atlus
+developer: "Zombie Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-04-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230840/header.jpg"

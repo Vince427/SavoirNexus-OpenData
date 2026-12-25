@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1742190
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/King%27s_Quest_-_Mask_of_Eternity_Coverart.jpg"

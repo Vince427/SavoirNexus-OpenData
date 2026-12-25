@@ -11,6 +11,8 @@ genres_source: ["platformer", "action-adventure game", "Metroidvania"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17513672
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Moon Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-03-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261570/header.jpg"

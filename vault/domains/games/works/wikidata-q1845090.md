@@ -9,6 +9,8 @@ genres: [fighting, sports]
 genres_source: ["fighting game", "sports video game"]
 coverage_status: heritage
 wikidata_id: Q1845090
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/Ecw_hardcore_revolution.jpg"

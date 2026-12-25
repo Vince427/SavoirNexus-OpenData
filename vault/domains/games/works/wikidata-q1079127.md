@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1079127
 title: "Traffic Giant"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "city-building game"]
 coverage_status: heritage
 wikidata_id: Q1079127
+published_by: /domains/games/orgs/jowood-entertainment
+developer: "JoWooD Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/672710/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "video game with LGBT character"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q544467
+published_by: /domains/games/orgs/nintendo
+developer: "skip Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-08-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ec/CaptainRainbow.jpg

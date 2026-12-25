@@ -7,6 +7,8 @@ platforms: [arcade]
 genres: [casual]
 coverage_status: heritage
 wikidata_id: Q1142106
+published_by: /domains/games/orgs/konami
+developer: "Bemani"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
 tags: [jeu, heritage]

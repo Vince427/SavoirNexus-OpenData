@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2736373
+published_by: /domains/games/orgs/thq
+developer: "Blue Tongue Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-08-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/39/Barnyard-PC.jpg

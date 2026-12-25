@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2529179
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "London Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0e/EyePet_Box.jpg

@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [board-game]
 coverage_status: heritage
 wikidata_id: Q2029195
+published_by: /domains/games/orgs/nintendo
+developer: "Jupiter, HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e9/Pok%C3%A9mon_Pinball_Coverart.png"

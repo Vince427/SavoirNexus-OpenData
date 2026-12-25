@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q958568
 title: "Age of Wonders: Shadow Magic"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q958568
+published_by: /domains/games/orgs/gathering-of-developers
+developer: "Triumph Studios, Paradox Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/61520/header.jpg"

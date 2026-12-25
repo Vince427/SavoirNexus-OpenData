@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1115005
+published_by: /domains/games/orgs/activision
+developer: "Ritual Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/55/STEF2_Cover.jpg"

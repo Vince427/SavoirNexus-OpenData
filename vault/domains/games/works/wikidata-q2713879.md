@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2713879
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-08-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/Auto_Modellista_Coverart.png"

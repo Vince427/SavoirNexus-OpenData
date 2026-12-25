@@ -10,6 +10,7 @@ genres_source: ["puzzle video game", "action game", "role-playing video game", "
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q24628305
+developer: "Mixi"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/dc/Monster_Strike_%28cover_screen%29.jpg

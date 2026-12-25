@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["science fiction video game", "cabal shooter"]
 coverage_status: heritage
 wikidata_id: Q682463
+published_by: /domains/games/orgs/titus-interactive
+developer: "Winning Entertainment Group"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-08-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/89/SNES_Wild_Guns_cover_art.png"

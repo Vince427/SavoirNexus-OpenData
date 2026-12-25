@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3985728
+published_by: /domains/games/orgs/jaleco
+developer: "Aicom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/The_Astyanax_arcade_flyer.jpg"

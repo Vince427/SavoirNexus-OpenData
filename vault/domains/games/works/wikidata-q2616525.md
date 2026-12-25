@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q2616525
+published_by: /domains/games/orgs/titus-interactive
+developer: "Saffire"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Xena_-_Warrior_Princess_-_The_Talisman_of_Fate_Coverart.png"

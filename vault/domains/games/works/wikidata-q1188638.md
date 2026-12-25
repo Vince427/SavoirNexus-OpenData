@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1188638
+developer: "Michael \"Kayin\" O'Reilly"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-10-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/ca/I_Wanna_Be_the_Guy_title_screen.png

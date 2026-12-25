@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q851032
 title: "Gain Ground"
@@ -9,6 +9,8 @@ genres: [action, shooter, strategy]
 genres_source: ["action game", "strategy video game", "real-time tactics", "tactical shooter"]
 coverage_status: heritage
 wikidata_id: Q851032
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34275/header.jpg"

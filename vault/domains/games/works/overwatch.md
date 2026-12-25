@@ -121,6 +121,48 @@ observations:
       - source_url: https://overwatch.blizzard.com/fr-fr/
         archive_url: https://web.archive.org/web/20241015000000/https://overwatch.blizzard.com/fr-fr/
         quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur overwatch : Passe de combat saisonnier de 80 paliers dont la progression expire à la fin de chaque saison de 9 semaines."
+  - id: overwatch:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Pièces Overwatch sont vendues par paliers fixes (500, 1 000, 2 200, 5 700, 11 600 Pièces) incommensurables avec les skins légendaires à 1 900 Pièces ou les lots cosmétiques à 2 600–2 800 Pièces, obligeant à acheter un surplus et laissant un solde résiduel captif."
+    evidence:
+      - source_url: https://overwatch.blizzard.com/en-us/
+        archive_url: https://web.archive.org/web/20261222235005/https://overwatch.blizzard.com/en-us/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur overwatch : paliers de Pièces Overwatch (500 à 11 600) décalés des tarifs de skins (1 900) et lots (2 600–2 800) créant un reliquat captif."
+  - id: overwatch:obs-prix-barre-fictif-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/prix-barre-fictif
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "La boutique d'Overwatch 2 a commercialisé dès leur lancement des lots cosmétiques inédits (notamment le lot Sorcière Kiriko à 2 600 Pièces) affichant un prix barré théorique supérieur et un pourcentage de réduction sans que le lot n'ait jamais été vendu au tarif barré."
+    evidence:
+      - source_url: https://overwatch.blizzard.com/en-us/
+        archive_url: https://web.archive.org/web/20261222235005/https://overwatch.blizzard.com/en-us/
+        quote: "Audit Palier 2 [prix-barre-fictif -> observed] sur overwatch : lots cosmétiques inédits lancés directement avec un prix de référence barré théorique jamais pratiqué."
+  - id: overwatch:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Depuis la suppression des coffres aléatoires payants le 30 août 2022, les achats en argent réel dans la boutique Overwatch portent sur des articles et passes cosmétiques au contenu intégralement connu avant paiement."
+    evidence:
+      - source_url: https://overwatch.blizzard.com/en-us/
+        archive_url: https://web.archive.org/web/20261222235005/https://overwatch.blizzard.com/en-us/
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur overwatch : boutique cosmétique à contenu affiché sans coffres aléatoires payants depuis août 2022."
 
 ---
 

@@ -12,6 +12,7 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/1/14/Gran_Turismo_7_cover_a
 first_release: 2022-03-04
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q18345763
+developer: "Polyphony Digital"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "GT7"

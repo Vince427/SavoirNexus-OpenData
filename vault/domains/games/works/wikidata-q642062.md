@@ -9,6 +9,8 @@ genres: [rpg, simulation]
 genres_source: ["role-playing video game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q642062
+published_by: /domains/games/orgs/natsume
+developer: "Victor Interactive Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-07-05
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e4/Harvest_Moon_-_Save_The_Homeland_cover_art.jpg"

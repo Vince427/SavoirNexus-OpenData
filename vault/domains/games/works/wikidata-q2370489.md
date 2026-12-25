@@ -10,6 +10,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2370489
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-03-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e9/Shadow_Vanguard.png

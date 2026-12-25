@@ -9,6 +9,8 @@ genres_source: ["role-playing video game", "gacha game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q64211428
+published_by: /domains/games/orgs/the-pokemon-company
+developer: "DeNA"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-08-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/03/Pokemonmaster.png

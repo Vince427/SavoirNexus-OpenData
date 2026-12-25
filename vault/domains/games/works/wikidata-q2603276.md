@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2603276
+published_by: /domains/games/orgs/infogrames
+developer: "Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-05-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b5/Bugs_Bunny_-_Lost_in_Time_%28game_box_art%29.jpg"

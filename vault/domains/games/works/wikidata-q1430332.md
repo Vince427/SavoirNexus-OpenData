@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1430332
 title: "The Moment of Silence"
@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q1430332
+developer: "House of Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/339840/header.jpg"

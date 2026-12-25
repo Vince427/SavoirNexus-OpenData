@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "crowd-combat video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1191232
+published_by: /domains/games/orgs/bandai-namco
+developer: "Koei Tecmo Holdings"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/80/One_Piece_Pirate_Warriors_Cover.jpg

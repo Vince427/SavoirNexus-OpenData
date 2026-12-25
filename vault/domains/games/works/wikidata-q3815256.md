@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3815256
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Guerrilla Cambridge"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-09-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/bc/KZMercenaries.jpg

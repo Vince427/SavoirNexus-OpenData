@@ -10,6 +10,8 @@ genres_source: ["life simulation game", "social simulation game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q30092983
+published_by: /domains/games/orgs/electronic-arts
+developer: "Maxis, Firemonkeys Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-05-10
 cover_url: https://thumb.wikimedia.org/wikipedia/it/thumb/4/4a/The_Sims_Mobile_Logo.png/960px-The_Sims_Mobile_Logo.png

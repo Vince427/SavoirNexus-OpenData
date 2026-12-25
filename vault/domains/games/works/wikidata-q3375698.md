@@ -11,6 +11,8 @@ genres_source: ["2D fighting game", "airdasher"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3375698
+published_by: /domains/games/orgs/atlus
+developer: "Arc System Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/91/Persona4Arena.png

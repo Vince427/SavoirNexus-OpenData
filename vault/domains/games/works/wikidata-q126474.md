@@ -11,6 +11,7 @@ genres_source: ["platformer"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q126474
+developer: "Atelier 801"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-05-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/335240/header.jpg"

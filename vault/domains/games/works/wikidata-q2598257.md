@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2598257
+published_by: /domains/games/orgs/sega
+developer: "Prope"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d1/Let%27s_Tap.jpg

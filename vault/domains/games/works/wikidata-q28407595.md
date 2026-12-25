@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28407595
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-12-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/77/Miitopia_3DS.jpg

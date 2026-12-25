@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15132781
+published_by: /domains/games/orgs/bandai-namco
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/75/Saint_Seiya_Brave_Soldiers.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q428715
 title: "American Conquest"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q428715
+published_by: /domains/games/orgs/cdv-software-entertainment
+developer: "GSC Game World"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/115210/header.jpg"

@@ -10,6 +10,7 @@ monetization_model: premium
 coverage_status: audited
 first_release: 2020-09-17
 wikidata_id: Q59756366
+developer: "Supergiant Games"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0)"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg

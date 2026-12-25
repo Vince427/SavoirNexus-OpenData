@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q375672
+published_by: /domains/games/orgs/electronic-arts
+developer: "Square"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/X-Squad_Coverart.png"

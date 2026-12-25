@@ -9,6 +9,8 @@ genres: [simulation, strategy]
 genres_source: ["real-time strategy", "strategy video game", "space flight simulation game", "simulation video game", "real-time tactics", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q1116724
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Relic Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-09-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/Homeworld_%28video_game%29_box_art.jpg"

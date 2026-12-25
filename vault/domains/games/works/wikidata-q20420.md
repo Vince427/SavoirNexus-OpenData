@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q20420
 title: "Empire Earth"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "strategy video game"]
 coverage_status: heritage
 wikidata_id: Q20420
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Stainless Steel Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-11-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/254760/header.jpg"

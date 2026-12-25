@@ -11,6 +11,8 @@ genres_source: ["visual novel", "harem", "eroge"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5362695
+published_by: /domains/games/orgs/sekai-project
+developer: "Front Wing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-05-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345610/header.jpg"

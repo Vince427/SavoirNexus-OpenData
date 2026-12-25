@@ -11,6 +11,7 @@ genres_source: ["role-playing video game", "simulation video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q719337
+developer: "Zynga"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/64/FarmVille_logo.png

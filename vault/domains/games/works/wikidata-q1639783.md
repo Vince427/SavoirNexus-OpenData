@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1639783
+published_by: /domains/games/orgs/sega
+developer: "Petroglyph Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10430/header.jpg"

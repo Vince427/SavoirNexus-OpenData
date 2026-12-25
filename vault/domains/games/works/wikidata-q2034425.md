@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2034425
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development, HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-04-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/70/Pokemonstadiumbox.jpg"

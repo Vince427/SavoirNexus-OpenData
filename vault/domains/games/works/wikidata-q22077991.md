@@ -7,6 +7,8 @@ platforms: [web]
 genres: [puzzle]
 coverage_status: heritage
 wikidata_id: Q22077991
+published_by: /domains/games/orgs/google
+developer: "Google"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-30
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Google_Santa_Tracker_Homepage_2022.png/500px-Google_Santa_Tracker_Homepage_2022.png"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q28418
 title: "Cossacks: European Wars"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q28418
+published_by: /domains/games/orgs/strategy-first
+developer: "GSC Game World"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4880/header.jpg"

@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q3091076
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/World_Championship_Soccer_Coverart.png"

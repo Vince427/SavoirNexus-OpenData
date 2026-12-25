@@ -11,6 +11,8 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q15709637
+published_by: /domains/games/orgs/warner-bros-games
+developer: "Monolith Productions, Feral Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241930/header.jpg"

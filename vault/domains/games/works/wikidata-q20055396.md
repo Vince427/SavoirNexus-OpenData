@@ -9,6 +9,7 @@ genres_source: ["puzzle video game", "strategy video game", "gacha game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q20055396
+developer: "PONOS"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-09-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b6/TBCATSLogo.png

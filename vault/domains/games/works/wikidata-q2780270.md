@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2780270
+published_by: /domains/games/orgs/ocean-software
+developer: "Eurocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/18/Lethal_Weapon_Coverart.png"

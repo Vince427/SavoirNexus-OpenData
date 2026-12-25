@@ -12,6 +12,7 @@ first_release: 2016-11-11
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/header.jpg?t=1750785918
 published_by: /domains/games/orgs/bethesda-softworks
 wikidata_id: Q20095751
+developer: "Arkane Studios"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q62078612
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-10-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/971620/header.jpg"

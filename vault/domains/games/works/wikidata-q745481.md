@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online role-playing game", "turn-based Ja
 monetization_model: subscription
 coverage_status: audited
 wikidata_id: Q745481
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-08-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/67/Dragon_Quest_X_Box_Art.jpg

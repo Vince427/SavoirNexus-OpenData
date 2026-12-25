@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q528310
 title: "Shogun: Total War"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "turn-based strategy video game", "real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q528310
+published_by: /domains/games/orgs/sega
+developer: "Creative Assembly"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-06-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345240/header.jpg"

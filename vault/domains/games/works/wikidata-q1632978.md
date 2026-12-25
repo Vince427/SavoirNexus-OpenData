@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q1632978
+published_by: /domains/games/orgs/infogrames
+developer: "Midway Studios – Newcastle"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9b/Demonlition_Racer_%28video_game%29.jpg"

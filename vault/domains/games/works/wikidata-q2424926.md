@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2424926
+published_by: /domains/games/orgs/focus-entertainment
+developer: "Focus Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/58510/header.jpg"

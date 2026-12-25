@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q252198
 title: "Deus Ex: Invisible War"
@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["stealth game", "action role-playing game", "immersive sim", "cyberpunk video game", "video game with LGBT character", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q252198
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Ion Storm"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6920/header.jpg"

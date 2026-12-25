@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "visual novel", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q957410
+published_by: /domains/games/orgs/level-5
+developer: "Level-5"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-11-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d0/Laytonvsaceattorneycover.jpg

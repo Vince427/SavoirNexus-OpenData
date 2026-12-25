@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2630217
 title: "Guilty Gear Isuka"
@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2630217
+published_by: /domains/games/orgs/sammy-corporation
+developer: "Arc System Works"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/267900/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q5889427
+published_by: /domains/games/orgs/crytek
+developer: "Deep Silver Dambuster Studios, Crytek UK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/223100/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["dungeon crawl", "adventure video game", "action role-playing ga
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q56884780
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Mojang Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-05-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672970/header.jpg"

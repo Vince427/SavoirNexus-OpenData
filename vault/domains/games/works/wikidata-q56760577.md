@@ -11,6 +11,8 @@ genres_source: ["fantasy video game", "collectible card video game", "role-playi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q56760577
+published_by: /domains/games/orgs/cd-projekt-red
+developer: "CD Projekt RED"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-10-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/973760/header.jpg"

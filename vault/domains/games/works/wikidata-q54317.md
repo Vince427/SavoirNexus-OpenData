@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q54317
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc., Vektor Grafix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1983-05-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c2/Starwars_arcade.png"

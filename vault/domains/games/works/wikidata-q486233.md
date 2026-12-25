@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q486233
+published_by: /domains/games/orgs/activision
+developer: "Infinity Ward, Sledgehammer Games, Raven Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/115300/header.jpg"

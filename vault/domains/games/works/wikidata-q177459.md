@@ -9,6 +9,7 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q177459
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-05-01
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/SierraOnLine-Box-KingsQuest2.jpg/500px-SierraOnLine-Box-KingsQuest2.jpg"

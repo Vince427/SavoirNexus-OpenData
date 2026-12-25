@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3378057
 title: "Phantasmagoria II : Obsessions fatales"
@@ -9,6 +9,8 @@ genres: [horror]
 genres_source: ["psychological horror fiction", "video game with LGBT character"]
 coverage_status: heritage
 wikidata_id: Q3378057
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/501970/header.jpg"

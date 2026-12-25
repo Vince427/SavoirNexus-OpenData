@@ -11,6 +11,8 @@ genres_source: ["turn-based strategy video game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q18844764
+published_by: /domains/games/orgs/2k
+developer: "Firaxis Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-03-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282210/header.jpg"

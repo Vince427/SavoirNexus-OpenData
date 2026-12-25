@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2328445
+published_by: /domains/games/orgs/vivendi-games
+developer: "Dimps"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-07-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/04/BoomBangBox.jpg

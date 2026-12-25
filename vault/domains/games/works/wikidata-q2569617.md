@@ -8,6 +8,8 @@ genres: [horror, survival]
 genres_source: ["survival horror", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2569617
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Black Ops Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-03-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Xfilesresistorserve.jpg"

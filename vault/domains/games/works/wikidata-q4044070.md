@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4044070
 title: "Message in a Haunted Mansion"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q4044070
+published_by: /domains/games/orgs/dreamcatcher-interactive
+developer: "Her Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/615770/header.jpg"

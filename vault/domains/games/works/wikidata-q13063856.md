@@ -11,6 +11,8 @@ genres_source: ["party video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q13063856
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Cube"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-11-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/98/Mario_Party_Island_Tour_boxart.png

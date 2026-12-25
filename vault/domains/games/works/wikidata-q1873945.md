@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1873945
+published_by: /domains/games/orgs/atari
+developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-05-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ce/War_Gods_pal.jpg"

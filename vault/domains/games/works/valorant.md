@@ -123,6 +123,34 @@ observations:
       - source_url: https://playvalorant.com/fr-fr/
         archive_url: https://web.archive.org/web/20261117000000/https://playvalorant.com/fr-fr/
         quote: "Relevé UE [anti-triche-noyau -> observed] sur valorant : installation obligatoire du pilote noyau Ring 0 Riot Vanguard (vgk.sys) persistant au démarrage."
+  - id: valorant:obs-paquet-force-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/paquet-force
+    result: observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Les Valorant Points (VP) sont vendus par paliers forfaitaires (475, 1 000, 2 050, 3 650, 5 350, 11 000 VP) décalés des prix des skins d'armes (875, 1 275, 1 775, 2 175 ou 2 475 VP), imposant l'achat d'un surplus et laissant un solde résiduel captif — pratique visée par l'action coordonnée européenne du réseau CPC (septembre 2026)."
+    evidence:
+      - source_url: https://playvalorant.com/en-us/
+        archive_url: https://web.archive.org/web/20261221190950/https://playvalorant.com/en-us/
+        quote: "Audit Palier 2 [paquet-force -> observed] sur valorant : incommensurabilité entre paliers d'achat de Valorant Points (475 à 11 000 VP) et prix des skins (875 à 2 475 VP) laissant un reliquat captif."
+  - id: valorant:obs-probabilites-opaques-01
+    author: savoirnexus-audit
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/probabilites-opaques
+    result: not_observed
+    checked_at: "2026-12-24"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-global-laws-palier2-audit.md
+    statement: "Aucun tirage aléatoire payant n'est commercialisé dans la boutique Valorant ; chaque skin de la boutique quotidienne ou du Marché nocturne est clairement identifié avant achat."
+    evidence:
+      - source_url: https://playvalorant.com/en-us/
+        archive_url: https://web.archive.org/web/20261221190950/https://playvalorant.com/en-us/
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur valorant : boutique cosmétique à contenu déterministe sans mécanisme aléatoire payant."
 
 ---
 

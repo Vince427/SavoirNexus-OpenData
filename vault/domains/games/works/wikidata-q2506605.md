@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2506605
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a3/187_Ride_or_Die.jpg"

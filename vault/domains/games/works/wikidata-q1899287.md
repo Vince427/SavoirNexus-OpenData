@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1899287
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Guerrilla Games, Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-09-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Shellshock_-_Nam_%2767.jpg"

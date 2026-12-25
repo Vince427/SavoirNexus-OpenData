@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q3019259
+published_by: /domains/games/orgs/1c-company
+developer: "SkyFallen Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/28/Dawn_of_Magic_.jpg"

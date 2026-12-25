@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1145420
+published_by: /domains/games/orgs/bandai-namco
+developer: "Firemonkeys Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/62000/header.jpg"

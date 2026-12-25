@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2316722
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Japan Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/75/Ape_Escape_3_Coverart.png"

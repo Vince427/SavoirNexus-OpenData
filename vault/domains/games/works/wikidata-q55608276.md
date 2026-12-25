@@ -10,6 +10,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q55608276
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Pixelopus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-10-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/06/Concrete_Genie_artwork.png

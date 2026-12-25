@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q1201014
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1, HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/BalloonFightnesboxart.jpg"

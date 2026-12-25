@@ -11,6 +11,8 @@ genres_source: ["life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q16249068
+published_by: /domains/games/orgs/bandai-namco
+developer: "h.a.n.d."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d7/DisneyMWboxartusa.png

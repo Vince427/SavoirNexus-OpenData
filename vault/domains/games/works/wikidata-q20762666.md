@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20762666
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Sumo Digital, Cloudgine"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-02-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/02/Crackdown_3_cover.jpg

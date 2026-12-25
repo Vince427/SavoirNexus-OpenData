@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1351346
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development, Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d8/WarioWare_-_Snapped%21_Coverart.png

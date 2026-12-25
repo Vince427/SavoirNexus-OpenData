@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q484072
+developer: "IMC Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-02-14
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319730/header.jpg"

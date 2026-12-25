@@ -11,6 +11,8 @@ genres_source: ["puzzle video game", "nonogram video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1991432
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-03-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3d/Picross_3D_Cover.jpg

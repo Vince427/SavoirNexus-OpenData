@@ -11,6 +11,7 @@ genres_source: ["visual novel", "dating sim", "eroge"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q16273544
+developer: "Soviet Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-12-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/331470/header.jpg"

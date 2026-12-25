@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "neo-noir video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2275550
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "IO Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-08-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/28000/header.jpg"

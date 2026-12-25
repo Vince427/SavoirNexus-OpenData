@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q55538
+published_by: /domains/games/orgs/domark-software
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-04-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/James_Bond_Licence_Atari.jpg"

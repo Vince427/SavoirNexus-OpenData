@@ -11,6 +11,8 @@ genres_source: ["hack and slash", "historical video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q4048638
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Crytek"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-11-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/302510/header.jpg"

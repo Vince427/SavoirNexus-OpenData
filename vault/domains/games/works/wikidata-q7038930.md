@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q7038930
+published_by: /domains/games/orgs/jaleco
+developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-11-15
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1d/NinjaJaJaMaru-kun_boxart.png"

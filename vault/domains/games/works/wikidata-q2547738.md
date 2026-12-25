@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "city-building game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2547738
+published_by: /domains/games/orgs/kalypso-media
+developer: "Haemimont Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-02-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/02/Imperium_Romanum_Coverart.png

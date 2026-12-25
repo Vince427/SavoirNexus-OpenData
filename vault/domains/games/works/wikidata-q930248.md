@@ -11,6 +11,8 @@ genres_source: ["god game", "life simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q930248
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-06
 tags: [jeu, audited, simulation]

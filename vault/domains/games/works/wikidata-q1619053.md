@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1619053
 title: "Cuban Missile Crisis: The Aftermath"
@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["strategy video game", "real-time tactics", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q1619053
+published_by: /domains/games/orgs/1c-company
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-06
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/356270/header.jpg"

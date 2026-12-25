@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q20098839
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/375960/header.jpg"

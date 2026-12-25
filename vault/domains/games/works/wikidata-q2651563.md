@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2651563
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/ShadowDancer_Arcade01.jpg"

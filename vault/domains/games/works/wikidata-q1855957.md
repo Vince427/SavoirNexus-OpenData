@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1855957
 title: "Nights into Dreams"
@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer", "Christmas video game"]
 coverage_status: heritage
 wikidata_id: Q1855957
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-07-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219950/header.jpg"

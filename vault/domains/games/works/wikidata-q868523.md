@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q868523
 title: "Command and Conquer : Conflit du Tibérium"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
 wikidata_id: Q868523
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-08-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229830/header.jpg"

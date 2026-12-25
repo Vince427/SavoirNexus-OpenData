@@ -11,6 +11,8 @@ genres_source: ["business simulation game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q29877581
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/fr/5/55/Disney_Magic_Kingdoms_Logo.png

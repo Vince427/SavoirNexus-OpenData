@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q7077555
+developer: "Just Add Water, Oddworld Inhabitants"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-02-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/314660/header.jpg"

@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["pinball machine game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2982278
+published_by: /domains/games/orgs/nec
+developer: "Kaga Create"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-07-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f7/Devil%27s_Crush_Coverart.png"

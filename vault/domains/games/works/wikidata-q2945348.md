@@ -10,6 +10,8 @@ genres_source: ["role-playing video game", "action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2945348
+published_by: /domains/games/orgs/level-5
+developer: "1-Up Studio, Level-5, h.a.n.d."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3a/Fantasy_LifeUSABoxar2t.png

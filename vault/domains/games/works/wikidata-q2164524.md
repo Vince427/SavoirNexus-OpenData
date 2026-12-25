@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "Japanese role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2164524
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Media.Vision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-12-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/49/Wildarmscase.jpg"

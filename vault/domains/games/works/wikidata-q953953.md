@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q953953
 title: "Operation Flashpoint"
@@ -9,6 +9,8 @@ genres: [action, shooter, simulation]
 genres_source: ["first-person shooter", "action game", "tactical shooter", "shooter game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q953953
+published_by: /domains/games/orgs/codemasters
+developer: "Bohemia Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-06-22
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/594550/header.jpg"

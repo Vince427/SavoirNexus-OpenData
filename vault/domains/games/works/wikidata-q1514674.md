@@ -11,6 +11,8 @@ genres_source: ["racing video game", "arcade"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1514674
+published_by: /domains/games/orgs/rockstar-games
+developer: "Rockstar San Diego"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-10-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ea/Midnight_Club-Los_Angeles.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q593781
 title: "Flicky"
@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q593781
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-05-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71111/header.jpg"

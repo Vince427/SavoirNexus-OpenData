@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2538744
+published_by: /domains/games/orgs/codemasters
+developer: "Sumo Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-11-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ad/Formula1_2009.jpg

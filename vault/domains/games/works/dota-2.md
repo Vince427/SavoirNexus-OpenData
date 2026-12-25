@@ -12,6 +12,7 @@ first_release: 2013-07-09
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/header.jpg
 published_by: /domains/games/orgs/valve
 wikidata_id: Q771541
+developer: "Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "DOTA"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1661310
+published_by: /domains/games/orgs/jvc
+developer: "Factor 5, Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/01/IJ-GA.jpg"

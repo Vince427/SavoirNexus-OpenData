@@ -11,6 +11,8 @@ genres_source: ["action game", "hack and slash"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q64590208
+published_by: /domains/games/orgs/tripwire-interactive
+developer: "Torn Banner Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-06-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1824220/header.jpg"

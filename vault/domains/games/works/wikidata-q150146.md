@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q150146
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Research & Development 1, Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-04-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Fe1box.jpg"

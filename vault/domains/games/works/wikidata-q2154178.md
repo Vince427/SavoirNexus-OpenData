@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2154178
 title: "Transport Giant"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q2154178
+published_by: /domains/games/orgs/jowood-entertainment
+developer: "JoWooD Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271370/header.jpg"

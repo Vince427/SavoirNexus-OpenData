@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2568823
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-09-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d9/Vulgus_arcadeflyer.png"

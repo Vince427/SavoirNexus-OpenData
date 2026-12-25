@@ -10,6 +10,7 @@ genres_source: ["adventure video game", "visual novel", "harem"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1318521
+developer: "Quin Rose"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/26/Heart_no_Kuni_no_Alice_Wonderful_Wonder_World_PC_game_cover.jpg

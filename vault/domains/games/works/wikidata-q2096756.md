@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2096756
 title: "Sid Meier's Pirates!"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["strategy video game"]
 coverage_status: heritage
 wikidata_id: Q2096756
+published_by: /domains/games/orgs/konami
+developer: "MicroProse"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/327380/header.jpg"

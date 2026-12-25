@@ -11,6 +11,8 @@ genres_source: ["third-person shooter", "role-playing video game", "LGBT-themed 
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q725057
+published_by: /domains/games/orgs/electronic-arts
+developer: "Bioware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2362420/header.jpg"

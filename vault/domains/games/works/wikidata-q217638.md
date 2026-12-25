@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q217638
 title: "Project: Snowblind"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "cyberpunk video game"]
 coverage_status: heritage
 wikidata_id: Q217638
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Crystal Dynamics"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-02-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7010/header.jpg"

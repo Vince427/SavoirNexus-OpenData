@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q2332534
+published_by: /domains/games/orgs/sammy-corporation
+developer: "SNK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/The_King_of_Fighters_Neowave_boxart.jpg"

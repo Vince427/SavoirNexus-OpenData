@@ -11,6 +11,8 @@ genres_source: ["driving video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2696118
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-09-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8c/Driver_Renegade_pack.jpg

@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q2508993
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "FASA Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Mechcommander_2_box_art.jpg"

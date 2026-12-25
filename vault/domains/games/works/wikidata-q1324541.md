@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1324541
 title: "Delta Force: Black Hawk Down"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1324541
+published_by: /domains/games/orgs/novalogic
+developer: "NovaLogic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-03-24
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32670/header.jpg"

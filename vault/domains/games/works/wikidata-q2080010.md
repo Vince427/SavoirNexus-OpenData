@@ -10,6 +10,8 @@ genres_source: ["construction and management simulation"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2080010
+published_by: /domains/games/orgs/marvelous
+developer: "Marvelous Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-02-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/36/Harvest_Moon_-_Sunshine_Islands_Coverart.png

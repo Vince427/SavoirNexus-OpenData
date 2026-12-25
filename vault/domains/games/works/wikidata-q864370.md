@@ -11,6 +11,8 @@ genres_source: ["visual novel", "eroge", "science fiction video game", "mecha vi
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q864370
+published_by: /domains/games/orgs/sekai-project
+developer: "Giga"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-12-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/741140/header.jpg"

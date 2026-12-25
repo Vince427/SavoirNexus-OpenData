@@ -11,6 +11,8 @@ genres_source: ["fighting game", "B movie", "post-apocalyptic video game", "scie
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2241522
+published_by: /domains/games/orgs/atari
+developer: "Pipeworks Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-12-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9f/Unleashed_cover_art.jpg

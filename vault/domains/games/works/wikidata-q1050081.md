@@ -10,6 +10,7 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1050081
+developer: "Twilight Frontier"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-08-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/Touhou123.jpg

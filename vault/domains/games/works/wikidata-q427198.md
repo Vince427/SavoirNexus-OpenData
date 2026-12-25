@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q427198
 title: "Pandemonium"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q427198
+published_by: /domains/games/orgs/electronic-arts
+developer: "Toys for Bob"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/243020/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2918410
 title: "Guild Wars Prophecies"
@@ -9,6 +9,8 @@ genres: [action, rpg]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2918410
+published_by: /domains/games/orgs/ncsoft
+developer: "ArenaNet"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-04-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/29720/header.jpg"

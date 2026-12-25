@@ -12,6 +12,7 @@ cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32
 first_release: 2025-06-01
 published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q115641709
+developer: "Kojima Productions"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "DS2"

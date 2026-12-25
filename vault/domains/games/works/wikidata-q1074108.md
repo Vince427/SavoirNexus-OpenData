@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1074108
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "Avalanche Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/25_To_Life_Coverart.png

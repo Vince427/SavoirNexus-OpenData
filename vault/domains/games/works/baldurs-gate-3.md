@@ -10,6 +10,7 @@ monetization_model: premium
 coverage_status: audited
 first_release: 2023-08-03
 wikidata_id: Q64441774
+developer: "Larian Studios"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0)"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg

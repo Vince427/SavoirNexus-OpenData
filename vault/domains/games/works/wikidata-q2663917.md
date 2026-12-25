@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "historical video game"]
 coverage_status: heritage
 wikidata_id: Q2663917
+published_by: /domains/games/orgs/strategy-first
+developer: "Paradox Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0e/Crown-of-the-north-cover.jpg"

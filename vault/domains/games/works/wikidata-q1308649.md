@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [sports, board-game]
 coverage_status: heritage
 wikidata_id: Q1308649
+published_by: /domains/games/orgs/electronic-arts
+developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e0/Skate_or_Die%21_cover.jpg"

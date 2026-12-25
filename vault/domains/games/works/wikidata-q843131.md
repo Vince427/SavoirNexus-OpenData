@@ -11,6 +11,8 @@ genres_source: ["crossover fiction", "platform fighter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q843131
+published_by: /domains/games/orgs/nintendo
+developer: "Sora Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f3/SSBB_Cover.jpg

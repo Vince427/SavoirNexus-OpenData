@@ -11,6 +11,8 @@ genres_source: ["fighting game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q580279
+published_by: /domains/games/orgs/nintendo
+developer: "Ganbarion"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-11-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0d/Jump_Ultimate_Stars_boxart.jpg

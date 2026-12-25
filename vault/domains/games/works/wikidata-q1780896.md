@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1780896
+published_by: /domains/games/orgs/nintendo
+developer: "Mistwalker, Kandava, Battle of Hokuetsu"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-01-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d8/Last_Story_Box_Art.jpg

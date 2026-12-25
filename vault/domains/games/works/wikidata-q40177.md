@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q40177
 title: "Sonic and Knuckles"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q40177
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-10-18
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71162/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q67135719
+published_by: /domains/games/orgs/electronic-arts
+developer: "PopCap Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1262240/header.jpg"

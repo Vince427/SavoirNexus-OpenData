@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q1176842
+published_by: /domains/games/orgs/the-3do-company
+developer: "New World Computing"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-04-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/MightAndMagic6Box.jpg"

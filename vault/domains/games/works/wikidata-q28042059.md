@@ -11,6 +11,8 @@ genres_source: ["visual novel", "turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28042059
+published_by: /domains/games/orgs/buka-entertainment
+developer: "AurumDust"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-03-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/691690/header.jpg"

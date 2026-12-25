@@ -10,6 +10,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2760303
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "BigPark"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-11-04
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/a3/Joyride.png

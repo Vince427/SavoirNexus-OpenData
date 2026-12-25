@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3046535
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d3/Ayrton_Senna%27s_Super_Monaco_GP_II_Coverart.png"

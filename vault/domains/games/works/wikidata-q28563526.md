@@ -11,6 +11,8 @@ genres_source: ["racing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q28563526
+published_by: /domains/games/orgs/strategy-first
+developer: "Kylotonn"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-04-04
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/402130/header.jpg"

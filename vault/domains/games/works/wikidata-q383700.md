@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q383700
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/MVC2_Arcade_Flyer.jpg"

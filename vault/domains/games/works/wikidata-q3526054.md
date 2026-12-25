@@ -8,6 +8,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q3526054
+published_by: /domains/games/orgs/working-designs
+developer: "Technosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-07-11
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/17/Thunder_Force_V_cover.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1037042
 title: "Hitman 2: Silent Assassin"
@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q1037042
+published_by: /domains/games/orgs/eidos-interactive-corp
+developer: "IO Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg"

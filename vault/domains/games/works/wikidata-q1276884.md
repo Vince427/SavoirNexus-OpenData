@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1276884
+published_by: /domains/games/orgs/sunsoft
+developer: "ICOM Simulations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-04-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/DDMM_front.jpg"

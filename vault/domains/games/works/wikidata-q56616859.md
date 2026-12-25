@@ -11,6 +11,8 @@ genres_source: ["side-scrolling beat 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q56616859
+published_by: /domains/games/orgs/dotemu
+developer: "Lizardcube, Guard Crush Games, Dotemu"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-04-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/985890/header.jpg"

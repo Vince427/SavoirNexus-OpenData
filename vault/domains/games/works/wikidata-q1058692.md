@@ -9,6 +9,8 @@ genres: [hack-and-slash, shooter]
 genres_source: ["third-person shooter", "hack and slash", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q1058692
+published_by: /domains/games/orgs/konami
+developer: "Konami, Cygames"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-02-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Zone_of_the_enders_2nd_runner.jpg"

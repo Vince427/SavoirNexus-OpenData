@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q3570501
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development, Argonaut Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-05-29
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c4/X-gameboy-boxart.png"

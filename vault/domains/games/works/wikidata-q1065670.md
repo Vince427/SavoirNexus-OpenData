@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1065670
 title: "Shuffle!"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["ecchi", "harem", "visual novel", "eroge", "romance anime and manga", "romantic comedy anime and manga"]
 coverage_status: heritage
 wikidata_id: Q1065670
+published_by: /domains/games/orgs/mangagamer
+developer: "Navel"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/537100/header.jpg"

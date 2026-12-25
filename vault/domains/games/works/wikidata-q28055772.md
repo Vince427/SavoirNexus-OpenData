@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q28055772
+published_by: /domains/games/orgs/bandai-namco
+developer: "G2Studios, Geechs"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-08-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/59/Idolish_Seven.jpg

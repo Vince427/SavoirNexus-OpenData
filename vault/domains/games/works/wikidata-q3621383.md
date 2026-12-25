@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3621383
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-06-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6d/Arc_the_Lad_cover.jpg"

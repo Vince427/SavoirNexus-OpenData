@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1377313
 title: "Lords of the Realm"
@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time tactics", "turn-based strategy video game"]
 coverage_status: heritage
 wikidata_id: Q1377313
+developer: "Impressions Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/254920/header.jpg"

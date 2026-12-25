@@ -8,6 +8,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q973610
+published_by: /domains/games/orgs/sega
+developer: "Climax Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-08-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Dark_Savior_Coverart.png"

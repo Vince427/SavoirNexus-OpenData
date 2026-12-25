@@ -8,6 +8,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q2714858
+published_by: /domains/games/orgs/bandai-namco
+developer: "Monolith Soft Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6b/Xenosaga1box.jpg"

@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["business simulation game"]
 coverage_status: heritage
 wikidata_id: Q220107
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Blue Fang Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-09
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Zoo_Tycoon_2_Coverart.png"

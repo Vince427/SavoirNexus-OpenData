@@ -8,6 +8,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q3028642
+published_by: /domains/games/orgs/electronic-arts
+developer: "Danger Close Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/The_Lost_World_-_Jurassic_Park_%28video_game%29.jpg"

@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q1152295
+published_by: /domains/games/orgs/toaplan
+developer: "Toaplan"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-05-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Snow_Bros._arcade_flyer.jpg"

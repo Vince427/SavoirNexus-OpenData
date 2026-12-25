@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2087627
+published_by: /domains/games/orgs/square-enix
+developer: "tri-Ace"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-11-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/e6/Covenant_of_the_Plume.jpg

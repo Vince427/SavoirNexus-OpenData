@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game", "sudoku video game"]
 coverage_status: heritage
 wikidata_id: Q1773171
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Software Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ef/NDS_BrainTrainingForAdults.jpg"

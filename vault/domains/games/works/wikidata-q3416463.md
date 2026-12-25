@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3416463
 title: "Radiant Silvergun"
@@ -9,6 +9,8 @@ genres: [action, shooter]
 genres_source: ["action game", "shoot 'em up", "science fiction video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q3416463
+published_by: /domains/games/orgs/treasure
+developer: "Treasure"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-05-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2450820/header.jpg"

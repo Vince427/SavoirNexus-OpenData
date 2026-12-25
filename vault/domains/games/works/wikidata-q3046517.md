@@ -11,6 +11,8 @@ genres_source: ["real-time strategy", "trade simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3046517
+published_by: /domains/games/orgs/paradox-interactive
+developer: "Nitro Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-07-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/25930/header.jpg"

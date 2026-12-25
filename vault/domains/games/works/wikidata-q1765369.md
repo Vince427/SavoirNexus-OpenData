@@ -11,6 +11,8 @@ genres_source: ["action game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 wikidata_id: Q1765369
+published_by: /domains/games/orgs/konami
+developer: "WayForward Technologies"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-10-16
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8c/SH_Book_of_Memories.jpg

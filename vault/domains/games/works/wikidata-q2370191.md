@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2370191
 title: "Twinkle Star Sprites"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
 wikidata_id: Q2370191
+published_by: /domains/games/orgs/snk
+developer: "ADK"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/366280/header.jpg"

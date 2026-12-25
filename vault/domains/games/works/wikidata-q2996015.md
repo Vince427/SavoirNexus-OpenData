@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2996015
 title: "Jagged Alliance 2"
@@ -9,6 +9,7 @@ genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
 wikidata_id: Q2996015
+developer: "Sir-Tech"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1620/header.jpg"

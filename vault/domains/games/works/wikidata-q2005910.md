@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2005910
+published_by: /domains/games/orgs/nintendo
+developer: "Team Ninja, D-Rockets, Nintendo Software Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-08-31
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6f/Metroid_Other_M_Cover.jpg

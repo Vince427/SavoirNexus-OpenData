@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action-adventure game", "stealth game"]
 coverage_status: heritage
 wikidata_id: Q6552947
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-07-07
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bd/Metal_Gear_cover.jpg"

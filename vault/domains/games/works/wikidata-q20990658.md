@@ -11,6 +11,8 @@ genres_source: ["fighting game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q20990658
+published_by: /domains/games/orgs/snk
+developer: "SNK, Abstraction Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-06-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571260/header.jpg"

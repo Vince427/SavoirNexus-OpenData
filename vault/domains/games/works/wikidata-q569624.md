@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q569624
 title: "MapleStory"
@@ -9,6 +9,8 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game", "fantasy video game"]
 coverage_status: heritage
 wikidata_id: Q569624
+published_by: /domains/games/orgs/nexon
+developer: "Wizet"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-04-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/216150/header.jpg"

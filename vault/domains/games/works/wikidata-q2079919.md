@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2079919
+published_by: /domains/games/orgs/nintendo
+developer: "AlphaDream"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-02-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/69/Mario_%26_Luigi_3_NA_Cover.PNG

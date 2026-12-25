@@ -11,6 +11,8 @@ monetization_model: premium
 coverage_status: audited
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/22/Splosion_Man.jpg
 wikidata_id: Q2804858
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Twisted Pixel Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-07-22
 tags: [jeu, audited, action, platformer]

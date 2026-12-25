@@ -11,6 +11,8 @@ genres_source: ["beat 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q40888846
+published_by: /domains/games/orgs/nintendo
+developer: "HAL Laboratory"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-11-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/eb/Kirby_battle_royale.jpg

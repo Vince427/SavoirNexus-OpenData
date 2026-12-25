@@ -8,6 +8,8 @@ genres: [horror, survival]
 genres_source: ["survival horror", "psychological horror fiction"]
 coverage_status: heritage
 wikidata_id: Q2666295
+published_by: /domains/games/orgs/capcom
+developer: "Capcom, Sunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-12-12
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/02/Clocktower_3.jpg"

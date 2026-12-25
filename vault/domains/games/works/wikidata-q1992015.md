@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q1992015
+published_by: /domains/games/orgs/irem
+developer: "Irem"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-11-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/85/R-Type_Delta_%28cover%29.jpg"

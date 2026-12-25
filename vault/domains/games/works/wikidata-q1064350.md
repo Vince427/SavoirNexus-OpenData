@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1064350
 title: "Oddworld : L'Odyssée d'Abe"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["2D platform game"]
 coverage_status: heritage
 wikidata_id: Q1064350
+published_by: /domains/games/orgs/atari
+developer: "Oddworld Inhabitants"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-08-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15700/header.jpg"

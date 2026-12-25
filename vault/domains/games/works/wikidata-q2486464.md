@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2486464
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/16/Far_Cry_Vengeance_-_Box_Front.jpg

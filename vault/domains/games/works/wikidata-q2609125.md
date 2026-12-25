@@ -11,6 +11,8 @@ genres_source: ["action game", "action-adventure game", "science fiction video g
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2609125
+published_by: /domains/games/orgs/fromsoftware
+developer: "FromSoftware"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-01-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/37010/header.jpg"

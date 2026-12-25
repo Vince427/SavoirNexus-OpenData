@@ -9,6 +9,7 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2271204
+developer: "Human Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-03-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/82/Air_Boarder_64_Coverart.png"

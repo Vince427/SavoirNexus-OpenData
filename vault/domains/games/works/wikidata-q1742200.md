@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q1742200
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-09-30
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/13/King%27s_Quest_VI_box_cover.jpg"

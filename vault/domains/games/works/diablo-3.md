@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: diablo-3
 title: "Diablo III"
@@ -12,6 +12,7 @@ coverage_status: audited
 first_release: 2012-05-15
 published_by: /domains/games/orgs/blizzard-entertainment
 wikidata_id: Q244030
+developer: "Blizzard Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Diablo 3"

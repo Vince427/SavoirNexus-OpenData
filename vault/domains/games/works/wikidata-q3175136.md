@@ -8,6 +8,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q3175136
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Bizarre Creations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-17
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/23/Project_Gotham_Racing_2_Coverart.png"

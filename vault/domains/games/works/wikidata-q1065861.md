@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1065861
 title: "Re-Volt"
@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q1065861
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios London"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-07-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287310/header.jpg"

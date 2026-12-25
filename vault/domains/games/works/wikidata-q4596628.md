@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4596628
+published_by: /domains/games/orgs/activision
+developer: "Luxoflux"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-03
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/99/Kung_Fu_Panda_Game_Cover.jpg

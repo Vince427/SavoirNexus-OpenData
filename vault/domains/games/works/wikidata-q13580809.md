@@ -11,6 +11,8 @@ genres_source: ["strategy video game", "real-time tactics", "massively multiplay
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q13580809
+published_by: /domains/games/orgs/wargaming
+developer: "Creative Assembly"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/227520/header.jpg"

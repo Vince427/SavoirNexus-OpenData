@@ -9,6 +9,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1194285
+published_by: /domains/games/orgs/nintendo
+developer: "Game Freak"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-14
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Yoshi_game_cover.png"

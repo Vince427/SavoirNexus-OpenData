@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q4050318
 title: "Sudden Strike 2"
@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
 wikidata_id: Q4050318
+published_by: /domains/games/orgs/cdv-software-entertainment
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-09-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/612520/header.jpg"

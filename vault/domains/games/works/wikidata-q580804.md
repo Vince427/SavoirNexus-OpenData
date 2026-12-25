@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q580804
+published_by: /domains/games/orgs/cdv-software-entertainment
+developer: "Haemimont Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-06-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/cf/Glory_of_the_Roman_Empire.jpg

@@ -11,6 +11,8 @@ genres_source: ["action game", "action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1369354
+published_by: /domains/games/orgs/sega
+developer: "Sega Studios San Francisco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-05-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10490/header.jpg"

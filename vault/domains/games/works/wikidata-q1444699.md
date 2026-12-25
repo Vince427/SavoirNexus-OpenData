@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1444699
 title: "Descent II"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q1444699
+published_by: /domains/games/orgs/interplay-entertainment
+developer: "Parallax Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-02-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273580/header.jpg"

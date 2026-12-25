@@ -9,6 +9,7 @@ genres: [shooter, simulation]
 genres_source: ["first-person shooter", "educational video game", "simulation video game", "newsgame"]
 coverage_status: heritage
 wikidata_id: Q1439409
+developer: "Traffic Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/JFK_Reloaded_logo.jpg"

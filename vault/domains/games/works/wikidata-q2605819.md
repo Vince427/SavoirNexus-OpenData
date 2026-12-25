@@ -11,6 +11,8 @@ genres_source: ["sim racing"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2605819
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "SCE Studio Liverpool"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-07-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/03/F1_06.jpg

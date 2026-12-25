@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["beat 'em up", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2891790
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-19
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/46/Battle_Circuit_flyer.png"

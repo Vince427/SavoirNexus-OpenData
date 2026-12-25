@@ -11,6 +11,8 @@ genres_source: ["first-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q86753267
+published_by: /domains/games/orgs/electronic-arts
+developer: "Respawn Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-12-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1402320/header.jpg"

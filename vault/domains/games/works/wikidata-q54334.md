@@ -9,6 +9,8 @@ genres: [racing, shooter]
 genres_source: ["racing video game", "shoot 'em up", "shooter game"]
 coverage_status: heritage
 wikidata_id: Q54334
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc., Tengen, Atari"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-09-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0a/Jedi_arcade.png"

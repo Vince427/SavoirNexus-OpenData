@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2295252
 title: "Corridor 7: Alien Invasion"
@@ -9,6 +9,7 @@ genres: [shooter]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q2295252
+developer: "Capstone Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1341890/header.jpg"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q5519847
 title: "Game Dev Story"
@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["simulation video game"]
 coverage_status: heritage
 wikidata_id: Q5519847
+published_by: /domains/games/orgs/snk
+developer: "Kairosoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-04-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1847240/header.jpg"

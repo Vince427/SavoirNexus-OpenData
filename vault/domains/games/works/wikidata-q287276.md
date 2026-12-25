@@ -10,6 +10,8 @@ genres_source: ["third-person shooter", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q287276
+published_by: /domains/games/orgs/thq
+developer: "Pandemic Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-10-17
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5c/Destroy_All_Humans%21_2_%28game_box_art%29.jpg

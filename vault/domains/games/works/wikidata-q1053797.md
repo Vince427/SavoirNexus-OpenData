@@ -11,6 +11,8 @@ genres_source: ["first-person shooter", "sandbox game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1053797
+published_by: /domains/games/orgs/jagex
+developer: "Jagex"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/224540/header.jpg"

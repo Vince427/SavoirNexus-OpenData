@@ -9,6 +9,8 @@ genres: [action, platformer]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
 wikidata_id: Q16611924
+published_by: /domains/games/orgs/taito
+developer: "Universal Entertainment, UPL"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Ninja-Kid_Arcade_Flyer.jpeg"

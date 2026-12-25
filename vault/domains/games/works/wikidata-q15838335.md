@@ -10,6 +10,7 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q15838335
+developer: "KLab"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-04-15
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/d0/Llsiflogo.png

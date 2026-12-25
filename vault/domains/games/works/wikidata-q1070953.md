@@ -8,6 +8,8 @@ genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
 wikidata_id: Q1070953
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sony Interactive Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/98/Intelligent_Qube.jpg"

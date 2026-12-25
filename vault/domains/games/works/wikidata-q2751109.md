@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2751109
+published_by: /domains/games/orgs/kemco
+developer: "Kemco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-09-10
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/Kid_Klown_in_Crazy_Chase_box.png"

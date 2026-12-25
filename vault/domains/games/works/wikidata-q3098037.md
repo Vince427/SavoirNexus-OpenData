@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3098037
 title: "Turok 2: Seeds of Evil"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q3098037
+published_by: /domains/games/orgs/acclaim-entertainment
+developer: "Acclaim Studios Austin"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-10-21
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/405830/header.jpg"

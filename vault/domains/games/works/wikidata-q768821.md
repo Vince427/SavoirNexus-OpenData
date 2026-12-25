@@ -10,6 +10,8 @@ monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 wikidata_id: Q768821
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Mobile"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-03-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4a/The_Simpsons_-_Tapped_Out.png

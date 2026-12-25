@@ -11,6 +11,8 @@ genres_source: ["racing video game", "mascot racer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1241668
+published_by: /domains/games/orgs/nintendo
+developer: "Paon DP"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-06-28
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/09/Donkey_Kong_Barrel_Blast.JPG

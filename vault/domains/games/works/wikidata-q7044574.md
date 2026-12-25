@@ -11,6 +11,7 @@ genres_source: ["survival horror", "first-person shooter"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q7044574
+developer: "No More Room in Hell Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/224260/header.jpg"

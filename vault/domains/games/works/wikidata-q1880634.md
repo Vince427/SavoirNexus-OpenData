@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1880634
+published_by: /domains/games/orgs/konami
+developer: "Kojima Productions, Bluepoint Games, Armature Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-11-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/e/ed/MGS_HD_NA_Boxart_X360.jpg

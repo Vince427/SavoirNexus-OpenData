@@ -11,6 +11,8 @@ genres_source: ["action game", "post-apocalyptic video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q54957635
+published_by: /domains/games/orgs/marvelous
+developer: "Marvelous"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1167450/header.jpg"

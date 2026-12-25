@@ -11,6 +11,8 @@ genres_source: ["action game", "puzzle video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17157041
+published_by: /domains/games/orgs/nintendo
+developer: "EAD Tokyo Group No. 2, 1-Up Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-11-13
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/90/CaptainToadtreasuretracker.png

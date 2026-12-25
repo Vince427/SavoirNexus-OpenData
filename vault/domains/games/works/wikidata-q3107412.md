@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["action game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q3107412
+published_by: /domains/games/orgs/sega
+developer: "ToeJam & Earl Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-03-13
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c7/ToeJam_%26_Earl.png"

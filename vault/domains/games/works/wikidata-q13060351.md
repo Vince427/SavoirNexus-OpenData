@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "science fiction video game", "LGBT-the
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q13060351
+published_by: /domains/games/orgs/deep-silver
+developer: "Volition"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-08-19
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/206420/header.jpg"

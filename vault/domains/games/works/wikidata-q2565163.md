@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer", "crossover fiction"]
 coverage_status: heritage
 wikidata_id: Q2565163
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-12-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ea/Flintstones_Rescue_of_Dino_%26_Hoppy.png"

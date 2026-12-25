@@ -11,6 +11,7 @@ genres_source: ["adventure video game", "role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q91648385
+developer: "The Game Bakers"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-12-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/983970/header.jpg"

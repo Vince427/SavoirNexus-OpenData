@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["visual novel", "mecha video game"]
 coverage_status: heritage
 wikidata_id: Q2032816
+published_by: /domains/games/orgs/bandai-namco
+developer: "Gainax"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e2/Evangelion_Iron_Maiden.jpg"

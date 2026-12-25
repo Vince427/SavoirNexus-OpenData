@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q838003
 title: "Command and Conquer: Renegade"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q838003
+published_by: /domains/games/orgs/electronic-arts
+developer: "Westwood Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-02-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229890/header.jpg"

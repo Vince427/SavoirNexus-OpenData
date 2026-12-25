@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q743803
 title: "Silver"
@@ -9,6 +9,7 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q743803
+published_by: /domains/games/orgs/infogrames
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-08-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/606680/header.jpg"

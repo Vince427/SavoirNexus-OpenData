@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
 wikidata_id: Q1136894
+published_by: /domains/games/orgs/snk
+developer: "SNK, Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-21
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Real_Bout_Fatal_Fury_arcade_flyer.jpg"

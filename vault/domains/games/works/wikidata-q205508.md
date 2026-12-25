@@ -9,6 +9,8 @@ genres: [action, sports]
 genres_source: ["action game", "association football video game"]
 coverage_status: heritage
 wikidata_id: Q205508
+published_by: /domains/games/orgs/atari
+developer: "Lucasfilm Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1984-03-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a2/Ballblazer_Coverart.png"

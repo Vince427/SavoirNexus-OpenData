@@ -11,6 +11,8 @@ genres_source: ["side-scrolling video game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17164955
+published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-09-10
 cover_url: https://upload.wikimedia.org/wikipedia/en/d/da/Super_Mario_Maker_Artwork.jpg

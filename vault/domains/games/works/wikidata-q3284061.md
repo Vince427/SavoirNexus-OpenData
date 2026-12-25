@@ -11,6 +11,8 @@ genres_source: ["shoot 'em up"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3284061
+published_by: /domains/games/orgs/devolver-digital
+developer: "Croteam, Mommy's Best Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-08-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/111600/header.jpg"

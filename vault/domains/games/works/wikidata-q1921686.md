@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1921686
 title: "Meridian 59"
@@ -9,6 +9,7 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
 wikidata_id: Q1921686
+published_by: /domains/games/orgs/the-3do-company
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-12-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/893390/header.jpg"

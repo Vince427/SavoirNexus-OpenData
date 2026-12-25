@@ -11,6 +11,7 @@ genres_source: ["strategy video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q2723704
+developer: "Tribal Worldwide"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-09-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/0/0a/Monopoly_ps3.jpg

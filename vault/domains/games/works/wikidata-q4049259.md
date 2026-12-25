@@ -6,6 +6,8 @@ lang: fr
 platforms: [pc]
 coverage_status: heritage
 wikidata_id: Q4049259
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-22
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Sega_Superstars_Coverart.png"

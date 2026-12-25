@@ -11,6 +11,8 @@ genres_source: ["action-adventure game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2025168
+published_by: /domains/games/orgs/disney-interactive-studios
+developer: "Traveller's Tales"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-05-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/320890/header.jpg"

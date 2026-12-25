@@ -9,6 +9,8 @@ genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
 wikidata_id: Q2721899
+published_by: /domains/games/orgs/kemco
+developer: "Gremlin Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7a/SNES_Top_Gear_cover_art.jpg"

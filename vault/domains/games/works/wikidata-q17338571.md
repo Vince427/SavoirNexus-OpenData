@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "visual novel"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17338571
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-07-09
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/84/Dai_Gyakuten_Saiban_cover_art.png

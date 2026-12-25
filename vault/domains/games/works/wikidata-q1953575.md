@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q1953575
+published_by: /domains/games/orgs/taito
+developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-12-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/53/Qix_Poster.png"

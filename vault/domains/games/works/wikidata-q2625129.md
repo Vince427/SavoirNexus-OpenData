@@ -11,6 +11,8 @@ genres_source: ["action-adventure game", "platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2625129
+published_by: /domains/games/orgs/activision
+developer: "Beenox, Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-06-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212580/header.jpg"

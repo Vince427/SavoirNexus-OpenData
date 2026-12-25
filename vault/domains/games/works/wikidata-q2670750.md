@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2670750
 title: "Truxton"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["science fiction video game", "vertically scrolling shooter"]
 coverage_status: heritage
 wikidata_id: Q2670750
+published_by: /domains/games/orgs/taito
+developer: "Toaplan, Sting, Bitwave Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2022880/header.jpg"

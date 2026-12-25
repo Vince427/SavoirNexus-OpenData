@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["simulation video game", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q55616
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1980-11-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/Battlezone%28Poster%29.jpg"

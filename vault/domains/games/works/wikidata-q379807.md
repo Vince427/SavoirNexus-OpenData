@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q379807
 title: "Advent Rising"
@@ -9,6 +9,8 @@ genres: [action, adventure, shooter]
 genres_source: ["action-adventure game", "action game", "third-person shooter", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q379807
+published_by: /domains/games/orgs/majesco-entertainment
+developer: "GlyphX"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-05-31
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3800/header.jpg"

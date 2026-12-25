@@ -11,6 +11,8 @@ genres_source: ["platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1067581
+published_by: /domains/games/orgs/nintendo
+developer: "Good-Feel"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-07-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/3a/Wario_Land_Shake_It%21_Box_Art.png

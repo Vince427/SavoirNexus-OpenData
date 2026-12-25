@@ -10,6 +10,7 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q16267891
+developer: "Numinous Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/419460/header.jpg"

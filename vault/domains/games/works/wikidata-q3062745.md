@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3062745
 title: "Eye of the Beholder III: Assault on Myth Drannor"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
 wikidata_id: Q3062745
+published_by: /domains/games/orgs/strategic-simulations
+developer: "Strategic Simulations"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1882262/header.jpg"

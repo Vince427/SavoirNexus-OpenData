@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "cyberpunk video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q950846
+published_by: /domains/games/orgs/electronic-arts
+developer: "Origin Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0b/Crusader_-_No_Remorse_cover.jpg"

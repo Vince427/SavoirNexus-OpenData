@@ -11,6 +11,7 @@ genres_source: ["role-playing video game", "science fiction video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q10375414
+published_by: /domains/games/orgs/bandai-namco
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-03-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/83/Sword_Art_Online_Infinity_Moment_cover_art.jpg

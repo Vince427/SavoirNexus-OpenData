@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q2060664
+published_by: /domains/games/orgs/nintendo
+developer: "indieszero"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-06-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/6b/Cooking_guide_coverart.png

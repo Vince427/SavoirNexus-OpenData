@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3022194
 title: "Lost Eden"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q3022194
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Cryo Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-03-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/579980/header.jpg"

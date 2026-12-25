@@ -10,6 +10,7 @@ genres_source: ["action game", "visual novel", "eroge", "yuri game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q1184973
+developer: "BaseSon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-01-26
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b6/Koihime_Mus%C5%8D_game_cover.jpg

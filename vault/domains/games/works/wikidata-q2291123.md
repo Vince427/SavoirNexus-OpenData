@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2291123
 title: "Les Chevaliers de Baphomet"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["point-and-click adventure"]
 coverage_status: heritage
 wikidata_id: Q2291123
+published_by: /domains/games/orgs/virgin-interactive
+developer: "Revolution Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/580430/header.jpg"

@@ -11,6 +11,8 @@ genres_source: ["music video game", "platformer", "rhythm platformer"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q626993
+published_by: /domains/games/orgs/nintendo
+developer: "Game Freak"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-09-05
 cover_url: https://upload.wikimedia.org/wikipedia/en/a/ad/Harmoknightlogo.jpg

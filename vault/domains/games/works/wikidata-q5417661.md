@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "walking simulator"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5417661
+published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "The Chinese Room"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2015-08-11
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/417880/header.jpg"

@@ -9,6 +9,8 @@ genres: [simulation]
 genres_source: ["space simulator", "space opera video game"]
 coverage_status: heritage
 wikidata_id: Q361644
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Digital Anvil"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-03-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/Starlancer_cover.jpg"

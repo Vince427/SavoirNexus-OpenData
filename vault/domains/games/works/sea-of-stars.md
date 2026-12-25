@@ -12,6 +12,7 @@ first_release: 2023-08-29
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/header.jpg
 published_by: /domains/games/orgs/sabotage-studio
 wikidata_id: Q106974937
+developer: "Sabotage Studio"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg]
 observations:

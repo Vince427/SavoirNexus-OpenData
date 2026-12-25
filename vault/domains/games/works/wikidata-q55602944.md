@@ -11,6 +11,8 @@ genres_source: ["adventure video game", "visual novel", "point-and-click adventu
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q55602944
+published_by: /domains/games/orgs/spike-chunsoft
+developer: "Spike Chunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-09-17
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/948740/header.jpg"

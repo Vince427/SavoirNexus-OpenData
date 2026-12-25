@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q547991
 title: "UFO: Aftermath"
@@ -9,6 +9,7 @@ genres: [strategy]
 genres_source: ["real-time strategy", "real-time tactics", "science fiction video game", "post-apocalyptic video game"]
 coverage_status: heritage
 wikidata_id: Q547991
+developer: "Altar Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-09-16
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292160/header.jpg"

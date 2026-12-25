@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q55272
 title: "Star Wars Galaxies"
@@ -9,6 +9,8 @@ genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game", "role-playing video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q55272
+published_by: /domains/games/orgs/lucasarts
+developer: "Daybreak Game Company"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-06-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24170/header.jpg"

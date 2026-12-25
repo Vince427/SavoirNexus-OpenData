@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2300687
 title: "Toki"
@@ -9,6 +9,7 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2300687
+developer: "TAD Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-12-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1058320/header.jpg"

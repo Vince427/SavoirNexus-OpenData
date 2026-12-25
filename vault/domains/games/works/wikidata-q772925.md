@@ -9,6 +9,8 @@ genres: [adventure, rpg]
 genres_source: ["adventure video game", "role-playing video game", "dungeon crawl"]
 coverage_status: heritage
 wikidata_id: Q772925
+published_by: /domains/games/orgs/new-world-computing
+developer: "DreamForge Intertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-10-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1b/AnvilofDawnCover.jpg"

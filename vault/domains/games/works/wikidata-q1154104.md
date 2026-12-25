@@ -10,6 +10,8 @@ monetization_model: premium
 publication_status: released
 coverage_status: audited
 wikidata_id: Q1154104
+published_by: /domains/games/orgs/activision
+developer: "Ubisoft Leamington"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/87/Dj-hero-cover.jpg

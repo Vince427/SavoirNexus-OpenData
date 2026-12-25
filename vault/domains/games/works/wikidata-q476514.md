@@ -9,6 +9,8 @@ genres: [action, simulation]
 genres_source: ["action game", "combat flight simulator game", "simulation video game"]
 coverage_status: heritage
 wikidata_id: Q476514
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Dynamix, Davilex Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/06/Red_Baron_Coverart.png"

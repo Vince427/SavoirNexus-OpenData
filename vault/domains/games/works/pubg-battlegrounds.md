@@ -12,6 +12,7 @@ first_release: 2017-12-20
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg
 published_by: /domains/games/orgs/krafton
 wikidata_id: Q28937399
+developer: "PUBG Studios"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "PUBG"

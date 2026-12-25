@@ -11,6 +11,8 @@ genres_source: ["puzzle video game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q19866549
+published_by: /domains/games/orgs/d3-publisher
+developer: "Demiurge Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-12-05
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/234330/header.jpg"

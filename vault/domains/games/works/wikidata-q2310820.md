@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
 wikidata_id: Q2310820
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-10-20
 cover_url: "https://upload.wikimedia.org/wikipedia/en/7/76/MegaManXtreme.jpg"

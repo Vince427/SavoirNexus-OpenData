@@ -9,6 +9,8 @@ genres: [shooter, strategy]
 genres_source: ["first-person shooter", "real-time strategy", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q811026
+published_by: /domains/games/orgs/activision
+developer: "Pandemic Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/65/Battlezone_II_-_Combat_Commander_Coverart.png"

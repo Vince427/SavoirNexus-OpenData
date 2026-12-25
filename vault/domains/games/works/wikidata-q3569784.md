@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3569784
 title: "Wonder Boy III: Monster Lair"
@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q3569784
+published_by: /domains/games/orgs/sega
+developer: "Westone Bit Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71168/header.jpg"

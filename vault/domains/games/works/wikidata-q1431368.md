@@ -7,6 +7,8 @@ platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q1431368
+published_by: /domains/games/orgs/activision
+developer: "Activision"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-03-28
 cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b3/Interstate_%2776_Coverart.png"

@@ -11,6 +11,8 @@ genres_source: ["massively multiplayer online game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q1186362
+published_by: /domains/games/orgs/bigpoint
+developer: "Bigpoint GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-02-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/48/Battlestar_Galactica_Online.jpg

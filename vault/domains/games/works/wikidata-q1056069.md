@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q1056069
 title: "Resident Evil Zero"
@@ -9,6 +9,8 @@ genres: [horror, survival]
 genres_source: ["survival horror"]
 coverage_status: heritage
 wikidata_id: Q1056069
+published_by: /domains/games/orgs/capcom
+developer: "Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-11-12
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/339340/header.jpg"

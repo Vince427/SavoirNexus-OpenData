@@ -9,6 +9,8 @@ genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
 wikidata_id: Q1507141
+published_by: /domains/games/orgs/renegade-software
+developer: "Sensible Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/aa/Sensible_World_of_Soccer_cover_art.png"

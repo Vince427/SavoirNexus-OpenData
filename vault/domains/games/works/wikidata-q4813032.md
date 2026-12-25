@@ -11,6 +11,8 @@ genres_source: ["role-playing video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q4813032
+published_by: /domains/games/orgs/nippon-ichi-software
+developer: "Gust Co. Ltd."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-06-24
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c8/Atelier_Totori_US_Boxart.jpg

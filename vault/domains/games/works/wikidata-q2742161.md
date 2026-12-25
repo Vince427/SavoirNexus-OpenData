@@ -9,6 +9,8 @@ genres: [action, adventure]
 genres_source: ["adventure video game", "action-adventure game"]
 coverage_status: heritage
 wikidata_id: Q2742161
+published_by: /domains/games/orgs/sega
+developer: "BlueSky Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-08-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/0/04/Jurassic_Park_%28Sega_game%29.jpg"

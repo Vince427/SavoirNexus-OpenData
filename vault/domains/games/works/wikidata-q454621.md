@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q454621
 title: "Rise of Nations"
@@ -9,6 +9,8 @@ genres: [strategy]
 genres_source: ["real-time strategy", "grand strategy wargame"]
 coverage_status: heritage
 wikidata_id: Q454621
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "Big Huge Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-05-20
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287450/header.jpg"

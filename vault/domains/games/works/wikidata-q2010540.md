@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q2010540
 title: "SWAT 3: Close Quarters Battle"
@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
 wikidata_id: Q2010540
+published_by: /domains/games/orgs/sierra-entertainment
+developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-11-23
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/560370/header.jpg"

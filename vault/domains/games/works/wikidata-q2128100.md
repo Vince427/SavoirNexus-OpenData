@@ -9,6 +9,8 @@ genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
 wikidata_id: Q2128100
+published_by: /domains/games/orgs/hudson-soft
+developer: "Now Production"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-07-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/cf/Adventure_Island_3_Boxart.jpg"

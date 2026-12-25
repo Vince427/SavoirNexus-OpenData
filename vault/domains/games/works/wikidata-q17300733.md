@@ -11,6 +11,7 @@ genres_source: ["vehicle simulation game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q17300733
+developer: "Oovee® Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-06-13
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/263280/header.jpg"

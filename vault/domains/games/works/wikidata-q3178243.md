@@ -11,6 +11,8 @@ genres_source: ["tactical role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q3178243
+published_by: /domains/games/orgs/marvelous
+developer: "Imageepoch"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2007-02-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/6/62/Luminous_Arc_Coverart.jpg

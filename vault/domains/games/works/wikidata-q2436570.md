@@ -11,6 +11,8 @@ genres_source: ["third-person shooter"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2436570
+published_by: /domains/games/orgs/electronic-arts
+developer: "EA Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-01-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/86/Army_of_Two_The_40th_Day.jpg

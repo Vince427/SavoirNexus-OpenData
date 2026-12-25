@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "turn-based strategy video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q765972
+published_by: /domains/games/orgs/nintendo
+developer: "Genius Sonority"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-14
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/94/Pok%C3%A9mon_Battle_Revolution_Coverart.png

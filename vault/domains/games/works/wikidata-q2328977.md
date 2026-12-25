@@ -11,6 +11,8 @@ genres_source: ["racing video game", "crossover fiction"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2328977
+published_by: /domains/games/orgs/activision
+developer: "Sidhe"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-27
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/9f/Madagascar_Kartz_Cover.jpg

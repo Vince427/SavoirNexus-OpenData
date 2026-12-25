@@ -9,6 +9,8 @@ genres: [action, adventure, fighting]
 genres_source: ["action-adventure game", "beat 'em up", "arcade"]
 coverage_status: heritage
 wikidata_id: Q1707018
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-03-04
 cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_Simpsons_Arcade_Game.jpg/500px-The_Simpsons_Arcade_Game.jpg"

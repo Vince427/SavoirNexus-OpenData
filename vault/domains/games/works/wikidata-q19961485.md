@@ -10,6 +10,8 @@ genres_source: ["action-adventure game", "action game", "science fiction video g
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q19961485
+published_by: /domains/games/orgs/gameloft
+developer: "Gameloft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/3/35/Gangstar_Vegas.jpg

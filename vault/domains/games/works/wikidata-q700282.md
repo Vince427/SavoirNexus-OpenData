@@ -9,6 +9,8 @@ genres: [card-game]
 genres_source: ["collectible card video game"]
 coverage_status: heritage
 wikidata_id: Q700282
+published_by: /domains/games/orgs/sega
+developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/6a/Dinosaur_King.jpg"

@@ -11,6 +11,8 @@ genres_source: ["adventure video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q686451
+published_by: /domains/games/orgs/deep-silver
+developer: "Animation Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-05-08
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40340/header.jpg"

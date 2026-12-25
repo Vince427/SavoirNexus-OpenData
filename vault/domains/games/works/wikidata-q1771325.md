@@ -9,6 +9,8 @@ genres: [action, simulation]
 genres_source: ["action game", "mech simulation game"]
 coverage_status: heritage
 wikidata_id: Q1771325
+published_by: /domains/games/orgs/xbox-game-studios
+developer: "FASA Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-23
 cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/MechWarrior_4_-_Vengeance_Coverart.png"

@@ -9,6 +9,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q1418354
+published_by: /domains/games/orgs/bandai-namco
+developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-05-16
 cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8a/Soul_Edge_arcade_flyer.png"

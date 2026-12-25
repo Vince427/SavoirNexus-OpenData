@@ -11,6 +11,8 @@ genres_source: ["association football video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q613088
+published_by: /domains/games/orgs/konami
+developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2009-10-23
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/42/PES_2010_UK_Cover.jpg

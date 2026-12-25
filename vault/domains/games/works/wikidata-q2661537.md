@@ -11,6 +11,8 @@ genres_source: ["combat flight simulator game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2661537
+published_by: /domains/games/orgs/ubisoft
+developer: "Ubisoft Romania"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-09-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48180/header.jpg"

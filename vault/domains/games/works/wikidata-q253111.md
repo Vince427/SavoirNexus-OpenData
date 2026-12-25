@@ -11,6 +11,8 @@ genres_source: ["role-playing video game", "fighting game", "action role-playing
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q253111
+published_by: /domains/games/orgs/square-enix
+developer: "Square Enix"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-12-18
 cover_url: https://upload.wikimedia.org/wikipedia/en/8/8e/Dissidia_NA_Cover.jpg

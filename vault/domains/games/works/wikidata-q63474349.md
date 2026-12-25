@@ -11,6 +11,8 @@ genres_source: ["battle royale game"]
 monetization_model: free-to-play
 coverage_status: audited
 wikidata_id: Q63474349
+published_by: /domains/games/orgs/netease-games
+developer: "NetEase, NetEase Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-10-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1209040/header.jpg"

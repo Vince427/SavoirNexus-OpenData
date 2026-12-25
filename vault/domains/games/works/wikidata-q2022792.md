@@ -7,6 +7,8 @@ platforms: [nintendo-switch, retro]
 genres: [shooter]
 coverage_status: heritage
 wikidata_id: Q2022792
+published_by: /domains/games/orgs/sunsoft
+developer: "Sunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-09-27
 cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Spy_Hunter_side_art.png"

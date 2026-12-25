@@ -11,6 +11,8 @@ genres_source: ["sports video game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q5998711
+published_by: /domains/games/orgs/nintendo
+developer: "Camelot Software Planning"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2014-05-02
 cover_url: https://upload.wikimedia.org/wikipedia/en/2/26/Mario_Golf_World_Tour_boxart.png

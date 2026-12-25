@@ -9,6 +9,8 @@ genres: [action]
 genres_source: ["action game", "mind game"]
 coverage_status: heritage
 wikidata_id: Q3986142
+published_by: /domains/games/orgs/kemco
+developer: "Kemco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-04-26
 cover_url: "https://upload.wikimedia.org/wikipedia/en/5/56/CrazyCastle2.jpg"

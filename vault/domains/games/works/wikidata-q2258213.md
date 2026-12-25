@@ -8,6 +8,8 @@ genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
 wikidata_id: Q2258213
+published_by: /domains/games/orgs/sega
+developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-31
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/Virtua-fighter-4-box.jpg"

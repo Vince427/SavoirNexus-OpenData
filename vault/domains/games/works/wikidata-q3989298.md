@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q3989298
 title: "The Silver Case"
@@ -9,6 +9,8 @@ genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
 wikidata_id: Q3989298
+published_by: /domains/games/orgs/ascii-corporation
+developer: "Grasshopper Manufacture"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-10-07
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/476650/header.jpg"

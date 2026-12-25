@@ -9,6 +9,8 @@ genres: [shooter]
 genres_source: ["third-person shooter", "vehicular combat game"]
 coverage_status: heritage
 wikidata_id: Q2456262
+published_by: /domains/games/orgs/activision
+developer: "Luxoflux"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-11-03
 cover_url: "https://upload.wikimedia.org/wikipedia/en/6/62/True_Crime_-_Streets_of_LA_coverart.jpg"

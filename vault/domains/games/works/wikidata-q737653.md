@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: wikidata-q737653
 title: "Wasteland"
@@ -9,6 +9,8 @@ genres: [rpg]
 genres_source: ["role-playing video game", "post-apocalyptic video game", "science fiction video game"]
 coverage_status: heritage
 wikidata_id: Q737653
+published_by: /domains/games/orgs/electronic-arts
+developer: "Interplay Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/259130/header.jpg"

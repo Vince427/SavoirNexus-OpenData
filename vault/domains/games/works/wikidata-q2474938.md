@@ -11,6 +11,7 @@ genres_source: ["action role-playing game"]
 monetization_model: premium
 coverage_status: audited
 wikidata_id: Q2474938
+developer: "Alfa System"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-12-21
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/92/Radiant_PSP.jpg
