@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q3112891
 developer: "Nichibutsu"
 metadata_provenance: "Wikidata (CC0)"

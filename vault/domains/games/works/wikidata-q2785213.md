@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["side-scrolling beat 'em up", "video game with LGBT character"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q2785213
 published_by: /domains/games/orgs/sega
 developer: "Sega"

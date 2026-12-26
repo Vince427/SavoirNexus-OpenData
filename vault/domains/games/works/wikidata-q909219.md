@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "post-apocalyptic video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+preservation_engine: "GZDoom"
+preservation_engine_url: https://github.com/ZDoom/gzdoom
+classic_traits: [complete-on-disc]
 wikidata_id: Q909219
 developer: "Rogue Entertainment"
 metadata_provenance: "Wikidata (CC0)"

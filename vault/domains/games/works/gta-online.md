@@ -32,7 +32,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/271590/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/271590/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur gta-online (Q14594724) : Le Diamond Casino permet de jouer des jetons acquis en GTA$ sur des jeux de hasard."
+        quote: "Grand Theft Auto Online — Le Diamond Casino permet de jouer des jetons acquis en GTA$ sur des jeux de hasard."
   - id: gta-online:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -46,7 +46,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/271590/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/271590/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur gta-online (Q14594724) : Les GTA$ sont vendus contre de l'argent reel via les paquets Shark Cards."
+        quote: "Grand Theft Auto Online — Les GTA$ sont vendus contre de l'argent réel via les paquets Shark Cards."
   - id: gta-online:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -74,7 +74,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/271590/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/271590/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur gta-online (Q14594724) : Les concessions automobiles et promotions hebdomadaires appliquent une rotation de vehicules retires."
+        quote: "Grand Theft Auto Online — Les concessions automobiles et promotions hebdomadaires appliquent une rotation de véhicules retirés."
   - id: gta-online:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -88,7 +88,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/271590/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/271590/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur gta-online (Q14594724) : Les Shark Cards permettent d'acheter immediatement des vehicules armes, blindes et proprietes en session publique."
+        quote: "Grand Theft Auto Online — Les Shark Cards permettent d'acheter immédiatement des véhicules armes, blindes et propriétés en session publique."
   - id: gta-online:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified

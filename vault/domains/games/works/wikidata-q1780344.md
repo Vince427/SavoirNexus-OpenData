@@ -9,6 +9,10 @@ genres: [action, platformer]
 game_modes: [single-player, multiplayer]
 genres_source: ["platformer", "action game", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1780344
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

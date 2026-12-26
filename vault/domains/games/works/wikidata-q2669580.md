@@ -9,6 +9,10 @@ genres: [sports]
 game_modes: [single-player, multiplayer]
 genres_source: ["American football video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [couch-multiplayer]
 wikidata_id: Q2669580
 published_by: /domains/games/orgs/taito
 developer: "Irem"

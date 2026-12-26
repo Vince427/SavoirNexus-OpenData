@@ -6,6 +6,10 @@ lang: fr
 platforms: [pc]
 genres: [strategy]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q1216490
 developer: "Haemimont Games"
 metadata_provenance: "Wikidata (CC0)"

@@ -8,6 +8,10 @@ genres: [action, shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["action game", "third-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2450676
 published_by: /domains/games/orgs/agetec
 developer: "FromSoftware"

@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [multiplayer]
 genres_source: ["strategy video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2686690
 developer: "Mattel Electronics"
 metadata_provenance: "Wikidata (CC0)"

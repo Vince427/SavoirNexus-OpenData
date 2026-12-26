@@ -9,6 +9,10 @@ genres: [rpg, strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "role-playing video game", "historical video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q2735413
 published_by: /domains/games/orgs/strategy-first
 developer: "Haemimont Games"

@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q1198484
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Entertainment Analysis & Development"

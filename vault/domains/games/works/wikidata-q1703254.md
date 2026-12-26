@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["cracker", "simulation video game", "cyberpunk video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q1703254
 published_by: /domains/games/orgs/introversion-software
 developer: "Introversion Software"

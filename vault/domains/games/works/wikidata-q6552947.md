@@ -9,6 +9,10 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "stealth game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q6552947
 published_by: /domains/games/orgs/konami
 developer: "Konami"

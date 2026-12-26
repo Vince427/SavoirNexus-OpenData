@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=me.pou.app
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=me.pou.app
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q13609402 : monnaie virtuelle Coins commercialisée en achats intégrés."
+        quote: "Pou — Monnaie virtuelle Coins commercialisée en achats intégrés."
   - id: wikidata-q13609402:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -98,7 +98,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=me.pou.app
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=me.pou.app
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q13609402 : restriction d'accès aux mini-jeux levée par attente de sommeil ou potion achetée en Coins."
+        quote: "Pou — Restriction d'accès aux mini-jeux levée par attente de sommeil ou potion achetée en Coins."
   - id: wikidata-q13609402:obs-publicite-intrusive-01
     author: savoirnexus-editorial
     status: verified

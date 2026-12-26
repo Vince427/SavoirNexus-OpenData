@@ -9,6 +9,12 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "Cosmore"
+preservation_engine_url: https://github.com/smitelli/cosmore
+classic_traits: [complete-on-disc]
 wikidata_id: Q1159321
 published_by: /domains/games/orgs/3d-realms
 developer: "Apogee Software"

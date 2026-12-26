@@ -9,6 +9,10 @@ genres: [action]
 game_modes: [single-player, co-op]
 genres_source: ["action game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q55229
 published_by: /domains/games/orgs/lucasarts
 developer: "Lucasfilm Games"

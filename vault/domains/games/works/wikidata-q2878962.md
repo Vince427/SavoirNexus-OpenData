@@ -9,6 +9,9 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["business simulation game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q2878962
 developer: "Molleindustria"
 metadata_provenance: "Wikidata (CC0)"

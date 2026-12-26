@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["science fiction video game", "first-person shooter"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1631643
 published_by: /domains/games/orgs/softdisk
 developer: "id Software"

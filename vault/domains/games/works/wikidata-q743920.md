@@ -8,6 +8,9 @@ platforms_source: ["web browser"]
 genres: [mmo]
 genres_source: ["massively multiplayer online social game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q743920
 developer: "Sulake Corporation"
 metadata_provenance: "Wikidata (CC0)"

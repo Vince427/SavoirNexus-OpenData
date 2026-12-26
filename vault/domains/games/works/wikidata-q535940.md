@@ -9,6 +9,10 @@ genres: [rpg, strategy]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game", "post-apocalyptic video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q535940
 published_by: /domains/games/orgs/square-enix
 developer: "Square"

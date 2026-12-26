@@ -8,6 +8,10 @@ genres: [action, adventure, shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter", "action-adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q606142
 published_by: /domains/games/orgs/atari
 developer: "n-Space"

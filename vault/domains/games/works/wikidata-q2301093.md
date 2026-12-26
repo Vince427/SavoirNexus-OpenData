@@ -9,6 +9,9 @@ game_modes: [single-player, multiplayer]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
 wikidata_id: Q2301093
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-08-07

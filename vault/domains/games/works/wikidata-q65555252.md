@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/960090/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/960090/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q65555252 : packs de devise Monkey Money en boutique intégrée."
+        quote: "Bloons TD 6 — Packs de devise Monkey Money en boutique intégrée."
   - id: wikidata-q65555252:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed

@@ -9,6 +9,10 @@ genres: [platformer, shooter]
 game_modes: [single-player]
 genres_source: ["platformer", "shooter game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2394821
 developer: "Handheld Games"
 metadata_provenance: "Wikidata (CC0)"

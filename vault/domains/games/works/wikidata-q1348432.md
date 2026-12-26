@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.bitefight.net/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.bitefight.net/
+      - source_url: https://www.bitefight.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.bitefight.net/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q1348432 (BiteFight) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q1348432:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO par navigateur F2P (Gameforge) avec Pierres démoniaques (Hellstones, monnaie premium), équipement/potions premium conférant un avantage direct en JcJ, et points d'action (énergie) limitant les chasses."
     evidence:
-      - source_url: http://www.bitefight.net/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.bitefight.net/
+      - source_url: https://www.bitefight.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.bitefight.net/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q1348432 (BiteFight) [OBSERVED] : MMO par navigateur F2P (Gameforge) avec Pierres démoniaques (Hellstones, monnaie premium), équipement/potions premium conférant un avantage direct en JcJ, et points d'action (énergie) limitant les chasses."
   - id: wikidata-q1348432:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.bitefight.net/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.bitefight.net/
+      - source_url: https://www.bitefight.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.bitefight.net/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q1348432 (BiteFight) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q1348432:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.bitefight.net/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.bitefight.net/
+      - source_url: https://www.bitefight.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.bitefight.net/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q1348432 (BiteFight) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q1348432:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO par navigateur F2P (Gameforge) avec Pierres démoniaques (Hellstones, monnaie premium), équipement/potions premium conférant un avantage direct en JcJ, et points d'action (énergie) limitant les chasses."
     evidence:
-      - source_url: http://www.bitefight.net/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.bitefight.net/
+      - source_url: https://www.bitefight.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.bitefight.net/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q1348432 (BiteFight) [OBSERVED] : MMO par navigateur F2P (Gameforge) avec Pierres démoniaques (Hellstones, monnaie premium), équipement/potions premium conférant un avantage direct en JcJ, et points d'action (énergie) limitant les chasses."
   - id: wikidata-q1348432:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : MMO par navigateur F2P (Gameforge) avec Pierres démoniaques (Hellstones, monnaie premium), équipement/potions premium conférant un avantage direct en JcJ, et points d'action (énergie) limitant les chasses."
     evidence:
-      - source_url: http://www.bitefight.net/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.bitefight.net/
+      - source_url: https://www.bitefight.net/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.bitefight.net/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q1348432 (BiteFight) [OBSERVED] : MMO par navigateur F2P (Gameforge) avec Pierres démoniaques (Hellstones, monnaie premium), équipement/potions premium conférant un avantage direct en JcJ, et points d'action (énergie) limitant les chasses."
 ---
 

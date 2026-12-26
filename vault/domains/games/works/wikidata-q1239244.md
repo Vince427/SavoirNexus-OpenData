@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "god game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, cheat-codes-unlockables, gog-preservation-program]
 wikidata_id: Q1239244
 published_by: /domains/games/orgs/electronic-arts
 developer: "Bullfrog Productions"

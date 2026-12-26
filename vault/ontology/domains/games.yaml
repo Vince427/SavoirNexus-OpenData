@@ -28,7 +28,8 @@ types:
     required: [platforms]
     optional:
       [engine, genres, monetization_model, publication_status, first_release, storefronts, age_ratings, audited_patterns,
-       cover_url, game_modes, developer, publisher, coverage_status, observations, wikidata_id, wikidata_status, metadata_provenance]
+       cover_url, game_modes, developer, publisher, coverage_status, observations, wikidata_id, wikidata_status, metadata_provenance,
+       heritage_media, offline_playable, modern_availability, preservation_engine, preservation_engine_url, classic_traits]
 
   studio:
     extends: organization
@@ -103,6 +104,18 @@ vocabularies:
 
   age_ratings:
     [pegi, esrb, usk, cero]
+
+  heritage_media:
+    [cartridge, optical-disc, floppy, arcade-board, digital-drm-free, online-server]
+
+  offline_playable:
+    [complete-offline, lan-and-local, online-required, servers-closed]
+
+  modern_availability:
+    [drm-free-reissue, modern-storefront, subscription-only, delisted-orphan, physical-only]
+
+  classic_traits:
+    [complete-on-disc, couch-multiplayer, lan-native, cheat-codes-unlockables, expansion-disc, gog-preservation-program, quarter-muncher-arcade, legacy-drm-starforce-securom]
 
 # ---------------------------------------------------------------------------
 # SOUS-CATÉGORIES DE PATTERNS PROPRES AU DOMAINE

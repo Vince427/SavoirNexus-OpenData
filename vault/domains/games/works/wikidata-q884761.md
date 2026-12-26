@@ -9,6 +9,9 @@ genres: [sandbox]
 game_modes: [single-player, multiplayer]
 genres_source: ["sandbox game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: modern-storefront
 wikidata_id: Q884761
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-15

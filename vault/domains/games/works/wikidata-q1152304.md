@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "OpenTyrian"
+preservation_engine_url: https://github.com/opentyrian/opentyrian
+classic_traits: [complete-on-disc]
 wikidata_id: Q1152304
 published_by: /domains/games/orgs/epic-games
 developer: "Eclipse Software"

@@ -7,6 +7,10 @@ platforms: [arcade, nintendo-switch, retro]
 genres: [shooter]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3274230
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Research & Development 2"

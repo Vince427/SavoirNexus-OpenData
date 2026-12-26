@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "OpenMoHAA"
+preservation_engine_url: https://github.com/openmoh/openmohaa
+classic_traits: [complete-on-disc, lan-native, legacy-drm-starforce-securom]
 wikidata_id: Q692360
 published_by: /domains/games/orgs/electronic-arts
 developer: "2015, Inc."

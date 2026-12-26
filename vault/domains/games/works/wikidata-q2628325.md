@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["platformer", "dark fantasy video game", "fantasy video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2628325
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

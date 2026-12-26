@@ -9,6 +9,9 @@ genres: [mmo, rpg, simulation]
 game_modes: [multiplayer, co-op]
 genres_source: ["massively multiplayer online role-playing game", "role-playing video game", "space opera", "massively multiplayer online game", "space flight simulation game", "space trading and combat game", "space opera video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q336177
 published_by: /domains/games/orgs/simon-and-schuster
 developer: "Fenris Creations, Simon & Schuster"

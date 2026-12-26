@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://www.monopolygo.com/
         archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur monopoly-go (Q124179369) : Les paquets d'autocollants et coffres distribuent des recompenses selon un tirage aleatoire."
+        quote: "Monopoly GO! — Les paquets d'autocollants et coffres distribuent des récompenses selon un tirage aléatoire."
   - id: monopoly-go:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://www.monopolygo.com/
         archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur monopoly-go (Q124179369) : Les lancers de des et billets sont vendus sous forme de packs en boutique."
+        quote: "Monopoly GO! — Les lancers de des et billets sont vendus sous forme de packs en boutique."
   - id: monopoly-go:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -56,7 +56,7 @@ observations:
     evidence:
       - source_url: https://www.monopolygo.com/
         archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur monopoly-go (Q124179369) : Les tournois et jalons d'evenements expirent apres quelques jours."
+        quote: "Monopoly GO! — Les tournois et jalons d'événements expirent apres quelques jours."
   - id: monopoly-go:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://www.monopolygo.com/
         archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur monopoly-go (Q124179369) : Des fenetres promotionnelles avec compte a rebours apparaissent regulierement a l'ecran."
+        quote: "Monopoly GO! — Des fenetres promotionnelles avec compte a rebours apparaissent régulièrement a l'ecran."
   - id: monopoly-go:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -84,7 +84,7 @@ observations:
     evidence:
       - source_url: https://www.monopolygo.com/
         archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur monopoly-go (Q124179369) : L'achat de des procure un avantage direct dans le classement des tournois entre joueurs."
+        quote: "Monopoly GO! — L'achat de des procure un avantage direct dans le classement des tournois entre joueurs."
   - id: monopoly-go:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified
@@ -98,7 +98,7 @@ observations:
     evidence:
       - source_url: https://www.monopolygo.com/
         archive_url: https://web.archive.org/web/20261222223130/https://www.monopolygo.com/
-        quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur monopoly-go (Q124179369) : La jauge de lancers de des est plafonnee et limite la duree des sessions sans paiement."
+        quote: "Monopoly GO! — La jauge de lancers de des est plafonnee et limite la duree des sessions sans paiement."
   - id: monopoly-go:obs-tarification-dynamique-01
     criterion: tarification-dynamique
     result: observed

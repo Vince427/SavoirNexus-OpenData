@@ -8,6 +8,10 @@ platforms_source: ["BlackBerry OS", "Java Platform, Micro Edition", "Windows Mob
 genres: [adventure]
 genres_source: ["adventure video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1987465
 published_by: /domains/games/orgs/ubisoft
 developer: "Radical Entertainment, Gameloft"

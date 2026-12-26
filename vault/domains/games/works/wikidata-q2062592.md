@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q2062592
 developer: "Wargaming"
 metadata_provenance: "Wikidata (CC0)"

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu mobile F2P (Gameloft) avec Jetons/Crédits, boîtes aléatoires, offres limitées et achat de voitures/améliorations/boosters."
     evidence:
-      - source_url: http://www.gameloft.com/mobile-games/asphalt-nitro/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.gameloft.com/mobile-games/asphalt-nitro/
+      - source_url: https://www.gameloft.com/mobile-games/asphalt-nitro/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.gameloft.com/mobile-games/asphalt-nitro/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q20312605 (Asphalt Nitro) [OBSERVED] : Jeu mobile F2P (Gameloft) avec Jetons/Crédits, boîtes aléatoires, offres limitées et achat de voitures/améliorations/boosters."
   - id: wikidata-q20312605:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu mobile F2P (Gameloft) avec Jetons/Crédits, boîtes aléatoires, offres limitées et achat de voitures/améliorations/boosters."
     evidence:
-      - source_url: http://www.gameloft.com/mobile-games/asphalt-nitro/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.gameloft.com/mobile-games/asphalt-nitro/
+      - source_url: https://www.gameloft.com/mobile-games/asphalt-nitro/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.gameloft.com/mobile-games/asphalt-nitro/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q20312605 (Asphalt Nitro) [OBSERVED] : Jeu mobile F2P (Gameloft) avec Jetons/Crédits, boîtes aléatoires, offres limitées et achat de voitures/améliorations/boosters."
   - id: wikidata-q20312605:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.gameloft.com/mobile-games/asphalt-nitro/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.gameloft.com/mobile-games/asphalt-nitro/
+      - source_url: https://www.gameloft.com/mobile-games/asphalt-nitro/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.gameloft.com/mobile-games/asphalt-nitro/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q20312605 (Asphalt Nitro) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q20312605:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu mobile F2P (Gameloft) avec Jetons/Crédits, boîtes aléatoires, offres limitées et achat de voitures/améliorations/boosters."
     evidence:
-      - source_url: http://www.gameloft.com/mobile-games/asphalt-nitro/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.gameloft.com/mobile-games/asphalt-nitro/
+      - source_url: https://www.gameloft.com/mobile-games/asphalt-nitro/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.gameloft.com/mobile-games/asphalt-nitro/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q20312605 (Asphalt Nitro) [OBSERVED] : Jeu mobile F2P (Gameloft) avec Jetons/Crédits, boîtes aléatoires, offres limitées et achat de voitures/améliorations/boosters."
   - id: wikidata-q20312605:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu mobile F2P (Gameloft) avec Jetons/Crédits, boîtes aléatoires, offres limitées et achat de voitures/améliorations/boosters."
     evidence:
-      - source_url: http://www.gameloft.com/mobile-games/asphalt-nitro/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.gameloft.com/mobile-games/asphalt-nitro/
+      - source_url: https://www.gameloft.com/mobile-games/asphalt-nitro/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.gameloft.com/mobile-games/asphalt-nitro/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q20312605 (Asphalt Nitro) [OBSERVED] : Jeu mobile F2P (Gameloft) avec Jetons/Crédits, boîtes aléatoires, offres limitées et achat de voitures/améliorations/boosters."
   - id: wikidata-q20312605:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: http://www.gameloft.com/mobile-games/asphalt-nitro/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.gameloft.com/mobile-games/asphalt-nitro/
+      - source_url: https://www.gameloft.com/mobile-games/asphalt-nitro/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.gameloft.com/mobile-games/asphalt-nitro/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20312605 (Asphalt Nitro) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q20312605:obs-publicite-intrusive-01
     author: savoirnexus-editorial
@@ -127,8 +127,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Asphalt Nitro intègre un bonus de connexion quotidienne croissant sur plusieurs jours consécutifs."
     evidence:
-      - source_url: http://www.gameloft.com/mobile-games/asphalt-nitro/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.gameloft.com/mobile-games/asphalt-nitro/
+      - source_url: https://www.gameloft.com/mobile-games/asphalt-nitro/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.gameloft.com/mobile-games/asphalt-nitro/
         quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q20312605 (Asphalt Nitro) : Asphalt Nitro intègre un bonus de connexion quotidienne croissant sur plusieurs jours consécutifs."
   - id: wikidata-q20312605:obs-mur-de-progression-01
     author: savoirnexus-editorial
@@ -141,8 +141,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Les saisons avancées d'Asphalt Nitro exigent des véhicules de rang élevé dont le coût en crédits ralentit la progression sans achats intégrés."
     evidence:
-      - source_url: http://www.gameloft.com/mobile-games/asphalt-nitro/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.gameloft.com/mobile-games/asphalt-nitro/
+      - source_url: https://www.gameloft.com/mobile-games/asphalt-nitro/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.gameloft.com/mobile-games/asphalt-nitro/
         quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q20312605 (Asphalt Nitro) : Les saisons avancées d'Asphalt Nitro exigent des véhicules de rang élevé dont le coût en crédits ralentit la progression sans achats intégrés."
 ---
 

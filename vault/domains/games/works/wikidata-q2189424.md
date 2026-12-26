@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter", "cyberpunk video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2189424
 published_by: /domains/games/orgs/core-design
 developer: "The Galleon Group"

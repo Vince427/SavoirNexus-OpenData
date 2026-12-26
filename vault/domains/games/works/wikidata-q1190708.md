@@ -7,6 +7,9 @@ platforms: [pc, retro]
 genres: [puzzle]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q1190708
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01

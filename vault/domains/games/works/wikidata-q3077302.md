@@ -8,6 +8,10 @@ platforms_source: ["TurboGrafx-16", "Amstrad CPC", "Commodore 64", "Sega Genesis
 genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3077302
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

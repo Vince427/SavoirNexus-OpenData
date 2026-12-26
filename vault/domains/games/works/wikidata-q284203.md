@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "Hammer of Thyrion"
+preservation_engine_url: https://uhexen2.sourceforge.net/
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q284203
 developer: "Raven Software"
 metadata_provenance: "Wikidata (CC0)"

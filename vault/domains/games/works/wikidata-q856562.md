@@ -9,6 +9,12 @@ genres: [platformer]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "Sonic 3 A.I.R."
+preservation_engine_url: https://sonic3air.org/
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q856562
 published_by: /domains/games/orgs/sega
 developer: "Sonic Team"

@@ -9,6 +9,9 @@ genres: [puzzle]
 game_modes: [co-op]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
 wikidata_id: Q3047184
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

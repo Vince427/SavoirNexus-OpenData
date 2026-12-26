@@ -9,6 +9,10 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c4/Sly_3.jpg
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 first_release: 2005-09-26
 published_by: /domains/games/orgs/sony-interactive-entertainment
 tags: [jeu, premium, stealth, action]

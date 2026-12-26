@@ -8,6 +8,10 @@ platforms_source: ["arcade video game", "Sega Genesis"]
 genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q2288749
 published_by: /domains/games/orgs/data-east
 developer: "Data East"

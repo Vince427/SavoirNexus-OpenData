@@ -9,6 +9,11 @@ genres: [mmo, rpg]
 game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
+preservation_engine: "OpenMeridian"
+preservation_engine_url: https://github.com/OpenMeridian105/Meridian59
 wikidata_id: Q1921686
 published_by: /domains/games/orgs/the-3do-company
 metadata_provenance: "Wikidata (CC0)"

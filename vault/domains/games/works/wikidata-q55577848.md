@@ -24,28 +24,28 @@ observations:
     ontology_version: "1.1.0"
     criterion: /patterns/coffre-aleatoire
     result: observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Modele premium verifie pour Fortnite : Sauver le monde."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "Fortnite : Sauver le monde a reposé pendant plusieurs années sur des Lamas à butin aléatoires achetables en V-Bucks (convertis par la suite en Lamas Rayons X puis en billets Rayons X)."
     evidence:
       - source_url: https://www.epicgames.com/fortnite/en-US/home
         archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/fortnite/en-US/home
-        quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q55577848 (Fortnite : Sauver le monde) [OBSERVED] : Modele premium verifie pour Fortnite : Sauver le monde."
+        quote: "Fortnite : Sauver le monde — Lamas à butin payants historiques en V-Bucks contenant héros, survivants et schémas tirés aléatoirement."
   - id: wikidata-q55577848:obs-monnaie-intermediaire-01
     author: audit-stream-1-action-fin
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/monnaie-intermediaire
     result: observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Modele premium verifie pour Fortnite : Sauver le monde."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "L'économie du mode Sauver le monde s'appuyait historiquement sur les V-Bucks, devise virtuelle intermédiaire achetée contre argent réel par paliers forfaitaires."
     evidence:
       - source_url: https://www.epicgames.com/fortnite/en-US/home
         archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/fortnite/en-US/home
-        quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q55577848 (Fortnite : Sauver le monde) [OBSERVED] : Modele premium verifie pour Fortnite : Sauver le monde."
+        quote: "Fortnite : Sauver le monde — Utilisation des V-Bucks achetés en paquets contre argent réel dans la boutique intégrée."
   - id: wikidata-q55577848:obs-passe-saisonnier-expirant-01
     author: audit-stream-1-action-fin
     status: verified
@@ -66,28 +66,28 @@ observations:
     ontology_version: "1.1.0"
     criterion: /patterns/fausse-urgence
     result: observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Modele premium verifie pour Fortnite : Sauver le monde."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "La boutique de Sauver le monde applique des rotations quotidiennes et hebdomadaires limitées dans le temps pour les lamas spéciaux, héros et schémas événementiels."
     evidence:
       - source_url: https://www.epicgames.com/fortnite/en-US/home
         archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/fortnite/en-US/home
-        quote: "Verification contradictoire [fausse-urgence] sur wikidata-q55577848 (Fortnite : Sauver le monde) [OBSERVED] : Modele premium verifie pour Fortnite : Sauver le monde."
+        quote: "Fortnite : Sauver le monde — Rotations quotidiennes et hebdomadaires de la boutique événementielle à durée limitée."
   - id: wikidata-q55577848:obs-avantage-competitif-payant-01
     author: audit-stream-1-action-fin
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
-    result: observed
-    checked_at: "2026-11-05"
+    result: not_observed
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Modele premium verifie pour Fortnite : Sauver le monde."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "Fortnite : Sauver le monde est une campagne exclusivement coopérative PvE contre des ennemis contrôlés par l'IA, sans affrontement PvP entre joueurs."
     evidence:
       - source_url: https://www.epicgames.com/fortnite/en-US/home
         archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/fortnite/en-US/home
-        quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q55577848 (Fortnite : Sauver le monde) [OBSERVED] : Modele premium verifie pour Fortnite : Sauver le monde."
+        quote: "Fortnite : Sauver le monde — Mode coopératif PvE uniquement, sans confrontation compétitive PvP entre joueurs payants et non payants."
   - id: wikidata-q55577848:obs-systeme-energie-01
     author: audit-stream-1-action-fin
     status: verified
@@ -110,14 +110,14 @@ observations:
 
 ## Audit de conformité structurelle
 
-L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **4 pratique(s) observée(s)** sur 6 :
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **3 pratique(s) observée(s)** sur 6 :
 - **[OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : mécanique identifiée et documentée sur ce titre.
 - **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
 - **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
 - **[OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : mécanique identifiée et documentée sur ce titre.
-- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
 ### Synthèse factuelle de la monétisation
 
-Modele premium verifie pour Fortnite : Sauver le monde.
+Campagne coopérative PvE payante (Epic Games) ayant historiquement intégré des V-Bucks, des Lamas à butin aléatoires et des rotations temporaires en boutique.

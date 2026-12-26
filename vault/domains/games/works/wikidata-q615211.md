@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["3D platform game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q615211
 published_by: /domains/games/orgs/eidos-interactive-corp
 developer: "Crystal Dynamics"

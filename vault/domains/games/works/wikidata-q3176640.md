@@ -8,6 +8,10 @@ platforms_source: ["Classic Mac OS", "Neo Geo", "Nintendo 64", "Microsoft Window
 genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q3176640
 published_by: /domains/games/orgs/acclaim-entertainment
 developer: "Taito"

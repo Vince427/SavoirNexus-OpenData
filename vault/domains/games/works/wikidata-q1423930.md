@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+preservation_engine: "GZDoom"
+preservation_engine_url: https://github.com/ZDoom/gzdoom
+classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 wikidata_id: Q1423930
 developer: "Raven Software"
 metadata_provenance: "Wikidata (CC0)"

@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://www.epicgames.com/paragon/
         archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/paragon/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q23804986 : Loot Crates et Card Packs aléatoires commercialisés dans Paragon."
+        quote: "Loot Crates et Card Packs aléatoires commercialisés dans Paragon."
   - id: wikidata-q23804986:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://www.epicgames.com/paragon/
         archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/paragon/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q23804986 : devise Paragon Coins requise pour clés, skins et boosts."
+        quote: "Devise Paragon Coins requise pour clés, skins et boosts."
   - id: wikidata-q23804986:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -86,7 +86,7 @@ observations:
     evidence:
       - source_url: https://www.epicgames.com/paragon/
         archive_url: https://web.archive.org/web/20261224000000/https://www.epicgames.com/paragon/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q23804986 : cartes de deck de statistiques et boosts liés aux achats."
+        quote: "Paragon — Cartes de deck de statistiques et boosts liés aux achats."
   - id: wikidata-q23804986:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

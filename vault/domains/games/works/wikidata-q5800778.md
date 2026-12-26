@@ -9,6 +9,12 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["construction and management simulation"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "OpenRCT2"
+preservation_engine_url: https://openrct2.org/
+classic_traits: [complete-on-disc, cheat-codes-unlockables, gog-preservation-program]
 wikidata_id: Q5800778
 published_by: /domains/games/orgs/hasbro-interactive
 developer: "Frontier Developments"

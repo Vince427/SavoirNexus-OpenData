@@ -9,6 +9,12 @@ genres: [adventure, horror]
 game_modes: [single-player]
 genres_source: ["psychological horror fiction", "graphic adventure game", "cyberpunk video game", "science fiction video game", "point-and-click adventure"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "ScummVM"
+preservation_engine_url: https://www.scummvm.org/
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q3147102
 developer: "The Dreamers Guild"
 metadata_provenance: "Wikidata (CC0)"

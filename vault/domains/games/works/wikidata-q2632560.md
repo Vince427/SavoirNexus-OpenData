@@ -9,6 +9,10 @@ genres: [adventure]
 game_modes: [single-player]
 genres_source: ["adventure video game", "visual novel"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q2632560
 published_by: /domains/games/orgs/konami
 developer: "Konami"

@@ -9,6 +9,12 @@ genres: [platformer]
 game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "OpenClaw"
+preservation_engine_url: https://github.com/pjasicek/OpenClaw
+classic_traits: [complete-on-disc]
 wikidata_id: Q1099159
 developer: "Monolith Productions"
 metadata_provenance: "Wikidata (CC0)"

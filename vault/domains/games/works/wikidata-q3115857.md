@@ -8,6 +8,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["historical video game", "real-time tactics"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3115857
 published_by: /domains/games/orgs/koei-tecmo
 developer: "Omega Force"

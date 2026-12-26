@@ -9,6 +9,10 @@ genres: [rpg, strategy]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1948338
 published_by: /domains/games/orgs/square-enix
 developer: "Level-5"

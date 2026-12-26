@@ -9,6 +9,12 @@ genres: [action, platformer, puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game", "action game", "science fiction video game", "cinematic platformer", "cyberpunk video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "REminiscence"
+preservation_engine_url: https://github.com/chermenin/REminiscence
+classic_traits: [complete-on-disc]
 wikidata_id: Q1001925
 published_by: /domains/games/orgs/us-gold
 developer: "Delphine Software International"

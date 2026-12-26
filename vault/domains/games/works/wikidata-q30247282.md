@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, rpg, shooter]
-game_modes: [multiplayer]
+game_modes: [single-player, multiplayer]
 genres_source: ["third-person shooter", "action role-playing game", "science fiction video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited

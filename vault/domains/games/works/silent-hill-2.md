@@ -8,6 +8,10 @@ genres: [horror, adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 first_release: 2001-09-24
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/95/Silent_Hill_2.jpg"
 published_by: /domains/games/orgs/konami

@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [single-player]
 genres_source: ["beat 'em up", "science fiction video game", "shooting gallery game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q2160091
 published_by: /domains/games/orgs/sega
 developer: "Sega"

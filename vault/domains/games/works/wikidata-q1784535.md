@@ -9,6 +9,9 @@ genres: [rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q1784535
 developer: "Danny Ledonne"
 metadata_provenance: "Wikidata (CC0)"

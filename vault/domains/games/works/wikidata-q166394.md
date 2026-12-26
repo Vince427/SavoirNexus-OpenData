@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/381990/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381990/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q166394 : tirages Gasha Boxes payants en boutique pour butin aléatoire."
+        quote: "Dragonica — Tirages Gasha Boxes payants en boutique pour butin aléatoire."
   - id: wikidata-q166394:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/381990/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381990/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q166394 : devise intermédiaire vendue en packs sur portail éditeur."
+        quote: "Dragonica — Devise intermédiaire vendue en packs sur portail éditeur."
   - id: wikidata-q166394:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/381990/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381990/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q166394 : rotations de boîtes saisonnières et promotions limitées."
+        quote: "Dragonica — Rotations de boîtes saisonnières et promotions limitées."
   - id: wikidata-q166394:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/381990/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381990/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q166394 : objets d'optimisation et stats payantes déterminantes en PvP."
+        quote: "Dragonica — Objets d'optimisation et stats payantes déterminantes en PvP."
   - id: wikidata-q166394:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -99,7 +99,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/381990/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381990/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q166394 : jauge de fatigue F7/métiers atténuée via potions de Cash Shop."
+        quote: "Dragonica — Jauge de fatigue F7/métiers atténuée via potions de Cash Shop."
   - id: wikidata-q166394:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
     status: verified

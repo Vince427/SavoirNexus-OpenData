@@ -9,6 +9,10 @@ genres: [action, adventure, platformer]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "platformer"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q3493387
 published_by: /domains/games/orgs/thq
 developer: "Eurocom, THQ Nordic"

@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [card-game, board-game]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q909627
 published_by: /domains/games/orgs/xbox-game-studios
 developer: "Wes Cherry"

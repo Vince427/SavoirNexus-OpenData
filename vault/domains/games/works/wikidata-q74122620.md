@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/677620/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/677620/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q74122620 : achats d'articles et passes via Splitcoins."
+        quote: "Splitgate — Achats d'articles et passes via Splitcoins."
   - id: wikidata-q74122620:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/677620/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/677620/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q74122620 : Battle Pass à expiration saisonnière."
+        quote: "Splitgate — Battle Pass à expiration saisonnière."
   - id: wikidata-q74122620:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/677620/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/677620/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q74122620 : vitrine cosmétique à rotation sous minuterie."
+        quote: "Splitgate — Vitrine cosmétique à rotation sous minuterie."
   - id: wikidata-q74122620:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

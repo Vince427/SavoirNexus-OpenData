@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2836843
 developer: "The Behemoth"
 metadata_provenance: "Wikidata (CC0)"

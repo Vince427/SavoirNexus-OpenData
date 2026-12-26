@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://idolmaster-official.jp/millionlive
         archive_url: https://web.archive.org/web/20261224000000/https://idolmaster-official.jp/millionlive
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q11248865 : bannières gacha payantes pour collectionner les cartes."
+        quote: "The Idolmaster Million Live! — Bannières gacha payantes pour collectionner les cartes."
   - id: wikidata-q11248865:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://idolmaster-official.jp/millionlive
         archive_url: https://web.archive.org/web/20261224000000/https://idolmaster-official.jp/millionlive
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q11248865 : boutique de packs de Million Jewels payants."
+        quote: "The Idolmaster Million Live! — Boutique de packs de Million Jewels payants."
   - id: wikidata-q11248865:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -56,7 +56,7 @@ observations:
     evidence:
       - source_url: https://idolmaster-official.jp/millionlive
         archive_url: https://web.archive.org/web/20261224000000/https://idolmaster-official.jp/millionlive
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q11248865 : campagnes et passes événementiels expirants."
+        quote: "The Idolmaster Million Live! — Campagnes et passes événementiels expirants."
   - id: wikidata-q11248865:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://idolmaster-official.jp/millionlive
         archive_url: https://web.archive.org/web/20261224000000/https://idolmaster-official.jp/millionlive
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q11248865 : bannières temporaires limitées dans le temps."
+        quote: "The Idolmaster Million Live! — Bannières temporaires limitées dans le temps."
   - id: wikidata-q11248865:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -84,7 +84,7 @@ observations:
     evidence:
       - source_url: https://idolmaster-official.jp/millionlive
         archive_url: https://web.archive.org/web/20261224000000/https://idolmaster-official.jp/millionlive
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q11248865 : classement d'événements indexé sur les cartes gacha et recharges."
+        quote: "The Idolmaster Million Live! — Classement d'événements indexé sur les cartes gacha et recharges."
   - id: wikidata-q11248865:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -98,7 +98,7 @@ observations:
     evidence:
       - source_url: https://idolmaster-official.jp/millionlive
         archive_url: https://web.archive.org/web/20261224000000/https://idolmaster-official.jp/millionlive
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q11248865 : jauge de vitalité contournable par achat de Jewels."
+        quote: "The Idolmaster Million Live! — Jauge de vitalité contournable par achat de Jewels."
   - id: wikidata-q11248865:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
     status: verified

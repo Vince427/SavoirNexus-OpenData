@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["beat 'em up", "video game with LGBT character"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 wikidata_id: Q1141946
 published_by: /domains/games/orgs/us-gold
 developer: "Capcom"

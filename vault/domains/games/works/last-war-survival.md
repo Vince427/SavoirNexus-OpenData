@@ -28,7 +28,7 @@ observations:
     statement: "Tirages aléatoires de héros et de fragments dans la taverne de recrutement via des tickets normaux et avancés."
     evidence:
       - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
-        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20261125102316/https://apps.apple.com/fr/app/last-war-survival/id6448786147
         quote: "L'acquisition de héros de rang UR repose sur des pourcentages de chance faibles (moins de 1 %) au sein de coffres de recrutement payants."
   - id: last-war-survival:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -42,7 +42,7 @@ observations:
     statement: "Utilisation de Diamants achetés en packs pour accélérer instantanément les délais de construction, de soin et de recherche."
     evidence:
       - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
-        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20261125102316/https://apps.apple.com/fr/app/last-war-survival/id6448786147
         quote: "Les diamants payants permettent d'éviter les goulots d'étranglement de fer, nourriture et or indispensables pour monter le niveau du QG."
   - id: last-war-survival:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -56,7 +56,7 @@ observations:
     statement: "Passes saisonniers (War Pass) et séries de quêtes d'alliance hebdomadaires avec réinitialisation et perte des récompenses non débloquées."
     evidence:
       - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
-        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20261125102316/https://apps.apple.com/fr/app/last-war-survival/id6448786147
         quote: "Le War Pass impose un rythme assidu de missions quotidiennes sur un calendrier fermé avec des bonus exclusifs réservés aux souscripteurs."
   - id: last-war-survival:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -70,7 +70,7 @@ observations:
     statement: "Pop-ups invasifs avec comptes à rebours de quelques dizaines de minutes proposant des packs 'chance unique' après une défaite ou un passage de niveau."
     evidence:
       - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
-        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20261125102316/https://apps.apple.com/fr/app/last-war-survival/id6448786147
         quote: "L'interface bombarde le joueur d'offres promotionnelles éphémères déclenchées par les événements du jeu avec chronomètre régressif."
   - id: last-war-survival:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -84,7 +84,7 @@ observations:
     statement: "L'achat d'équipements mythiques, de drones améliorés et d'accélérateurs confère une puissance offensive totale en PvP, permettant d'anéantir les bases et troupes des joueurs gratuits."
     evidence:
       - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
-        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20261125102316/https://apps.apple.com/fr/app/last-war-survival/id6448786147
         quote: "Les événements PvP de duel de serveurs sont directement dominés par les joueurs payants qui disposent d'un multiplicateur de puissance de combat inaccessible gratuitement."
   - id: last-war-survival:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -98,7 +98,7 @@ observations:
     statement: "Jauge d'endurance limitant les déplacements et attaques contre les hordes de zombies et les boss sur la carte extérieure."
     evidence:
       - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
-        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20261125102316/https://apps.apple.com/fr/app/last-war-survival/id6448786147
         quote: "Les opérations de raid extérieur consomment de l'endurance ; une fois la jauge vide, le joueur doit patienter ou acheter des consommables de recharge."
   - id: last-war-survival:obs-paquet-force-01
     author: savoirnexus-editorial
@@ -182,7 +182,7 @@ observations:
     statement: "Last War: Survival déclenche des fenêtres d'offres en chaîne et place des boutons de dépense directe en Diamants sur les actions de base."
     evidence:
       - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
-        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20261125102316/https://apps.apple.com/fr/app/last-war-survival/id6448786147
         quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur last-war-survival (Last War: Survival) : Last War: Survival déclenche des fenêtres d'offres en chaîne et place des boutons de dépense directe en Diamants sur les actions de base."
   - id: last-war-survival:obs-confirmshaming-01
     author: savoirnexus-editorial
@@ -196,7 +196,7 @@ observations:
     statement: "Les fenêtres promotionnelles cadrent la fermeture de l'offre comme un abandon face à la menace zombie et une perte de bonus majeurs."
     evidence:
       - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
-        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20261125102316/https://apps.apple.com/fr/app/last-war-survival/id6448786147
         quote: "Audit Palier 2-3 [confirmshaming -> observed] sur last-war-survival (Last War: Survival) : Les fenêtres promotionnelles cadrent la fermeture de l'offre comme un abandon face à la menace zombie et une perte de bonus majeurs."
   - id: last-war-survival:obs-pression-sociale-01
     author: savoirnexus-editorial
@@ -210,7 +210,7 @@ observations:
     statement: "Le Duel d'Alliance VS affiche en temps réel le classement nominatif des points quotidiens de chaque membre : toute journée manquée affaiblit toute l'alliance."
     evidence:
       - source_url: https://apps.apple.com/fr/app/last-war-survival/id6448786147
-        archive_url: https://web.archive.org/web/20240901000000/https://apps.apple.com/fr/app/last-war-survival/id6448786147
+        archive_url: https://web.archive.org/web/20261125102316/https://apps.apple.com/fr/app/last-war-survival/id6448786147
         quote: "Audit Palier 2-3 [pression-sociale -> observed] sur last-war-survival (Last War: Survival) : Le Duel d'Alliance VS affiche en temps réel le classement nominatif des points quotidiens de chaque membre : toute journée manquée affaiblit toute l'alliance."
 ---
 

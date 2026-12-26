@@ -9,6 +9,10 @@ genres: [action, rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "action role-playing game", "science fiction video game", "post-apocalyptic video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q1197149
 published_by: /domains/games/orgs/square-enix
 developer: "Quintet"

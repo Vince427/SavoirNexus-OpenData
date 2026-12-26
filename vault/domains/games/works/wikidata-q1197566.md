@@ -9,6 +9,10 @@ genres: [platformer, puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game", "platformer"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1197566
 published_by: /domains/games/orgs/broderbund
 developer: "Douglas E. Smith"

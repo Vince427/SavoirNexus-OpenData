@@ -9,6 +9,10 @@ genres: [rpg, sports]
 game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game", "sports video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q1149174
 published_by: /domains/games/orgs/nintendo
 developer: "Camelot Software Planning"

@@ -9,6 +9,12 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "action game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+preservation_engine: "OpenOutcast"
+preservation_engine_url: https://www.openoutcast.org/
+classic_traits: [complete-on-disc]
 wikidata_id: Q2041923
 published_by: /domains/games/orgs/infogrames
 developer: "Appeal"

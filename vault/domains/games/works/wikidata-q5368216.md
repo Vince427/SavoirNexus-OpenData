@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q5368216
 developer: "MOSS"
 metadata_provenance: "Wikidata (CC0)"

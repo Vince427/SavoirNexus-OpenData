@@ -56,7 +56,7 @@ observations:
     statement: "Accès illimité aux batailles multijoueur et solo sans jauge d'endurance."
     evidence:
       - source_url: https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        archive_url: https://web.archive.org/web/20261221170214/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur star-wars-battlefront-2 : Accès illimité aux batailles multijoueur et solo sans jauge d'endurance."
   - id: star-wars-battlefront-2:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -70,8 +70,8 @@ observations:
     statement: "Les Cristaux ont été maintenus après la refonte de 2018 comme monnaie intermédiaire dédiée à l'achat d'apparences cosmétiques."
     evidence:
       - source_url: https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
-        quote: "Relevé d'audit Lot 4 [monnaie-intermediaire -> observed] sur star-wars-battlefront-2 : Les Cristaux ont été maintenus après la refonte de 2018 comme monnaie intermédiaire dédiée à l'achat d'apparences cosmétiques."
+        archive_url: https://web.archive.org/web/20261221170214/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        quote: "Star Wars Battlefront II — Les Cristaux ont été maintenus après la refonte de 2018 comme monnaie intermédiaire dédiée à l'achat d'apparences cosmétiques."
   - id: star-wars-battlefront-2:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -84,7 +84,7 @@ observations:
     statement: "Depuis la mise à jour de progression de mars 2018, les Cartes des Étoiles s'obtiennent uniquement par l'expérience de classe en jeu et non par achat."
     evidence:
       - source_url: https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        archive_url: https://web.archive.org/web/20261221170214/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur star-wars-battlefront-2 : Depuis la mise à jour de progression de mars 2018, les Cartes des Étoiles s'obtiennent uniquement par l'expérience de classe en jeu et non par achat."
   - id: star-wars-battlefront-2:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -98,7 +98,7 @@ observations:
     statement: "Les apparences cosmétiques demeurent accessibles de façon permanente dans le menu des collections."
     evidence:
       - source_url: https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        archive_url: https://web.archive.org/web/20261221170214/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
         quote: "Relevé d'audit Lot 4 [fausse-urgence -> not_observed] sur star-wars-battlefront-2 : Les apparences cosmétiques demeurent accessibles de façon permanente dans le menu des collections."
   - id: star-wars-battlefront-2:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -112,7 +112,7 @@ observations:
     statement: "Aucun passe de combat saisonnier payant ou expirant."
     evidence:
       - source_url: https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        archive_url: https://web.archive.org/web/20261221170214/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
         quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> not_observed] sur star-wars-battlefront-2 : Aucun passe de combat saisonnier payant ou expirant."
   - id: star-wars-battlefront-2:obs-paquet-force-01
     author: savoirnexus-editorial
@@ -126,7 +126,7 @@ observations:
     statement: "Les Cristaux sont vendus par paliers fixes (500, 1 000, 2 100, 4 400) décalés du prix des apparences légendaires (1 000 à 2 000 Cristaux) et lots."
     evidence:
       - source_url: https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        archive_url: https://web.archive.org/web/20261221170214/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
         quote: "Audit Palier 2-3 [paquet-force -> observed] sur star-wars-battlefront-2 (Star Wars Battlefront II) : Les Cristaux sont vendus par paliers fixes (500, 1 000, 2 100, 4 400) décalés du prix des apparences légendaires (1 000 à 2 000 Cristaux) et lots."
   - id: star-wars-battlefront-2:obs-probabilites-opaques-01
     author: savoirnexus-editorial
@@ -140,7 +140,7 @@ observations:
     statement: "Depuis la refonte d'avril 2018, les Cristaux de Star Wars Battlefront II n'achètent que des apparences cosmétiques déterministes sans caisses aléatoires payantes."
     evidence:
       - source_url: https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
+        archive_url: https://web.archive.org/web/20261221170214/https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/
         quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur star-wars-battlefront-2 (Star Wars Battlefront II) : Depuis la refonte d'avril 2018, les Cristaux de Star Wars Battlefront II n'achètent que des apparences cosmétiques déterministes sans caisses aléatoires payantes."
 ---
 

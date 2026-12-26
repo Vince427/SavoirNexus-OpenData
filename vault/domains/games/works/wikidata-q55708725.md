@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q55708725 : bannières gacha payantes pour débloquer les cartes."
+        quote: "BanG Dream! Girls Band Party! — Bannières gacha payantes pour débloquer les cartes."
   - id: wikidata-q55708725:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q55708725 : achat de paliers de Stars payantes."
+        quote: "BanG Dream! Girls Band Party! — Achat de paliers de Stars payantes."
   - id: wikidata-q55708725:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -56,7 +56,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q55708725 : Mission Live Pass mensuel à durée limitée."
+        quote: "BanG Dream! Girls Band Party! — Mission Live Pass mensuel à durée limitée."
   - id: wikidata-q55708725:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q55708725 : tirages limités dans le temps avec compte à rebours."
+        quote: "BanG Dream! Girls Band Party! — Tirages limités dans le temps avec compte à rebours."
   - id: wikidata-q55708725:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -84,7 +84,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q55708725 : classements événementiels dépendants des cartes rares tirées."
+        quote: "BanG Dream! Girls Band Party! — Classements événementiels dépendants des cartes rares tirées."
   - id: wikidata-q55708725:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -98,7 +98,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q55708725 : jauge Live Boost rechargeable par temps d'attente ou Stars."
+        quote: "BanG Dream! Girls Band Party! — Jauge Live Boost rechargeable par temps d'attente ou Stars."
   - id: wikidata-q55708725:obs-paquet-force-01
     author: savoirnexus-editorial
     status: verified

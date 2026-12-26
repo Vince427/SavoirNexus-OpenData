@@ -8,6 +8,10 @@ platforms_source: ["Neo Geo"]
 genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q198096
 published_by: /domains/games/orgs/snk
 developer: "SNK"

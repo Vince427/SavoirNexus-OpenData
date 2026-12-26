@@ -8,6 +8,10 @@ platforms_source: ["arcade video game"]
 genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [couch-multiplayer, cheat-codes-unlockables, quarter-muncher-arcade]
 wikidata_id: Q2332733
 published_by: /domains/games/orgs/koei-tecmo
 developer: "Team Ninja"

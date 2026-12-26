@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "strategy video game", "science fiction video game", "post-apocalyptic video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "Warzone 2100"
+preservation_engine_url: https://wz2100.net/
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q386632
 published_by: /domains/games/orgs/eidos-interactive-corp
 developer: "Warzone 2100 Project, Pivotal Games"

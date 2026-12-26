@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q5423591
 published_by: /domains/games/orgs/microprose
 developer: "MicroProse"

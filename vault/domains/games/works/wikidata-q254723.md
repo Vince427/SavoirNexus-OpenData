@@ -9,6 +9,12 @@ genres: [shooter, strategy]
 game_modes: [single-player]
 genres_source: ["shoot 'em up", "real-time tactics"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "OpenFodder"
+preservation_engine_url: https://github.com/OpenFodder/openfodder
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q254723
 published_by: /domains/games/orgs/virgin-interactive
 developer: "Sensible Software"

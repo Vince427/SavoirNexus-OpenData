@@ -9,6 +9,9 @@ genres: [sports]
 game_modes: [multiplayer]
 genres_source: ["basketball video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: servers-closed
+modern_availability: delisted-orphan
 wikidata_id: Q2663928
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-12-18

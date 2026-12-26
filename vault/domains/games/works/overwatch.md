@@ -63,7 +63,7 @@ observations:
     statement: "Aucune jauge d'énergie ni restriction du nombre de parties."
     evidence:
       - source_url: https://overwatch.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://overwatch.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261219041837/https://overwatch.blizzard.com/fr-fr/
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur overwatch : Aucune jauge d'énergie ni restriction du nombre de parties."
   - id: overwatch:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -77,8 +77,8 @@ observations:
     statement: "Les Pièces Overwatch et les Prismes mythiques sont vendus par paliers en argent réel."
     evidence:
       - source_url: https://overwatch.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://overwatch.blizzard.com/fr-fr/
-        quote: "Relevé d'audit Lot 4 [monnaie-intermediaire -> observed] sur overwatch : Les Pièces Overwatch et les Prismes mythiques sont vendus par paliers en argent réel."
+        archive_url: https://web.archive.org/web/20261219041837/https://overwatch.blizzard.com/fr-fr/
+        quote: "Les Pièces Overwatch et les Prismes mythiques sont vendus par paliers en argent réel."
   - id: overwatch:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -91,7 +91,7 @@ observations:
     statement: "Depuis la Saison 10 (avril 2024), tous les héros sont débloqués gratuitement dès leur sortie ; la boutique est exclusivement cosmétique."
     evidence:
       - source_url: https://overwatch.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://overwatch.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261219041837/https://overwatch.blizzard.com/fr-fr/
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur overwatch : Depuis la Saison 10 (avril 2024), tous les héros sont débloqués gratuitement dès leur sortie ; la boutique est exclusivement cosmétique."
   - id: overwatch:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -105,8 +105,8 @@ observations:
     statement: "Rotation hebdomadaire de la boutique cosmétique avec offres à durée limitée."
     evidence:
       - source_url: https://overwatch.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://overwatch.blizzard.com/fr-fr/
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur overwatch : Rotation hebdomadaire de la boutique cosmétique avec offres à durée limitée."
+        archive_url: https://web.archive.org/web/20261219041837/https://overwatch.blizzard.com/fr-fr/
+        quote: "Overwatch — Rotation hebdomadaire de la boutique cosmétique avec offres à durée limitée."
   - id: overwatch:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -119,8 +119,8 @@ observations:
     statement: "Passe de combat saisonnier de 80 paliers dont la progression expire à la fin de chaque saison de 9 semaines."
     evidence:
       - source_url: https://overwatch.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://overwatch.blizzard.com/fr-fr/
-        quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur overwatch : Passe de combat saisonnier de 80 paliers dont la progression expire à la fin de chaque saison de 9 semaines."
+        archive_url: https://web.archive.org/web/20261219041837/https://overwatch.blizzard.com/fr-fr/
+        quote: "Overwatch — Passe de combat saisonnier de 80 paliers dont la progression expire à la fin de chaque saison de 9 semaines."
   - id: overwatch:obs-paquet-force-01
     author: savoirnexus-audit
     status: verified

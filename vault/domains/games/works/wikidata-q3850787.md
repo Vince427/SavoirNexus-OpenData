@@ -9,6 +9,10 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium
 publication_status: released
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q3850787
 published_by: /domains/games/orgs/empire-interactive
 developer: "Supersonic Software"

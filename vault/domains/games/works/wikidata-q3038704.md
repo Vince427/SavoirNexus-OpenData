@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://www.carddass.com/dbh/
         archive_url: https://web.archive.org/web/20261224000000/https://www.carddass.com/dbh/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q3038704 : distribution RNG de cartes physiques payantes à chaque partie en borne."
+        quote: "Dragon Ball Heroes — Distribution RNG de cartes physiques payantes à chaque partie en borne."
   - id: wikidata-q3038704:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: not_observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://www.carddass.com/dbh/
         archive_url: https://web.archive.org/web/20261224000000/https://www.carddass.com/dbh/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q3038704 : écart de puissance compétitif lié au tirage et coût des cartes rares en PvP."
+        quote: "Dragon Ball Heroes — Écart de puissance compétitif lié au tirage et coût des cartes rares en PvP."
   - id: wikidata-q3038704:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

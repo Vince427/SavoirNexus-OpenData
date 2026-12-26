@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2389052
 published_by: /domains/games/orgs/acclaim-entertainment
 developer: "RFX Interactive"

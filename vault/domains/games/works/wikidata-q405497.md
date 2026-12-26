@@ -9,6 +9,10 @@ genres: [adventure]
 game_modes: [single-player]
 genres_source: ["visual novel", "eroge", "romance adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q405497
 developer: "Key"
 metadata_provenance: "Wikidata (CC0)"

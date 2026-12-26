@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [shooter]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q2336501
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Naughty Dog"

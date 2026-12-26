@@ -31,7 +31,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/440/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/440/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur team-fortress-2 (Q382108) : Les Caisses Mann Co. necessitent l'achat d'une cle payante pour obtenir un objet aleatoire."
+        quote: "Team Fortress 2 — Les Caisses Mann Co. necessitent l'achat d'une cle payante pour obtenir un objet aléatoire."
   - id: team-fortress-2:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified

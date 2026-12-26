@@ -8,6 +8,10 @@ platforms_source: ["TurboGrafx-16", "arcade video game", "Sega Genesis"]
 genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q3087268
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

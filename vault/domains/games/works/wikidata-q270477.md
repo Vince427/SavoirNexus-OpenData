@@ -9,6 +9,10 @@ genres: [puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game", "Puzz Loop clone"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q270477
 developer: "MumboJumbo"
 metadata_provenance: "Wikidata (CC0)"

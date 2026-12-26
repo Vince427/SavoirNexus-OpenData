@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+preservation_engine: "Dune Legacy"
+preservation_engine_url: https://dunelegacy.sourceforge.net/
+classic_traits: [complete-on-disc]
 wikidata_id: Q596631
 published_by: /domains/games/orgs/virgin-interactive
 developer: "Westwood Studios"

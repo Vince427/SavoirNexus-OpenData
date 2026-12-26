@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2039873
 published_by: /domains/games/orgs/toaplan
 developer: "Compile"

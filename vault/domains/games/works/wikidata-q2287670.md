@@ -9,6 +9,10 @@ genres: [horror]
 game_modes: [single-player]
 genres_source: ["psychological horror fiction"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q2287670
 published_by: /domains/games/orgs/gathering-of-developers
 developer: "Terminal Reality"

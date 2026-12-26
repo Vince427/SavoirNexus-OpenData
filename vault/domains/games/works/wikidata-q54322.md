@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q54322
 published_by: /domains/games/orgs/jvc
 developer: "Sculptured Software, Lucasfilm Games, Code Mystics"

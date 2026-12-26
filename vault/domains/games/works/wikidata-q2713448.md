@@ -7,6 +7,10 @@ platforms: [arcade]
 genres: [fighting]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [couch-multiplayer, cheat-codes-unlockables, quarter-muncher-arcade]
 wikidata_id: Q2713448
 published_by: /domains/games/orgs/eidos-interactive-corp
 developer: "Capcom"

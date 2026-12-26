@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q20796085 : coffres à contenu aléatoire de cartes de guerre et composants d'extension."
+        quote: "SimCity BuildIt — Coffres à contenu aléatoire de cartes de guerre et composants d'extension."
   - id: wikidata-q20796085:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q20796085 : devise premium SimCash commercialisée en packs in-app."
+        quote: "SimCity BuildIt — Devise premium SimCash commercialisée en packs in-app."
   - id: wikidata-q20796085:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -58,7 +58,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q20796085 : Mayor's Pass saisonnier à piste payante expirant en fin de cycle."
+        quote: "SimCity BuildIt — Mayor's Pass saisonnier à piste payante expirant en fin de cycle."
   - id: wikidata-q20796085:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q20796085 : minuteries d'événements et offres limitées à compte à rebours."
+        quote: "SimCity BuildIt — Minuteries d'événements et offres limitées à compte à rebours."
   - id: wikidata-q20796085:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -86,7 +86,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q20796085 : accélération payante des attaques en Club Wars et des tâches du Concours des maires."
+        quote: "SimCity BuildIt — Accélération payante des attaques en Club Wars et des tâches du Concours des maires."
   - id: wikidata-q20796085:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q20796085 : consommation de War Energy en guerre de clubs et blocages par minuteries."
+        quote: "SimCity BuildIt — Consommation de War Energy en guerre de clubs et blocages par minuteries."
   - id: wikidata-q20796085:obs-mur-de-progression-01
     author: savoirnexus-editorial
     status: verified

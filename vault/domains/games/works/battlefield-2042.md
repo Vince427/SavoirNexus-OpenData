@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1517290/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1517290/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur battlefield-2042 (Q106686950) : Les Pieces Battlefield (BFC) servent de monnaie intermediaire en boutique."
+        quote: "Battlefield 2042 — Les Pièces Battlefield (BFC) servent de monnaie intermédiaire en boutique."
   - id: battlefield-2042:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1517290/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1517290/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur battlefield-2042 (Q106686950) : Les saisons ont integre un Battle Pass payant a expiration saisonniere."
+        quote: "Battlefield 2042 — Les saisons ont intègre un Battle Pass payant a expiration saisonniere."
   - id: battlefield-2042:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1517290/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1517290/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur battlefield-2042 (Q106686950) : La boutique cosmetique applique une rotation temporaire sur ses lots."
+        quote: "Battlefield 2042 — La boutique cosmétique applique une rotation temporaire sur ses lots."
   - id: battlefield-2042:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

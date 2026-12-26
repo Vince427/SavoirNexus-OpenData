@@ -9,6 +9,10 @@ genres: [action, adventure, shooter]
 game_modes: [single-player]
 genres_source: ["third-person shooter", "action-adventure game", "stealth game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, legacy-drm-starforce-securom]
 wikidata_id: Q962645
 published_by: /domains/games/orgs/codemasters
 developer: "Crytek UK"

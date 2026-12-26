@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/252950/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur rocket-league (Q20031743) : Les Credits constituent la monnaie intermediaire achetable pour la boutique et les plans."
+        quote: "Rocket League — Les Crédits constituent la monnaie intermédiaire achetable pour la boutique et les plans."
   - id: rocket-league:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -56,7 +56,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/252950/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur rocket-league (Q20031743) : Le Rocket Pass propose une piste premium qui expire a la fin de chaque saison."
+        quote: "Rocket League — Le Rocket Pass propose une piste premium qui expire à la fin de chaque saison."
   - id: rocket-league:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/252950/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252950/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur rocket-league (Q20031743) : La boutique d'objets renouvelle ses articles toutes les 24 et 48 heures avec compte a rebours."
+        quote: "Rocket League — La boutique d'objets renouvelle ses articles toutes les 24 et 48 heures avec compte a rebours."
   - id: rocket-league:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

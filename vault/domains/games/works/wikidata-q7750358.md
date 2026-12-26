@@ -9,6 +9,10 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q7750358
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "San Diego Studio"

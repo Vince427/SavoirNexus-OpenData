@@ -9,6 +9,9 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["vehicle simulation game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q3023258
 published_by: /domains/games/orgs/taito
 developer: "Taito"

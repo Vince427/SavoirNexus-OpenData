@@ -9,6 +9,12 @@ genres: [adventure, puzzle]
 game_modes: [single-player]
 genres_source: ["adventure video game", "puzzle video game", "graphic adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "ScummVM"
+preservation_engine_url: https://www.scummvm.org/
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q6497116
 published_by: /domains/games/orgs/broderbund
 developer: "Cyan Worlds"

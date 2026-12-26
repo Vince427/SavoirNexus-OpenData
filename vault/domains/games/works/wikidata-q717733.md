@@ -9,6 +9,12 @@ genres: [rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "Arx Libertatis"
+preservation_engine_url: https://arx-libertatis.org/
+classic_traits: [complete-on-disc]
 wikidata_id: Q717733
 published_by: /domains/games/orgs/jowood-entertainment
 developer: "Arkane Studios"

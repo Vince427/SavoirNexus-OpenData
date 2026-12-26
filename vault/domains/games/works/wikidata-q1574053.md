@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["simulation video game", "text-based video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1574053
 published_by: /domains/games/orgs/broderbund
 developer: "Minnesota Educational Computing Consortium"

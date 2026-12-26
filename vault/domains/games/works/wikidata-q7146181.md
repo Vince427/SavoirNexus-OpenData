@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["simulation video game", "farming simulation game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q7146181
 developer: "Pack-In-Video"
 metadata_provenance: "Wikidata (CC0)"

@@ -7,6 +7,9 @@ platforms: [arcade, nintendo-switch]
 genres: [card-game]
 publication_status: released
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q2274675
 published_by: /domains/games/orgs/sega
 developer: "Sega"

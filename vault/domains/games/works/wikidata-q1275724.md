@@ -9,6 +9,10 @@ genres: [action, rpg]
 game_modes: [single-player]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q1275724
 published_by: /domains/games/orgs/sega
 developer: "Ancient"

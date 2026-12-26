@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.halfbrick.jetpackjoyride
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.halfbrick.jetpackjoyride
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q2648481 : packs de Coins vendus en boutique intégrée mobile et PSN."
+        quote: "Jetpack Joyride — Packs de Coins vendus en boutique intégrée mobile et PSN."
   - id: wikidata-q2648481:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.halfbrick.jetpackjoyride
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.halfbrick.jetpackjoyride
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q2648481 : boutique d'événements limités et packs promotionnels éphémères."
+        quote: "Jetpack Joyride — Boutique d'événements limités et packs promotionnels éphémères."
   - id: wikidata-q2648481:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

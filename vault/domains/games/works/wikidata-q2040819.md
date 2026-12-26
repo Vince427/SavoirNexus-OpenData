@@ -8,6 +8,10 @@ platforms_source: ["Atari ST", "Amstrad CPC", "ZX Spectrum", "Commodore 64"]
 genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2040819
 published_by: /domains/games/orgs/irem
 developer: "Irem"

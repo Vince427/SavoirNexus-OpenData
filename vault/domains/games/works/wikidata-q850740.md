@@ -8,6 +8,10 @@ platforms_source: ["Neo Geo", "arcade video game"]
 genres: [fighting]
 genres_source: ["fighting game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q850740
 published_by: /domains/games/orgs/snk
 developer: "SNK"

@@ -8,6 +8,10 @@ platforms_source: ["Neo Geo AES", "Neo Geo MVS"]
 genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q2364078
 published_by: /domains/games/orgs/snk
 developer: "Noise Factory"

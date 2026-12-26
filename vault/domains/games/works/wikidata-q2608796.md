@@ -8,6 +8,10 @@ genres: [fighting]
 game_modes: [single-player, multiplayer]
 genres_source: ["crossover fiction", "science fiction video game", "3D fighting game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2608796
 published_by: /domains/games/orgs/koei-tecmo
 developer: "Team Ninja"

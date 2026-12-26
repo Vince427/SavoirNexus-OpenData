@@ -8,6 +8,10 @@ platforms_source: ["PlayStation Portable", "Microsoft Windows"]
 genres: [adventure]
 genres_source: ["visual novel", "harem", "bishōjo game", "dating sim", "eroge"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1314509
 developer: "Leaf"
 metadata_provenance: "Wikidata (CC0)"

@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q2000330
 published_by: /domains/games/orgs/infogrames
 developer: "Infogrames"

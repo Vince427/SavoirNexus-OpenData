@@ -9,6 +9,12 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["kart racing game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+preservation_engine: "SpaghettiKart"
+preservation_engine_url: https://github.com/HarbourMasters/SpaghettiKart
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q1046604
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Entertainment Analysis & Development"

@@ -9,6 +9,10 @@ genres: [adventure, rpg]
 game_modes: [single-player]
 genres_source: ["visual novel", "eroge", "tactical role-playing game", "fantasy anime and manga", "adventure anime and manga", "post-apocalyptic video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q773981
 developer: "Leaf"
 metadata_provenance: "Wikidata (CC0)"

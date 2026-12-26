@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q928987
 published_by: /domains/games/orgs/electronic-arts
 developer: "Origin Systems"

@@ -7,6 +7,10 @@ platforms: [retro]
 genres: [adventure]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2113943
 published_by: /domains/games/orgs/data-east
 developer: "Data East"

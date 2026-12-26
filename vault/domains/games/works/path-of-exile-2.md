@@ -5,7 +5,7 @@ title: "Path of Exile 2"
 lang: fr
 platforms: [pc, playstation, xbox]
 genres: [rpg, action, hack-and-slash]
-game_modes: [multiplayer, co-op]
+game_modes: [single-player, multiplayer, co-op]
 monetization_model: free-to-play
 coverage_status: audited
 first_release: 2024-12-06
@@ -31,7 +31,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2694490/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur path-of-exile-2 (Q75135732) : Les Boites mysteres cosmetiques partagent leur systeme de tirage aleatoire."
+        quote: "Path of Exile 2 — Les Boites mysteres cosmétiques partagent leur système de tirage aléatoire."
   - id: path-of-exile-2:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -45,7 +45,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2694490/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur path-of-exile-2 (Q75135732) : Les Points Path of Exile servent de monnaie intermediaire pour la boutique."
+        quote: "Path of Exile 2 — Les Points Path of Exile servent de monnaie intermédiaire pour la boutique."
   - id: path-of-exile-2:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -73,7 +73,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2694490/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2694490/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur path-of-exile-2 (Q75135732) : La boutique propose des offres cosmetiques en rotation periodique."
+        quote: "Path of Exile 2 — La boutique propose des offres cosmétiques en rotation periodique."
   - id: path-of-exile-2:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

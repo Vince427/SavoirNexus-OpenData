@@ -8,6 +8,10 @@ platforms_source: ["Zilog Z80", "Atari 5200", "Atari 2600", "arcade video game",
 genres: [shooter]
 genres_source: ["shoot 'em up", "maze video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q829331
 published_by: /domains/games/orgs/stern-electronics
 developer: "Stern Electronics"

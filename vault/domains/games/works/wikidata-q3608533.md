@@ -8,6 +8,10 @@ genres: [sports]
 game_modes: [single-player, multiplayer]
 genres_source: ["association football video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q3608533
 published_by: /domains/games/orgs/koei-tecmo
 developer: "Koei Tecmo Holdings"

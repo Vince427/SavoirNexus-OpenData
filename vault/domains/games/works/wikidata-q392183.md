@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/217750/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/217750/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q392183 : boîtes mystères Unchained Caches et Royal Treasure Chests dans l'Item Shop."
+        quote: "Age of Conan: Hyborian Adventures — Boîtes mystères Unchained Caches et Royal Treasure Chests dans l'Item Shop."
   - id: wikidata-q392183:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/217750/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/217750/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q392183 : monnaie virtuelle Funcom Points au cœur de la boutique en jeu."
+        quote: "Age of Conan: Hyborian Adventures — Monnaie virtuelle Funcom Points au cœur de la boutique en jeu."
   - id: wikidata-q392183:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/217750/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/217750/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q392183 : lots promotionnels et objets temporaires en boutique Funcom."
+        quote: "Age of Conan: Hyborian Adventures — Lots promotionnels et objets temporaires en boutique Funcom."
   - id: wikidata-q392183:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -86,7 +86,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/217750/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/217750/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q392183 : packs d'équipement raid Tier 3 et potions de progression vendus contre Funcom Points."
+        quote: "Age of Conan: Hyborian Adventures — Packs d'équipement raid Tier 3 et potions de progression vendus contre Funcom Points."
   - id: wikidata-q392183:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

@@ -9,6 +9,10 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["vehicular combat game", "kart racing game", "mascot racer"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q834872
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Naughty Dog"

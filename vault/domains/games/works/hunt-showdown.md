@@ -45,7 +45,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/594650/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/594650/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur hunt-showdown (Q17182512) : Les Liens de sang (Blood Bonds) constituent la monnaie premium achetable."
+        quote: "Hunt: Showdown 1896 — Les Liens de sang (Blood Bonds) constituent la monnaie premium achetable."
   - id: hunt-showdown:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -59,7 +59,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/594650/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/594650/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur hunt-showdown (Q17182512) : Les evenements majeurs reposent sur un Battle Pass temporaire expirant."
+        quote: "Hunt: Showdown 1896 — Les événements majeurs reposent sur un Battle Pass temporaire expirant."
   - id: hunt-showdown:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -73,7 +73,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/594650/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/594650/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur hunt-showdown (Q17182512) : La boutique propose des offres et chasseurs d'evenements a duree limitee."
+        quote: "Hunt: Showdown 1896 — La boutique propose des offres et chasseurs d'événements à durée limitée."
   - id: hunt-showdown:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

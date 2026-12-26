@@ -9,6 +9,10 @@ genres: [rpg, strategy]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1742178
 published_by: /domains/games/orgs/new-world-computing
 developer: "New World Computing"

@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q1265969
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Sucker Punch Productions, Sanzaru Games"

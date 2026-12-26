@@ -80,14 +80,14 @@ observations:
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
     result: observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
-    statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Modele premium verifie pour Need for Speed: Undercover."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "Commercialisation de packs payants de déblocage anticipé (Boss Car Bundle et packs Exotic/Muscle/Tuner) donnant accès immédiat à des véhicules préparés utilisables en courses multijoueur en ligne."
     evidence:
       - source_url: https://store.steampowered.com/app/17430/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/17430/
-        quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q471974 (Need for Speed: Undercover) [OBSERVED] : Modele premium verifie pour Need for Speed: Undercover."
+        quote: "Need for Speed: Undercover — Packs DLC payants (Boss Car Bundle et packs de déblocage) fournissant des véhicules optimisés dès le départ en multijoueur en ligne."
   - id: wikidata-q471974:obs-systeme-energie-01
     author: audit-stream-4-indie
     status: verified
@@ -120,4 +120,4 @@ L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gam
 
 ### Synthèse factuelle de la monétisation
 
-Modele premium verifie pour Need for Speed: Undercover.
+Jeu de course payant (EA) ayant commercialisé le Boss Car Bundle et des packs de déblocage anticipé de véhicules utilisables en courses multijoueur.

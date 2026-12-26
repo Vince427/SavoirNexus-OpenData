@@ -9,6 +9,10 @@ genres: [action, rpg]
 game_modes: [single-player]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q5305281
 published_by: /domains/games/orgs/falcom
 developer: "Nihon Falcom"

@@ -9,6 +9,10 @@ genres: [action, adventure, hack-and-slash]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action-adventure game", "hack and slash"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q440046
 published_by: /domains/games/orgs/electronic-arts
 developer: "Visceral Games"

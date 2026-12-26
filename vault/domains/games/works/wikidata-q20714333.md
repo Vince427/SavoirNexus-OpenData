@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/346900/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/346900/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q20714333 : coffres Item Vaults à contenu aléatoire achetables en Gold."
+        quote: "Adventure Capitalist — Coffres Item Vaults à contenu aléatoire achetables en Gold."
   - id: wikidata-q20714333:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/346900/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/346900/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q20714333 : monnaie premium Gold vendue contre argent réel."
+        quote: "Adventure Capitalist — Monnaie premium Gold vendue contre argent réel."
   - id: wikidata-q20714333:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/346900/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/346900/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q20714333 : objectifs Golden Goals à rebours de 3 heures et offres flash événementielles."
+        quote: "Adventure Capitalist — Objectifs Golden Goals à rebours de 3 heures et offres flash événementielles."
   - id: wikidata-q20714333:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

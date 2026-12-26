@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation Vita", "PlayStation 3", "Microsoft Windows"]
 genres: [fighting]
+game_modes: [single-player, multiplayer, pvp]
 genres_source: ["fighting game", "crossover fiction", "video game with LGBT character"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
@@ -79,14 +80,14 @@ observations:
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
     result: observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
-    statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Modele premium verifie pour Street Fighter X Tekken."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "Vente en DLC payant de packs de Gemmes (Assist Gems et Boost Gems) octroyant des bonus directs d'attaque, de défense, de vitesse et de jauge utilisables en combat compétitif PvP en ligne."
     evidence:
       - source_url: https://store.steampowered.com/app/209120/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/209120/
-        quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q338486 (Street Fighter X Tekken) [OBSERVED] : Modele premium verifie pour Street Fighter X Tekken."
+        quote: "Street Fighter X Tekken — Packs payants d'Assist Gems et Boost Gems améliorant directement les statistiques de combat en affrontement PvP en ligne."
   - id: wikidata-q338486:obs-systeme-energie-01
     author: audit-stream-3-horror
     status: verified
@@ -119,4 +120,4 @@ L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gam
 
 ### Synthèse factuelle de la monétisation
 
-Modele premium verifie pour Street Fighter X Tekken.
+Jeu de combat payant proposant des packs DLC d'Assist Gems et Boost Gems conférant des bonus directs en PvP en ligne.

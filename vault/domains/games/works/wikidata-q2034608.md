@@ -9,6 +9,10 @@ genres: [action, shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game", "first-person shooter"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q2034608
 published_by: /domains/games/orgs/accolade
 developer: "Technopop"

@@ -9,6 +9,10 @@ genres: [action, adventure, platformer]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "isometric platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1760261
 published_by: /domains/games/orgs/sega
 developer: "Climax Entertainment"

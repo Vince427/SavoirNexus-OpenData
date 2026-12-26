@@ -9,6 +9,12 @@ genres: [action, shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "action game", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+preservation_engine: "Perfect Dark PC"
+preservation_engine_url: https://github.com/fgsfdsfgs/perfect_dark
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q1408723
 published_by: /domains/games/orgs/rare
 developer: "Rare Ltd."

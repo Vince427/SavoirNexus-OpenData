@@ -8,6 +8,10 @@ platforms_source: ["Game Boy", "MSX", "Atari 7800", "Amstrad CPC", "Atari 2600",
 genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1319139
 published_by: /domains/games/orgs/data-east
 developer: "Irem"

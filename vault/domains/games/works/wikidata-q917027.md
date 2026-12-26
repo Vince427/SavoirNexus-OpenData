@@ -9,6 +9,9 @@ genres: [puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game", "maze video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q917027
 published_by: /domains/games/orgs/sega
 developer: "Banpresto"

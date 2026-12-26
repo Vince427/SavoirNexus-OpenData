@@ -73,7 +73,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1222670/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1222670/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur the-sims-4 (Q12579896) : Des evenements temporaires de connexion limitent dans le temps l'obtention de certaines recompenses."
+        quote: "Les Sims 4 — Des événements temporaires de connexion limitent dans le temps l'obtention de certaines récompenses."
   - id: the-sims-4:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

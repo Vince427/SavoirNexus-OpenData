@@ -9,6 +9,12 @@ genres: [simulation, strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "strategy video game", "space flight simulation game", "simulation video game", "real-time tactics", "space opera video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "HomeworldSDL"
+preservation_engine_url: https://github.com/HomeworldSDL/HomeworldSDL
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q1116724
 published_by: /domains/games/orgs/sierra-entertainment
 developer: "Relic Entertainment"

@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action, rpg, shooter]
+game_modes: [single-player]
 genres_source: ["first-person shooter", "action role-playing game", "cyberpunk video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
@@ -78,15 +79,15 @@ observations:
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
-    result: observed
-    checked_at: "2026-11-05"
+    result: not_observed
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Achat intégré de Crédits (devise en jeu) et de kits de Praxis contre de l'argent réel pour débloquer armes et augmentations immédiatement."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "Jeu d'action-RPG strictement solo sans mode multijoueur ni affrontement entre joueurs : les achats de Crédits et kits Praxis des versions mobiles ne constituent pas un avantage compétitif PvP."
     evidence:
       - source_url: https://store.steampowered.com/app/258180/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/258180/
-        quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q13469378 (Deus Ex: The Fall) [OBSERVED] : Achat intégré de Crédits (devise en jeu) et de kits de Praxis contre de l'argent réel pour débloquer armes et augmentations immédiatement."
+        quote: "Deus Ex: The Fall — Expérience strictement solo sans confrontation entre joueurs (les achats intégrés de la version mobile ont en outre été retirés sur PC Steam)."
   - id: wikidata-q13469378:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
     status: verified
@@ -109,12 +110,12 @@ observations:
 
 ## Audit de conformité structurelle
 
-L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **2 pratique(s) observée(s)** sur 6 :
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **1 pratique(s) observée(s)** sur 6 :
 - **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
 - **[OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : mécanique identifiée et documentée sur ce titre.
 - **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
 ### Synthèse factuelle de la monétisation

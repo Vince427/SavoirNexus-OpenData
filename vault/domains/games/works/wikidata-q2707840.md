@@ -8,6 +8,10 @@ genres: [puzzle]
 game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2707840
 published_by: /domains/games/orgs/sony-interactive-entertainment
 metadata_provenance: "Wikidata (CC0)"

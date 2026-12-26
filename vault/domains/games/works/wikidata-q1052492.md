@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["combat flight simulator game", "flight simulation video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q1052492
 published_by: /domains/games/orgs/microprose
 developer: "Vektor Grafix"

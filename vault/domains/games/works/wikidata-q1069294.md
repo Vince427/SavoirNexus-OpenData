@@ -8,6 +8,10 @@ genres: [fighting]
 monetization_model: premium
 publication_status: released
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1069294
 published_by: /domains/games/orgs/snk
 developer: "Hudson Soft"

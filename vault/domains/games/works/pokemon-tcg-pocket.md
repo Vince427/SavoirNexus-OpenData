@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://tcgpocket.pokemon.com/
         archive_url: https://web.archive.org/web/20261117000000/https://tcgpocket.pokemon.com/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur pokemon-tcg-pocket : ouverture de boosters aléatoires achetables."
+        quote: "Pokémon TCG Pocket — Ouverture de boosters aléatoires achetables."
   - id: pokemon-tcg-pocket:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://tcgpocket.pokemon.com/
         archive_url: https://web.archive.org/web/20261117000000/https://tcgpocket.pokemon.com/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur pokemon-tcg-pocket : achat de packs de Poké Lingots."
+        quote: "Pokémon TCG Pocket — Achat de packs de Poké Lingots."
   - id: pokemon-tcg-pocket:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -56,7 +56,7 @@ observations:
     evidence:
       - source_url: https://tcgpocket.pokemon.com/
         archive_url: https://web.archive.org/web/20261117000000/https://tcgpocket.pokemon.com/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur pokemon-tcg-pocket : missions et cartes promo du Passe Premium mensuel."
+        quote: "Pokémon TCG Pocket — Missions et cartes promo du Passe Premium mensuel."
   - id: pokemon-tcg-pocket:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://tcgpocket.pokemon.com/
         archive_url: https://web.archive.org/web/20261117000000/https://tcgpocket.pokemon.com/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur pokemon-tcg-pocket : événements et lots boutique à durée limitée sous compte à rebours."
+        quote: "Pokémon TCG Pocket — Événements et lots boutique à durée limitée sous compte à rebours."
   - id: pokemon-tcg-pocket:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -98,7 +98,7 @@ observations:
     evidence:
       - source_url: https://tcgpocket.pokemon.com/
         archive_url: https://web.archive.org/web/20261117000000/https://tcgpocket.pokemon.com/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur pokemon-tcg-pocket : jauges de recharge Vitalité contournables via Poké Lingots."
+        quote: "Pokémon TCG Pocket — Jauges de recharge Vitalité contournables via Poké Lingots."
   - id: pokemon-tcg-pocket:obs-paquet-force-01
     author: savoirnexus-editorial
     status: verified

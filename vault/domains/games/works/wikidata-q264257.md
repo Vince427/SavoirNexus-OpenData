@@ -9,6 +9,9 @@ genres: [strategy]
 game_modes: [multiplayer]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q264257
 published_by: /domains/games/orgs/innogames
 developer: "InnoGames"

@@ -9,6 +9,12 @@ genres: [simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["god game", "simulation video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+preservation_engine: "OpenBlack"
+preservation_engine_url: https://github.com/openblack/openblack
+classic_traits: [complete-on-disc, legacy-drm-starforce-securom]
 wikidata_id: Q880022
 published_by: /domains/games/orgs/electronic-arts
 developer: "Lionhead Studios"

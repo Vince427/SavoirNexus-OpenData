@@ -9,6 +9,10 @@ genres: [horror, survival]
 game_modes: [single-player]
 genres_source: ["survival horror", "psychological horror fiction"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, cheat-codes-unlockables, gog-preservation-program]
 wikidata_id: Q613124
 published_by: /domains/games/orgs/konami
 developer: "Team Silent"

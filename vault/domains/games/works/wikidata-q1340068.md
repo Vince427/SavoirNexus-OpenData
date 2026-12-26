@@ -9,6 +9,10 @@ genres: [action, adventure, rpg, shooter]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "third-person shooter", "action-adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q1340068
 published_by: /domains/games/orgs/vivendi-games
 developer: "Starbreeze Studios"

@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [shooter]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q20712563
 developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"

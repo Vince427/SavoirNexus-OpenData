@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, lan-native, legacy-drm-starforce-securom]
 wikidata_id: Q913536
 published_by: /domains/games/orgs/atari
 developer: "Epic Games"

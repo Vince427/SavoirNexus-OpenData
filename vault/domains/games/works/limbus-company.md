@@ -27,7 +27,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1973530
         archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur limbus-company : bannières gacha Extraction pour tirer Identités et E.G.O."
+        quote: "Limbus Company — Bannières gacha Extraction pour tirer Identités et E.G.O."
   - id: limbus-company:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -41,7 +41,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1973530
         archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur limbus-company : packs de Paid Lunacy commercialisés sur Steam et mobile."
+        quote: "Limbus Company — Packs de Paid Lunacy commercialisés sur Steam et mobile."
   - id: limbus-company:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -55,7 +55,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1973530
         archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur limbus-company : passe saisonnier payant débloquant caisses d'Egoshards et E.G.O."
+        quote: "Limbus Company — Passe saisonnier payant débloquant caisses d'Egoshards et E.G.O."
   - id: limbus-company:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -69,7 +69,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1973530
         archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur limbus-company : bannières temporaires Walpurgis Night à fenêtre restreinte."
+        quote: "Limbus Company — Bannières temporaires Walpurgis Night à fenêtre restreinte."
   - id: limbus-company:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -97,7 +97,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1973530
         archive_url: https://web.archive.org/web/20261127000000/https://store.steampowered.com/app/1973530
-        quote: "Relevé d'audit [systeme-energie -> observed] sur limbus-company : jauge Enkephalin à régénération temporelle et recharge en Lunacy."
+        quote: "Limbus Company — Jauge Enkephalin à régénération temporelle et recharge en Lunacy."
   - id: limbus-company:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
     status: verified

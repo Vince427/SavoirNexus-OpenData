@@ -9,6 +9,10 @@ genres: [racing]
 game_modes: [single-player]
 genres_source: ["driving video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q2293778
 published_by: /domains/games/orgs/atari
 developer: "Ubisoft Reflections"

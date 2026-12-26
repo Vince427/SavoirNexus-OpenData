@@ -8,6 +8,10 @@ platforms_source: ["arcade video game", "Nintendo Entertainment System"]
 genres: [shooter]
 genres_source: ["light-gun shooter"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q940168
 published_by: /domains/games/orgs/exidy
 developer: "Exidy"

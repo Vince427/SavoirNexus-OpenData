@@ -7,6 +7,9 @@ platforms: [arcade, nintendo-switch, pc, retro]
 genres: [puzzle]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: modern-storefront
 wikidata_id: Q2141683
 published_by: /domains/games/orgs/midway-games
 developer: "Midway Games"

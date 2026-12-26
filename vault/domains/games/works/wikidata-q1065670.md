@@ -9,6 +9,10 @@ genres: [adventure]
 game_modes: [single-player]
 genres_source: ["ecchi", "harem", "visual novel", "eroge", "romance anime and manga", "romantic comedy anime and manga"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q1065670
 published_by: /domains/games/orgs/mangagamer
 developer: "Navel"

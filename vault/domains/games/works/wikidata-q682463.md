@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["science fiction video game", "cabal shooter"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q682463
 published_by: /domains/games/orgs/titus-interactive
 developer: "Winning Entertainment Group"

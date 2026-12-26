@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.digidust.elokence.akinator.freemium
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.digidust.elokence.akinator.freemium
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q1194064 : packs de Geniz payants proposés aux côtés de la Premium Potion sur mobile."
+        quote: "Akinator — Packs de Geniz payants proposés aux côtés de la Premium Potion sur mobile."
   - id: wikidata-q1194064:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed

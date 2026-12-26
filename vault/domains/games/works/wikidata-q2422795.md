@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [single-player]
 genres_source: ["fighting game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 wikidata_id: Q2422795
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

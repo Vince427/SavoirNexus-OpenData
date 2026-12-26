@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q1155391
 published_by: /domains/games/orgs/gathering-of-developers
 developer: "Pterodon"

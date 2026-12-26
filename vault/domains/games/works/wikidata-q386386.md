@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q386386
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1971-01-01

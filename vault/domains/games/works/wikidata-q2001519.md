@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q2001519
 published_by: /domains/games/orgs/konami
 developer: "Konami"

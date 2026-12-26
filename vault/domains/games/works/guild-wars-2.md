@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1284210/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284210/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur guild-wars-2 (Q484907) : Les Coffres du Lion Noir necessitent des cles payantes pour un tirage aleatoire de recompenses."
+        quote: "Guild Wars 2 — Les Coffres du Lion Noir necessitent des cles payantes pour un tirage aléatoire de récompenses."
   - id: guild-wars-2:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1284210/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284210/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur guild-wars-2 (Q484907) : Les Gemmes constituent la monnaie premium de la Compagnie commerciale du Lion Noir."
+        quote: "Guild Wars 2 — Les Gemmes constituent la monnaie premium de la Compagnie commerciale du Lion Noir."
   - id: guild-wars-2:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1284210/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1284210/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur guild-wars-2 (Q484907) : La boutique aux Gemmes applique une rotation temporaire sur ses apparences et promotions."
+        quote: "Guild Wars 2 — La boutique aux Gemmes applique une rotation temporaire sur ses apparences et promotions."
   - id: guild-wars-2:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

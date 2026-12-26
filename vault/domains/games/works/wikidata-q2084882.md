@@ -9,6 +9,9 @@ genres: [action, rpg]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: servers-closed
+modern_availability: delisted-orphan
 wikidata_id: Q2084882
 published_by: /domains/games/orgs/sega
 developer: "Sonic Team"

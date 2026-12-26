@@ -9,6 +9,10 @@ genres: [horror, survival]
 game_modes: [single-player]
 genres_source: ["survival horror", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3080135
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-04-30

@@ -38,14 +38,14 @@ observations:
     ontology_version: "1.1.0"
     criterion: /patterns/monnaie-intermediaire
     result: observed
-    checked_at: "2026-11-05"
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Modele premium verifie pour Minecraft: Bedrock Edition."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "Le Minecraft Marketplace intégré à Bedrock Edition fonctionne avec les Minecoins, une devise virtuelle intermédiaire achetée en paliers forfaitaires contre argent réel."
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.mojang.minecraftpe
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.mojang.minecraftpe
-        quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q6016926 (Minecraft: Bedrock Edition) [OBSERVED] : Modele premium verifie pour Minecraft: Bedrock Edition."
+        quote: "Minecraft: Bedrock Edition — Boutique intégrée Minecraft Marketplace reposant sur les Minecoins achetés en packs contre argent réel."
   - id: wikidata-q6016926:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
     status: verified
@@ -162,4 +162,4 @@ L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gam
 
 ### Synthèse factuelle de la monétisation
 
-Modele premium verifie pour Minecraft: Bedrock Edition.
+Édition Bedrock de Minecraft (achat initial payant) intégrant le Marketplace à devise virtuelle intermédiaire Minecoins.

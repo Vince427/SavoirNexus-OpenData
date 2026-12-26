@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+preservation_engine: "Ironwail"
+preservation_engine_url: https://github.com/andrei-drexler/ironwail
+classic_traits: [lan-native]
 wikidata_id: Q2666191
 developer: "id Software"
 metadata_provenance: "Wikidata (CC0)"

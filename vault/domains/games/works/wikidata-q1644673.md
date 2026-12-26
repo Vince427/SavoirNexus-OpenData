@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q1644673
 published_by: /domains/games/orgs/microprose
 developer: "FASA Studio"

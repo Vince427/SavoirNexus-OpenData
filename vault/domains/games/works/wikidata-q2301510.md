@@ -8,6 +8,9 @@ platforms_source: ["Microsoft Windows"]
 genres: [mmo, rpg]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q2301510
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-11-14

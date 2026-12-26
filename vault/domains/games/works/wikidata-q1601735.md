@@ -8,6 +8,10 @@ platforms_source: ["arcade video game", "Commodore 64"]
 genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1601735
 published_by: /domains/games/orgs/konami
 developer: "Konami"

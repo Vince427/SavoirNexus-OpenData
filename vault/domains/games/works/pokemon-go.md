@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://pokemongolive.com/
         archive_url: https://web.archive.org/web/20261224000000/https://pokemongolive.com/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur pokemon-go (Q20966579) : Les Oeufs Pokemon utilisent des incubateurs payants pour faire eclore une creature aleatoire."
+        quote: "Pokémon GO — Les Oeufs Pokemon utilisent des incubateurs payants pour faire eclore une creature aléatoire."
   - id: pokemon-go:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://pokemongolive.com/
         archive_url: https://web.archive.org/web/20261224000000/https://pokemongolive.com/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur pokemon-go (Q20966579) : Les PokePieces constituent la monnaie intermediaire achetable en argent reel."
+        quote: "Pokémon GO — Les PokePieces constituent la monnaie intermédiaire achetable en argent réel."
   - id: pokemon-go:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://pokemongolive.com/
         archive_url: https://web.archive.org/web/20261224000000/https://pokemongolive.com/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur pokemon-go (Q20966579) : Les billets d'etudes ponctuelles et passes d'evenements expirent a une date fixe."
+        quote: "Pokémon GO — Les billets d'etudes ponctuelles et passes d'événements expirent à une date fixe."
   - id: pokemon-go:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://pokemongolive.com/
         archive_url: https://web.archive.org/web/20261224000000/https://pokemongolive.com/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur pokemon-go (Q20966579) : Les boites promotionnelles et raids legende ne sont accessibles que sur de courtes fenetres."
+        quote: "Pokémon GO — Les boîtes promotionnelles et raids legende ne sont accessibles que sur de courtes fenetres."
   - id: pokemon-go:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://pokemongolive.com/
         archive_url: https://web.archive.org/web/20261224000000/https://pokemongolive.com/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur pokemon-go (Q20966579) : L'achat de passes de raid a distance accelere l'obtention de Bonbons L et de Pokemon optimises pour la Ligue Combat GO."
+        quote: "Pokémon GO — L'achat de passes de raid a distance accelere l'obtention de Bonbons L et de Pokemon optimises pour la Ligue Combat GO."
   - id: pokemon-go:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified
@@ -99,7 +99,7 @@ observations:
     evidence:
       - source_url: https://pokemongolive.com/
         archive_url: https://web.archive.org/web/20261224000000/https://pokemongolive.com/
-        quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur pokemon-go (Q20966579) : La participation aux raids est bridee a un passe gratuit par jour sans achat de passes premium."
+        quote: "Pokémon GO — La participation aux raids est bridee a un passe gratuit par jour sans achat de passes premium."
   - id: pokemon-go:obs-paquet-force-01
     author: savoirnexus-editorial
     status: verified

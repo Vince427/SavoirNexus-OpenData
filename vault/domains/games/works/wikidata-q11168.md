@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player, multiplayer]
 genres_source: ["2D platform game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q11168
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Entertainment Analysis & Development"

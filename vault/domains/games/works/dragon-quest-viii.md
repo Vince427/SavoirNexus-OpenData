@@ -9,6 +9,10 @@ game_modes: [single-player]
 monetization_model: premium
 cover_url: "https://upload.wikimedia.org/wikipedia/en/9/94/Dragon_Quest_VIII_Journey_of_the_Cursed_King.jpeg"
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 first_release: 2004-11-27
 published_by: /domains/games/orgs/square-enix
 tags: [jeu, premium, rpg]

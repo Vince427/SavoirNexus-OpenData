@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game", "turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q392321
 published_by: /domains/games/orgs/gathering-of-developers
 developer: "Triumph Studios, Paradox Interactive, Epic Games"

@@ -7,6 +7,10 @@ platforms: [nintendo-switch, retro]
 genres: [puzzle]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q745044
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo"

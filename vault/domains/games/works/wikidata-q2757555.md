@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/SimCity_Social
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/SimCity_Social
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q2757555 : monnaie intermédiaire Diamonds vendue via Facebook Credits."
+        quote: "SimCity Social — Monnaie intermédiaire Diamonds vendue via Facebook Crédits."
   - id: wikidata-q2757555:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/SimCity_Social
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/SimCity_Social
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q2757555 : offres promotionnelles à durée limitée et fenêtres d'urgence en jeu."
+        quote: "SimCity Social — Offres promotionnelles à durée limitée et fenêtres d'urgence en jeu."
   - id: wikidata-q2757555:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/SimCity_Social
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/SimCity_Social
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q2757555 : jauge d'Énergie limitant les actions par session avec recharge payante."
+        quote: "SimCity Social — Jauge d'Énergie limitant les actions par session avec recharge payante."
   - id: wikidata-q2757555:obs-pression-sociale-01
     author: savoirnexus-editorial
     status: verified

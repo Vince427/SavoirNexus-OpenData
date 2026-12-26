@@ -8,6 +8,10 @@ platforms_source: ["arcade video game", "Super Nintendo Entertainment System"]
 genres: [hack-and-slash]
 genres_source: ["hack and slash"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1985746
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player, co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2740256
 published_by: /domains/games/orgs/sega
 developer: "Sega"

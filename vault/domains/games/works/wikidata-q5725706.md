@@ -9,6 +9,10 @@ genres: [platformer, shooter]
 game_modes: [single-player]
 genres_source: ["platformer", "third-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q5725706
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Insomniac Games"

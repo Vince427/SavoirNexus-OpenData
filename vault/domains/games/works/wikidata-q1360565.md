@@ -9,6 +9,10 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["sim racing", "racing video game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [lan-native]
 wikidata_id: Q1360565
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-07-13

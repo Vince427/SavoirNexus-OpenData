@@ -9,6 +9,10 @@ genres: [action]
 game_modes: [single-player]
 genres_source: ["action game", "cyberpunk video game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q950846
 published_by: /domains/games/orgs/electronic-arts
 developer: "Origin Systems"

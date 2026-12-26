@@ -9,6 +9,10 @@ genres: [action, rpg]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, lan-native, legacy-drm-starforce-securom]
 wikidata_id: Q1757845
 developer: "Ascaron"
 metadata_provenance: "Wikidata (CC0)"

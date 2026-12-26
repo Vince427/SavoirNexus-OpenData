@@ -8,6 +8,10 @@ platforms_source: ["macOS", "Microsoft Windows"]
 genres: [racing]
 genres_source: ["rally racing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, legacy-drm-starforce-securom]
 wikidata_id: Q2982637
 published_by: /domains/games/orgs/codemasters
 developer: "Codemasters"

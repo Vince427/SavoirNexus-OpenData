@@ -9,6 +9,10 @@ genres: [adventure, rpg]
 game_modes: [single-player]
 genres_source: ["visual novel", "eroge", "tactical role-playing game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1254867
 published_by: /domains/games/orgs/banpresto
 developer: "ELF Corporation"

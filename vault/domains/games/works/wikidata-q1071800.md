@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, legacy-drm-starforce-securom]
 wikidata_id: Q1071800
 published_by: /domains/games/orgs/vivendi-games
 developer: "Starbreeze Studios"

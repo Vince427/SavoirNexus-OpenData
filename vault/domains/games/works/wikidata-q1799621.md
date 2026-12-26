@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+preservation_engine: "Xash3D FWGS"
+preservation_engine_url: https://github.com/FWGS/xash3d-fwgs
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q1799621
 published_by: /domains/games/orgs/sierra-entertainment
 developer: "Valve Corporation"

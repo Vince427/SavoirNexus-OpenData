@@ -8,6 +8,9 @@ platforms_source: ["Game Boy Color", "arcade video game", "Microsoft Windows"]
 genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q2742912
 published_by: /domains/games/orgs/taito
 developer: "Taito"

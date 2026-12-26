@@ -9,6 +9,10 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["sim racing"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q2733995
 published_by: /domains/games/orgs/microprose
 developer: "MicroProse"

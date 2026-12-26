@@ -9,6 +9,10 @@ genres: [puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2197924
 published_by: /domains/games/orgs/konami
 developer: "Konami"

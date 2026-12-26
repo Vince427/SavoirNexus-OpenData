@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["life simulation game", "social simulation game", "video game with LGBT character"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, cheat-codes-unlockables, legacy-drm-starforce-securom]
 wikidata_id: Q182771
 published_by: /domains/games/orgs/electronic-arts
 developer: "Maxis"

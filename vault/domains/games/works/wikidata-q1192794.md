@@ -8,6 +8,10 @@ platforms_source: ["Game Boy Color", "Atari 5200", "Atari ST", "MOS Technology 6
 genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1192794
 published_by: /domains/games/orgs/atari
 developer: "Atari, Inc."

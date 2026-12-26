@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+preservation_engine: "OpenSAGE"
+preservation_engine_url: https://github.com/OpenSAGE/OpenSAGE
+classic_traits: [complete-on-disc, legacy-drm-starforce-securom]
 wikidata_id: Q440060
 published_by: /domains/games/orgs/electronic-arts
 developer: "Danger Close Games"

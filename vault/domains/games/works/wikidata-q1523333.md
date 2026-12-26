@@ -9,6 +9,10 @@ genres: [horror, rpg]
 game_modes: [single-player]
 genres_source: ["psychological horror fiction", "role-playing video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1523333
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

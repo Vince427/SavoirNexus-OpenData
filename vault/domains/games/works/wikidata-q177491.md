@@ -9,6 +9,10 @@ genres: [action]
 game_modes: [single-player, multiplayer]
 genres_source: ["action game", "Breakout clone"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q177491
 published_by: /domains/games/orgs/atari
 developer: "Atari, Inc."

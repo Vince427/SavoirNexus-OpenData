@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2073660
 published_by: /domains/games/orgs/sega
 developer: "Visual Concepts"

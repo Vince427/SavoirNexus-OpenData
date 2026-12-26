@@ -9,6 +9,10 @@ genres: [puzzle]
 game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1328124
 published_by: /domains/games/orgs/nintendo
 developer: "Tose Co., Bullet-Proof Software"

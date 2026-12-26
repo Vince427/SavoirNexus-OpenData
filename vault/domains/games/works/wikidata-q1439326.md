@@ -8,6 +8,10 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["sim racing"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, couch-multiplayer, lan-native]
 wikidata_id: Q1439326
 published_by: /domains/games/orgs/xbox-game-studios
 developer: "Turn 10 Studios"

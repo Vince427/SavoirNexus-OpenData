@@ -9,6 +9,10 @@ genres: [simulation, strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "simulation video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, lan-native, expansion-disc]
 wikidata_id: Q750086
 published_by: /domains/games/orgs/take-two
 developer: "Firefly Studios"

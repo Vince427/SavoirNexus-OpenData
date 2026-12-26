@@ -9,6 +9,10 @@ genres: [rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "game creation system"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q847645
 published_by: /domains/games/orgs/strategic-simulations
 developer: "Strategic Simulations"

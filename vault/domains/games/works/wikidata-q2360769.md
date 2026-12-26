@@ -9,6 +9,10 @@ genres: [action, adventure, fighting]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["beat 'em up", "action-adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q2360769
 published_by: /domains/games/orgs/activision
 developer: "Beenox"

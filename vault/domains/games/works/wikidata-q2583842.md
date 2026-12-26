@@ -9,6 +9,10 @@ genres: [action, adventure, fighting]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "action game", "beat 'em up"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q2583842
 published_by: /domains/games/orgs/activision
 developer: "Blizzard Albany, Treyarch, Beenox"

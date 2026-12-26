@@ -9,6 +9,10 @@ genres: [adventure]
 game_modes: [single-player]
 genres_source: ["adventure video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1114596
 published_by: /domains/games/orgs/sierra-entertainment
 developer: "Dynamix"

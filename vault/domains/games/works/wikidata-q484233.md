@@ -9,6 +9,9 @@ genres: [fighting]
 game_modes: [multiplayer]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q484233
 developer: "Neople"
 metadata_provenance: "Wikidata (CC0)"

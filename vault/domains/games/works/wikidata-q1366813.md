@@ -9,6 +9,12 @@ genres: [action, platformer]
 game_modes: [single-player]
 genres_source: ["action game", "side-scrolling video game", "platformer", "Christmas video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "OpenJazz"
+preservation_engine_url: https://github.com/AlisterT/openjazz
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q1366813
 published_by: /domains/games/orgs/epic-games
 developer: "Epic Games"

@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q28418
 published_by: /domains/games/orgs/strategy-first
 developer: "GSC Game World"

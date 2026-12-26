@@ -9,6 +9,10 @@ genres: [action, adventure, horror]
 game_modes: [single-player]
 genres_source: ["psychological horror fiction", "action-adventure game", "interactive film", "video game with LGBT character"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, legacy-drm-starforce-securom]
 wikidata_id: Q1327449
 published_by: /domains/games/orgs/atari
 developer: "Quantic Dream"

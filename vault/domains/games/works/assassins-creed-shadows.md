@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3159330/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3159330/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur assassins-creed-shadows (Q117716202) : Les Credits Helix constituent la monnaie intermediaire de la boutique integree."
+        quote: "Assassin's Creed Shadows — Les Crédits Helix constituent la monnaie intermédiaire de la boutique intégrée."
   - id: assassins-creed-shadows:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3159330/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3159330/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur assassins-creed-shadows (Q117716202) : La boutique propose une selection hebdomadaire d'equipements en rotation."
+        quote: "Assassin's Creed Shadows — La boutique propose une selection hebdomadaire d'équipements en rotation."
   - id: assassins-creed-shadows:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

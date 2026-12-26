@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["collect-a-thon platformer", "Christmas video game", "3D platform game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q129000
 published_by: /domains/games/orgs/nintendo
 developer: "Rare Ltd."

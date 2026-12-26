@@ -9,6 +9,10 @@ genres: [action, adventure, fighting]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action-adventure game", "beat 'em up", "arcade"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q1707018
 published_by: /domains/games/orgs/konami
 developer: "Konami"

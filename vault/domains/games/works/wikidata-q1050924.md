@@ -9,6 +9,10 @@ genres: [simulation, strategy]
 game_modes: [single-player]
 genres_source: ["business simulation game", "real-time strategy", "construction and management simulation"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1050924
 published_by: /domains/games/orgs/gathering-of-developers
 developer: "PopTop Software, Feral Interactive"

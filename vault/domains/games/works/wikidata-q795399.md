@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+preservation_engine: "Aleph One"
+preservation_engine_url: https://alephone.lhowon.org/
+classic_traits: [complete-on-disc]
 wikidata_id: Q795399
 published_by: /domains/games/orgs/bungie
 developer: "Bungie"

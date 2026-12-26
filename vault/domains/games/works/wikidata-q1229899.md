@@ -9,6 +9,12 @@ genres: [action, shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter", "action game", "Christian video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "ECWolf"
+preservation_engine_url: https://maniacsvault.net/ecwolf/
+classic_traits: [complete-on-disc]
 wikidata_id: Q1229899
 developer: "Wisdom Tree"
 metadata_provenance: "Wikidata (CC0)"

@@ -9,6 +9,10 @@ genres: [sports]
 game_modes: [single-player, multiplayer]
 genres_source: ["sports video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [couch-multiplayer]
 wikidata_id: Q2034580
 developer: "Data East"
 metadata_provenance: "Wikidata (CC0)"

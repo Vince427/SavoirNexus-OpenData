@@ -8,6 +8,10 @@ platforms_source: ["Atari 5200", "Sega SC-3000", "SG-1000", "Atari 2600", "Colec
 genres: [platformer]
 genres_source: ["platformer", "isometric platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q1125773
 published_by: /domains/games/orgs/sega
 developer: "Sega"

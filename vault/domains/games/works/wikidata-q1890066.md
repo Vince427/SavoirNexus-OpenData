@@ -9,6 +9,9 @@ genres: [action, platformer, puzzle]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game", "puzzle video game", "platformer"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
 wikidata_id: Q1890066
 developer: "Metanet Software"
 metadata_provenance: "Wikidata (CC0)"

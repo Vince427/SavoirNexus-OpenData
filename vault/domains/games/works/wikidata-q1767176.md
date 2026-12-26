@@ -7,6 +7,12 @@ platforms: [nintendo-switch, pc, retro]
 genres: [strategy]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "OpenSC2K"
+preservation_engine_url: https://github.com/nicholas-ochoa/OpenSC2K
+classic_traits: [complete-on-disc, cheat-codes-unlockables, gog-preservation-program]
 wikidata_id: Q1767176
 published_by: /domains/games/orgs/electronic-arts
 developer: "Maxis, Full Fat"

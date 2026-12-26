@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/4832310/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4832310/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q29587263 : boutique de Diamonds vendus contre argent réel."
+        quote: "Piano Tiles 2 — Boutique de Diamonds vendus contre argent réel."
   - id: wikidata-q29587263:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -98,7 +98,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/4832310/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4832310/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q29587263 : consommation d'un cœur par tentative sur mobile."
+        quote: "Piano Tiles 2 — Consommation d'un cœur par tentative sur mobile."
   - id: wikidata-q29587263:obs-publicite-intrusive-01
     author: savoirnexus-editorial
     status: verified

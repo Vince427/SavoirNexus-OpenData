@@ -45,7 +45,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1174180/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1174180/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur red-dead-redemption-2 (Q27438121) : Le mode Red Dead Online inclus utilise des Lingots d'or achetables en argent reel."
+        quote: "Red Dead Redemption 2 — Le mode Red Dead Online inclus utilise des Lingots d'or achetables en argent réel."
   - id: red-dead-redemption-2:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified

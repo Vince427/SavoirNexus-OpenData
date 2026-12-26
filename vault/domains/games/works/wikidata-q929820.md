@@ -8,6 +8,10 @@ genres: [action, adventure, horror, survival]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "survival horror"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q929820
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-29

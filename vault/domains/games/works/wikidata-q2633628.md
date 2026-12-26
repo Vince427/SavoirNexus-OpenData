@@ -8,6 +8,10 @@ platforms_source: ["arcade video game"]
 genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [couch-multiplayer, cheat-codes-unlockables, quarter-muncher-arcade]
 wikidata_id: Q2633628
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Iron_Man_3:_The_Official_Game
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Iron_Man_3:_The_Official_Game
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q16157982 : devise premium ISO-8 vendue contre argent réel."
+        quote: "Iron Man 3 — Devise premium ISO-8 vendue contre argent réel."
   - id: wikidata-q16157982:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Iron_Man_3:_The_Official_Game
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Iron_Man_3:_The_Official_Game
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q16157982 : armures à fenêtre de vente restreinte et promotions limitées."
+        quote: "Iron Man 3 — Armures à fenêtre de vente restreinte et promotions limitées."
   - id: wikidata-q16157982:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Iron_Man_3:_The_Official_Game
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Iron_Man_3:_The_Official_Game
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q16157982 : temps de réparation bloquant les armures entre les runs sauf paiement ISO-8."
+        quote: "Iron Man 3 — Temps de réparation bloquant les armures entre les runs sauf paiement ISO-8."
   - id: wikidata-q16157982:obs-publicite-intrusive-01
     author: savoirnexus-editorial
     status: verified

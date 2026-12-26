@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q2300687
 developer: "TAD Corporation"
 metadata_provenance: "Wikidata (CC0)"

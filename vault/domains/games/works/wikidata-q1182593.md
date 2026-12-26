@@ -8,6 +8,10 @@ platforms_source: ["Classic Mac OS", "Apple II", "handheld electronic game", "PC
 genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1182593
 published_by: /domains/games/orgs/atari
 developer: "WMS Industries"

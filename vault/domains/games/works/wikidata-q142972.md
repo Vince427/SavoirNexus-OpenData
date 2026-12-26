@@ -9,6 +9,9 @@ game_modes: [multiplayer]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q142972
 developer: "Perfect World"
 metadata_provenance: "Wikidata (CC0)"

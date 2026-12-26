@@ -9,6 +9,11 @@ genres: [simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["city-building game", "construction and management simulation"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "Simutrans"
+preservation_engine_url: https://www.simutrans.com/
 wikidata_id: Q931056
 developer: "Hansjörg Malthaner, Markus Pristovsek"
 metadata_provenance: "Wikidata (CC0)"

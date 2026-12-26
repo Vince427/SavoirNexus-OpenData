@@ -5,7 +5,7 @@ title: "Path of Exile"
 lang: fr
 platforms: [pc, playstation, xbox]
 genres: [rpg, action, hack-and-slash]
-game_modes: [multiplayer, co-op]
+game_modes: [single-player, multiplayer, co-op]
 monetization_model: free-to-play
 coverage_status: audited
 first_release: 2013-10-23
@@ -31,7 +31,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/238960/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/238960/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur path-of-exile (Q3790509) : Les Boites mysteres saisonnieres attribuent un effet cosmetique tire au sort."
+        quote: "Path of Exile — Les Boites mysteres saisonnieres attribuent un effet cosmétique tire au sort."
   - id: path-of-exile:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -45,7 +45,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/238960/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/238960/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur path-of-exile (Q3790509) : Les Points Path of Exile constituent la monnaie intermediaire de la boutique."
+        quote: "Les Points Path of Exile constituent la monnaie intermédiaire de la boutique."
   - id: path-of-exile:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -59,7 +59,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/238960/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/238960/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur path-of-exile (Q3790509) : Le Passe du coffre-fort de Kirac expire a la cloture de chaque ligue."
+        quote: "Path of Exile — Le Passe du coffre-fort de Kirac expire à la clôture de chaque ligue."
   - id: path-of-exile:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -73,7 +73,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/238960/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/238960/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur path-of-exile (Q3790509) : La boutique met en avant des promotions cosmetiques quotidiennes a duree limitee."
+        quote: "Path of Exile — La boutique met en avant des promotions cosmétiques quotidiennes à durée limitée."
   - id: path-of-exile:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

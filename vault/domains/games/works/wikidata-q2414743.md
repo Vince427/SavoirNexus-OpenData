@@ -9,6 +9,10 @@ genres: [rpg, strategy]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "turn-based Japanese role-playing game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2414743
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

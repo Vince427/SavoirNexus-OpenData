@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q13439813
 published_by: /domains/games/orgs/cdv-software-entertainment
 metadata_provenance: "Wikidata (CC0)"

@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-3DS/Nintendo-Badge-Arcade-1070873.html
         archive_url: https://web.archive.org/web/20261224000000/https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-3DS/Nintendo-Badge-Arcade-1070873.html
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q21473633 : rotation quotidienne des présentoirs de badges à durée limitée."
+        quote: "Nintendo Badge Arcade — Rotation quotidienne des présentoirs de badges à durée limitée."
   - id: wikidata-q21473633:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-3DS/Nintendo-Badge-Arcade-1070873.html
         archive_url: https://web.archive.org/web/20261224000000/https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-3DS/Nintendo-Badge-Arcade-1070873.html
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q21473633 : quota journalier de parties gratuites débloqué par attente ou achat eShop."
+        quote: "Nintendo Badge Arcade — Quota journalier de parties gratuites débloqué par attente ou achat eShop."
 ---
 
 # Nintendo Badge Arcade

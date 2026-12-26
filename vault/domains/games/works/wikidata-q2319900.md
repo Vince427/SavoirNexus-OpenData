@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "shoot 'em up"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "Descent 3 Open Source"
+preservation_engine_url: https://github.com/DescentDevelopers/Descent3
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q2319900
 published_by: /domains/games/orgs/interplay-entertainment
 developer: "Outrage Games"

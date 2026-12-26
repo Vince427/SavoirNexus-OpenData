@@ -9,6 +9,9 @@ genres: [shooter]
 game_modes: [multiplayer]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
 wikidata_id: Q264530
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1974-03-01

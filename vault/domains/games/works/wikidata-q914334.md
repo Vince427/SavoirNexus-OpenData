@@ -9,6 +9,10 @@ genres: [platformer, puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game", "platformer"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q914334
 published_by: /domains/games/orgs/capcom
 developer: "Two Tribes"

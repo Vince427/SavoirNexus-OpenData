@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q5434195
 published_by: /domains/games/orgs/acclaim-entertainment
 developer: "Acclaim Studios London"

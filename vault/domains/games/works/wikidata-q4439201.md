@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["real-time tactics"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q4439201
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-12-03

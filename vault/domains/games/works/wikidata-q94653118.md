@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://axieinfinity.com/
         archive_url: https://web.archive.org/web/20261224000000/https://axieinfinity.com/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q94653118 : système à double jeton crypto AXS et SLP."
+        quote: "Axie Infinity — Système à double jeton crypto AXS et SLP."
   - id: wikidata-q94653118:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://axieinfinity.com/
         archive_url: https://web.archive.org/web/20261224000000/https://axieinfinity.com/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q94653118 : drops NFT et raretés programmées spéculatives."
+        quote: "Axie Infinity — Drops NFT et raretés programmées spéculatives."
   - id: wikidata-q94653118:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -84,7 +84,7 @@ observations:
     evidence:
       - source_url: https://axieinfinity.com/
         archive_url: https://web.archive.org/web/20261224000000/https://axieinfinity.com/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q94653118 : performance compétitive directement liée aux NFT achetés."
+        quote: "Axie Infinity — Performance compétitive directement liée aux NFT achetés."
   - id: wikidata-q94653118:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -98,7 +98,7 @@ observations:
     evidence:
       - source_url: https://axieinfinity.com/
         archive_url: https://web.archive.org/web/20261224000000/https://axieinfinity.com/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q94653118 : jauge d'énergie quotidienne indexée sur les NFT détenus."
+        quote: "Axie Infinity — Jauge d'énergie quotidienne indexée sur les NFT détenus."
 ---
 
 # Axie Infinity

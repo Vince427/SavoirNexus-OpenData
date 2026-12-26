@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q943115
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Insomniac Games"

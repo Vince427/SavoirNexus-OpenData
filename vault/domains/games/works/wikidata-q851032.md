@@ -9,6 +9,10 @@ genres: [action, shooter, strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["action game", "strategy video game", "real-time tactics", "tactical shooter"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q851032
 published_by: /domains/games/orgs/sega
 developer: "Sega"

@@ -8,6 +8,9 @@ platforms_source: ["SG-1000", "arcade video game", "Nintendo Entertainment Syste
 genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: modern-storefront
 wikidata_id: Q2079413
 published_by: /domains/games/orgs/williams-electronics
 developer: "Irem"

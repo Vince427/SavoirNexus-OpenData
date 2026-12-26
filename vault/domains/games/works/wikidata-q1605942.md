@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [action, fighting]
 genres_source: ["action game", "fighting game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q1605942
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Incognito Entertainment"

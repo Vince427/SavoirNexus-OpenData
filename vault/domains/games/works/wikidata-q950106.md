@@ -9,6 +9,9 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["simulation video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q950106
 developer: "Owlient"
 metadata_provenance: "Wikidata (CC0)"

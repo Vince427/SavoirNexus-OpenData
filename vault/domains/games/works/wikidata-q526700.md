@@ -9,6 +9,12 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["science fiction video game", "platformer", "cyberpunk video game", "post-apocalyptic video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+preservation_engine: "OpenGOAL"
+preservation_engine_url: https://opengoal.dev/
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q526700
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Naughty Dog"

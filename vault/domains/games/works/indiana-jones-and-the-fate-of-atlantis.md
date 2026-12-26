@@ -8,6 +8,12 @@ genres: [adventure]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "ScummVM"
+preservation_engine_url: https://www.scummvm.org/
+classic_traits: [complete-on-disc, gog-preservation-program]
 first_release: 1992-06-01
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6010/header.jpg
 published_by: /domains/games/orgs/lucasarts

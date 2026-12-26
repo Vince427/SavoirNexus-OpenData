@@ -8,6 +8,10 @@ genres: [adventure, horror]
 game_modes: [single-player]
 genres_source: ["adventure video game", "yuri", "visual novel", "horror video game", "LGBT-themed video game", "yuri game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q994428
 developer: "Success"
 metadata_provenance: "Wikidata (CC0)"

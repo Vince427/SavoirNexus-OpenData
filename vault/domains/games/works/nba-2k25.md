@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2878980/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878980/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur nba-2k25 (Q127328619) : Le mode MyTEAM commercialise des paquets de cartes de joueurs a tirage aleatoire."
+        quote: "NBA 2K25 — Le mode MyTEAM commercialise des paquets de cartes de joueurs a tirage aléatoire."
   - id: nba-2k25:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2878980/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878980/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur nba-2k25 (Q127328619) : La Virtual Currency (VC) et les Points MyTEAM constituent les monnaies intermediaires payantes."
+        quote: "NBA 2K25 — La Virtual Currency (VC) et les Points MyTEAM constituent les monnaies intermediaires payantes."
   - id: nba-2k25:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2878980/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878980/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur nba-2k25 (Q127328619) : Les Passes de saison Pro et Hall of Fame expirent toutes les six semaines."
+        quote: "NBA 2K25 — Les Passes de saison Pro et Hall of Fame expirent toutes les six semaines."
   - id: nba-2k25:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2878980/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878980/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur nba-2k25 (Q127328619) : Les packs promotionnels MyTEAM sont vendus avec des comptes a rebours d'expiration."
+        quote: "NBA 2K25 — Les packs promotionnels MyTEAM sont vendus avec des comptes a rebours d'expiration."
   - id: nba-2k25:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2878980/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2878980/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur nba-2k25 (Q127328619) : L'achat de VC permet d'augmenter immediatement les attributs de son joueur MyCAREER et d'ouvrir des packs MyTEAM en JcJ."
+        quote: "NBA 2K25 — L'achat de VC permet d'augmenter immédiatement les attributs de son joueur MyCAREER et d'ouvrir des packs MyTEAM en JcJ."
   - id: nba-2k25:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified

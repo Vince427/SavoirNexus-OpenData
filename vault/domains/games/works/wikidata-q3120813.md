@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["shoot 'em up", "video game with LGBT character", "vertically scrolling shooter"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q3120813
 developer: "Psikyo, Zerodiv, City Connection"
 metadata_provenance: "Wikidata (CC0)"

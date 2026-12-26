@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftPOHM
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftPOHM
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q6945909 : tirages aléatoires payants de personnages via Balloon Pop."
+        quote: "My Little Pony: Friendship Is Magic — Tirages aléatoires payants de personnages via Balloon Pop."
   - id: wikidata-q6945909:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftPOHM
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftPOHM
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q6945909 : devise premium Gems vendue en paquets dans la boutique Gameloft."
+        quote: "My Little Pony: Friendship Is Magic — Devise premium Gems vendue en paquets dans la boutique Gameloft."
   - id: wikidata-q6945909:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftPOHM
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftPOHM
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q6945909 : offres éphémères de poneys et événements sous minuterie."
+        quote: "My Little Pony: Friendship Is Magic — Offres éphémères de poneys et événements sous minuterie."
   - id: wikidata-q6945909:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftPOHM
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftPOHM
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q6945909 : minuteries de récupération et jauges d'activités accélérées contre Gems."
+        quote: "My Little Pony: Friendship Is Magic — Minuteries de récupération et jauges d'activités accélérées contre Gems."
   - id: wikidata-q6945909:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
     status: verified

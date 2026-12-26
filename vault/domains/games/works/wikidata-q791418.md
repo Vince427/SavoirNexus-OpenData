@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [strategy]
-game_modes: [multiplayer]
+game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy"]
 monetization_model: free-to-play
 coverage_status: audited

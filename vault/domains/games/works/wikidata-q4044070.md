@@ -9,6 +9,10 @@ genres: [adventure]
 game_modes: [single-player]
 genres_source: ["point-and-click adventure"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q4044070
 published_by: /domains/games/orgs/dreamcatcher-interactive
 developer: "Her Interactive"

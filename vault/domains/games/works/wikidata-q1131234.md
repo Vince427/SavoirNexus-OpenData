@@ -8,6 +8,10 @@ platforms_source: ["Microsoft Windows"]
 genres: [adventure]
 genres_source: ["visual novel", "eroge"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1131234
 published_by: /domains/games/orgs/mangagamer
 developer: "Navel"

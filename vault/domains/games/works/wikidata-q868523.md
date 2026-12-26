@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+preservation_engine: "OpenRA"
+preservation_engine_url: https://www.openra.net/
+classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 wikidata_id: Q868523
 published_by: /domains/games/orgs/virgin-interactive
 developer: "Westwood Studios"

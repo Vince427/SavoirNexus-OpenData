@@ -8,6 +8,10 @@ genres: [rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1192752
 published_by: /domains/games/orgs/bandai-namco
 developer: "Namco"

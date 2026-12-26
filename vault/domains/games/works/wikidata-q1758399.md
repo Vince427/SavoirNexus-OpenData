@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://www.playstation.com/en-us/explore/playstationnetwork/home/
         archive_url: https://web.archive.org/web/20261224000000/https://www.playstation.com/en-us/explore/playstationnetwork/home/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q1758399 : distributeurs aléatoires Lucky Dips et machines à capsules payantes dans les espaces Home."
+        quote: "PlayStation Home — Distributeurs aléatoires Lucky Dips et machines à capsules payantes dans les espaces Home."
   - id: wikidata-q1758399:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://www.playstation.com/en-us/explore/playstationnetwork/home/
         archive_url: https://web.archive.org/web/20261224000000/https://www.playstation.com/en-us/explore/playstationnetwork/home/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q1758399 : devises virtuelles dédiées vendues via PSN dans les expériences intégrées Home Tycoon et Sodium."
+        quote: "PlayStation Home — Devises virtuelles dédiées vendues via PSN dans les expériences intégrées Home Tycoon et Sodium."
   - id: wikidata-q1758399:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://www.playstation.com/en-us/explore/playstationnetwork/home/
         archive_url: https://web.archive.org/web/20261224000000/https://www.playstation.com/en-us/explore/playstationnetwork/home/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q1758399 : offres et espaces temporaires à disponibilité limitée dans le temps."
+        quote: "PlayStation Home — Offres et espaces temporaires à disponibilité limitée dans le temps."
   - id: wikidata-q1758399:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -84,7 +84,7 @@ observations:
     evidence:
       - source_url: https://www.playstation.com/en-us/explore/playstationnetwork/home/
         archive_url: https://web.archive.org/web/20261224000000/https://www.playstation.com/en-us/explore/playstationnetwork/home/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q1758399 : achats fonctionnels et accélérations payantes dans les mini-jeux compétitifs intégrés."
+        quote: "PlayStation Home — Achats fonctionnels et accélérations payantes dans les mini-jeux compétitifs intégrés."
   - id: wikidata-q1758399:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -98,7 +98,7 @@ observations:
     evidence:
       - source_url: https://www.playstation.com/en-us/explore/playstationnetwork/home/
         archive_url: https://web.archive.org/web/20261224000000/https://www.playstation.com/en-us/explore/playstationnetwork/home/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q1758399 : minuteurs et réserve d'ouvriers contournables contre Gold Coins dans Home Tycoon."
+        quote: "PlayStation Home — Minuteurs et réserve d'ouvriers contournables contre Gold Coins dans Home Tycoon."
 ---
 
 # PlayStation Home

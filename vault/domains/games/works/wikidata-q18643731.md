@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3127280/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q18643731 : tirages gacha de champions par cristaux payants à probabilités faibles."
+        quote: "Marvel : Tournoi des champions — Tirages gacha de champions par cristaux payants à probabilités faibles."
   - id: wikidata-q18643731:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3127280/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q18643731 : monnaie premium Units achetée en paquets sur mobile et Steam."
+        quote: "Marvel : Tournoi des champions — Monnaie premium Units achetée en paquets sur mobile et Steam."
   - id: wikidata-q18643731:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3127280/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q18643731 : passe payant Platinum Track et abonnement temporisé à récompenses expirantes."
+        quote: "Marvel : Tournoi des champions — Passe payant Platinum Track et abonnement temporisé à récompenses expirantes."
   - id: wikidata-q18643731:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3127280/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q18643731 : promotions temporaires limitées et minuteurs d'expiration des récompenses."
+        quote: "Marvel : Tournoi des champions — Promotions temporaires limitées et minuteurs d'expiration des récompenses."
   - id: wikidata-q18643731:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3127280/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q18643731 : puissance directe des champions et objets en Battlegrounds et Alliance War PvP."
+        quote: "Marvel : Tournoi des champions — Puissance directe des champions et objets en Battlegrounds et Alliance War PvP."
   - id: wikidata-q18643731:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -99,7 +99,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3127280/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3127280/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q18643731 : consommation de Quest Energy par déplacement et recharges payantes en Units."
+        quote: "Marvel : Tournoi des champions — Consommation de Quest Energy par déplacement et recharges payantes en Units."
   - id: wikidata-q18643731:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
     status: verified

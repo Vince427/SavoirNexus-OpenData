@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q3569784
 published_by: /domains/games/orgs/sega
 developer: "Westone Bit Entertainment"

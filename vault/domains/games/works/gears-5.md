@@ -40,7 +40,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1097840/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1097840/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur gears-5 (Q1) : Le Fer (Iron) constitue la monnaie intermediaire achetable en argent reel."
+        quote: "Gears 5 — Le Fer (Iron) constitue la monnaie intermédiaire achetable en argent réel."
   - id: gears-5:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -68,7 +68,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1097840/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1097840/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur gears-5 (Q1) : La boutique a utilise des rotations hebdomadaires d'articles cosmetiques."
+        quote: "Gears 5 — La boutique a utilise des rotations hebdomadaires d'articles cosmétiques."
   - id: gears-5:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

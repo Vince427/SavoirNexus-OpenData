@@ -9,6 +9,10 @@ genres: [shooter, strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "tactical shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2070837
 developer: "Blitz Games"
 metadata_provenance: "Wikidata (CC0)"

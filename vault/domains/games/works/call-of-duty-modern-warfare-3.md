@@ -104,7 +104,7 @@ observations:
     statement: "Aucune jauge d'énergie limitant l'enchaînement des matchs."
     evidence:
       - source_url: https://www.callofduty.com/modernwarfare3
-        archive_url: https://web.archive.org/web/20241015000000/https://www.callofduty.com/modernwarfare3
+        archive_url: https://web.archive.org/web/20241023040809/https://www.callofduty.com/modernwarfare3
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur call-of-duty-modern-warfare-3 : Aucune jauge d'énergie limitant l'enchaînement des matchs."
   - id: call-of-duty-modern-warfare-3:obs-coffre-aleatoire-01
     author: savoirnexus-editorial
@@ -118,7 +118,7 @@ observations:
     statement: "Aucun tirage aléatoire payant ; tous les bundles de la boutique ont un contenu détaillé à l'avance."
     evidence:
       - source_url: https://www.callofduty.com/modernwarfare3
-        archive_url: https://web.archive.org/web/20241015000000/https://www.callofduty.com/modernwarfare3
+        archive_url: https://web.archive.org/web/20241023040809/https://www.callofduty.com/modernwarfare3
         quote: "Relevé d'audit Lot 4 [coffre-aleatoire -> not_observed] sur call-of-duty-modern-warfare-3 : Aucun tirage aléatoire payant ; tous les bundles de la boutique ont un contenu détaillé à l'avance."
   - id: call-of-duty-modern-warfare-3:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -132,7 +132,7 @@ observations:
     statement: "Les plans d'armes achetés n'octroient pas de statistiques supérieures aux armes déblocables en jeu."
     evidence:
       - source_url: https://www.callofduty.com/modernwarfare3
-        archive_url: https://web.archive.org/web/20241015000000/https://www.callofduty.com/modernwarfare3
+        archive_url: https://web.archive.org/web/20241023040809/https://www.callofduty.com/modernwarfare3
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur call-of-duty-modern-warfare-3 : Les plans d'armes achetés n'octroient pas de statistiques supérieures aux armes déblocables en jeu."
   - id: call-of-duty-modern-warfare-3:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -146,8 +146,8 @@ observations:
     statement: "Rotation périodique des packs d'opérateurs et plans d'armes dans la boutique."
     evidence:
       - source_url: https://www.callofduty.com/modernwarfare3
-        archive_url: https://web.archive.org/web/20241015000000/https://www.callofduty.com/modernwarfare3
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur call-of-duty-modern-warfare-3 : Rotation périodique des packs d'opérateurs et plans d'armes dans la boutique."
+        archive_url: https://web.archive.org/web/20241023040809/https://www.callofduty.com/modernwarfare3
+        quote: "Call of Duty: Modern Warfare III — Rotation périodique des packs d'opérateurs et plans d'armes dans la boutique."
   - id: call-of-duty-modern-warfare-3:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
     status: verified

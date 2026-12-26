@@ -9,6 +9,11 @@ genres: [strategy]
 game_modes: [multiplayer]
 genres_source: ["4X"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "FreeOrion"
+preservation_engine_url: https://github.com/freeorion/freeorion
 wikidata_id: Q527009
 developer: "Geoff the Medio"
 metadata_provenance: "Wikidata (CC0)"

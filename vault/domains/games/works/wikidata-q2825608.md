@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["shooter game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q2825608
 published_by: /domains/games/orgs/snk
 developer: "Video System"

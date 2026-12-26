@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["shoot 'em up", "science fiction video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1115523
 published_by: /domains/games/orgs/krome-studios-melbourne
 developer: "The Bitmap Brothers"

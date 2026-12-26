@@ -9,6 +9,9 @@ genres: [puzzle]
 game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
 wikidata_id: Q3089311
 published_by: /domains/games/orgs/utv-ignition-games
 developer: "Success, Robot Communications, KITERETSU"

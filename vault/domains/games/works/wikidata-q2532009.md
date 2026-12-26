@@ -9,6 +9,10 @@ genres: [action, puzzle]
 game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game", "action game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2532009
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Research & Development 1"

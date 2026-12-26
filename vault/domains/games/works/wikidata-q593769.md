@@ -9,6 +9,10 @@ genres: [action, rpg]
 game_modes: [single-player]
 genres_source: ["action role-playing game", "video game with LGBT character", "space opera video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q593769
 published_by: /domains/games/orgs/square-enix
 developer: "tri-Ace"

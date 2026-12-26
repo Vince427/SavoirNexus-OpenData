@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "ECWolf"
+preservation_engine_url: https://maniacsvault.net/ecwolf/
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q18940
 published_by: /domains/games/orgs/3d-realms
 developer: "id Software, Raven Software, Nerve Software"

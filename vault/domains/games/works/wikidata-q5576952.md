@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/232810/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/232810/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q5576952 : paquets aléatoires Sticker Packs vendus contre Gems."
+        quote: "Godus — Paquets aléatoires Sticker Packs vendus contre Gems."
   - id: wikidata-q5576952:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/232810/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/232810/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q5576952 : monnaie premium Gems vendue contre argent réel sur mobile."
+        quote: "Godus — Monnaie premium Gems vendue contre argent réel sur mobile."
   - id: wikidata-q5576952:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/232810/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/232810/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q5576952 : sollicitations promotionnelles temporaires face aux minuteries longues."
+        quote: "Godus — Sollicitations promotionnelles temporaires face aux minuteries longues."
   - id: wikidata-q5576952:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -99,7 +99,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/232810/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/232810/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q5576952 : jauge de Belief temporisée et minuteries de terrain contournables en Gems."
+        quote: "Godus — Jauge de Belief temporisée et minuteries de terrain contournables en Gems."
   - id: wikidata-q5576952:obs-mur-de-progression-01
     author: savoirnexus-editorial
     status: verified

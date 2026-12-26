@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.pokemon.pokemontcg
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.pokemon.pokemontcg
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q20712444 : boosters à contenu aléatoire financés par codes physiques ou Gems."
+        quote: "Pokémon TCG Online — Boosters à contenu aléatoire financés par codes physiques ou Gems."
   - id: wikidata-q20712444:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.pokemon.pokemontcg
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.pokemon.pokemontcg
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q20712444 : monnaie premium Gems vendue contre argent réel dans la boutique PTCGO."
+        quote: "Pokémon TCG Online — Monnaie premium Gems vendue contre argent réel dans la boutique PTCGO."
   - id: wikidata-q20712444:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.pokemon.pokemontcg
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.pokemon.pokemontcg
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q20712444 : bundles limités dans le temps en boutique hebdomadaire."
+        quote: "Pokémon TCG Online — Bundles limités dans le temps en boutique hebdomadaire."
   - id: wikidata-q20712444:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -86,7 +86,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.pokemon.pokemontcg
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.pokemon.pokemontcg
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q20712444 : marché d'échange compétitif alimenté par les boosters issus d'achats."
+        quote: "Pokémon TCG Online — Marché d'échange compétitif alimenté par les boosters issus d'achats."
   - id: wikidata-q20712444:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://hsr.hoyoverse.com/en-us/home
         archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur honkai-star-rail (Q108896777) : Les Sauts hyperespaciaux fonctionnent par tirage gacha aleatoire pour les personnages et cones de lumiere."
+        quote: "Honkai: Star Rail — Les Sauts hyperespaciaux fonctionnent par tirage gacha aléatoire pour les personnages et cones de lumiere."
   - id: honkai-star-rail:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://hsr.hoyoverse.com/en-us/home
         archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur honkai-star-rail (Q108896777) : Les Eclats oniriques et Jades stellaires servent de monnaies intermediaires de conversion."
+        quote: "Honkai: Star Rail — Les Eclats oniriques et Jades stellaires servent de monnaies intermediaires de conversion."
   - id: honkai-star-rail:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -58,7 +58,7 @@ observations:
     evidence:
       - source_url: https://hsr.hoyoverse.com/en-us/home
         archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur honkai-star-rail (Q108896777) : L'Honneur des Sans Noms est un passe saisonnier dont les paliers expirent a chaque version."
+        quote: "Honkai: Star Rail — L'Honneur des Sans Noms est un passe saisonnier dont les paliers expirent à chaque version."
   - id: honkai-star-rail:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://hsr.hoyoverse.com/en-us/home
         archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur honkai-star-rail (Q108896777) : Les bannieres d'invocation limitees ne restent disponibles que pendant trois semaines."
+        quote: "Honkai: Star Rail — Les bannieres d'invocation limitees ne restent disponibles que pendant trois semaines."
   - id: honkai-star-rail:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://hsr.hoyoverse.com/en-us/home
         archive_url: https://web.archive.org/web/20261209085736/https://hsr.hoyoverse.com/en-us/home
-        quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur honkai-star-rail (Q108896777) : La Puissance du pionnier limite le nombre d'activites de farming quotidiennes et se recharge avec le temps."
+        quote: "Honkai: Star Rail — La Puissance du pionnier limite le nombre d'activites de farming quotidiennes et se recharge avec le temps."
   - id: honkai-star-rail:obs-paquet-force-01
     author: savoirnexus-audit
     status: verified

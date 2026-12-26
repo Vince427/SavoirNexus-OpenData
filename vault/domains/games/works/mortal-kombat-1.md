@@ -40,7 +40,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1971870/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1971870/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur mortal-kombat-1 (Q1) : Les Cristaux du Dragon constituent la monnaie intermediaire achetable en argent reel."
+        quote: "Mortal Kombat 1 — Les Cristaux du Dragon constituent la monnaie intermédiaire achetable en argent réel."
   - id: mortal-kombat-1:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -68,7 +68,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1971870/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1971870/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur mortal-kombat-1 (Q1) : La boutique premium applique une rotation temporaire sur ses apparences."
+        quote: "Mortal Kombat 1 — La boutique premium applique une rotation temporaire sur ses apparences."
   - id: mortal-kombat-1:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

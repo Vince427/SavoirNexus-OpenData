@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["science fiction video game", "vertically scrolling shooter"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q2670750
 published_by: /domains/games/orgs/taito
 developer: "Toaplan, Sting, Bitwave Games"

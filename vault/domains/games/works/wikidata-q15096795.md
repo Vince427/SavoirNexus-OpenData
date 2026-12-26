@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.acecombat-infinity.com/en
-        archive_url: https://web.archive.org/web/20261224000000/http://www.acecombat-infinity.com/en
+      - source_url: https://en.wikipedia.org/wiki/Ace_Combat_Infinity
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Combat_Infinity
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q15096795 (Ace Combat Infinity) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele free-to-play)."
   - id: wikidata-q15096795:obs-monnaie-intermediaire-01
     author: audit-stream-5-strategy-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu PS3 F2P reposant sur des unités de Carburant (Stocked Fuel, jauge d'énergie vendue contre de l'argent réel pour jouer et multiplier les récompenses) et des contrats payants accélérant la recherche d'avions."
     evidence:
-      - source_url: http://www.acecombat-infinity.com/en
-        archive_url: https://web.archive.org/web/20261224000000/http://www.acecombat-infinity.com/en
+      - source_url: https://en.wikipedia.org/wiki/Ace_Combat_Infinity
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Combat_Infinity
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q15096795 (Ace Combat Infinity) [OBSERVED] : Jeu PS3 F2P reposant sur des unités de Carburant (Stocked Fuel, jauge d'énergie vendue contre de l'argent réel pour jouer et multiplier les récompenses) et des contrats payants accélérant la recherche d'avions."
   - id: wikidata-q15096795:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-strategy-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.acecombat-infinity.com/en
-        archive_url: https://web.archive.org/web/20261224000000/http://www.acecombat-infinity.com/en
+      - source_url: https://en.wikipedia.org/wiki/Ace_Combat_Infinity
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Combat_Infinity
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q15096795 (Ace Combat Infinity) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q15096795:obs-fausse-urgence-01
     author: audit-stream-5-strategy-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.acecombat-infinity.com/en
-        archive_url: https://web.archive.org/web/20261224000000/http://www.acecombat-infinity.com/en
+      - source_url: https://en.wikipedia.org/wiki/Ace_Combat_Infinity
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Combat_Infinity
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q15096795 (Ace Combat Infinity) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q15096795:obs-avantage-competitif-payant-01
     author: audit-stream-5-strategy-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu PS3 F2P reposant sur des unités de Carburant (Stocked Fuel, jauge d'énergie vendue contre de l'argent réel pour jouer et multiplier les récompenses) et des contrats payants accélérant la recherche d'avions."
     evidence:
-      - source_url: http://www.acecombat-infinity.com/en
-        archive_url: https://web.archive.org/web/20261224000000/http://www.acecombat-infinity.com/en
+      - source_url: https://en.wikipedia.org/wiki/Ace_Combat_Infinity
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Combat_Infinity
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q15096795 (Ace Combat Infinity) [OBSERVED] : Jeu PS3 F2P reposant sur des unités de Carburant (Stocked Fuel, jauge d'énergie vendue contre de l'argent réel pour jouer et multiplier les récompenses) et des contrats payants accélérant la recherche d'avions."
   - id: wikidata-q15096795:obs-systeme-energie-01
     author: audit-stream-5-strategy-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu PS3 F2P reposant sur des unités de Carburant (Stocked Fuel, jauge d'énergie vendue contre de l'argent réel pour jouer et multiplier les récompenses) et des contrats payants accélérant la recherche d'avions."
     evidence:
-      - source_url: http://www.acecombat-infinity.com/en
-        archive_url: https://web.archive.org/web/20261224000000/http://www.acecombat-infinity.com/en
+      - source_url: https://en.wikipedia.org/wiki/Ace_Combat_Infinity
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Combat_Infinity
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q15096795 (Ace Combat Infinity) [OBSERVED] : Jeu PS3 F2P reposant sur des unités de Carburant (Stocked Fuel, jauge d'énergie vendue contre de l'argent réel pour jouer et multiplier les récompenses) et des contrats payants accélérant la recherche d'avions."
   - id: wikidata-q15096795:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
@@ -127,8 +127,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Ace Combat Infinity plaçait des combats aériens militaires et frappes de guerre au premier plan."
     evidence:
-      - source_url: http://www.acecombat-infinity.com/en
-        archive_url: https://web.archive.org/web/20261224000000/http://www.acecombat-infinity.com/en
+      - source_url: https://en.wikipedia.org/wiki/Ace_Combat_Infinity
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Ace_Combat_Infinity
         quote: "Audit Palier 2-3 [guerre -> observed] sur wikidata-q15096795 (Ace Combat Infinity) : Ace Combat Infinity plaçait des combats aériens militaires et frappes de guerre au premier plan."
 ---
 

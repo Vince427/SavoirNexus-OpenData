@@ -9,6 +9,10 @@ genres: [party]
 game_modes: [single-player, multiplayer]
 genres_source: ["party video game", "minigame collection"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q1195267
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Research & Development 1"

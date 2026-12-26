@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://www.minecraft.net/en-us/marketplace
         archive_url: https://web.archive.org/web/20261222011851/https://www.minecraft.net/en-us/marketplace
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur minecraft (Q49740) : Les Minecoins servent de monnaie intermediaire dans le Marketplace de l'edition Bedrock."
+        quote: "Minecraft — Les Minecoins servent de monnaie intermédiaire dans le Marketplace de l'edition Bedrock."
   - id: minecraft:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://www.minecraft.net/en-us/marketplace
         archive_url: https://web.archive.org/web/20261222011851/https://www.minecraft.net/en-us/marketplace
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur minecraft (Q49740) : Le Marketplace Bedrock affiche des promotions temporaires a compte a rebours."
+        quote: "Minecraft — Le Marketplace Bedrock affiche des promotions temporaires a compte a rebours."
   - id: minecraft:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

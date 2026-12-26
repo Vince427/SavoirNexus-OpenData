@@ -9,6 +9,9 @@ genres: [shooter, simulation]
 game_modes: [single-player]
 genres_source: ["first-person shooter", "educational video game", "simulation video game", "newsgame"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q1439409
 developer: "Traffic Games"
 metadata_provenance: "Wikidata (CC0)"

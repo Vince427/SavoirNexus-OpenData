@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [multiplayer]
 genres_source: ["strategy video game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [couch-multiplayer]
 wikidata_id: Q341091
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01

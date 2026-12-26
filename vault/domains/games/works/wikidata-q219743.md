@@ -9,6 +9,9 @@ genres: [mmo, strategy]
 game_modes: [multiplayer]
 genres_source: ["massively multiplayer online game", "turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q219743
 published_by: /domains/games/orgs/gameforge
 developer: "Gameforge"

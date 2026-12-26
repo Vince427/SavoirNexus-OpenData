@@ -9,6 +9,9 @@ game_modes: [multiplayer]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: servers-closed
+modern_availability: delisted-orphan
 wikidata_id: Q1041815
 developer: "Ntreev Soft"
 metadata_provenance: "Wikidata (CC0)"

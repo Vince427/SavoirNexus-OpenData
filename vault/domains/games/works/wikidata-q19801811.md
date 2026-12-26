@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://www.guitarhero.com/
         archive_url: https://web.archive.org/web/20261224000000/https://www.guitarhero.com/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q19801811 : monnaie Hero Cash vendue en argent réel pour la rotation à la demande."
+        quote: "Guitar Hero Live — Monnaie Hero Cash vendue en argent réel pour la rotation à la demande."
   - id: wikidata-q19801811:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://www.guitarhero.com/
         archive_url: https://web.archive.org/web/20261224000000/https://www.guitarhero.com/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q19801811 : chaque morceau à la demande dans GHTV coûte un jeton Play achetable en Hero Cash."
+        quote: "Guitar Hero Live — Chaque morceau à la demande dans GHTV coûte un jeton Play achetable en Hero Cash."
   - id: wikidata-q19801811:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
     status: verified

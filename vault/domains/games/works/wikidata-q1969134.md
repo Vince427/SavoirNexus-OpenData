@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/381640/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381640/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q1969134 : Strongboxes aléatoires en Boutique à tirage payant."
+        quote: "Allods Online — Strongboxes aléatoires en Boutique à tirage payant."
   - id: wikidata-q1969134:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/381640/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381640/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q1969134 : monétisation par Crystals sur serveur free-to-play."
+        quote: "Allods Online — Monétisation par Crystals sur serveur free-to-play."
   - id: wikidata-q1969134:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/381640/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381640/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q1969134 : coffres de Boutique limités dans le temps."
+        quote: "Allods Online — Coffres de Boutique limités dans le temps."
   - id: wikidata-q1969134:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/381640/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/381640/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q1969134 : Runes multipliant dégâts et points de vie liées aux Crystals en Boutique."
+        quote: "Allods Online — Runes multipliant dégâts et points de vie liées aux Crystals en Boutique."
   - id: wikidata-q1969134:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

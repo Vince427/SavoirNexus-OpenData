@@ -7,6 +7,12 @@ platforms: [pc]
 genres: [shooter]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "OpenSoldat"
+preservation_engine_url: https://github.com/opensoldat/opensoldat
+classic_traits: [lan-native]
 wikidata_id: Q604532
 developer: "Transhuman Design"
 metadata_provenance: "Wikidata (CC0)"

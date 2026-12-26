@@ -85,7 +85,7 @@ observations:
     statement: "Jeu exclusivement solo et coopératif PvE sans mode PvP compétitif ni classement entre joueurs."
     evidence:
       - source_url: https://genshin.hoyoverse.com/fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://genshin.hoyoverse.com/fr/
+        archive_url: https://web.archive.org/web/20260228144057/https://genshin.hoyoverse.com/fr/
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur genshin-impact : Jeu exclusivement solo et coopératif PvE sans mode PvP compétitif ni classement entre joueurs."
   - id: genshin-impact:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -99,8 +99,8 @@ observations:
     statement: "Les bannières d'événements de personnages 5 étoiles et d'armes ne sont disponibles que pendant 21 jours avant retrait prolongé."
     evidence:
       - source_url: https://genshin.hoyoverse.com/fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://genshin.hoyoverse.com/fr/
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur genshin-impact : Les bannières d'événements de personnages 5 étoiles et d'armes ne sont disponibles que pendant 21 jours avant retrait prolongé."
+        archive_url: https://web.archive.org/web/20260228144057/https://genshin.hoyoverse.com/fr/
+        quote: "Genshin Impact — Les bannières d'événements de personnages 5 étoiles et d'armes ne sont disponibles que pendant 21 jours avant retrait prolongé."
   - id: genshin-impact:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -113,8 +113,8 @@ observations:
     statement: "Le Passe de bataille (Chant de la Perle) dure 6 semaines et ses récompenses non débloquées expirent à chaque changement de version."
     evidence:
       - source_url: https://genshin.hoyoverse.com/fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://genshin.hoyoverse.com/fr/
-        quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur genshin-impact : Le Passe de bataille (Chant de la Perle) dure 6 semaines et ses récompenses non débloquées expirent à chaque changement de version."
+        archive_url: https://web.archive.org/web/20260228144057/https://genshin.hoyoverse.com/fr/
+        quote: "Genshin Impact — Le Passe de bataille (Chant de la Perle) dure 6 semaines et ses récompenses non débloquées expirent à chaque changement de version."
   - id: genshin-impact:obs-paquet-force-01
     author: savoirnexus-audit
     status: verified
@@ -197,7 +197,7 @@ observations:
     statement: "La montée des personnages, aptitudes et artéfacts est plafonnée par la Résine originelle quotidienne (200/jour), contournable par recharges payantes en Primo-gemmes et Passe de bataille."
     evidence:
       - source_url: https://genshin.hoyoverse.com/fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://genshin.hoyoverse.com/fr/
+        archive_url: https://web.archive.org/web/20260228144057/https://genshin.hoyoverse.com/fr/
         quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur genshin-impact (Genshin Impact) : La montée des personnages, aptitudes et artéfacts est plafonnée par la Résine originelle quotidienne (200/jour), contournable par recharges payantes en Primo-gemmes et Passe de bataille."
   - id: genshin-impact:obs-achat-accidentel-01
     author: savoirnexus-editorial

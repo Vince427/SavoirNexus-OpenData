@@ -9,6 +9,12 @@ genres: [action, adventure, platformer]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "science fiction video game", "cinematic platformer"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "RawGL"
+preservation_engine_url: https://github.com/cyxx/rawgl
+classic_traits: [complete-on-disc]
 wikidata_id: Q257469
 published_by: /domains/games/orgs/us-gold
 developer: "Delphine Software International"

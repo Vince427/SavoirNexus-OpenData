@@ -9,6 +9,12 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "RVGL"
+preservation_engine_url: https://rvgl.org/
+classic_traits: [complete-on-disc, couch-multiplayer, lan-native]
 wikidata_id: Q1065861
 published_by: /domains/games/orgs/acclaim-entertainment
 developer: "Acclaim Studios London"

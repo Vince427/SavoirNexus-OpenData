@@ -6,6 +6,10 @@ lang: fr
 platforms: [nintendo-switch]
 genres: [casual]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q2879319
 published_by: /domains/games/orgs/nintendo
 developer: "Namco"

@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "VCMI"
+preservation_engine_url: https://vcmi.eu/
+classic_traits: [complete-on-disc, lan-native, expansion-disc]
 wikidata_id: Q1035703
 published_by: /domains/games/orgs/the-3do-company
 developer: "New World Computing"

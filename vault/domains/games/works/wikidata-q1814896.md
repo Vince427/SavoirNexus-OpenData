@@ -9,6 +9,10 @@ genres: [shooter, simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["shooter game", "flight simulation video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1814896
 published_by: /domains/games/orgs/interplay-entertainment
 developer: "Rage Games"

@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdstransformers
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdstransformers
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q17297931 : coffres Gold Crates à tirage aléatoire ouverts contre Gems."
+        quote: "Angry Birds Transformers — Coffres Gold Crates à tirage aléatoire ouverts contre Gems."
   - id: wikidata-q17297931:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdstransformers
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdstransformers
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q17297931 : monnaie premium Gems vendue en paquets sur App Store et Google Play."
+        quote: "Angry Birds Transformers — Monnaie premium Gems vendue en paquets sur App Store et Google Play."
   - id: wikidata-q17297931:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -58,7 +58,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdstransformers
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdstransformers
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q17297931 : passe saisonnier War Pass / Prime Pass à piste payante expirante."
+        quote: "Angry Birds Transformers — Passe saisonnier War Pass / Prime Pass à piste payante expirante."
   - id: wikidata-q17297931:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdstransformers
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdstransformers
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q17297931 : fenêtres d'événements limitées et boutiques de jetons à expiration."
+        quote: "Angry Birds Transformers — Fenêtres d'événements limitées et boutiques de jetons à expiration."
   - id: wikidata-q17297931:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.rovio.angrybirdstransformers
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rovio.angrybirdstransformers
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q17297931 : jauge de Batteries en événement et minuteurs de soin accélérés par Gems."
+        quote: "Angry Birds Transformers — Jauge de Batteries en événement et minuteurs de soin accélérés par Gems."
   - id: wikidata-q17297931:obs-publicite-intrusive-01
     author: savoirnexus-editorial
     status: verified

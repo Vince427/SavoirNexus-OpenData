@@ -9,6 +9,10 @@ genres: [puzzle]
 game_modes: [single-player]
 genres_source: ["falling block puzzle game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q11319329
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Research & Development 1, Tose Co., Nintendo"

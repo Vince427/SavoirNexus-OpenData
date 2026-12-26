@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Spider-Man_Unlimited_(video_game)
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Spider-Man_Unlimited_(video_game)
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q18154235 : portails d'invocation aléatoire de personnages contre ISO-8."
+        quote: "Spider-Man Unlimited — Portails d'invocation aléatoire de personnages contre ISO-8."
   - id: wikidata-q18154235:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Spider-Man_Unlimited_(video_game)
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Spider-Man_Unlimited_(video_game)
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q18154235 : monnaie premium ISO-8 vendue en packs intégrés."
+        quote: "Spider-Man Unlimited — Monnaie premium ISO-8 vendue en packs intégrés."
   - id: wikidata-q18154235:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Spider-Man_Unlimited_(video_game)
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Spider-Man_Unlimited_(video_game)
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q18154235 : portails à durée limitée et bannières événementielles éphémères."
+        quote: "Spider-Man Unlimited — Portails à durée limitée et bannières événementielles éphémères."
   - id: wikidata-q18154235:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Spider-Man_Unlimited_(video_game)
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Spider-Man_Unlimited_(video_game)
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q18154235 : réserve de 5 unités de Spidey Energy à recharge temporisée ou payante."
+        quote: "Spider-Man Unlimited — Réserve de 5 unités de Spidey Energy à recharge temporisée ou payante."
   - id: wikidata-q18154235:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
     status: verified

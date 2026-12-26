@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2664169
 published_by: /domains/games/orgs/strategy-first
 developer: "Cabinet Entertainment"

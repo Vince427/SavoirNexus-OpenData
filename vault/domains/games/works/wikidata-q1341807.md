@@ -9,6 +9,9 @@ genres: [racing]
 game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q1341807
 published_by: /domains/games/orgs/atari
 developer: "Atari"

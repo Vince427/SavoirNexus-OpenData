@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["4X", "turn-based strategy video game", "space-themed video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "1oom"
+preservation_engine_url: https://github.com/1oom-fork/1oom
+classic_traits: [complete-on-disc]
 wikidata_id: Q1155454
 published_by: /domains/games/orgs/microprose
 developer: "Simtex"

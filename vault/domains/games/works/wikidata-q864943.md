@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "FreeCol"
+preservation_engine_url: https://www.freecol.org/
+classic_traits: [complete-on-disc]
 wikidata_id: Q864943
 published_by: /domains/games/orgs/microprose
 developer: "MicroProse"

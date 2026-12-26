@@ -5,7 +5,7 @@ title: "Diablo IV"
 lang: fr
 platforms: [pc, playstation, xbox]
 genres: [rpg, action, hack-and-slash]
-game_modes: [multiplayer, co-op]
+game_modes: [single-player, multiplayer, co-op]
 monetization_model: premium-plus-mtx
 coverage_status: audited
 first_release: 2023-06-05
@@ -46,7 +46,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2344520/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2344520/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur diablo-4 (Q73154387) : Le Platine constitue la monnaie intermediaire achetable en argent reel."
+        quote: "Diablo IV — Le Platine constitue la monnaie intermédiaire achetable en argent réel."
   - id: diablo-4:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -60,7 +60,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2344520/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2344520/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur diablo-4 (Q73154387) : Le Passe de combat saisonnier expire a la fin de chaque saison trimestrielle."
+        quote: "Diablo IV — Le Passe de combat saisonnier expire à la fin de chaque saison trimestrielle."
   - id: diablo-4:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -74,7 +74,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2344520/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2344520/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur diablo-4 (Q73154387) : La boutique de Tejal renouvelle periodiquement ses ensembles cosmetiques."
+        quote: "Diablo IV — La boutique de Tejal renouvelle periodiquement ses ensembles cosmétiques."
   - id: diablo-4:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

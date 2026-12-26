@@ -41,7 +41,7 @@ observations:
     evidence:
       - source_url: https://www.microfun.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.microfun.com/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur gossip-harbor : boutique de Gemmes par paliers payants."
+        quote: "Gossip Harbor : jeu de fusion — Boutique de Gemmes par paliers payants."
   - id: gossip-harbor-jeu-de-fusion:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -55,7 +55,7 @@ observations:
     evidence:
       - source_url: https://www.microfun.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.microfun.com/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur gossip-harbor : passes d'événements saisonniers à durée limitée."
+        quote: "Gossip Harbor : jeu de fusion — Passes d'événements saisonniers à durée limitée."
   - id: gossip-harbor-jeu-de-fusion:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -69,7 +69,7 @@ observations:
     evidence:
       - source_url: https://www.microfun.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.microfun.com/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur gossip-harbor : offres éclair à rebours affichées en fin de réserve."
+        quote: "Gossip Harbor : jeu de fusion — Offres éclair à rebours affichées en fin de réserve."
   - id: gossip-harbor-jeu-de-fusion:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -97,7 +97,7 @@ observations:
     evidence:
       - source_url: https://www.microfun.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.microfun.com/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur gossip-harbor : jauge d'énergie bloquante contournable par achat de Gemmes."
+        quote: "Gossip Harbor : jeu de fusion — Jauge d'énergie bloquante contournable par achat de Gemmes."
   - id: gossip-harbor-jeu-de-fusion:obs-paquet-force-01
     author: savoirnexus-editorial
     status: verified

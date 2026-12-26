@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [puzzle, party]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2842078
 developer: "Sega"
 metadata_provenance: "Wikidata (CC0)"

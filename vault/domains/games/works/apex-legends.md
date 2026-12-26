@@ -83,7 +83,7 @@ observations:
     statement: "Aucune jauge d'énergie ni restriction du nombre de parties jouables."
     evidence:
       - source_url: https://www.ea.com/games/apex-legends/about/frequently-asked-questions
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
+        archive_url: https://web.archive.org/web/20261110221110/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur apex-legends : Aucune jauge d'énergie ni restriction du nombre de parties jouables."
   - id: apex-legends:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -97,7 +97,7 @@ observations:
     statement: "Les achats en boutique sont exclusivement cosmétiques ; toutes les Légendes sont déblocables via les Jetons gagnés en jouant."
     evidence:
       - source_url: https://www.ea.com/games/apex-legends/about/frequently-asked-questions
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
+        archive_url: https://web.archive.org/web/20261110221110/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur apex-legends : Les achats en boutique sont exclusivement cosmétiques ; toutes les Légendes sont déblocables via les Jetons gagnés en jouant."
   - id: apex-legends:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -111,8 +111,8 @@ observations:
     statement: "La boutique en jeu renouvelle ses offres cosmétiques et événements de collection selon un calendrier limité sous compte à rebours."
     evidence:
       - source_url: https://www.ea.com/games/apex-legends/about/frequently-asked-questions
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur apex-legends : La boutique en jeu renouvelle ses offres cosmétiques et événements de collection selon un calendrier limité sous compte à rebours."
+        archive_url: https://web.archive.org/web/20261110221110/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
+        quote: "Apex Legends — La boutique en jeu renouvelle ses offres cosmétiques et événements de collection selon un calendrier limité sous compte à rebours."
   - id: apex-legends:obs-paquet-force-01
     author: savoirnexus-audit
     status: verified

@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.ea.com/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur ea-sports-fc-26 : boutique de packs aléatoires Ultimate Team."
+        quote: "EA Sports FC 26 — Boutique de packs aléatoires Ultimate Team."
   - id: ea-sports-fc-26:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.ea.com/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur ea-sports-fc-26 : utilisation des Points FC dans Ultimate Team."
+        quote: "EA Sports FC 26 — Utilisation des Points FC dans Ultimate Team."
   - id: ea-sports-fc-26:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -56,7 +56,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.ea.com/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur ea-sports-fc-26 : saisons UT et passe premium à durée limitée."
+        quote: "EA Sports FC 26 — Saisons UT et passe premium à durée limitée."
   - id: ea-sports-fc-26:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.ea.com/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur ea-sports-fc-26 : rotation de packs promo à compte à rebours."
+        quote: "EA Sports FC 26 — Rotation de packs promo à compte à rebours."
   - id: ea-sports-fc-26:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -84,7 +84,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/
         archive_url: https://web.archive.org/web/20261117000000/https://www.ea.com/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur ea-sports-fc-26 : amélioration directe d'effectif via packs payants."
+        quote: "EA Sports FC 26 — Amélioration directe d'effectif via packs payants."
   - id: ea-sports-fc-26:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

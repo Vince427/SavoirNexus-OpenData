@@ -9,6 +9,10 @@ genres: [rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "video game with LGBT character", "vampire video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, cheat-codes-unlockables, gog-preservation-program, legacy-drm-starforce-securom]
 wikidata_id: Q1755927
 published_by: /domains/games/orgs/activision
 developer: "Troika Games"

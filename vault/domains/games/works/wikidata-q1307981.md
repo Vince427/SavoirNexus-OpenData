@@ -8,6 +8,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["post-apocalyptic video game", "science fiction video game", "shoot 'em up"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q1307981
 published_by: /domains/games/orgs/square-enix
 developer: "Square"

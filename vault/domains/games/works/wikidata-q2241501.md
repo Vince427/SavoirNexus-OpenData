@@ -9,6 +9,10 @@ genres: [horror, shooter, survival]
 game_modes: [single-player]
 genres_source: ["survival horror", "third-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, gog-preservation-program, legacy-drm-starforce-securom]
 wikidata_id: Q2241501
 published_by: /domains/games/orgs/ubisoft
 developer: "Darkworks"

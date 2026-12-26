@@ -9,6 +9,9 @@ genres: [mmo, rpg]
 game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game", "role-playing video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q678394
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Square"

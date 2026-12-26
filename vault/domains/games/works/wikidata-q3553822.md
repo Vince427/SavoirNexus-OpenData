@@ -9,6 +9,10 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["adventure video game", "action-adventure game", "LGBT-themed video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q3553822
 developer: "Telenet Japan"
 metadata_provenance: "Wikidata (CC0)"

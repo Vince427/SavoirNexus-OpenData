@@ -8,6 +8,10 @@ genres: [board-game, strategy]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1404540
 developer: "GNU Project"
 metadata_provenance: "Wikidata (CC0)"

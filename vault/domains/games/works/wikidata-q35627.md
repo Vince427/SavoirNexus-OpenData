@@ -9,6 +9,10 @@ genres: [adventure, platformer]
 game_modes: [single-player, co-op]
 genres_source: ["platformer", "adventure"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q35627
 published_by: /domains/games/orgs/sega
 developer: "Sonic Team"

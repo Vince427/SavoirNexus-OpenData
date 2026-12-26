@@ -5,6 +5,9 @@ title: "Stardoll"
 lang: fr
 platforms: [web]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q507627
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01

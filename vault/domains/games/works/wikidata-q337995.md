@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, co-op]
 genres_source: ["bullet hell", "vertically scrolling shooter"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q337995
 developer: "CAVE"
 metadata_provenance: "Wikidata (CC0)"

@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/252490/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/252490/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur rust (Q15615712) : La boutique officielle Rust Item Store renouvelle ses apparences chaque semaine pour une duree limitee."
+        quote: "La boutique officielle Rust Item Store renouvelle ses apparences chaque semaine pour une duree limitée."
   - id: rust:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

@@ -9,6 +9,9 @@ genres: [roguelike]
 game_modes: [single-player]
 genres_source: ["roguelike"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q2524818
 published_by: /domains/games/orgs/epic-games
 developer: "Rick Saada"

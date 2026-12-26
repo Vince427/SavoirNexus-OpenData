@@ -9,6 +9,12 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+preservation_engine: "OpenNFS"
+preservation_engine_url: https://github.com/OpenNFS/OpenNFS
+classic_traits: [complete-on-disc, couch-multiplayer, lan-native]
 wikidata_id: Q1341049
 published_by: /domains/games/orgs/electronic-arts
 developer: "Eden Games"

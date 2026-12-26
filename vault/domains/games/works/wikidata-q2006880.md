@@ -9,6 +9,10 @@ genres: [racing]
 game_modes: [multiplayer]
 genres_source: ["racing video game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [couch-multiplayer]
 wikidata_id: Q2006880
 published_by: /domains/games/orgs/atari
 developer: "Atari, Inc."

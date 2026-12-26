@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [strategy]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q5157419
 published_by: /domains/games/orgs/strategic-simulations
 developer: "Strategic Simulations"

@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/287700/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/287700/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur metal-gear-solid-v-the-phantom-pain (Q5938885) : Les Pieces MB (Mother Base Coins) sont achetables en argent reel pour les eaux territoriales FOB."
+        quote: "Metal Gear Solid V: The Phantom Pain — Les Pièces MB (Mother Base Coins) sont achetables en argent réel pour les eaux territoriales FOB."
   - id: metal-gear-solid-v-the-phantom-pain:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified

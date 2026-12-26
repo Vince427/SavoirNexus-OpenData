@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1290054
 published_by: /domains/games/orgs/dotemu
 developer: "Seibu Kaihatsu"

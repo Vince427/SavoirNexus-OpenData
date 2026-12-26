@@ -9,6 +9,12 @@ genres: [rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "xu4"
+preservation_engine_url: https://xu4.sourceforge.net/
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q541988
 published_by: /domains/games/orgs/pony-canyon
 developer: "Origin Systems"

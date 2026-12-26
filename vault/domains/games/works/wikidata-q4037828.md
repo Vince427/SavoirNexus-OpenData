@@ -9,6 +9,10 @@ genres: [action]
 game_modes: [single-player]
 genres_source: ["action game", "cyberpunk video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q4037828
 published_by: /domains/games/orgs/sega
 developer: "Sega"

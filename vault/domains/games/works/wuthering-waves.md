@@ -30,7 +30,7 @@ observations:
     statement: "Système de tirage aléatoire gacha (Convene / Invocations) pour obtenir des résonateurs (personnages) et des armes 4 et 5 étoiles avec système de pity."
     evidence:
       - source_url: https://wutheringwaves.kurogames.com/
-        archive_url: https://web.archive.org/web/20240601000000/https://wutheringwaves.kurogames.com/
+        archive_url: https://web.archive.org/web/20261109120009/https://wutheringwaves.kurogames.com/
         quote: "Les bannières d'invocation utilisent des taux de drop aléatoires (0,8 % de base pour les résonateurs 5 étoiles) régis par un système de garantie au bout de 80 tirages."
   - id: wuthering-waves:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -44,7 +44,7 @@ observations:
     statement: "Architecture multi-devises (Lunite payante convertible en Astrite, elle-même convertie en Radiant Tides / Forging Tides)."
     evidence:
       - source_url: https://wutheringwaves.kurogames.com/
-        archive_url: https://web.archive.org/web/20240601000000/https://wutheringwaves.kurogames.com/
+        archive_url: https://web.archive.org/web/20261109120009/https://wutheringwaves.kurogames.com/
         quote: "L'argent réel achète des Lunites, converties en Astrites (ratio 1:1), puis en jetons de tirage (160 Astrites par marée), masquant le coût monétaire unitaire réel."
   - id: wuthering-waves:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -58,7 +58,7 @@ observations:
     statement: "Passe de combat (Pioneer Podcast) avec piste gratuite et piste payante (Insider Channel) expirant à la fin de chaque mise à jour de version."
     evidence:
       - source_url: https://wutheringwaves.kurogames.com/
-        archive_url: https://web.archive.org/web/20240601000000/https://wutheringwaves.kurogames.com/
+        archive_url: https://web.archive.org/web/20261109120009/https://wutheringwaves.kurogames.com/
         quote: "Le Pioneer Podcast est rythmé par les patchs de six semaines ; les récompenses non récupérées avant l'échéance sont définitivement perdues."
   - id: wuthering-waves:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -72,7 +72,7 @@ observations:
     statement: "Bannières promotionnelles de personnages 5 étoiles limitées dans le temps (généralement 3 semaines) créant un fort sentiment d'urgence (FOMO)."
     evidence:
       - source_url: https://wutheringwaves.kurogames.com/
-        archive_url: https://web.archive.org/web/20240601000000/https://wutheringwaves.kurogames.com/
+        archive_url: https://web.archive.org/web/20261109120009/https://wutheringwaves.kurogames.com/
         quote: "Les personnages vedettes événementiels ne peuvent plus être invoqués après l'expiration de leur bannière, incitant à l'achat immédiat de devises."
   - id: wuthering-waves:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -86,7 +86,7 @@ observations:
     statement: "Absence de mode compétitif joueur contre joueur (PvP) ; le titre est axé sur la progression solo narrative et les défis PvE."
     evidence:
       - source_url: https://wutheringwaves.kurogames.com/
-        archive_url: https://web.archive.org/web/20240601000000/https://wutheringwaves.kurogames.com/
+        archive_url: https://web.archive.org/web/20261109120009/https://wutheringwaves.kurogames.com/
         quote: "La puissance accumulée via le gacha sert exclusivement à franchir les paliers de la Tour de l'Adversité (PvE) sans impact compétitif direct sur d'autres joueurs."
   - id: wuthering-waves:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -100,7 +100,7 @@ observations:
     statement: "Système de Plaques d'ondes (Waveplates / endurance) plafonné à 240 unités, limitant le nombre de donjons et de boss récoltables par jour."
     evidence:
       - source_url: https://wutheringwaves.kurogames.com/
-        archive_url: https://web.archive.org/web/20240601000000/https://wutheringwaves.kurogames.com/
+        archive_url: https://web.archive.org/web/20261109120009/https://wutheringwaves.kurogames.com/
         quote: "Les matériaux d'élévation et d'expérience nécessitent la dépense de Waveplates régénérées au rythme de 1 unité toutes les 6 minutes, avec option de recharge payante via des Astrites."
   - id: wuthering-waves:obs-anti-triche-noyau-01
     author: savoirnexus-editorial

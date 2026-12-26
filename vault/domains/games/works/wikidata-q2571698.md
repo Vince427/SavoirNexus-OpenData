@@ -9,6 +9,9 @@ genres: [mmo, shooter]
 game_modes: [multiplayer, co-op]
 genres_source: ["first-person shooter", "massively multiplayer online game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q2571698
 published_by: /domains/games/orgs/strategy-first
 metadata_provenance: "Wikidata (CC0)"

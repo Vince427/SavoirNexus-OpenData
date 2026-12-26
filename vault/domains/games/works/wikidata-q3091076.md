@@ -8,6 +8,10 @@ platforms_source: ["DOS", "ZX Spectrum", "Commodore 64", "Sega Genesis"]
 genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3091076
 published_by: /domains/games/orgs/sega
 developer: "Sega"

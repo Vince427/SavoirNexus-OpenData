@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Mode Hockey Ultimate Team (HUT) avec packs de cartes de joueurs aléatoires achetables en argent réel et boosts d'attributs payants en multijoueur (EASHL)."
     evidence:
-      - source_url: http://www.easports.com/nhl
-        archive_url: https://web.archive.org/web/20261224000000/http://www.easports.com/nhl
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q13462549 (NHL 14) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec packs de cartes de joueurs aléatoires achetables en argent réel et boosts d'attributs payants en multijoueur (EASHL)."
   - id: wikidata-q13462549:obs-monnaie-intermediaire-01
     author: audit-stream-5-strategy-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Mode Hockey Ultimate Team (HUT) avec packs de cartes de joueurs aléatoires achetables en argent réel et boosts d'attributs payants en multijoueur (EASHL)."
     evidence:
-      - source_url: http://www.easports.com/nhl
-        archive_url: https://web.archive.org/web/20261224000000/http://www.easports.com/nhl
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q13462549 (NHL 14) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec packs de cartes de joueurs aléatoires achetables en argent réel et boosts d'attributs payants en multijoueur (EASHL)."
   - id: wikidata-q13462549:obs-passe-saisonnier-expirant-01
     author: audit-stream-5-strategy-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: http://www.easports.com/nhl
-        archive_url: https://web.archive.org/web/20261224000000/http://www.easports.com/nhl
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q13462549 (NHL 14) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q13462549:obs-fausse-urgence-01
     author: audit-stream-5-strategy-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: http://www.easports.com/nhl
-        archive_url: https://web.archive.org/web/20261224000000/http://www.easports.com/nhl
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q13462549 (NHL 14) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q13462549:obs-avantage-competitif-payant-01
     author: audit-stream-5-strategy-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode Hockey Ultimate Team (HUT) avec packs de cartes de joueurs aléatoires achetables en argent réel et boosts d'attributs payants en multijoueur (EASHL)."
     evidence:
-      - source_url: http://www.easports.com/nhl
-        archive_url: https://web.archive.org/web/20261224000000/http://www.easports.com/nhl
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q13462549 (NHL 14) [OBSERVED] : Mode Hockey Ultimate Team (HUT) avec packs de cartes de joueurs aléatoires achetables en argent réel et boosts d'attributs payants en multijoueur (EASHL)."
   - id: wikidata-q13462549:obs-systeme-energie-01
     author: audit-stream-5-strategy-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: http://www.easports.com/nhl
-        archive_url: https://web.archive.org/web/20261224000000/http://www.easports.com/nhl
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q13462549 (NHL 14) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q13462549:obs-paquet-force-01
     author: savoirnexus-editorial
@@ -113,8 +113,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Les Points NHL de NHL 14 sont vendus en lots forfaitaires décalés des dépenses unitaires en mode HUT."
     evidence:
-      - source_url: http://www.easports.com/nhl
-        archive_url: https://web.archive.org/web/20261224000000/http://www.easports.com/nhl
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q13462549 (NHL 14) : Les Points NHL de NHL 14 sont vendus en lots forfaitaires décalés des dépenses unitaires en mode HUT."
   - id: wikidata-q13462549:obs-probabilites-opaques-01
     author: savoirnexus-editorial
@@ -127,8 +127,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "NHL 14 vendait des packs Hockey Ultimate Team sans communiquer les taux de tirage."
     evidence:
-      - source_url: http://www.easports.com/nhl
-        archive_url: https://web.archive.org/web/20261224000000/http://www.easports.com/nhl
+      - source_url: https://www.easports.com/nhl
+        archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/nhl
         quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q13462549 (NHL 14) : NHL 14 vendait des packs Hockey Ultimate Team sans communiquer les taux de tirage."
 ---
 

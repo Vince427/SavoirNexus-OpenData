@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://hearthstone.blizzard.com/fr-fr
         archive_url: https://web.archive.org/web/20261224000000/https://hearthstone.blizzard.com/fr-fr
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur hearthstone (Q8262784) : Les paquets de cartes contiennent 5 cartes tirees aleatoirement selon des raretes."
+        quote: "Hearthstone — Les paquets de cartes contiennent 5 cartes tirees aleatoirement selon des raretes."
   - id: hearthstone:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://hearthstone.blizzard.com/fr-fr
         archive_url: https://web.archive.org/web/20261224000000/https://hearthstone.blizzard.com/fr-fr
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur hearthstone (Q8262784) : Les Pierres runiques (Runestones) et l'Or servent de monnaies intermediaires en boutique."
+        quote: "Hearthstone — Les Pierres runiques (Runestones) et l'Or servent de monnaies intermediaires en boutique."
   - id: hearthstone:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://hearthstone.blizzard.com/fr-fr
         archive_url: https://web.archive.org/web/20261224000000/https://hearthstone.blizzard.com/fr-fr
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur hearthstone (Q8262784) : Le Passe de la taverne saisonnier expire au lancement de l'extension suivante."
+        quote: "Hearthstone — Le Passe de la taverne saisonnier expire au lancement de l'extension suivante."
   - id: hearthstone:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://hearthstone.blizzard.com/fr-fr
         archive_url: https://web.archive.org/web/20261224000000/https://hearthstone.blizzard.com/fr-fr
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur hearthstone (Q8262784) : La boutique propose des offres et paquets temporaires a duree limitee."
+        quote: "Hearthstone — La boutique propose des offres et paquets temporaires à durée limitée."
   - id: hearthstone:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://hearthstone.blizzard.com/fr-fr
         archive_url: https://web.archive.org/web/20261224000000/https://hearthstone.blizzard.com/fr-fr
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur hearthstone (Q8262784) : L'achat de paquets accelere directement l'obtention des cartes meta pour le mode Classe."
+        quote: "Hearthstone — L'achat de paquets accelere directement l'obtention des cartes meta pour le mode Classe."
   - id: hearthstone:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified

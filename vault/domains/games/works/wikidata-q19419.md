@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1342630/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1342630/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q19419 : présence de boîtes aléatoires payantes dans l'Item Shop de Rappelz."
+        quote: "Présence de boîtes aléatoires payantes dans l'Item Shop de Rappelz."
   - id: wikidata-q19419:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1342630/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1342630/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q19419 : conversion en gPotato/Wcoin requise pour tout achat en boutique."
+        quote: "Rappelz — Conversion en gPotato/Wcoin requise pour tout achat en boutique."
   - id: wikidata-q19419:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1342630/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1342630/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q19419 : rotation d'offres temporaires et durée bornée des passes en boutique."
+        quote: "Rappelz — Rotation d'offres temporaires et durée bornée des passes en boutique."
   - id: wikidata-q19419:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -84,7 +84,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1342630/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1342630/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q19419 : impact direct des objets Cash Shop sur la puissance et la survie de l'équipement."
+        quote: "Rappelz — Impact direct des objets Cash Shop sur la puissance et la survie de l'équipement."
   - id: wikidata-q19419:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -98,7 +98,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1342630/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1342630/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q19419 : frein d'endurance monétisé via Stamina Savers et régénération premium."
+        quote: "Rappelz — Frein d'endurance monétisé via Stamina Savers et régénération premium."
   - id: wikidata-q19419:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
     status: verified

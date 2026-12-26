@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "fantasy video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "War1gus"
+preservation_engine_url: https://github.com/Wargus/war1gus
+classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 wikidata_id: Q207885
 published_by: /domains/games/orgs/blizzard-entertainment
 developer: "Blizzard Entertainment"

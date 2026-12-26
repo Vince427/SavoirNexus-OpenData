@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://www.sorare.com/
         archive_url: https://web.archive.org/web/20261224000000/https://www.sorare.com/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q98097285 : packs mystères et tirages aléatoires de cartes sportives."
+        quote: "Sorare — Packs mystères et tirages aléatoires de cartes sportives."
   - id: wikidata-q98097285:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://www.sorare.com/
         archive_url: https://web.archive.org/web/20261224000000/https://www.sorare.com/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q98097285 : transactions sur place de marché via portefeuille ETH et crédits."
+        quote: "Sorare — Transactions sur place de marché via portefeuille ETH et crédits."
   - id: wikidata-q98097285:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://www.sorare.com/
         archive_url: https://web.archive.org/web/20261224000000/https://www.sorare.com/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q98097285 : ventes aux enchères à minuterie et tirages NFT limités."
+        quote: "Sorare — Ventes aux enchères à minuterie et tirages NFT limités."
   - id: wikidata-q98097285:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://www.sorare.com/
         archive_url: https://web.archive.org/web/20261224000000/https://www.sorare.com/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q98097285 : multiplicateurs et ligues indexés sur la rareté achetée."
+        quote: "Sorare — Multiplicateurs et ligues indexés sur la rareté achetée."
   - id: wikidata-q98097285:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

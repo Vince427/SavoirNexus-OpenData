@@ -9,6 +9,9 @@ genres: [shooter]
 game_modes: [multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: servers-closed
+modern_availability: delisted-orphan
 wikidata_id: Q766232
 published_by: /domains/games/orgs/bandai-namco
 developer: "Valve Corporation"

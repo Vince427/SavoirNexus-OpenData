@@ -9,6 +9,10 @@ genres: [puzzle, strategy]
 game_modes: [single-player]
 genres_source: ["puzzle video game", "strategy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q2736882
 published_by: /domains/games/orgs/empire-interactive
 metadata_provenance: "Wikidata (CC0)"

@@ -8,6 +8,10 @@ platforms_source: ["Commodore VIC-20", "MSX", "Atari 5200", "SG-1000", "mobile g
 genres: [action, platformer, puzzle]
 genres_source: ["puzzle video game", "platformer", "action puzzle video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1565343
 developer: "Atari"
 metadata_provenance: "Wikidata (CC0)"

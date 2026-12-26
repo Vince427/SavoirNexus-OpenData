@@ -8,6 +8,10 @@ platforms_source: ["Microsoft Windows"]
 genres: [adventure]
 genres_source: ["hentai", "visual novel", "eroge", "fantasy anime and manga", "fantasy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1065959
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-12-22

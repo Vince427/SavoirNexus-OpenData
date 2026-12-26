@@ -9,6 +9,12 @@ genres: [puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: modern-storefront
+preservation_engine: "OpenSupaplex"
+preservation_engine_url: https://github.com/sergiou87/open-supaplex
+classic_traits: [complete-on-disc]
 wikidata_id: Q902612
 developer: "Think!Ware Development"
 metadata_provenance: "Wikidata (CC0)"

@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: http://www.ea.com/need-for-speed-prostreet
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/need-for-speed-prostreet
+      - source_url: https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q663665 (Need for Speed: ProStreet) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q663665:obs-monnaie-intermediaire-01
     author: audit-stream-2-rpg-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: http://www.ea.com/need-for-speed-prostreet
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/need-for-speed-prostreet
+      - source_url: https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q663665 (Need for Speed: ProStreet) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q663665:obs-passe-saisonnier-expirant-01
     author: audit-stream-2-rpg-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: http://www.ea.com/need-for-speed-prostreet
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/need-for-speed-prostreet
+      - source_url: https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q663665 (Need for Speed: ProStreet) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q663665:obs-fausse-urgence-01
     author: audit-stream-2-rpg-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: http://www.ea.com/need-for-speed-prostreet
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/need-for-speed-prostreet
+      - source_url: https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q663665 (Need for Speed: ProStreet) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q663665:obs-avantage-competitif-payant-01
     author: audit-stream-2-rpg-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Vente en argent réel (Xbox Live Marketplace / PSN) de packs 'Unlock All Things', de voitures de niveau 3 et d'améliorations de performance utilisables immédiatement en multijoueur."
     evidence:
-      - source_url: http://www.ea.com/need-for-speed-prostreet
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/need-for-speed-prostreet
+      - source_url: https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q663665 (Need for Speed: ProStreet) [OBSERVED] : Vente en argent réel (Xbox Live Marketplace / PSN) de packs 'Unlock All Things', de voitures de niveau 3 et d'améliorations de performance utilisables immédiatement en multijoueur."
   - id: wikidata-q663665:obs-systeme-energie-01
     author: audit-stream-2-rpg-b2
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: http://www.ea.com/need-for-speed-prostreet
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/need-for-speed-prostreet
+      - source_url: https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Need_for_Speed:_ProStreet
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q663665 (Need for Speed: ProStreet) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
 ---
 

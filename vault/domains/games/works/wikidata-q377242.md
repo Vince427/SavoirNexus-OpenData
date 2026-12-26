@@ -9,6 +9,10 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "stealth game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, gog-preservation-program, legacy-drm-starforce-securom]
 wikidata_id: Q377242
 published_by: /domains/games/orgs/ubisoft
 developer: "Ubisoft Montreal"

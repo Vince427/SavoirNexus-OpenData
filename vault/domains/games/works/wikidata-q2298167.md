@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucune mecanique de coffre aleatoire, de tirage gacha ou de pochette surprise payante n'est observee sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: http://www.godofwar.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.godofwar.com
+      - source_url: https://www.godofwar.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.godofwar.com
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2298167 (God of War: Ascension) [NOT_OBSERVED] : critere coffre-aleatoire non observe (modele a achat (premium))."
   - id: wikidata-q2298167:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de devise virtuelle intermediaire payante dissociee de la valeur monetaire reelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: http://www.godofwar.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.godofwar.com
+      - source_url: https://www.godofwar.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.godofwar.com
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2298167 (God of War: Ascension) [NOT_OBSERVED] : critere monnaie-intermediaire non observe (modele a achat (premium))."
   - id: wikidata-q2298167:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: http://www.godofwar.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.godofwar.com
+      - source_url: https://www.godofwar.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.godofwar.com
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2298167 (God of War: Ascension) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele a achat (premium))."
   - id: wikidata-q2298167:obs-fausse-urgence-01
     author: audit-stream-4-indie-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele a achat (premium))."
     evidence:
-      - source_url: http://www.godofwar.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.godofwar.com
+      - source_url: https://www.godofwar.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.godofwar.com
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2298167 (God of War: Ascension) [NOT_OBSERVED] : critere fausse-urgence non observe (modele a achat (premium))."
   - id: wikidata-q2298167:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Mode multijoueur en ligne avec vente d'armes, d'armures à statistiques et de boosters d'XP payants."
     evidence:
-      - source_url: http://www.godofwar.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.godofwar.com
+      - source_url: https://www.godofwar.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.godofwar.com
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2298167 (God of War: Ascension) [OBSERVED] : Mode multijoueur en ligne avec vente d'armes, d'armures à statistiques et de boosters d'XP payants."
   - id: wikidata-q2298167:obs-systeme-energie-01
     author: audit-stream-4-indie-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele a achat (premium))."
     evidence:
-      - source_url: http://www.godofwar.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.godofwar.com
+      - source_url: https://www.godofwar.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.godofwar.com
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2298167 (God of War: Ascension) [NOT_OBSERVED] : critere systeme-energie non observe (modele a achat (premium))."
   - id: wikidata-q2298167:obs-violence-graphique-01
     author: savoirnexus-editorial
@@ -113,8 +113,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "God of War: Ascension (PEGI 18 / ESRB M, Blood and Gore) présente des exécutions mythologiques très sanglantes et mutilations explicites."
     evidence:
-      - source_url: http://www.godofwar.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.godofwar.com
+      - source_url: https://www.godofwar.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.godofwar.com
         quote: "Audit Palier 2-3 [violence-graphique -> observed] sur wikidata-q2298167 (God of War: Ascension) : God of War: Ascension (PEGI 18 / ESRB M, Blood and Gore) présente des exécutions mythologiques très sanglantes et mutilations explicites."
 ---
 

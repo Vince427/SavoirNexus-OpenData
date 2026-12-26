@@ -8,6 +8,10 @@ genres: [action, rpg]
 game_modes: [single-player]
 genres_source: ["tactical role-playing game", "action role-playing game", "crossover fiction"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q2375548
 published_by: /domains/games/orgs/bandai-namco
 developer: "Monolith Soft Inc."

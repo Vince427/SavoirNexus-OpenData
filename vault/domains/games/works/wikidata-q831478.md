@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["space flight simulation game", "space combat simulation game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q831478
 published_by: /domains/games/orgs/activision
 developer: "Totally Games"

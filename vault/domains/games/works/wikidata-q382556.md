@@ -6,6 +6,10 @@ lang: fr
 platforms: [pc]
 genres: [shooter]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q382556
 published_by: /domains/games/orgs/ubisoft
 developer: "Ubisoft"

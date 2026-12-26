@@ -8,6 +8,10 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["biological simulation video game", "virtual pet video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q7440692
 published_by: /domains/games/orgs/sega
 developer: "Vivarium Inc."

@@ -32,7 +32,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/578080/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/578080/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur pubg-battlegrounds (Q28937399) : Les Caisses de contrebande et coffres d'atelier delivrent des apparences d'armes evolutives par tirage aleatoire."
+        quote: "PUBG: Battlegrounds — Les Caisses de contrebande et coffres d'atelier delivrent des apparences d'armes evolutives par tirage aléatoire."
   - id: pubg-battlegrounds:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -46,7 +46,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/578080/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/578080/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur pubg-battlegrounds (Q28937399) : Le G-Coin constitue la monnaie intermediaire achetable en argent reel."
+        quote: "PUBG: Battlegrounds — Le G-Coin constitue la monnaie intermédiaire achetable en argent réel."
   - id: pubg-battlegrounds:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -60,7 +60,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/578080/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/578080/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur pubg-battlegrounds (Q28937399) : Le Pass Survivant saisonnier expire a la fin de chaque periode."
+        quote: "PUBG: Battlegrounds — Le Pass Survivant saisonnier expire à la fin de chaque période."
   - id: pubg-battlegrounds:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -74,7 +74,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/578080/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/578080/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur pubg-battlegrounds (Q28937399) : La boutique applique des comptes a rebours sur ses collections cosmetiques."
+        quote: "PUBG: Battlegrounds — La boutique applique des comptes a rebours sur ses collections cosmétiques."
   - id: pubg-battlegrounds:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

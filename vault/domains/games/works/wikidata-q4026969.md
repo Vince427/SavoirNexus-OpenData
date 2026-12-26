@@ -7,6 +7,9 @@ platforms: [pc]
 genres: [platformer]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q4026969
 developer: "Daisuke Amaya"
 metadata_provenance: "Wikidata (CC0)"

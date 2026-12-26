@@ -9,6 +9,10 @@ genres: [action, rpg]
 game_modes: [single-player]
 genres_source: ["maze video game", "action role-playing game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q5231241
 published_by: /domains/games/orgs/bandai-namco
 developer: "Namco"

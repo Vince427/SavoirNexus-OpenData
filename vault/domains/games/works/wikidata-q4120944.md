@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.imangi.templerun2
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.imangi.templerun2
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q4120944 : monnaie premium Gems vendue en paquets dans la boutique mobile."
+        quote: "Temple Run 2 — Monnaie premium Gems vendue en paquets dans la boutique mobile."
   - id: wikidata-q4120944:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.imangi.templerun2
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.imangi.templerun2
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q4120944 : défis mondiaux temporaires et personnages saisonniers limités dans le temps."
+        quote: "Temple Run 2 — Défis mondiaux temporaires et personnages saisonniers limités dans le temps."
   - id: wikidata-q4120944:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

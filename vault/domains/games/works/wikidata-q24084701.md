@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/454650/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q24084701 : distributeurs gacha de figurines Hero Colosseum alimentés par TP Medals."
+        quote: "Dragon Ball Xenoverse 2 — Distributeurs gacha de figurines Hero Colosseum alimentés par TP Medals."
   - id: wikidata-q24084701:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/454650/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q24084701 : achat direct de TP Medals puis STP Medals en boutique numérique."
+        quote: "Dragon Ball Xenoverse 2 — Achat direct de TP Medals puis STP Medals en boutique numérique."
   - id: wikidata-q24084701:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -86,7 +86,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/454650/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/454650/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q24084701 : tirages de figurines méta PvP et achats de niveaux financés par TP/STP Medals."
+        quote: "Dragon Ball Xenoverse 2 — Tirages de figurines méta PvP et achats de niveaux financés par TP/STP Medals."
   - id: wikidata-q24084701:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

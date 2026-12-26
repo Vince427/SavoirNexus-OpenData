@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1025580/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1025580/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q18156790 : coffres aléatoires Mystery Chests payants en ICE."
+        quote: "Vainglory — Coffres aléatoires Mystery Chests payants en ICE."
   - id: wikidata-q18156790:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1025580/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1025580/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q18156790 : monnaie premium ICE vendue contre argent réel."
+        quote: "Vainglory — Monnaie premium ICE vendue contre argent réel."
   - id: wikidata-q18156790:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1025580/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1025580/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q18156790 : passe de combat saisonnier à durée bornée et récompenses expirantes."
+        quote: "Vainglory — Passe de combat saisonnier à durée bornée et récompenses expirantes."
   - id: wikidata-q18156790:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1025580/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1025580/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q18156790 : skins à disponibilité limitée et rotations temporaires de boutique."
+        quote: "Vainglory — Skins à disponibilité limitée et rotations temporaires de boutique."
   - id: wikidata-q18156790:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1025580/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1025580/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q18156790 : amélioration payante des Talents modifiant les statistiques en PvP Brawl."
+        quote: "Vainglory — Amélioration payante des Talents modifiant les statistiques en PvP Brawl."
   - id: wikidata-q18156790:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

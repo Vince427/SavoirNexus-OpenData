@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["business simulation game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2143206
 developer: "Ascaron"
 metadata_provenance: "Wikidata (CC0)"

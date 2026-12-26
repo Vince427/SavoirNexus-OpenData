@@ -9,6 +9,10 @@ genres: [platformer, shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter", "platformer"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3392005
 published_by: /domains/games/orgs/data-east
 developer: "Ocean Software"

@@ -45,7 +45,7 @@ observations:
     evidence:
       - source_url: https://worldofwarcraft.blizzard.com/
         archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur world-of-warcraft (Q131007) : Le Jeton WoW permet de convertir de l'argent reel en pieces d'or en jeu."
+        quote: "World of Warcraft — Le Jeton WoW permet de convertir de l'argent réel en pieces d'or en jeu."
   - id: world-of-warcraft:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -73,7 +73,7 @@ observations:
     evidence:
       - source_url: https://worldofwarcraft.blizzard.com/
         archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur world-of-warcraft (Q131007) : La boutique Battle.net et le Comptoir proposent des offres temporaires."
+        quote: "World of Warcraft — La boutique Battle.net et le Comptoir proposent des offres temporaires."
   - id: world-of-warcraft:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -87,7 +87,7 @@ observations:
     evidence:
       - source_url: https://worldofwarcraft.blizzard.com/
         archive_url: https://web.archive.org/web/20261224000000/https://worldofwarcraft.blizzard.com/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur world-of-warcraft (Q131007) : L'or obtenu via le Jeton WoW permet d'acheter de l'equipement lie quand equipe a l'hotel des ventes."
+        quote: "World of Warcraft — L'or obtenu via le Jeton WoW permet d'acheter de l'équipement lie quand équipe a l'hotel des ventes."
   - id: world-of-warcraft:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified

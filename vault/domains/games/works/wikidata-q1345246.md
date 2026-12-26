@@ -9,6 +9,9 @@ genres: [mmo, rpg, shooter]
 game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game", "first-person shooter"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q1345246
 developer: "MindArk"
 metadata_provenance: "Wikidata (CC0)"

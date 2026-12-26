@@ -9,6 +9,9 @@ genres: [mmo]
 game_modes: [multiplayer]
 genres_source: ["massively multiplayer online game", "virtual world", "erotic video game", "massively multiplayer online social game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q106827
 developer: "Linden Lab"
 metadata_provenance: "Wikidata (CC0)"

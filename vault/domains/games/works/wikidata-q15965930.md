@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://www.takaratomy-arts.co.jp/sp/specials/pripara/
         archive_url: https://web.archive.org/web/20261224000000/https://www.takaratomy-arts.co.jp/sp/specials/pripara/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q15965930 : tirages aléatoires payants de PriTickets imprimés à la borne d'arcade."
+        quote: "PriPara — Tirages aléatoires payants de PriTickets imprimés à la borne d'arcade."
   - id: wikidata-q15965930:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: not_observed

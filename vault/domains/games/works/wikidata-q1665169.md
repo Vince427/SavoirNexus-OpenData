@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["science fiction video game", "shoot 'em up"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1665169
 published_by: /domains/games/orgs/hewson-consultants
 developer: "Andrew Braybrook"

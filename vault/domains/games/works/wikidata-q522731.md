@@ -9,6 +9,9 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["strategy video game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
 wikidata_id: Q522731
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-12-30

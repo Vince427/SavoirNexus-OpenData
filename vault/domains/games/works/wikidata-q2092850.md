@@ -9,6 +9,10 @@ genres: [racing]
 game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q2092850
 published_by: /domains/games/orgs/virgin-interactive
 developer: "Milestone S.r.l."

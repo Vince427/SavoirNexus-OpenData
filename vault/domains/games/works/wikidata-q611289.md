@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player, multiplayer]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q611289
 developer: "Nichibutsu, Jorudan"
 metadata_provenance: "Wikidata (CC0)"

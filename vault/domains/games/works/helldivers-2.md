@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/553850/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/553850/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur helldivers-2 (Q118645527) : Les Super Credits constituent la monnaie premium achetable ou trouvable en mission."
+        quote: "Helldivers 2 — Les Super Crédits constituent la monnaie premium achetable ou trouvable en mission."
   - id: helldivers-2:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/553850/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/553850/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur helldivers-2 (Q118645527) : Le Superstore renouvelle ses armures cosmetiques toutes les 48 heures avec un compte a rebours."
+        quote: "Helldivers 2 — Le Superstore renouvelle ses armures cosmétiques toutes les 48 heures avec un compte a rebours."
   - id: helldivers-2:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

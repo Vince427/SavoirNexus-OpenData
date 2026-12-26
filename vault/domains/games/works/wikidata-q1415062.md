@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "real-time tactics", "turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q1415062
 published_by: /domains/games/orgs/activision
 developer: "Creative Assembly"

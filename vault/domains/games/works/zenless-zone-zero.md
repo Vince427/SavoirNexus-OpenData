@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/4162040/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur zenless-zone-zero (Q111983519) : La Recherche de signal fonctionne par tirage gacha aleatoire pour les Agents et Moteurs-Ampli."
+        quote: "Zenless Zone Zero — La Recherche de signal fonctionne par tirage gacha aléatoire pour les Agents et Moteurs-Ampli."
   - id: zenless-zone-zero:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/4162040/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur zenless-zone-zero (Q111983519) : Les Monochromes et Polychromes constituent les monnaies intermediaires d'invocation."
+        quote: "Zenless Zone Zero — Les Monochromes et Polychromes constituent les monnaies intermediaires d'invocation."
   - id: zenless-zone-zero:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -58,7 +58,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/4162040/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur zenless-zone-zero (Q111983519) : Le Financement de la Nouvelle-Eridu est un passe saisonnier expirant a chaque mise a jour."
+        quote: "Zenless Zone Zero — Le Financement de la Nouvelle-Eridu est un passe saisonnier expirant a chaque mise a jour."
   - id: zenless-zone-zero:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/4162040/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur zenless-zone-zero (Q111983519) : Les bannieres d'Agents exclusifs ne sont disponibles que pendant trois semaines."
+        quote: "Zenless Zone Zero — Les bannieres d'Agents exclusifs ne sont disponibles que pendant trois semaines."
   - id: zenless-zone-zero:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/4162040/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/4162040/
-        quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur zenless-zone-zero (Q111983519) : La Charge de batterie plafonnee a 240 limite le nombre de combats d'entrainement quotidiens."
+        quote: "Zenless Zone Zero — La Charge de batterie plafonnee a 240 limite le nombre de combats d'entrainement quotidiens."
   - id: zenless-zone-zero:obs-paquet-force-01
     author: savoirnexus-audit
     status: verified

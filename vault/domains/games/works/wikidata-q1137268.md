@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [single-player, multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 wikidata_id: Q1137268
 published_by: /domains/games/orgs/snk
 developer: "SNK, Sega"

@@ -9,6 +9,10 @@ genres: [puzzle]
 game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q71910
 developer: "Alexey Pajitnov, Vladimir Pokhilko, Vadim Gerasimov"
 metadata_provenance: "Wikidata (CC0)"

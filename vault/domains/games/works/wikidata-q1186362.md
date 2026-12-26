@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMO spatial F2P (Bigpoint) utilisant des Cubits (monnaie payante) permettant d'acheter munitions supérieures, améliorations de vaisseaux, boosters et coffres en PvP."
     evidence:
-      - source_url: http://battlestar-galactica.bigpoint.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://battlestar-galactica.bigpoint.com/
+      - source_url: https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q1186362 (Battlestar Galactica Online) [OBSERVED] : MMO spatial F2P (Bigpoint) utilisant des Cubits (monnaie payante) permettant d'acheter munitions supérieures, améliorations de vaisseaux, boosters et coffres en PvP."
   - id: wikidata-q1186362:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMO spatial F2P (Bigpoint) utilisant des Cubits (monnaie payante) permettant d'acheter munitions supérieures, améliorations de vaisseaux, boosters et coffres en PvP."
     evidence:
-      - source_url: http://battlestar-galactica.bigpoint.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://battlestar-galactica.bigpoint.com/
+      - source_url: https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q1186362 (Battlestar Galactica Online) [OBSERVED] : MMO spatial F2P (Bigpoint) utilisant des Cubits (monnaie payante) permettant d'acheter munitions supérieures, améliorations de vaisseaux, boosters et coffres en PvP."
   - id: wikidata-q1186362:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://battlestar-galactica.bigpoint.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://battlestar-galactica.bigpoint.com/
+      - source_url: https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q1186362 (Battlestar Galactica Online) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q1186362:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMO spatial F2P (Bigpoint) utilisant des Cubits (monnaie payante) permettant d'acheter munitions supérieures, améliorations de vaisseaux, boosters et coffres en PvP."
     evidence:
-      - source_url: http://battlestar-galactica.bigpoint.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://battlestar-galactica.bigpoint.com/
+      - source_url: https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q1186362 (Battlestar Galactica Online) [OBSERVED] : MMO spatial F2P (Bigpoint) utilisant des Cubits (monnaie payante) permettant d'acheter munitions supérieures, améliorations de vaisseaux, boosters et coffres en PvP."
   - id: wikidata-q1186362:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMO spatial F2P (Bigpoint) utilisant des Cubits (monnaie payante) permettant d'acheter munitions supérieures, améliorations de vaisseaux, boosters et coffres en PvP."
     evidence:
-      - source_url: http://battlestar-galactica.bigpoint.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://battlestar-galactica.bigpoint.com/
+      - source_url: https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q1186362 (Battlestar Galactica Online) [OBSERVED] : MMO spatial F2P (Bigpoint) utilisant des Cubits (monnaie payante) permettant d'acheter munitions supérieures, améliorations de vaisseaux, boosters et coffres en PvP."
   - id: wikidata-q1186362:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: http://battlestar-galactica.bigpoint.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://battlestar-galactica.bigpoint.com/
+      - source_url: https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Battlestar_Galactica_Online
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q1186362 (Battlestar Galactica Online) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

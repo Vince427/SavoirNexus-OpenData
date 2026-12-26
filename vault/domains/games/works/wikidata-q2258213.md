@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [fighting]
 genres_source: ["3D fighting game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q2258213
 published_by: /domains/games/orgs/sega
 developer: "Sega AM2"

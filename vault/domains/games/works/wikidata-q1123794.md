@@ -9,6 +9,12 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "OpenLara"
+preservation_engine_url: https://github.com/XProger/OpenLara
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q1123794
 published_by: /domains/games/orgs/eidos-interactive-corp
 developer: "Core Design"

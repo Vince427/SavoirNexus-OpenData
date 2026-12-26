@@ -9,6 +9,12 @@ genres: [rpg]
 game_modes: [single-player]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "Jagged Alliance 2 Stracciatella"
+preservation_engine_url: https://ja2-stracciatella.github.io/
+classic_traits: [complete-on-disc, lan-native, gog-preservation-program]
 wikidata_id: Q2996015
 developer: "Sir-Tech"
 metadata_provenance: "Wikidata (CC0)"

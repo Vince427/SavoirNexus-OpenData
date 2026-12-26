@@ -8,6 +8,10 @@ platforms_source: ["Atari ST", "Amstrad CPC", "Atari 7800", "Atari 5200", "SAM C
 genres: [puzzle]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q677764
 published_by: /domains/games/orgs/atari
 developer: "Atari Games"

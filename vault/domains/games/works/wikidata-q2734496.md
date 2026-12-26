@@ -9,6 +9,10 @@ genres: [action]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q2734496
 published_by: /domains/games/orgs/take-two
 developer: "2K Czech"

@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/319730/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/319730/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q484072 : mécanique aléatoire emblématique des Lyndon Boxes en boutique Cash."
+        quote: "Granado Espada — Mécanique aléatoire emblématique des Lyndon Boxes en boutique Cash."
   - id: wikidata-q484072:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/319730/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/319730/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q484072 : boutique d'objets structurée autour d'une devise virtuelle payante."
+        quote: "Granado Espada — Boutique d'objets structurée autour d'une devise virtuelle payante."
   - id: wikidata-q484072:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/319730/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/319730/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q484072 : rotations temporaires créant une rareté artificielle des personnages méta."
+        quote: "Granado Espada — Rotations temporaires créant une rareté artificielle des personnages méta."
   - id: wikidata-q484072:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/319730/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/319730/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q484072 : écart direct de puissance en PvP lié aux tirages et stabilisateurs payants."
+        quote: "Granado Espada — Écart direct de puissance en PvP lié aux tirages et stabilisateurs payants."
   - id: wikidata-q484072:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

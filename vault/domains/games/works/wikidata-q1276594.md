@@ -8,6 +8,10 @@ platforms_source: ["Atari ST", "Amstrad CPC", "Game Boy", "Commodore 64", "DOS",
 genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q1276594
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

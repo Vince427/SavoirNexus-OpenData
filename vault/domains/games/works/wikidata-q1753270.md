@@ -9,6 +9,9 @@ genres: [mmo, rpg]
 game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game", "fantasy video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q1753270
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-01

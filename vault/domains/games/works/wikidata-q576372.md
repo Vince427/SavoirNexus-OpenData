@@ -9,6 +9,11 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["train simulator"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "OpenBVE"
+preservation_engine_url: https://openbve-project.net/
 wikidata_id: Q576372
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-01-01

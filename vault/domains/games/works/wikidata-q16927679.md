@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu d'enquête F2P (Facebook/mobile) reposant sur une jauge d'Énergie stricte, des Pièces/Cash payants pour passer les minuteries d'autopsie, des boosters de score et des packs d'autocollants aléatoires."
     evidence:
-      - source_url: http://criminalcase.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://criminalcase.com/
+      - source_url: https://criminalcase.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://criminalcase.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q16927679 (Criminal Case) [OBSERVED] : Jeu d'enquête F2P (Facebook/mobile) reposant sur une jauge d'Énergie stricte, des Pièces/Cash payants pour passer les minuteries d'autopsie, des boosters de score et des packs d'autocollants aléatoires."
   - id: wikidata-q16927679:obs-monnaie-intermediaire-01
     author: audit-stream-8-sandbox-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu d'enquête F2P (Facebook/mobile) reposant sur une jauge d'Énergie stricte, des Pièces/Cash payants pour passer les minuteries d'autopsie, des boosters de score et des packs d'autocollants aléatoires."
     evidence:
-      - source_url: http://criminalcase.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://criminalcase.com/
+      - source_url: https://criminalcase.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://criminalcase.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q16927679 (Criminal Case) [OBSERVED] : Jeu d'enquête F2P (Facebook/mobile) reposant sur une jauge d'Énergie stricte, des Pièces/Cash payants pour passer les minuteries d'autopsie, des boosters de score et des packs d'autocollants aléatoires."
   - id: wikidata-q16927679:obs-passe-saisonnier-expirant-01
     author: audit-stream-8-sandbox-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://criminalcase.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://criminalcase.com/
+      - source_url: https://criminalcase.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://criminalcase.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q16927679 (Criminal Case) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q16927679:obs-fausse-urgence-01
     author: audit-stream-8-sandbox-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de boutique rotative a compte a rebours ou d'offres ephemeres induisant une fausse urgence sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://criminalcase.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://criminalcase.com/
+      - source_url: https://criminalcase.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://criminalcase.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q16927679 (Criminal Case) [NOT_OBSERVED] : critere fausse-urgence non observe (modele free-to-play)."
   - id: wikidata-q16927679:obs-avantage-competitif-payant-01
     author: audit-stream-8-sandbox-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu d'enquête F2P (Facebook/mobile) reposant sur une jauge d'Énergie stricte, des Pièces/Cash payants pour passer les minuteries d'autopsie, des boosters de score et des packs d'autocollants aléatoires."
     evidence:
-      - source_url: http://criminalcase.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://criminalcase.com/
+      - source_url: https://criminalcase.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://criminalcase.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q16927679 (Criminal Case) [OBSERVED] : Jeu d'enquête F2P (Facebook/mobile) reposant sur une jauge d'Énergie stricte, des Pièces/Cash payants pour passer les minuteries d'autopsie, des boosters de score et des packs d'autocollants aléatoires."
   - id: wikidata-q16927679:obs-systeme-energie-01
     author: audit-stream-8-sandbox-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu d'enquête F2P (Facebook/mobile) reposant sur une jauge d'Énergie stricte, des Pièces/Cash payants pour passer les minuteries d'autopsie, des boosters de score et des packs d'autocollants aléatoires."
     evidence:
-      - source_url: http://criminalcase.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://criminalcase.com/
+      - source_url: https://criminalcase.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://criminalcase.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q16927679 (Criminal Case) [OBSERVED] : Jeu d'enquête F2P (Facebook/mobile) reposant sur une jauge d'Énergie stricte, des Pièces/Cash payants pour passer les minuteries d'autopsie, des boosters de score et des packs d'autocollants aléatoires."
   - id: wikidata-q16927679:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
@@ -111,8 +111,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Criminal Case impose un bonus quotidien croissant sur 5 jours consécutifs qui repart au jour 1 après toute journée manquée."
     evidence:
-      - source_url: http://criminalcase.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://criminalcase.com/
+      - source_url: https://criminalcase.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://criminalcase.com/
         quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q16927679 (Criminal Case) : Criminal Case impose un bonus quotidien croissant sur 5 jours consécutifs qui repart au jour 1 après toute journée manquée."
   - id: wikidata-q16927679:obs-mur-de-progression-01
     author: savoirnexus-editorial
@@ -125,8 +125,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Les analyses médico-légales de Criminal Case imposent des temps d'attente de 6 à 18 heures couplés à une jauge d'énergie stricte, contournables par achat d'argent virtuel."
     evidence:
-      - source_url: http://criminalcase.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://criminalcase.com/
+      - source_url: https://criminalcase.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://criminalcase.com/
         quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q16927679 (Criminal Case) : Les analyses médico-légales de Criminal Case imposent des temps d'attente de 6 à 18 heures couplés à une jauge d'énergie stricte, contournables par achat d'argent virtuel."
   - id: wikidata-q16927679:obs-prix-barre-fictif-01
     author: savoirnexus-editorial
@@ -139,8 +139,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Les lots d'énergie et de pièces de Criminal Case affichent des étiquettes de remise permanentes."
     evidence:
-      - source_url: http://criminalcase.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://criminalcase.com/
+      - source_url: https://criminalcase.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://criminalcase.com/
         quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur wikidata-q16927679 (Criminal Case) : Les lots d'énergie et de pièces de Criminal Case affichent des étiquettes de remise permanentes."
   - id: wikidata-q16927679:obs-confirmshaming-01
     author: savoirnexus-editorial
@@ -153,8 +153,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Les dialogues de refus d'achat d'énergie dans Criminal Case mettent l'accent sur l'interruption de l'enquête avec un bouton d'achat coloré face au rejet discret."
     evidence:
-      - source_url: http://criminalcase.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://criminalcase.com/
+      - source_url: https://criminalcase.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://criminalcase.com/
         quote: "Audit Palier 2-3 [confirmshaming -> observed] sur wikidata-q16927679 (Criminal Case) : Les dialogues de refus d'achat d'énergie dans Criminal Case mettent l'accent sur l'interruption de l'enquête avec un bouton d'achat coloré face au rejet discret."
 ---
 

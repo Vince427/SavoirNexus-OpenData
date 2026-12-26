@@ -9,6 +9,9 @@ genres: [racing]
 game_modes: [single-player]
 genres_source: ["racing video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q3072372
 published_by: /domains/games/orgs/bandai-namco
 developer: "Namco"

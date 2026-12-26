@@ -6,6 +6,9 @@ lang: fr
 platforms: [arcade]
 genres: [sports]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q2804842
 published_by: /domains/games/orgs/konami
 developer: "Konami"

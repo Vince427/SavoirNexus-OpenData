@@ -9,6 +9,10 @@ genres: [shooter, simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["combat flight simulator game", "shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1122324
 developer: "Nutting Associates"
 metadata_provenance: "Wikidata (CC0)"

@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://apps.apple.com/app/id989673964
         archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id989673964
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q28360116 : loteries gacha à jetons et coffres d'événements pour skins rares."
+        quote: "Honor of Kings — Loteries gacha à jetons et coffres d'événements pour skins rares."
   - id: wikidata-q28360116:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://apps.apple.com/app/id989673964
         archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id989673964
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q28360116 : skins, passes et tirages facturés via Tokens."
+        quote: "Honor of Kings — Skins, passes et tirages facturés via Tokens."
   - id: wikidata-q28360116:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -58,7 +58,7 @@ observations:
     evidence:
       - source_url: https://apps.apple.com/app/id989673964
         archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id989673964
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q28360116 : Honor Pass saisonnier payant en Tokens."
+        quote: "Honor of Kings — Honor Pass saisonnier payant en Tokens."
   - id: wikidata-q28360116:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://apps.apple.com/app/id989673964
         archive_url: https://web.archive.org/web/20261224000000/https://apps.apple.com/app/id989673964
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q28360116 : disponibilité temporaire de skins et événements de tirage."
+        quote: "Honor of Kings — Disponibilité temporaire de skins et événements de tirage."
   - id: wikidata-q28360116:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

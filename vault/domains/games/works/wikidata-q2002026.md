@@ -9,6 +9,12 @@ genres: [action, platformer]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["side-scrolling video game", "action game", "platformer"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "Jazz2 Resurrection"
+preservation_engine_url: https://github.com/deathkiller/jazz2
+classic_traits: [complete-on-disc]
 wikidata_id: Q2002026
 published_by: /domains/games/orgs/gathering-of-developers
 developer: "Orange Games, Epic Games"

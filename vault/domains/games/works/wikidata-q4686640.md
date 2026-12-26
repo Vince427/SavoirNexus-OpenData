@@ -8,6 +8,10 @@ platforms_source: ["Nintendo Entertainment System"]
 genres: [shooter]
 genres_source: ["top-down shooter"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q4686640
 published_by: /domains/games/orgs/hudson-soft
 developer: "Hudson Soft"

@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3027795
 published_by: /domains/games/orgs/bandai-namco
 developer: "Bandai"

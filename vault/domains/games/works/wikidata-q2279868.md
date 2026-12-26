@@ -9,6 +9,9 @@ genres: [mmo]
 game_modes: [multiplayer]
 genres_source: ["massively multiplayer online game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: servers-closed
+modern_availability: delisted-orphan
 wikidata_id: Q2279868
 published_by: /domains/games/orgs/electronic-arts
 developer: "Maxis"

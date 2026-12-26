@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["fighting game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [couch-multiplayer]
 wikidata_id: Q2334340
 developer: "Marti Wong"
 metadata_provenance: "Wikidata (CC0)"

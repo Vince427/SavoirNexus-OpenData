@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["2D platform game", "video game with LGBT character"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q854479
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Entertainment Analysis & Development"

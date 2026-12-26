@@ -9,6 +9,10 @@ genres: [adventure, horror, survival]
 game_modes: [single-player]
 genres_source: ["survival horror", "psychological horror fiction", "point-and-click adventure"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q953511
 developer: "Human Entertainment"
 metadata_provenance: "Wikidata (CC0)"

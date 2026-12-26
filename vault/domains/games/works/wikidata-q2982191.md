@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Aucun coffre aléatoire payant ni tirage gacha intégré au jeu."
     evidence:
-      - source_url: http://www.ea.com/fight-night
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/fight-night
+      - source_url: https://en.wikipedia.org/wiki/Fight_Night_Champion
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fight_Night_Champion
         quote: "Relevé d'audit [coffre-aleatoire -> not_observed] sur wikidata-q2982191 : absence de mécanique de hasard payant à l'ouverture."
   - id: wikidata-q2982191:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Les packs d'XP et déblocages sont vendus directement en monnaie de boutique Xbox Live / PSN sans devise propre au jeu."
     evidence:
-      - source_url: http://www.ea.com/fight-night
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/fight-night
+      - source_url: https://en.wikipedia.org/wiki/Fight_Night_Champion
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fight_Night_Champion
         quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q2982191 : achats directs sur les stores consoles sans devise virtuelle dédiée."
   - id: wikidata-q2982191:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Aucun passe saisonnier payant à paliers expirant à échéance."
     evidence:
-      - source_url: http://www.ea.com/fight-night
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/fight-night
+      - source_url: https://en.wikipedia.org/wiki/Fight_Night_Champion
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fight_Night_Champion
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q2982191 : absence de passe de combat périodique à perte sèche."
   - id: wikidata-q2982191:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Aucune boutique rotative ni compte à rebours promotionnel artificiel en jeu."
     evidence:
-      - source_url: http://www.ea.com/fight-night
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/fight-night
+      - source_url: https://en.wikipedia.org/wiki/Fight_Night_Champion
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fight_Night_Champion
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q2982191 : absence d'offres éphémères à minuterie trompeuse."
   - id: wikidata-q2982191:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -84,9 +84,9 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Vente d'*XP Packs* et de boosts permanents d'attributs permettant aux boxeurs créés de dominer les matchs classés *Online World Championship*."
     evidence:
-      - source_url: http://www.ea.com/fight-night
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/fight-night
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q2982191 : vente directe d'XP et de statistiques exploitables en PvP classé OWC."
+      - source_url: https://en.wikipedia.org/wiki/Fight_Night_Champion
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fight_Night_Champion
+        quote: "Fight Night Champion — Vente directe d'XP et de statistiques exploitables en PvP classé OWC."
   - id: wikidata-q2982191:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Aucune jauge d'énergie ni minuterie d'attente bridant les sessions de jeu."
     evidence:
-      - source_url: http://www.ea.com/fight-night
-        archive_url: https://web.archive.org/web/20261224000000/http://www.ea.com/fight-night
+      - source_url: https://en.wikipedia.org/wiki/Fight_Night_Champion
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fight_Night_Champion
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q2982191 : accès illimité aux parties sans compteur d'endurance."
 ---
 

@@ -7,6 +7,10 @@ platforms: [nintendo-switch, pc, retro]
 genres: [adventure]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q1081894
 developer: "RDI Video Systems"
 metadata_provenance: "Wikidata (CC0)"

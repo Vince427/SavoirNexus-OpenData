@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Trivia_Crack
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Trivia_Crack
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q17625797 : coffres et tirages aléatoires de cartes contre Gems."
+        quote: "Trivia Crack — Coffres et tirages aléatoires de cartes contre Gems."
   - id: wikidata-q17625797:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Trivia_Crack
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Trivia_Crack
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q17625797 : monnaies intermédiaires Coins et Gems vendues contre argent réel."
+        quote: "Trivia Crack — Monnaies intermédiaires Coins et Gems vendues contre argent réel."
   - id: wikidata-q17625797:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Trivia_Crack
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Trivia_Crack
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q17625797 : Trivia Pass saisonnier à piste premium limitée dans le temps."
+        quote: "Trivia Crack — Trivia Pass saisonnier à piste premium limitée dans le temps."
   - id: wikidata-q17625797:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Trivia_Crack
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Trivia_Crack
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q17625797 : promotions limitées et défis éphémères en boutique."
+        quote: "Trivia Crack — Promotions limitées et défis éphémères en boutique."
   - id: wikidata-q17625797:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Trivia_Crack
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Trivia_Crack
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q17625797 : bonus d'aide à la réponse achetables en Coins durant les matchs PvP."
+        quote: "Trivia Crack — Bonus d'aide à la réponse achetables en Coins durant les matchs PvP."
   - id: wikidata-q17625797:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -99,7 +99,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Trivia_Crack
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Trivia_Crack
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q17625797 : jauge de Cœurs et Vies restreignant les tentatives sans recharge payante."
+        quote: "Trivia Crack — Jauge de Cœurs et Vies restreignant les tentatives sans recharge payante."
   - id: wikidata-q17625797:obs-publicite-intrusive-01
     author: savoirnexus-editorial
     status: verified

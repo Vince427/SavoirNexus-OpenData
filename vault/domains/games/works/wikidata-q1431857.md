@@ -8,6 +8,9 @@ platforms_source: ["arcade video game"]
 genres: [strategy]
 genres_source: ["strategy video game", "maze video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q1431857
 developer: "Kee Games"
 metadata_provenance: "Wikidata (CC0)"

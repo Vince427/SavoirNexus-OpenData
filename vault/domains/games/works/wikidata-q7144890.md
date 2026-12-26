@@ -9,6 +9,10 @@ genres: [adventure, shooter]
 game_modes: [single-player]
 genres_source: ["adventure video game", "first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q7144890
 published_by: /domains/games/orgs/bungie
 developer: "Bungie"

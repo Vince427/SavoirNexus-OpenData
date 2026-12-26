@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [shooter]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2458858
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Incognito Entertainment"

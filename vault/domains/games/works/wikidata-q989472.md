@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q989472
 published_by: /domains/games/orgs/electronic-arts
 developer: "Intelligent Games, Westwood Studios"

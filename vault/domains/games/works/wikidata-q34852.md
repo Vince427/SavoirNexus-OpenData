@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "historical video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "openage"
+preservation_engine_url: https://openage.sft.mx/
+classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 wikidata_id: Q34852
 published_by: /domains/games/orgs/xbox-game-studios
 developer: "Ensemble Studios, Hidden Path Entertainment"

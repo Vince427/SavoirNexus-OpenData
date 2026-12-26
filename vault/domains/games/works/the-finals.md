@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2073850/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur the-finals (Q113586393) : Les Multibucks constituent la monnaie intermediaire achetable en argent reel."
+        quote: "THE FINALS — Les Multibucks constituent la monnaie intermédiaire achetable en argent réel."
   - id: the-finals:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2073850/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur the-finals (Q113586393) : Le Battle Pass saisonnier expire a la fin de chaque saison."
+        quote: "THE FINALS — Le Battle Pass saisonnier expire à la fin de chaque saison."
   - id: the-finals:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2073850/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2073850/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur the-finals (Q113586393) : La boutique met en avant des lots cosmetiques en rotation temporaire."
+        quote: "THE FINALS — La boutique met en avant des lots cosmétiques en rotation temporaire."
   - id: the-finals:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

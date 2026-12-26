@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/363970/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/363970/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q20031729 : monnaie premium Rubies commercialisée sur PC, web et mobile."
+        quote: "Clicker Heroes — Monnaie premium Rubies commercialisée sur PC, web et mobile."
   - id: wikidata-q20031729:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed

@@ -9,6 +9,10 @@ genres: [action]
 game_modes: [single-player, co-op]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q965458
 published_by: /domains/games/orgs/team17
 developer: "Team17"

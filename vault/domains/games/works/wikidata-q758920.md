@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/349720/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/349720/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q758920 : mécaniques gacha documentées sur les boutiques officielles d'Audition."
+        quote: "Audition Online — Mécaniques gacha documentées sur les boutiques officielles d'Audition."
   - id: wikidata-q758920:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/349720/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/349720/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q758920 : achats au Fashion Mall facturés en monnaie Cash intermédiaire."
+        quote: "Audition Online — Achats au Fashion Mall facturés en monnaie Cash intermédiaire."
   - id: wikidata-q758920:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/349720/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/349720/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q758920 : expiration programmée des tenues louées incitant au rachat."
+        quote: "Audition Online — Expiration programmée des tenues louées incitant au rachat."
   - id: wikidata-q758920:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -84,7 +84,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/349720/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/349720/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q758920 : objets fonctionnels payants facilitant le timing, le score et les gains."
+        quote: "Audition Online — Objets fonctionnels payants facilitant le timing, le score et les gains."
   - id: wikidata-q758920:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

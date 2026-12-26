@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjafree
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjafree
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q1987120 : coffres aléatoires de fragments et objets dans l'application mobile F2P."
+        quote: "Fruit Ninja — Coffres aléatoires de fragments et objets dans l'application mobile F2P."
   - id: wikidata-q1987120:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjafree
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjafree
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q1987120 : devises virtuelles Starfruit et Golden Apples vendues en packs IAP."
+        quote: "Fruit Ninja — Devises virtuelles Starfruit et Golden Apples vendues en packs IAP."
   - id: wikidata-q1987120:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjafree
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjafree
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q1987120 : paliers premium d'Event Pass et Season Pass à durée limitée."
+        quote: "Fruit Ninja — Paliers premium d'Event Pass et Season Pass à durée limitée."
   - id: wikidata-q1987120:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjafree
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjafree
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q1987120 : offres promotionnelles temporaires et événements FOMO en boutique."
+        quote: "Fruit Ninja — Offres promotionnelles temporaires et événements FOMO en boutique."
   - id: wikidata-q1987120:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

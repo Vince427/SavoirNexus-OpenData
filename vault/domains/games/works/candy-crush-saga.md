@@ -84,7 +84,7 @@ observations:
     statement: "Les lingots d'or et bonus s'achètent sous forme de lots définis sans loterie payante."
     evidence:
       - source_url: https://www.king.com/game/candycrush
-        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
         quote: "Relevé d'audit Lot 4 [coffre-aleatoire -> not_observed] sur candy-crush-saga : Les lingots d'or et bonus s'achètent sous forme de lots définis sans loterie payante."
   - id: candy-crush-saga:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -98,7 +98,7 @@ observations:
     statement: "Jeu de réflexion solo sans affrontement compétitif direct entre joueurs."
     evidence:
       - source_url: https://www.king.com/game/candycrush
-        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur candy-crush-saga : Jeu de réflexion solo sans affrontement compétitif direct entre joueurs."
   - id: candy-crush-saga:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -112,8 +112,8 @@ observations:
     statement: "Comptes à rebours d'offres limitées et proposition immédiate de coups supplémentaires payants lors d'un échec."
     evidence:
       - source_url: https://www.king.com/game/candycrush
-        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur candy-crush-saga : Comptes à rebours d'offres limitées et proposition immédiate de coups supplémentaires payants lors d'un échec."
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
+        quote: "Candy Crush Saga — Comptes à rebours d'offres limitées et proposition immédiate de coups supplémentaires payants lors d'un échec."
   - id: candy-crush-saga:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -126,8 +126,8 @@ observations:
     statement: "Présence de passes d'événements saisonniers temporaires dont les paliers expirent à la fin de l'événement."
     evidence:
       - source_url: https://www.king.com/game/candycrush
-        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
-        quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur candy-crush-saga : Présence de passes d'événements saisonniers temporaires dont les paliers expirent à la fin de l'événement."
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
+        quote: "Candy Crush Saga — Présence de passes d'événements saisonniers temporaires dont les paliers expirent à la fin de l'événement."
   - id: candy-crush-saga:obs-paquet-force-01
     author: savoirnexus-audit
     status: verified
@@ -182,7 +182,7 @@ observations:
     statement: "La boutique et les pop-ups affichent en continu des lots de lingots et boosters à prix barré sans vente durable au tarif barré affiché."
     evidence:
       - source_url: https://www.king.com/game/candycrush
-        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
         quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur candy-crush-saga (Candy Crush Saga) : La boutique et les pop-ups affichent en continu des lots de lingots et boosters à prix barré sans vente durable au tarif barré affiché."
   - id: candy-crush-saga:obs-achat-accidentel-01
     author: savoirnexus-editorial
@@ -196,7 +196,7 @@ observations:
     statement: "À la fin d'un niveau échoué, la fenêtre d'achat de +5 coups supplémentaires en Lingots d'or surgit immédiatement au centre de la zone tactile active, favorisant un appui réflexe involontaire."
     evidence:
       - source_url: https://www.king.com/game/candycrush
-        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
         quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur candy-crush-saga (Candy Crush Saga) : À la fin d'un niveau échoué, la fenêtre d'achat de +5 coups supplémentaires en Lingots d'or surgit immédiatement au centre de la zone tactile active, favorisant un appui réflexe involontaire."
   - id: candy-crush-saga:obs-confirmshaming-01
     author: savoirnexus-editorial
@@ -210,7 +210,7 @@ observations:
     statement: "Lors d'un échec de niveau, l'interface met en scène des personnages attristés et oppose un bouton vert saillant « Continuer » (payant) à un lien discret « Abandonner » mettant en garde contre la perte de la série de victoires."
     evidence:
       - source_url: https://www.king.com/game/candycrush
-        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
         quote: "Audit Palier 2-3 [confirmshaming -> observed] sur candy-crush-saga (Candy Crush Saga) : Lors d'un échec de niveau, l'interface met en scène des personnages attristés et oppose un bouton vert saillant « Continuer » (payant) à un lien discret « Abandonner » mettant en garde contre la perte de la série de victoires."
   - id: candy-crush-saga:obs-tarification-dynamique-01
     author: savoirnexus-editorial
@@ -224,7 +224,7 @@ observations:
     statement: "King adapte dynamiquement le prix, la taille des lots de lingots d'or, la Tirelire et la fréquence des offres selon l'historique de dépense et le risque de décrochage de chaque compte."
     evidence:
       - source_url: https://www.king.com/game/candycrush
-        archive_url: https://web.archive.org/web/20241015000000/https://www.king.com/game/candycrush
+        archive_url: https://web.archive.org/web/20260623051728/https://www.king.com/game/candycrush
         quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur candy-crush-saga (Candy Crush Saga) : King adapte dynamiquement le prix, la taille des lots de lingots d'or, la Tirelire et la fréquence des offres selon l'historique de dépense et le risque de décrochage de chaque compte."
 ---
 

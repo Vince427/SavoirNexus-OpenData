@@ -5,7 +5,7 @@ title: "The First Descendant"
 lang: fr
 platforms: [pc, playstation, xbox]
 genres: [shooter, action, rpg]
-game_modes: [multiplayer, co-op]
+game_modes: [single-player, multiplayer, co-op]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: audited

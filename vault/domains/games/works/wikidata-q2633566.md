@@ -8,6 +8,10 @@ genres: [rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "cyberpunk video game", "post-apocalyptic video game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q2633566
 published_by: /domains/games/orgs/atlus
 developer: "Atlus"

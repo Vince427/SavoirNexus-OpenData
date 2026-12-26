@@ -9,6 +9,9 @@ genres: [survival]
 game_modes: [multiplayer]
 genres_source: ["survival game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q20651107
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01

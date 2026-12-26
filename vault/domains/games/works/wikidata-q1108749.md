@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1108749
 developer: "Taito"
 metadata_provenance: "Wikidata (CC0)"

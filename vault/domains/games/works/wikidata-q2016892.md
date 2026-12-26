@@ -9,6 +9,10 @@ genres: [fighting, platformer]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["beat 'em up", "platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q2016892
 published_by: /domains/games/orgs/tradewest
 developer: "Rare Ltd."

@@ -9,6 +9,10 @@ genres: [hack-and-slash]
 game_modes: [co-op]
 genres_source: ["hack and slash"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 wikidata_id: Q2007458
 published_by: /domains/games/orgs/atari
 developer: "Atari Games"

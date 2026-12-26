@@ -9,6 +9,10 @@ genres: [action, strategy]
 game_modes: [single-player]
 genres_source: ["real-time strategy", "action game", "turn-based strategy video game", "historical video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2264526
 published_by: /domains/games/orgs/electronic-arts
 metadata_provenance: "Wikidata (CC0)"

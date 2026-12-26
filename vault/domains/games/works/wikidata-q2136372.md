@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "Raze"
+preservation_engine_url: https://github.com/ZDoom/Raze
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q2136372
 published_by: /domains/games/orgs/interplay-entertainment
 developer: "Sunstorm Interactive, Gray Matter Interactive"

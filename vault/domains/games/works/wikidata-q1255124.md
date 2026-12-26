@@ -9,6 +9,10 @@ genres: [rpg, simulation]
 game_modes: [single-player]
 genres_source: ["combat flight simulator game", "role-playing video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q1255124
 published_by: /domains/games/orgs/strategic-simulations
 developer: "Westwood Studios"

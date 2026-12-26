@@ -8,6 +8,10 @@ platforms_source: ["Tandy 1000", "IBM PCjr", "MSX", "Amstrad CPC", "Atari 8-bit 
 genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q5165990
 published_by: /domains/games/orgs/activision
 developer: "Activision"

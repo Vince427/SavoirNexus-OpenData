@@ -79,15 +79,15 @@ observations:
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
-    result: observed
-    checked_at: "2026-11-05"
+    result: not_observed
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
-    statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Boutique intégrée vendant des contournements payants (ajout de budget transfert en millions, guérison immédiate de blessures, immunité au licenciement)."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "Les raccourcis payants du mode FM Touch et l'éditeur intégré s'appliquent exclusivement aux carrières solo sans confrontation compétitive entre joueurs."
     evidence:
       - source_url: https://store.steampowered.com/app/378120/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/378120/
-        quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q20934345 (Football Manager 2016) [OBSERVED] : Boutique intégrée vendant des contournements payants (ajout de budget transfert en millions, guérison immédiate de blessures, immunité au licenciement)."
+        quote: "Football Manager 2016 — Les options payantes de la boutique intégrée concernent uniquement les parties solo hors compétition PvP."
   - id: wikidata-q20934345:obs-systeme-energie-01
     author: audit-stream-5-sports-b2
     status: verified
@@ -110,12 +110,12 @@ observations:
 
 ## Audit de conformité structurelle
 
-L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **1 pratique(s) observée(s)** sur 6 :
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) ne met en évidence **aucune pratique observée** (0/6) :
 - **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
 ### Synthèse factuelle de la monétisation

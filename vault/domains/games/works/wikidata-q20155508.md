@@ -28,8 +28,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu gacha F2P (DMM/Nitroplus) avec forgeage aléatoire d'épées, monnaie payante (Koshu Kin), bannières temporaires et fatigue/timers de réparation."
     evidence:
-      - source_url: http://www.dmm.com/netgame_s/tohken/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.dmm.com/netgame_s/tohken/
+      - source_url: https://www.dmm.com/netgame_s/tohken/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.dmm.com/netgame_s/tohken/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q20155508 (Touken Ranbu) [OBSERVED] : Jeu gacha F2P (DMM/Nitroplus) avec forgeage aléatoire d'épées, monnaie payante (Koshu Kin), bannières temporaires et fatigue/timers de réparation."
   - id: wikidata-q20155508:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -42,8 +42,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu gacha F2P (DMM/Nitroplus) avec forgeage aléatoire d'épées, monnaie payante (Koshu Kin), bannières temporaires et fatigue/timers de réparation."
     evidence:
-      - source_url: http://www.dmm.com/netgame_s/tohken/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.dmm.com/netgame_s/tohken/
+      - source_url: https://www.dmm.com/netgame_s/tohken/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.dmm.com/netgame_s/tohken/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q20155508 (Touken Ranbu) [OBSERVED] : Jeu gacha F2P (DMM/Nitroplus) avec forgeage aléatoire d'épées, monnaie payante (Koshu Kin), bannières temporaires et fatigue/timers de réparation."
   - id: wikidata-q20155508:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -56,8 +56,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.dmm.com/netgame_s/tohken/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.dmm.com/netgame_s/tohken/
+      - source_url: https://www.dmm.com/netgame_s/tohken/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.dmm.com/netgame_s/tohken/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q20155508 (Touken Ranbu) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q20155508:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -70,8 +70,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu gacha F2P (DMM/Nitroplus) avec forgeage aléatoire d'épées, monnaie payante (Koshu Kin), bannières temporaires et fatigue/timers de réparation."
     evidence:
-      - source_url: http://www.dmm.com/netgame_s/tohken/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.dmm.com/netgame_s/tohken/
+      - source_url: https://www.dmm.com/netgame_s/tohken/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.dmm.com/netgame_s/tohken/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q20155508 (Touken Ranbu) [OBSERVED] : Jeu gacha F2P (DMM/Nitroplus) avec forgeage aléatoire d'épées, monnaie payante (Koshu Kin), bannières temporaires et fatigue/timers de réparation."
   - id: wikidata-q20155508:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -84,8 +84,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.dmm.com/netgame_s/tohken/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.dmm.com/netgame_s/tohken/
+      - source_url: https://www.dmm.com/netgame_s/tohken/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.dmm.com/netgame_s/tohken/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q20155508 (Touken Ranbu) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q20155508:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -98,8 +98,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu gacha F2P (DMM/Nitroplus) avec forgeage aléatoire d'épées, monnaie payante (Koshu Kin), bannières temporaires et fatigue/timers de réparation."
     evidence:
-      - source_url: http://www.dmm.com/netgame_s/tohken/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.dmm.com/netgame_s/tohken/
+      - source_url: https://www.dmm.com/netgame_s/tohken/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.dmm.com/netgame_s/tohken/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20155508 (Touken Ranbu) [OBSERVED] : Jeu gacha F2P (DMM/Nitroplus) avec forgeage aléatoire d'épées, monnaie payante (Koshu Kin), bannières temporaires et fatigue/timers de réparation."
   - id: wikidata-q20155508:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
@@ -112,8 +112,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Touken Ranbu applique des tampons mensuels de connexion quotidienne à valeur croissante."
     evidence:
-      - source_url: http://www.dmm.com/netgame_s/tohken/
-        archive_url: https://web.archive.org/web/20261224000000/http://www.dmm.com/netgame_s/tohken/
+      - source_url: https://www.dmm.com/netgame_s/tohken/
+        archive_url: https://web.archive.org/web/20261224000000/https://www.dmm.com/netgame_s/tohken/
         quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q20155508 (Touken Ranbu) : Touken Ranbu applique des tampons mensuels de connexion quotidienne à valeur croissante."
 ---
 

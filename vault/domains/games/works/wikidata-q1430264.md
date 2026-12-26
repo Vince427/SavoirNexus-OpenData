@@ -8,6 +8,10 @@ platforms_source: ["Linux"]
 genres: [board-game, rpg, shooter]
 genres_source: ["first-person shooter", "tabletop role-playing game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q1430264
 developer: "Mektek Studios"
 metadata_provenance: "Wikidata (CC0)"

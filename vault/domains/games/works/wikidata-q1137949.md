@@ -9,6 +9,12 @@ genres: [rpg]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "GemRB"
+preservation_engine_url: https://gemrb.org/
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q1137949
 published_by: /domains/games/orgs/interplay-entertainment
 developer: "Black Isle Studios"

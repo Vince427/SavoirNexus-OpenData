@@ -8,6 +8,10 @@ genres: [rpg]
 game_modes: [single-player, multiplayer]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1072868
 published_by: /domains/games/orgs/square-enix
 developer: "Square"

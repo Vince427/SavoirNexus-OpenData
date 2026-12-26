@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q27890262 : boutique de packs d'Hourglasses convertissant l'argent réel en accès aux routes et appels."
+        quote: "Mystic Messenger — Boutique de packs d'Hourglasses convertissant l'argent réel en accès aux routes et appels."
   - id: wikidata-q27890262:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q27890262 : fenêtre horaire stricte incitant à payer des Hourglasses pour rattraper un chat."
+        quote: "Mystic Messenger — Fenêtre horaire stricte incitant à payer des Hourglasses pour rattraper un chat."
   - id: wikidata-q27890262:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

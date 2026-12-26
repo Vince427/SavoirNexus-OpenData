@@ -9,6 +9,10 @@ genres: [fighting, platformer]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["beat 'em up", "platformer"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 wikidata_id: Q1355850
 published_by: /domains/games/orgs/thq
 developer: "Sega"

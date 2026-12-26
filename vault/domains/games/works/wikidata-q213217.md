@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter", "third-person shooter", "vehicular combat game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, cheat-codes-unlockables, legacy-drm-starforce-securom]
 wikidata_id: Q213217
 published_by: /domains/games/orgs/gathering-of-developers
 developer: "2K Czech"

@@ -9,6 +9,10 @@ genres: [sports]
 game_modes: [single-player, multiplayer]
 genres_source: ["sports video game", "baseball video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q518547
 published_by: /domains/games/orgs/jaleco
 developer: "Tose Co."

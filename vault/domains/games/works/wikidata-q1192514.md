@@ -8,6 +8,10 @@ platforms_source: ["Atari 2600", "ColecoVision", "Commodore VIC-20", "MSX", "Gam
 genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1192514
 published_by: /domains/games/orgs/bandai-namco
 developer: "Namco"

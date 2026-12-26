@@ -8,6 +8,10 @@ genres: [horror, survival]
 game_modes: [single-player]
 genres_source: ["survival horror"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q2742896
 published_by: /domains/games/orgs/sega
 developer: "WARP"

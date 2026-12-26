@@ -7,6 +7,10 @@ platforms: [pc, playstation]
 genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q1072820
 published_by: /domains/games/orgs/snk
 developer: "SNK, Sega"

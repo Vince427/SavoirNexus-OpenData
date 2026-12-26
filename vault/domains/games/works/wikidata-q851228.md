@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [multiplayer, co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q851228
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

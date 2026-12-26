@@ -9,6 +9,10 @@ genres: [action, platformer]
 game_modes: [single-player]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1201014
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Research & Development 1, HAL Laboratory"

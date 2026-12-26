@@ -8,6 +8,10 @@ platforms_source: ["Amstrad CPC", "Commodore 64", "ZX Spectrum"]
 genres: [action]
 genres_source: ["action game", "run and gun"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2331168
 published_by: /domains/games/orgs/ocean-software
 metadata_provenance: "Wikidata (CC0)"

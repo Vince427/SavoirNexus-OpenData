@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/games/battlefield/battlefield-6
         archive_url: https://web.archive.org/web/20261117000000/https://www.ea.com/games/battlefield/battlefield-6
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur battlefield-6 : boutique alimentée en devise virtuelle par paliers."
+        quote: "Battlefield 6 — Boutique alimentée en devise virtuelle par paliers."
   - id: battlefield-6:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -56,7 +56,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/games/battlefield/battlefield-6
         archive_url: https://web.archive.org/web/20261117000000/https://www.ea.com/games/battlefield/battlefield-6
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur battlefield-6 : passes saisonniers à progression limitée dans le temps."
+        quote: "Battlefield 6 — Passes saisonniers à progression limitée dans le temps."
   - id: battlefield-6:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/games/battlefield/battlefield-6
         archive_url: https://web.archive.org/web/20261117000000/https://www.ea.com/games/battlefield/battlefield-6
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur battlefield-6 : rotations temporaires de packs cosmétiques en boutique."
+        quote: "Battlefield 6 — Rotations temporaires de packs cosmétiques en boutique."
   - id: battlefield-6:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

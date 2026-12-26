@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2739990/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2739990/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q97350250 : bannières d'invocations aléatoires gacha payantes."
+        quote: "Mahjong Soul — Bannières d'invocations aléatoires gacha payantes."
   - id: wikidata-q97350250:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2739990/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2739990/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q97350250 : achats en boutique convertis en Jade et Outfit Vouchers."
+        quote: "Mahjong Soul — Achats en boutique convertis en Jade et Outfit Vouchers."
   - id: wikidata-q97350250:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2739990/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2739990/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q97350250 : passes temporaires expirant en fin de cycle."
+        quote: "Mahjong Soul — Passes temporaires expirant en fin de cycle."
   - id: wikidata-q97350250:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2739990/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2739990/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q97350250 : tenues et bannières à durée limitée."
+        quote: "Mahjong Soul — Tenues et bannières à durée limitée."
   - id: wikidata-q97350250:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

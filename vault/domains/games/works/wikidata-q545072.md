@@ -9,6 +9,10 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["racing video game", "vehicular combat game", "mascot racer", "Christmas video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q545072
 published_by: /domains/games/orgs/rare
 developer: "Rare Ltd."

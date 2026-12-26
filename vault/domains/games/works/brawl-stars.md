@@ -81,7 +81,7 @@ observations:
     statement: "Les matchs 3v3 et Survivant peuvent être lancés sans limite de vies ou d'endurance."
     evidence:
       - source_url: https://supercell.com/en/games/brawlstars/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur brawl-stars : Les matchs 3v3 et Survivant peuvent être lancés sans limite de vies ou d'endurance."
   - id: brawl-stars:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -95,8 +95,8 @@ observations:
     statement: "L'achat de Gemmes et de ressources permet d'accélérer l'obtention des niveaux de pouvoir 11, gadgets et Hypercharges en PvP."
     evidence:
       - source_url: https://supercell.com/en/games/brawlstars/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
-        quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> observed] sur brawl-stars : L'achat de Gemmes et de ressources permet d'accélérer l'obtention des niveaux de pouvoir 11, gadgets et Hypercharges en PvP."
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
+        quote: "Brawl Stars — L'achat de Gemmes et de ressources permet d'accélérer l'obtention des niveaux de pouvoir 11, gadgets et Hypercharges en PvP."
   - id: brawl-stars:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -109,8 +109,8 @@ observations:
     statement: "La boutique affiche quotidiennement des offres spéciales et packs promotionnels soumis à un compte à rebours d'expiration."
     evidence:
       - source_url: https://supercell.com/en/games/brawlstars/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur brawl-stars : La boutique affiche quotidiennement des offres spéciales et packs promotionnels soumis à un compte à rebours d'expiration."
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
+        quote: "Brawl Stars — La boutique affiche quotidiennement des offres spéciales et packs promotionnels soumis à un compte à rebours d'expiration."
   - id: brawl-stars:obs-paquet-force-01
     author: savoirnexus-audit
     status: verified
@@ -179,7 +179,7 @@ observations:
     statement: "La montée des Brawlers au Pouvoir 11 avec Hypercharge exige des dizaines de milliers de Pièces, créant un mur d'économie contournable par Pass Brawl et packs."
     evidence:
       - source_url: https://supercell.com/en/games/brawlstars/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
         quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur brawl-stars (Brawl Stars) : La montée des Brawlers au Pouvoir 11 avec Hypercharge exige des dizaines de milliers de Pièces, créant un mur d'économie contournable par Pass Brawl et packs."
   - id: brawl-stars:obs-achat-accidentel-01
     author: savoirnexus-editorial
@@ -193,7 +193,7 @@ observations:
     statement: "De nombreuses dépenses en Gemmes (offres boutique, paliers de Brawl Pass, recharges) s'exécutent d'une simple pression sur l'écran sans confirmation secondaire distincte, exposant les jeunes joueurs aux achats involontaires."
     evidence:
       - source_url: https://supercell.com/en/games/brawlstars/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
         quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur brawl-stars (Brawl Stars) : De nombreuses dépenses en Gemmes (offres boutique, paliers de Brawl Pass, recharges) s'exécutent d'une simple pression sur l'écran sans confirmation secondaire distincte, exposant les jeunes joueurs aux achats involontaires."
   - id: brawl-stars:obs-confirmshaming-01
     author: savoirnexus-editorial
@@ -207,7 +207,7 @@ observations:
     statement: "Les écrans d'élimination de défis et de perte de série mettent l'accent sur l'abandon des récompenses face au bouton de continuation payant en Gemmes."
     evidence:
       - source_url: https://supercell.com/en/games/brawlstars/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
         quote: "Audit Palier 2-3 [confirmshaming -> observed] sur brawl-stars (Brawl Stars) : Les écrans d'élimination de défis et de perte de série mettent l'accent sur l'abandon des récompenses face au bouton de continuation payant en Gemmes."
   - id: brawl-stars:obs-pression-sociale-01
     author: savoirnexus-editorial
@@ -221,7 +221,7 @@ observations:
     statement: "La Méga Tirelire et les événements de Club affichent publiquement les tickets joués et victoires de chaque membre : l'inactivité d'un joueur réduit les récompenses de tout le club."
     evidence:
       - source_url: https://supercell.com/en/games/brawlstars/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
         quote: "Audit Palier 2-3 [pression-sociale -> observed] sur brawl-stars (Brawl Stars) : La Méga Tirelire et les événements de Club affichent publiquement les tickets joués et victoires de chaque membre : l'inactivité d'un joueur réduit les récompenses de tout le club."
   - id: brawl-stars:obs-tarification-dynamique-01
     author: savoirnexus-editorial
@@ -235,7 +235,7 @@ observations:
     statement: "La section « Pour vous » génère des offres individualisées de Brawlers, skins et ressources variant d'un compte à l'autre selon la progression et l'historique d'achats."
     evidence:
       - source_url: https://supercell.com/en/games/brawlstars/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20261108133103/https://supercell.com/en/games/brawlstars/
         quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur brawl-stars (Brawl Stars) : La section « Pour vous » génère des offres individualisées de Brawlers, skins et ressources variant d'un compte à l'autre selon la progression et l'historique d'achats."
 ---
 

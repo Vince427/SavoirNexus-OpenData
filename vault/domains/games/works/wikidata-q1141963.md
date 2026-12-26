@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+preservation_engine: "Starship"
+preservation_engine_url: https://github.com/HarbourMasters/Starship
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q1141963
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Entertainment Analysis & Development"

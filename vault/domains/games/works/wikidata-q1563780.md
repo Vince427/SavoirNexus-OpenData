@@ -9,6 +9,10 @@ genres: [action, adventure, horror, survival]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["survival horror", "action-adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, couch-multiplayer, legacy-drm-starforce-securom]
 wikidata_id: Q1563780
 published_by: /domains/games/orgs/dreamcatcher-interactive
 developer: "Mighty Rocket Studio"

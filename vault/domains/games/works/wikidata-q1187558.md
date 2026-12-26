@@ -9,6 +9,10 @@ genres: [action, adventure, puzzle]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "puzzle video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q1187558
 published_by: /domains/games/orgs/popcap-games
 developer: "PopCap Games"

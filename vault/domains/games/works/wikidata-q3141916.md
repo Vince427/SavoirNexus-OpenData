@@ -9,6 +9,10 @@ genres: [action, adventure]
 game_modes: [single-player, multiplayer]
 genres_source: ["action-adventure game", "educational video game", "typing game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q3141916
 published_by: /domains/games/orgs/sega
 developer: "Sega Wow"

@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [rpg]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1056097
 published_by: /domains/games/orgs/banpresto
 developer: "Banpresto"

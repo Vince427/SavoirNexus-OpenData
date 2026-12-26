@@ -8,6 +8,10 @@ genres: [rpg, strategy]
 game_modes: [single-player]
 genres_source: ["real-time tactics", "tactical role-playing game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3180498
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

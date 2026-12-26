@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/455400/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/455400/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q21061092 : achats intégrés de crédits et pièces au lancement mobile."
+        quote: "Pac-Man 256 — Achats intégrés de crédits et pièces au lancement mobile."
   - id: wikidata-q21061092:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/455400/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/455400/
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q21061092 : jauge de crédits d'énergie contraignant les bonus sur mobile F2P."
+        quote: "Pac-Man 256 — Jauge de crédits d'énergie contraignant les bonus sur mobile F2P."
   - id: wikidata-q21061092:obs-publicite-intrusive-01
     author: savoirnexus-editorial
     status: verified

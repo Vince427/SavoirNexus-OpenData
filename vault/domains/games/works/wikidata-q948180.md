@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "Serious Engine"
+preservation_engine_url: https://github.com/Croteam-official/Serious-Engine
+classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 wikidata_id: Q948180
 published_by: /domains/games/orgs/gathering-of-developers
 developer: "Croteam"

@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/715310/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/715310/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q2562523 : ouverture payante de paquets de cartes au contenu probabiliste."
+        quote: "Urban Rivals — Ouverture payante de paquets de cartes au contenu probabiliste."
   - id: wikidata-q2562523:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/715310/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/715310/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q2562523 : conversion en Credits pour acquérir boosters et packs boutique."
+        quote: "Urban Rivals — Conversion en Crédits pour acquérir boosters et packs boutique."
   - id: wikidata-q2562523:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/715310/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/715310/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q2562523 : rareté programmée des Collector et fenêtres d'achat événementielles."
+        quote: "Urban Rivals — Rareté programmée des Collector et fenêtres d'achat événementielles."
   - id: wikidata-q2562523:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -84,7 +84,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/715310/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/715310/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q2562523 : accès payant plus rapide aux cartes compétitives de haut rang."
+        quote: "Urban Rivals — Accès payant plus rapide aux cartes compétitives de haut rang."
   - id: wikidata-q2562523:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

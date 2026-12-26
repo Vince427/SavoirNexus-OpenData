@@ -9,6 +9,10 @@ genres: [action, adventure, puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game", "action-adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q1527683
 published_by: /domains/games/orgs/thq
 developer: "Lucasfilm Games"

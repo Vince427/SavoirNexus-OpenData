@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "DXX-Rebirth"
+preservation_engine_url: https://www.dxx-rebirth.com/
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q1444699
 published_by: /domains/games/orgs/interplay-entertainment
 developer: "Parallax Software"

@@ -9,6 +9,12 @@ genres: [simulation, strategy]
 game_modes: [single-player]
 genres_source: ["strategy video game", "city-building game", "simulation video game", "historical video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "Akhenaten"
+preservation_engine_url: https://github.com/dalerank/Akhenaten
+classic_traits: [complete-on-disc]
 wikidata_id: Q717202
 published_by: /domains/games/orgs/sierra-entertainment
 developer: "Impressions Games, BreakAway Games"

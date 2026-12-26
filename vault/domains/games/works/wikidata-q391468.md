@@ -9,6 +9,10 @@ genres: [platformer, puzzle]
 game_modes: [single-player]
 genres_source: ["stealth game", "puzzle-platformer"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q391468
 published_by: /domains/games/orgs/infogrames
 developer: "Infogrames"

@@ -8,6 +8,10 @@ platforms_source: ["Neo Geo", "Super Nintendo Entertainment System"]
 genres: [fighting]
 genres_source: ["fighting game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q1055377
 published_by: /domains/games/orgs/snk
 developer: "SNK"

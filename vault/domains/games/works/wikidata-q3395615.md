@@ -9,6 +9,10 @@ genres: [adventure, platformer]
 game_modes: [single-player]
 genres_source: ["adventure video game", "platformer"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3395615
 developer: "Gonzalo Suárez Girard"
 metadata_provenance: "Wikidata (CC0)"

@@ -9,6 +9,12 @@ genres: [action, rpg]
 game_modes: [single-player]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "OpenTESArena"
+preservation_engine_url: https://github.com/afritz1/OpenTESArena
+classic_traits: [complete-on-disc]
 wikidata_id: Q1798032
 published_by: /domains/games/orgs/bethesda
 developer: "Bethesda Softworks"

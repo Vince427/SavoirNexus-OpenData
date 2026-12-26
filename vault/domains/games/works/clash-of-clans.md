@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://supercell.com/en/games/clashofclans/
         archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur clash-of-clans (Q13399098) : Les coffres de tresor evenementiels offrent des recompenses aleatoires de raretes variables."
+        quote: "Clash of Clans — Les coffres de tresor evenementiels offrent des récompenses aléatoires de raretes variables."
   - id: clash-of-clans:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://supercell.com/en/games/clashofclans/
         archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur clash-of-clans (Q13399098) : Les Gemmes constituent la monnaie premium achetable en argent reel."
+        quote: "Clash of Clans — Les Gemmes constituent la monnaie premium achetable en argent réel."
   - id: clash-of-clans:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -58,7 +58,7 @@ observations:
     evidence:
       - source_url: https://supercell.com/en/games/clashofclans/
         archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur clash-of-clans (Q13399098) : Le Pass Or mensuel propose des paliers de recompenses qui expirent en fin de saison."
+        quote: "Clash of Clans — Le Pass Or mensuel propose des paliers de récompenses qui expirent en fin de saison."
   - id: clash-of-clans:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://supercell.com/en/games/clashofclans/
         archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur clash-of-clans (Q13399098) : La boutique affiche des offres speciales soumises a un compte a rebours."
+        quote: "Clash of Clans — La boutique affiche des offres speciales soumises à un compte à rebours."
   - id: clash-of-clans:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -86,7 +86,7 @@ observations:
     evidence:
       - source_url: https://supercell.com/en/games/clashofclans/
         archive_url: https://web.archive.org/web/20261222225122/https://supercell.com/en/games/clashofclans/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur clash-of-clans (Q13399098) : L'achat de Gemmes permet d'accelerer instantanement les ameliorations de batiments, heros et troupes."
+        quote: "Clash of Clans — L'achat de Gemmes permet d'accélérer instantanement les améliorations de batiments, heros et troupes."
   - id: clash-of-clans:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified

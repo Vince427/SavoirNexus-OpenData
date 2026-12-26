@@ -9,6 +9,10 @@ genres: [puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q5985049
 published_by: /domains/games/orgs/sega
 developer: "Sega"

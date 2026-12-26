@@ -9,6 +9,9 @@ genres: [shooter, simulation]
 game_modes: [multiplayer]
 genres_source: ["shoot 'em up", "science fiction video game", "space flight simulation game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: modern-storefront
 wikidata_id: Q782919
 developer: "Steve Russell"
 metadata_provenance: "Wikidata (CC0)"

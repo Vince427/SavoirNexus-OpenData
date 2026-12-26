@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["strategy video game", "real-time tactics", "historical video game", "turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q2509887
 published_by: /domains/games/orgs/strategy-first
 developer: "Slitherine Software UK Limited"

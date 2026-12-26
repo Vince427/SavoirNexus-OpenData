@@ -8,6 +8,10 @@ platforms_source: ["Sega Genesis"]
 genres: [fighting]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2333479
 published_by: /domains/games/orgs/bandai-namco
 developer: "Now Production"

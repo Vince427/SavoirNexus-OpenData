@@ -9,6 +9,10 @@ genres: [racing]
 game_modes: [single-player]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 wikidata_id: Q660034
 published_by: /domains/games/orgs/eidos-interactive-corp
 developer: "Stainless Games"

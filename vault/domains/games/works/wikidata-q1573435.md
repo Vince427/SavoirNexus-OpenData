@@ -9,6 +9,10 @@ genres: [action, adventure, shooter]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "action game", "third-person shooter", "science fiction video game", "cyberpunk video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q1573435
 published_by: /domains/games/orgs/gathering-of-developers
 developer: "Bungie"

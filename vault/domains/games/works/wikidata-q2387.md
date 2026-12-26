@@ -9,6 +9,10 @@ genres: [rpg, strategy]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["real-time tactics", "multiple perspectives role-playing"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q2387
 published_by: /domains/games/orgs/eidos-interactive-corp
 developer: "Pyro Studios"

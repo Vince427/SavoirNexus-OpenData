@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q2431467
 published_by: /domains/games/orgs/acclaim-entertainment
 developer: "Acclaim Studios Austin"

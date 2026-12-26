@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["4X", "turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q845290
 published_by: /domains/games/orgs/microprose
 developer: "MicroProse"

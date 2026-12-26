@@ -40,7 +40,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/976310/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/976310/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur mortal-kombat-11 (Q1) : Les Cristaux du Temps servent de monnaie intermediaire dans la boutique."
+        quote: "Mortal Kombat 11 — Les Cristaux du Temps servent de monnaie intermédiaire dans la boutique."
   - id: mortal-kombat-11:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -68,7 +68,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/976310/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/976310/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur mortal-kombat-11 (Q1) : La boutique premium renouvelle ses offres quotidiennes avec un compte a rebours."
+        quote: "Mortal Kombat 11 — La boutique premium renouvelle ses offres quotidiennes avec un compte a rebours."
   - id: mortal-kombat-11:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

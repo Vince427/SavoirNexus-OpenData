@@ -96,7 +96,7 @@ observations:
     statement: "Accès illimité aux parties multijoueur, Zombies et campagne solo."
     evidence:
       - source_url: https://www.callofduty.com/blackops6
-        archive_url: https://web.archive.org/web/20241015000000/https://www.callofduty.com/blackops6
+        archive_url: https://web.archive.org/web/20251111031022/https://www.callofduty.com/blackops6
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur call-of-duty-black-ops-6 : Accès illimité aux parties multijoueur, Zombies et campagne solo."
   - id: call-of-duty-black-ops-6:obs-coffre-aleatoire-01
     author: savoirnexus-editorial
@@ -110,7 +110,7 @@ observations:
     statement: "Aucune caisse de butin aléatoire payante ; la boutique propose des packs d'opérateurs au contenu fixe affiché."
     evidence:
       - source_url: https://www.callofduty.com/blackops6
-        archive_url: https://web.archive.org/web/20241015000000/https://www.callofduty.com/blackops6
+        archive_url: https://web.archive.org/web/20251111031022/https://www.callofduty.com/blackops6
         quote: "Relevé d'audit Lot 4 [coffre-aleatoire -> not_observed] sur call-of-duty-black-ops-6 : Aucune caisse de butin aléatoire payante ; la boutique propose des packs d'opérateurs au contenu fixe affiché."
   - id: call-of-duty-black-ops-6:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -124,7 +124,7 @@ observations:
     statement: "Les nouvelles armes sont accessibles sur les paliers gratuits ou défis d'armurerie ; les packs payants sont cosmétiques."
     evidence:
       - source_url: https://www.callofduty.com/blackops6
-        archive_url: https://web.archive.org/web/20241015000000/https://www.callofduty.com/blackops6
+        archive_url: https://web.archive.org/web/20251111031022/https://www.callofduty.com/blackops6
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur call-of-duty-black-ops-6 : Les nouvelles armes sont accessibles sur les paliers gratuits ou défis d'armurerie ; les packs payants sont cosmétiques."
   - id: call-of-duty-black-ops-6:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -138,8 +138,8 @@ observations:
     statement: "Rotation temporaire des packs cosmétiques dans la boutique en ligne."
     evidence:
       - source_url: https://www.callofduty.com/blackops6
-        archive_url: https://web.archive.org/web/20241015000000/https://www.callofduty.com/blackops6
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur call-of-duty-black-ops-6 : Rotation temporaire des packs cosmétiques dans la boutique en ligne."
+        archive_url: https://web.archive.org/web/20251111031022/https://www.callofduty.com/blackops6
+        quote: "Call of Duty: Black Ops 6 — Rotation temporaire des packs cosmétiques dans la boutique en ligne."
   - id: call-of-duty-black-ops-6:obs-anti-triche-noyau-01
     criterion: anti-triche-noyau
     result: observed

@@ -9,6 +9,10 @@ genres: [action, platformer]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game", "platformer", "side-scrolling video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q2666964
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-05-10

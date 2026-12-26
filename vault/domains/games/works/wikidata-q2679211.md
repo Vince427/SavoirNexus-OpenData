@@ -9,6 +9,10 @@ genres: [action, adventure, platformer]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action game", "adventure video game", "action-adventure game", "platformer", "post-apocalyptic video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q2679211
 developer: "Thinking Rabbit"
 metadata_provenance: "Wikidata (CC0)"

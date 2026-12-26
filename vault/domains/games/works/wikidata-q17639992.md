@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Zombie_Tsunami
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Zombie_Tsunami
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q17639992 : tirages RNG sur caisses de Zombirds payables en Diamonds et tickets de loterie."
+        quote: "Zombie Tsunami — Tirages RNG sur caisses de Zombirds payables en Diamonds et tickets de loterie."
   - id: wikidata-q17639992:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Zombie_Tsunami
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Zombie_Tsunami
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q17639992 : monnaies virtuelles Diamonds et Coins commercialisées en achats intégrés."
+        quote: "Zombie Tsunami — Monnaies virtuelles Diamonds et Coins commercialisées en achats intégrés."
   - id: wikidata-q17639992:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Zombie_Tsunami
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Zombie_Tsunami
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q17639992 : événements temporaires sous minuterie avec réentrées payantes."
+        quote: "Zombie Tsunami — Événements temporaires sous minuterie avec réentrées payantes."
   - id: wikidata-q17639992:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

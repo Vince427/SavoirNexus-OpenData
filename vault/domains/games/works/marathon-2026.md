@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://www.bungie.net/
         archive_url: https://web.archive.org/web/20261117000000/https://www.bungie.net/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur marathon-2026 : boutique recourant à des devises virtuelles cosmétiques."
+        quote: "Marathon — Boutique recourant à des devises virtuelles cosmétiques."
   - id: marathon-2026:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://www.bungie.net/
         archive_url: https://web.archive.org/web/20261117000000/https://www.bungie.net/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur marathon-2026 : vitrine cosmétique à rotation hebdomadaire temporaire."
+        quote: "Marathon — Vitrine cosmétique à rotation hebdomadaire temporaire."
   - id: marathon-2026:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

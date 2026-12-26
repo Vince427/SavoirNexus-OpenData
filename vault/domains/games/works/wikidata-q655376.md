@@ -9,6 +9,10 @@ genres: [simulation, survival]
 game_modes: [single-player]
 genres_source: ["survival game", "science fiction video game", "simulation video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q655376
 developer: "Silmarils"
 metadata_provenance: "Wikidata (CC0)"

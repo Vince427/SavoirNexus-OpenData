@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://robertsspaceindustries.com/star-citizen
         archive_url: https://web.archive.org/web/20261224000000/https://robertsspaceindustries.com/star-citizen
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q581039 : vente de lots de devise UEC et système de Store Credits."
+        quote: "Star Citizen — Vente de lots de devise UEC et système de Store Crédits."
   - id: wikidata-q581039:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://robertsspaceindustries.com/star-citizen
         archive_url: https://web.archive.org/web/20261224000000/https://robertsspaceindustries.com/star-citizen
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q581039 : fenêtres de vente temporaires et stocks numérisés contingentés."
+        quote: "Star Citizen — Fenêtres de vente temporaires et stocks numérisés contingentés."
   - id: wikidata-q581039:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://robertsspaceindustries.com/star-citizen
         archive_url: https://web.archive.org/web/20261224000000/https://robertsspaceindustries.com/star-citizen
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q581039 : acquisition payante directe de vaisseaux et UEC sur le Pledge Store."
+        quote: "Star Citizen — Acquisition payante directe de vaisseaux et UEC sur le Pledge Store."
   - id: wikidata-q581039:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

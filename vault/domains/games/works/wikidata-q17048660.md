@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "city-building game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "Freeserf"
+preservation_engine_url: https://github.com/freeserf/freeserf
+classic_traits: [complete-on-disc]
 wikidata_id: Q17048660
 published_by: /domains/games/orgs/ubisoft
 developer: "Ubisoft Blue Byte, Massive Development"

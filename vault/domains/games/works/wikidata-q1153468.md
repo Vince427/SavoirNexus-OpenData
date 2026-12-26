@@ -8,6 +8,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+preservation_engine: "OpenRA"
+preservation_engine_url: https://www.openra.net/
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q1153468
 published_by: /domains/games/orgs/virgin-interactive
 developer: "Intelligent Games, Westwood Studios"

@@ -8,6 +8,10 @@ platforms_source: ["Nintendo Entertainment System", "ZX Spectrum", "Commodore 64
 genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1804014
 published_by: /domains/games/orgs/taito
 developer: "Taito"

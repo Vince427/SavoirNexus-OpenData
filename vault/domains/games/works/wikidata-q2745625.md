@@ -9,6 +9,10 @@ genres: [action, strategy]
 game_modes: [single-player]
 genres_source: ["action game", "real-time tactics"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2745625
 published_by: /domains/games/orgs/nintendo
 developer: "Kuju Ltd."

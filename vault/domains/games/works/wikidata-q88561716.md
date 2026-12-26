@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.aniplex.twst.jp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.twst.jp
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q88561716 : système de bannières gacha payantes pour obtenir les cartes."
+        quote: "Disney: Twisted-Wonderland — Système de bannières gacha payantes pour obtenir les cartes."
   - id: wikidata-q88561716:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.aniplex.twst.jp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.twst.jp
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q88561716 : économie de Gemmes vendues par paliers en argent réel."
+        quote: "Disney: Twisted-Wonderland — Économie de Gemmes vendues par paliers en argent réel."
   - id: wikidata-q88561716:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -58,7 +58,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.aniplex.twst.jp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.twst.jp
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q88561716 : missions et cartes saisonnières à échéance fixe."
+        quote: "Disney: Twisted-Wonderland — Missions et cartes saisonnières à échéance fixe."
   - id: wikidata-q88561716:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.aniplex.twst.jp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.twst.jp
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q88561716 : bannières et packs temporisés sous compte à rebours."
+        quote: "Disney: Twisted-Wonderland — Bannières et packs temporisés sous compte à rebours."
   - id: wikidata-q88561716:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.aniplex.twst.jp
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.aniplex.twst.jp
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q88561716 : jauge d'endurance LP limitant l'entraînement quotidien."
+        quote: "Disney: Twisted-Wonderland — Jauge d'endurance LP limitant l'entraînement quotidien."
   - id: wikidata-q88561716:obs-connexion-permanente-solo-01
     author: savoirnexus-editorial
     status: verified

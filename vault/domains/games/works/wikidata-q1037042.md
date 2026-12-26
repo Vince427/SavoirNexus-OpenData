@@ -9,6 +9,10 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, cheat-codes-unlockables, legacy-drm-starforce-securom]
 wikidata_id: Q1037042
 published_by: /domains/games/orgs/eidos-interactive-corp
 developer: "IO Interactive"

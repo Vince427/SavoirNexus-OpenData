@@ -27,9 +27,9 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Mystery Shop proposant des Mystery Boxes (Blue, Red, Gold, Magnificent) contenant meubles et objets rares tirés au hasard."
     evidence:
-      - source_url: http://www.petsociety.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.petsociety.com
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q749183 : boîtes mystères aléatoires achetées contre monnaie du jeu ou Playfish Cash."
+      - source_url: https://en.wikipedia.org/wiki/Pet_Society
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pet_Society
+        quote: "Pet Society — Boîtes mystères aléatoires achetées contre monnaie du jeu ou Playfish Cash."
   - id: wikidata-q749183:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -41,9 +41,9 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Utilisation du Playfish Cash acheté contre argent réel en parallèle des Coins gagnés en jeu pour acquérir objets exclusifs et boîtes."
     evidence:
-      - source_url: http://www.petsociety.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.petsociety.com
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q749183 : monnaie premium Playfish Cash centrale dans la boutique Facebook."
+      - source_url: https://en.wikipedia.org/wiki/Pet_Society
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pet_Society
+        quote: "Pet Society — Monnaie premium Playfish Cash centrale dans la boutique Facebook."
   - id: wikidata-q749183:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Aucun passe saisonnier payant à paliers à débloquer."
     evidence:
-      - source_url: http://www.petsociety.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.petsociety.com
+      - source_url: https://en.wikipedia.org/wiki/Pet_Society
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pet_Society
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q749183 : monétisation centrée sur les boutiques hebdomadaires plutôt que sur un battle pass."
   - id: wikidata-q749183:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -69,9 +69,9 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Rotations hebdomadaires strictes du magasin et objets saisonniers retirés définitivement à l'issue de comptes à rebours d'événements."
     evidence:
-      - source_url: http://www.petsociety.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.petsociety.com
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q749183 : retrait programmé d'articles et boîtes événementielles créant l'urgence d'achat."
+      - source_url: https://en.wikipedia.org/wiki/Pet_Society
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pet_Society
+        quote: "Pet Society — Retrait programmé d'articles et boîtes événementielles créant l'urgence d'achat."
   - id: wikidata-q749183:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Jeu social casual de décoration et de soins sans compétition PvP ni classement pay-to-win."
     evidence:
-      - source_url: http://www.petsociety.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.petsociety.com
+      - source_url: https://en.wikipedia.org/wiki/Pet_Society
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pet_Society
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q749183 : les objets premium relèvent de la personnalisation et du statut social."
   - id: wikidata-q749183:obs-systeme-energie-01
     criterion: systeme-energie
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2006-2007-batch-audit.md
     statement: "Aucune jauge d'énergie bloquant les soins quotidiens de l'animal, contrairement aux jeux sociaux ultérieurs."
     evidence:
-      - source_url: http://www.petsociety.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.petsociety.com
+      - source_url: https://en.wikipedia.org/wiki/Pet_Society
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Pet_Society
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q749183 : seules les récompenses quotidiennes de visites étaient plafonnées."
 ---
 

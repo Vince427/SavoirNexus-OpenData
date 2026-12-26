@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://www.easports.com/ufc
         archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q22074964 : paquets aléatoires de cartes Ultimate Team contre UFC Points."
+        quote: "EA Sports UFC 2 — Paquets aléatoires de cartes Ultimate Team contre UFC Points."
   - id: wikidata-q22074964:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://www.easports.com/ufc
         archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q22074964 : devise UFC Points commercialisée sur consoles."
+        quote: "EA Sports UFC 2 — Devise UFC Points commercialisée sur consoles."
   - id: wikidata-q22074964:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://www.easports.com/ufc
         archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q22074964 : offres promotionnelles éphémères de packs Ultimate Team."
+        quote: "EA Sports UFC 2 — Offres promotionnelles éphémères de packs Ultimate Team."
   - id: wikidata-q22074964:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -86,7 +86,7 @@ observations:
     evidence:
       - source_url: https://www.easports.com/ufc
         archive_url: https://web.archive.org/web/20261224000000/https://www.easports.com/ufc
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q22074964 : progression statistique directe via cartes Ultimate Team."
+        quote: "EA Sports UFC 2 — Progression statistique directe via cartes Ultimate Team."
   - id: wikidata-q22074964:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

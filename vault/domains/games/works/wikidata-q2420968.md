@@ -86,7 +86,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Fight_Night_Round_4
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Fight_Night_Round_4
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q2420968 : packs payants Boxer Boost et XP Boost accélérant les statistiques en ligne."
+        quote: "Fight Night: Round 4 — Packs payants Boxer Boost et XP Boost accélérant les statistiques en ligne."
   - id: wikidata-q2420968:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

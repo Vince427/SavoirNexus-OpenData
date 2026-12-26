@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu d'action mécha (arcade à crédits puis F2P sur PS4) avec Core Seed (monnaie payante) et Frame Lot / Weapon Gacha (tirage aléatoire d'armes et pièces de méchas utilisables en PvP)."
     evidence:
-      - source_url: http://borderbreak.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://borderbreak.com/
+      - source_url: https://borderbreak.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://borderbreak.com/
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q1070977 (Border Break: Sega Network Robot Wars) [OBSERVED] : Jeu d'action mécha (arcade à crédits puis F2P sur PS4) avec Core Seed (monnaie payante) et Frame Lot / Weapon Gacha (tirage aléatoire d'armes et pièces de méchas utilisables en PvP)."
   - id: wikidata-q1070977:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu d'action mécha (arcade à crédits puis F2P sur PS4) avec Core Seed (monnaie payante) et Frame Lot / Weapon Gacha (tirage aléatoire d'armes et pièces de méchas utilisables en PvP)."
     evidence:
-      - source_url: http://borderbreak.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://borderbreak.com/
+      - source_url: https://borderbreak.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://borderbreak.com/
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q1070977 (Border Break: Sega Network Robot Wars) [OBSERVED] : Jeu d'action mécha (arcade à crédits puis F2P sur PS4) avec Core Seed (monnaie payante) et Frame Lot / Weapon Gacha (tirage aléatoire d'armes et pièces de méchas utilisables en PvP)."
   - id: wikidata-q1070977:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://borderbreak.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://borderbreak.com/
+      - source_url: https://borderbreak.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://borderbreak.com/
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q1070977 (Border Break: Sega Network Robot Wars) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q1070977:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu d'action mécha (arcade à crédits puis F2P sur PS4) avec Core Seed (monnaie payante) et Frame Lot / Weapon Gacha (tirage aléatoire d'armes et pièces de méchas utilisables en PvP)."
     evidence:
-      - source_url: http://borderbreak.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://borderbreak.com/
+      - source_url: https://borderbreak.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://borderbreak.com/
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q1070977 (Border Break: Sega Network Robot Wars) [OBSERVED] : Jeu d'action mécha (arcade à crédits puis F2P sur PS4) avec Core Seed (monnaie payante) et Frame Lot / Weapon Gacha (tirage aléatoire d'armes et pièces de méchas utilisables en PvP)."
   - id: wikidata-q1070977:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu d'action mécha (arcade à crédits puis F2P sur PS4) avec Core Seed (monnaie payante) et Frame Lot / Weapon Gacha (tirage aléatoire d'armes et pièces de méchas utilisables en PvP)."
     evidence:
-      - source_url: http://borderbreak.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://borderbreak.com/
+      - source_url: https://borderbreak.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://borderbreak.com/
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q1070977 (Border Break: Sega Network Robot Wars) [OBSERVED] : Jeu d'action mécha (arcade à crédits puis F2P sur PS4) avec Core Seed (monnaie payante) et Frame Lot / Weapon Gacha (tirage aléatoire d'armes et pièces de méchas utilisables en PvP)."
   - id: wikidata-q1070977:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: http://borderbreak.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://borderbreak.com/
+      - source_url: https://borderbreak.com/
+        archive_url: https://web.archive.org/web/20261224000000/https://borderbreak.com/
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q1070977 (Border Break: Sega Network Robot Wars) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
 ---
 

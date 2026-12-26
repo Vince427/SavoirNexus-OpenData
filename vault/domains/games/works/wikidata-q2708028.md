@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["tactical shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, legacy-drm-starforce-securom]
 wikidata_id: Q2708028
 published_by: /domains/games/orgs/bandai-namco
 developer: "Rebellion Developments"

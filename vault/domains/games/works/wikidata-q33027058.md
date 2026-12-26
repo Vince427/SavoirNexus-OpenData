@@ -25,8 +25,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu mobile gacha d'entraînement d'acteurs utilisant des Diamants (devise premium), des tirages gacha (Tryouts) à bannières limitées et des jauges d'énergie (LP / SP)."
     evidence:
-      - source_url: http://www.a3-liber.jp
-        archive_url: https://web.archive.org/web/20261224000000/http://www.a3-liber.jp
+      - source_url: https://www.a3-liber.jp
+        archive_url: https://web.archive.org/web/20261224000000/https://www.a3-liber.jp
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q33027058 (A3!) [OBSERVED] : Jeu mobile gacha d'entraînement d'acteurs utilisant des Diamants (devise premium), des tirages gacha (Tryouts) à bannières limitées et des jauges d'énergie (LP / SP)."
   - id: wikidata-q33027058:obs-monnaie-intermediaire-01
     author: audit-stream-7-racing-fin
@@ -39,8 +39,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu mobile gacha d'entraînement d'acteurs utilisant des Diamants (devise premium), des tirages gacha (Tryouts) à bannières limitées et des jauges d'énergie (LP / SP)."
     evidence:
-      - source_url: http://www.a3-liber.jp
-        archive_url: https://web.archive.org/web/20261224000000/http://www.a3-liber.jp
+      - source_url: https://www.a3-liber.jp
+        archive_url: https://web.archive.org/web/20261224000000/https://www.a3-liber.jp
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q33027058 (A3!) [OBSERVED] : Jeu mobile gacha d'entraînement d'acteurs utilisant des Diamants (devise premium), des tirages gacha (Tryouts) à bannières limitées et des jauges d'énergie (LP / SP)."
   - id: wikidata-q33027058:obs-passe-saisonnier-expirant-01
     author: audit-stream-7-racing-fin
@@ -53,8 +53,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.a3-liber.jp
-        archive_url: https://web.archive.org/web/20261224000000/http://www.a3-liber.jp
+      - source_url: https://www.a3-liber.jp
+        archive_url: https://web.archive.org/web/20261224000000/https://www.a3-liber.jp
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q33027058 (A3!) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q33027058:obs-fausse-urgence-01
     author: audit-stream-7-racing-fin
@@ -67,8 +67,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu mobile gacha d'entraînement d'acteurs utilisant des Diamants (devise premium), des tirages gacha (Tryouts) à bannières limitées et des jauges d'énergie (LP / SP)."
     evidence:
-      - source_url: http://www.a3-liber.jp
-        archive_url: https://web.archive.org/web/20261224000000/http://www.a3-liber.jp
+      - source_url: https://www.a3-liber.jp
+        archive_url: https://web.archive.org/web/20261224000000/https://www.a3-liber.jp
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q33027058 (A3!) [OBSERVED] : Jeu mobile gacha d'entraînement d'acteurs utilisant des Diamants (devise premium), des tirages gacha (Tryouts) à bannières limitées et des jauges d'énergie (LP / SP)."
   - id: wikidata-q33027058:obs-avantage-competitif-payant-01
     author: audit-stream-7-racing-fin
@@ -81,8 +81,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Aucun achat en argent reel ne confere d'avantage statistique ou competitif direct sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.a3-liber.jp
-        archive_url: https://web.archive.org/web/20261224000000/http://www.a3-liber.jp
+      - source_url: https://www.a3-liber.jp
+        archive_url: https://web.archive.org/web/20261224000000/https://www.a3-liber.jp
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q33027058 (A3!) [NOT_OBSERVED] : critere avantage-competitif-payant non observe (modele free-to-play)."
   - id: wikidata-q33027058:obs-systeme-energie-01
     author: audit-stream-7-racing-fin
@@ -95,8 +95,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu mobile gacha d'entraînement d'acteurs utilisant des Diamants (devise premium), des tirages gacha (Tryouts) à bannières limitées et des jauges d'énergie (LP / SP)."
     evidence:
-      - source_url: http://www.a3-liber.jp
-        archive_url: https://web.archive.org/web/20261224000000/http://www.a3-liber.jp
+      - source_url: https://www.a3-liber.jp
+        archive_url: https://web.archive.org/web/20261224000000/https://www.a3-liber.jp
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q33027058 (A3!) [OBSERVED] : Jeu mobile gacha d'entraînement d'acteurs utilisant des Diamants (devise premium), des tirages gacha (Tryouts) à bannières limitées et des jauges d'énergie (LP / SP)."
   - id: wikidata-q33027058:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
@@ -109,8 +109,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "A3! repose sur des bonus de connexion quotidienne consécutive à paliers croissants."
     evidence:
-      - source_url: http://www.a3-liber.jp
-        archive_url: https://web.archive.org/web/20261224000000/http://www.a3-liber.jp
+      - source_url: https://www.a3-liber.jp
+        archive_url: https://web.archive.org/web/20261224000000/https://www.a3-liber.jp
         quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q33027058 (A3!) : A3! repose sur des bonus de connexion quotidienne consécutive à paliers croissants."
   - id: wikidata-q33027058:obs-probabilites-opaques-01
     author: savoirnexus-editorial
@@ -123,8 +123,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "A3! publie directement dans l'interface de recrutement les taux individuels complets de chaque carte SSR/SR/R."
     evidence:
-      - source_url: http://www.a3-liber.jp
-        archive_url: https://web.archive.org/web/20261224000000/http://www.a3-liber.jp
+      - source_url: https://www.a3-liber.jp
+        archive_url: https://web.archive.org/web/20261224000000/https://www.a3-liber.jp
         quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur wikidata-q33027058 (A3!) : A3! publie directement dans l'interface de recrutement les taux individuels complets de chaque carte SSR/SR/R."
 ---
 

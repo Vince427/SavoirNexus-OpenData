@@ -9,6 +9,9 @@ genres: [shooter]
 game_modes: [multiplayer]
 genres_source: ["first-person shooter", "hero shooter"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
 wikidata_id: Q2164966
 developer: "Valve Corporation"
 metadata_provenance: "Wikidata (CC0)"

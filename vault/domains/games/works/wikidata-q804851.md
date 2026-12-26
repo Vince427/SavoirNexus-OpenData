@@ -9,6 +9,10 @@ genres: [action, hack-and-slash, rpg]
 game_modes: [single-player, co-op]
 genres_source: ["hack and slash", "action role-playing game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q804851
 published_by: /domains/games/orgs/black-isle-studios
 developer: "Snowblind Studios, High Voltage Software"

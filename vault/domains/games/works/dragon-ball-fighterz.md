@@ -82,7 +82,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/678950/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/678950/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur dragon-ball-fighterz (Q1) : Les combattants additionnels vendus en DLC payants elargissent les options strategiques en competition."
+        quote: "Dragon Ball FighterZ — Les combattants additionnels vendus en DLC payants élargissent les options stratégiques en compétition."
   - id: dragon-ball-fighterz:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified

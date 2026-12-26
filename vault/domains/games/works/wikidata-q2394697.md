@@ -5,6 +5,9 @@ title: "GLTron"
 lang: fr
 platforms: [pc, retro]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q2394697
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1998-01-01

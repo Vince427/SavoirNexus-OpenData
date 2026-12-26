@@ -8,6 +8,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+preservation_engine: "Vanilla-Conquer"
+preservation_engine_url: https://github.com/TheAssemblyArmada/Vanilla-Conquer
+classic_traits: [complete-on-disc, lan-native]
 first_release: 1999-08-27
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229880/header.jpg
 published_by: /domains/games/orgs/electronic-arts

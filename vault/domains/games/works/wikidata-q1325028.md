@@ -9,6 +9,9 @@ genres: [puzzle, simulation]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["puzzle video game", "motorcycle simulation game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
 wikidata_id: Q1325028
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-01

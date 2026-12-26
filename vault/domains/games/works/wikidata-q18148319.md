@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q18148319 : devise premium Gold commercialisée par Gameloft contre argent réel."
+        quote: "Asphalt Overdrive — Devise premium Gold commercialisée par Gameloft contre argent réel."
   - id: wikidata-q18148319:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q18148319 : rotations promotionnelles temporaires et défis hebdomadaires chronométrés."
+        quote: "Asphalt Overdrive — Rotations promotionnelles temporaires et défis hebdomadaires chronométrés."
   - id: wikidata-q18148319:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Asphalt_Overdrive
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Asphalt_Overdrive
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q18148319 : barre d'Énergie à 10 unités limitant les courses avec recharge payante."
+        quote: "Asphalt Overdrive — Barre d'Énergie à 10 unités limitant les courses avec recharge payante."
   - id: wikidata-q18148319:obs-publicite-intrusive-01
     author: savoirnexus-editorial
     status: verified

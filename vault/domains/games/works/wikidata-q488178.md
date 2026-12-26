@@ -9,6 +9,9 @@ genres: [racing]
 game_modes: [multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: servers-closed
+modern_availability: delisted-orphan
 wikidata_id: Q488178
 published_by: /domains/games/orgs/nexon
 developer: "Nexon"

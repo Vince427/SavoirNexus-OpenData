@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter", "biopunk", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, lan-native, legacy-drm-starforce-securom]
 wikidata_id: Q290534
 published_by: /domains/games/orgs/activision
 developer: "Raven Software"

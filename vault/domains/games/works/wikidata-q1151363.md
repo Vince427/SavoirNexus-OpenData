@@ -8,6 +8,10 @@ platforms_source: ["Microsoft Windows"]
 genres: [adventure]
 genres_source: ["ecchi", "visual novel", "harem", "eroge"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1151363
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-06-28

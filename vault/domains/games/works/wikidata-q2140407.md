@@ -9,6 +9,10 @@ genres: [roguelike]
 game_modes: [single-player]
 genres_source: ["roguelike"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q2140407
 published_by: /domains/games/orgs/epyx
 developer: "Epyx"

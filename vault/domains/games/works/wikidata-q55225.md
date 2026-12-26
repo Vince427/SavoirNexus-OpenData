@@ -9,6 +9,10 @@ genres: [action]
 game_modes: [single-player, multiplayer]
 genres_source: ["action game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q55225
 published_by: /domains/games/orgs/lucasarts
 developer: "Lucasfilm Games"

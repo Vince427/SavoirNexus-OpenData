@@ -8,6 +8,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["third-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q1537200
 published_by: /domains/games/orgs/lucasarts
 developer: "Pandemic Studios"

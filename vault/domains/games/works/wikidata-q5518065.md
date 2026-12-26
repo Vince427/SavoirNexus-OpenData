@@ -8,6 +8,10 @@ platforms_source: ["arcade video game"]
 genres: [shooter]
 genres_source: ["space trading and combat game", "shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q5518065
 published_by: /domains/games/orgs/bandai-namco
 developer: "Namco"

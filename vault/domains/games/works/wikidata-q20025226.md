@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : RPG/Match-3 mobile F2P avec Gemmes, machine à sous gacha d'équipement (Slot), jauge d'énergie/stamina et équipement améliorant les stats en PvP."
     evidence:
-      - source_url: http://fight.angrybirds.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://fight.angrybirds.com/
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_Fight!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_Fight!
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q20025226 (Angry Birds Fight!) [OBSERVED] : RPG/Match-3 mobile F2P avec Gemmes, machine à sous gacha d'équipement (Slot), jauge d'énergie/stamina et équipement améliorant les stats en PvP."
   - id: wikidata-q20025226:obs-monnaie-intermediaire-01
     author: audit-stream-6-platform-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : RPG/Match-3 mobile F2P avec Gemmes, machine à sous gacha d'équipement (Slot), jauge d'énergie/stamina et équipement améliorant les stats en PvP."
     evidence:
-      - source_url: http://fight.angrybirds.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://fight.angrybirds.com/
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_Fight!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_Fight!
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q20025226 (Angry Birds Fight!) [OBSERVED] : RPG/Match-3 mobile F2P avec Gemmes, machine à sous gacha d'équipement (Slot), jauge d'énergie/stamina et équipement améliorant les stats en PvP."
   - id: wikidata-q20025226:obs-passe-saisonnier-expirant-01
     author: audit-stream-6-platform-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://fight.angrybirds.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://fight.angrybirds.com/
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_Fight!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_Fight!
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q20025226 (Angry Birds Fight!) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q20025226:obs-fausse-urgence-01
     author: audit-stream-6-platform-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : RPG/Match-3 mobile F2P avec Gemmes, machine à sous gacha d'équipement (Slot), jauge d'énergie/stamina et équipement améliorant les stats en PvP."
     evidence:
-      - source_url: http://fight.angrybirds.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://fight.angrybirds.com/
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_Fight!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_Fight!
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q20025226 (Angry Birds Fight!) [OBSERVED] : RPG/Match-3 mobile F2P avec Gemmes, machine à sous gacha d'équipement (Slot), jauge d'énergie/stamina et équipement améliorant les stats en PvP."
   - id: wikidata-q20025226:obs-avantage-competitif-payant-01
     author: audit-stream-6-platform-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : RPG/Match-3 mobile F2P avec Gemmes, machine à sous gacha d'équipement (Slot), jauge d'énergie/stamina et équipement améliorant les stats en PvP."
     evidence:
-      - source_url: http://fight.angrybirds.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://fight.angrybirds.com/
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_Fight!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_Fight!
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q20025226 (Angry Birds Fight!) [OBSERVED] : RPG/Match-3 mobile F2P avec Gemmes, machine à sous gacha d'équipement (Slot), jauge d'énergie/stamina et équipement améliorant les stats en PvP."
   - id: wikidata-q20025226:obs-systeme-energie-01
     author: audit-stream-6-platform-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : RPG/Match-3 mobile F2P avec Gemmes, machine à sous gacha d'équipement (Slot), jauge d'énergie/stamina et équipement améliorant les stats en PvP."
     evidence:
-      - source_url: http://fight.angrybirds.com/
-        archive_url: https://web.archive.org/web/20261224000000/http://fight.angrybirds.com/
+      - source_url: https://en.wikipedia.org/wiki/Angry_Birds_Fight!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Angry_Birds_Fight!
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q20025226 (Angry Birds Fight!) [OBSERVED] : RPG/Match-3 mobile F2P avec Gemmes, machine à sous gacha d'équipement (Slot), jauge d'énergie/stamina et équipement améliorant les stats en PvP."
 ---
 

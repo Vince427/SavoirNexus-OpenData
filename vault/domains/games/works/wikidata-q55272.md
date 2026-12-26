@@ -9,6 +9,11 @@ genres: [mmo, rpg]
 game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game", "role-playing video game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: servers-closed
+modern_availability: delisted-orphan
+preservation_engine: "SWGEmu"
+preservation_engine_url: https://github.com/swgemu/Core3
 wikidata_id: Q55272
 published_by: /domains/games/orgs/lucasarts
 developer: "Daybreak Game Company"

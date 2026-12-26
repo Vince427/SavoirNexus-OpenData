@@ -8,6 +8,10 @@ platforms_source: ["Nintendo Entertainment System", "MSX"]
 genres: [racing]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1980593
 published_by: /domains/games/orgs/konami
 developer: "Konami"

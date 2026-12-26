@@ -9,6 +9,12 @@ genres: [adventure]
 game_modes: [single-player]
 genres_source: ["graphic adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "ScummVM"
+preservation_engine_url: https://www.scummvm.org/
+classic_traits: [complete-on-disc]
 wikidata_id: Q586267
 developer: "DreamForge Intertainment"
 metadata_provenance: "Wikidata (CC0)"

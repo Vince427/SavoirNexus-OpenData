@@ -8,6 +8,10 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["tank simulation game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q4046400
 published_by: /domains/games/orgs/agetec
 developer: "Enterbrain"

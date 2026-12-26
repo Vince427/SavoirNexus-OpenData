@@ -9,6 +9,10 @@ genres: [fighting, platformer]
 game_modes: [single-player]
 genres_source: ["platformer", "fighting game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q3331195
 published_by: /domains/games/orgs/sega
 developer: "Banpresto"

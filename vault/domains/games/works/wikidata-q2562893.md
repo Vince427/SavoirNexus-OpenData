@@ -9,6 +9,10 @@ genres: [action, adventure, rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "action-adventure game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q2562893
 published_by: /domains/games/orgs/konami
 developer: "Konami"

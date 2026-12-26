@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.mobile.legends
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.mobile.legends
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q29564198 : loteries Lucky Box et Magic Wheel alimentées en Diamonds."
+        quote: "Mobile Legends : Bang Bang — Loteries Lucky Box et Magic Wheel alimentées en Diamonds."
   - id: wikidata-q29564198:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.mobile.legends
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.mobile.legends
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q29564198 : boutique centrale fondée sur l'achat de Diamonds."
+        quote: "Mobile Legends : Bang Bang — Boutique centrale fondée sur l'achat de Diamonds."
   - id: wikidata-q29564198:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.mobile.legends
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.mobile.legends
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q29564198 : Starlight Pass mensuel nécessitant un achat et une complétion périodiques."
+        quote: "Mobile Legends : Bang Bang — Starlight Pass mensuel nécessitant un achat et une complétion périodiques."
   - id: wikidata-q29564198:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.mobile.legends
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.mobile.legends
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q29564198 : rotations temporelles d'événements gacha et offres limitées."
+        quote: "Mobile Legends : Bang Bang — Rotations temporelles d'événements gacha et offres limitées."
   - id: wikidata-q29564198:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

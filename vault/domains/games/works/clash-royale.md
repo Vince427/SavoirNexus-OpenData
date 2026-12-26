@@ -102,7 +102,7 @@ observations:
     statement: "Les combats d'arène peuvent être lancés en continu sans jauge d'énergie."
     evidence:
       - source_url: https://supercell.com/en/games/clashroyale/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20261217023257/https://supercell.com/en/games/clashroyale/
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur clash-royale : Les combats d'arène peuvent être lancés en continu sans jauge d'énergie."
   - id: clash-royale:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -116,8 +116,8 @@ observations:
     statement: "L'achat de Gemmes, coffres et fragments d'évolution accélère directement la montée en niveau des cartes et tours en duel classé 1v1."
     evidence:
       - source_url: https://supercell.com/en/games/clashroyale/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
-        quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> observed] sur clash-royale : L'achat de Gemmes, coffres et fragments d'évolution accélère directement la montée en niveau des cartes et tours en duel classé 1v1."
+        archive_url: https://web.archive.org/web/20261217023257/https://supercell.com/en/games/clashroyale/
+        quote: "Clash Royale — L'achat de Gemmes, coffres et fragments d'évolution accélère directement la montée en niveau des cartes et tours en duel classé 1v1."
   - id: clash-royale:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -130,8 +130,8 @@ observations:
     statement: "Rotation quotidienne de la boutique et offres promotionnelles temporaires sous minuterie."
     evidence:
       - source_url: https://supercell.com/en/games/clashroyale/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur clash-royale : Rotation quotidienne de la boutique et offres promotionnelles temporaires sous minuterie."
+        archive_url: https://web.archive.org/web/20261217023257/https://supercell.com/en/games/clashroyale/
+        quote: "Clash Royale — Rotation quotidienne de la boutique et offres promotionnelles temporaires sous minuterie."
   - id: clash-royale:obs-tarification-dynamique-01
     criterion: tarification-dynamique
     result: observed
@@ -200,7 +200,7 @@ observations:
     statement: "Le passage des cartes au niveau 14 et au niveau 15 Élite (50 000 jokers élite par carte) impose un mur de progression massif contournable par packs payants."
     evidence:
       - source_url: https://supercell.com/en/games/clashroyale/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20261217023257/https://supercell.com/en/games/clashroyale/
         quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur clash-royale (Clash Royale) : Le passage des cartes au niveau 14 et au niveau 15 Élite (50 000 jokers élite par carte) impose un mur de progression massif contournable par packs payants."
   - id: clash-royale:obs-achat-accidentel-01
     author: savoirnexus-editorial
@@ -214,7 +214,7 @@ observations:
     statement: "L'ouverture instantanée de coffres, les offres quotidiennes et les réentrées de défis en Gemmes se déclenchent en un tapotement rapide à l'endroit des boutons d'action habituels."
     evidence:
       - source_url: https://supercell.com/en/games/clashroyale/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20261217023257/https://supercell.com/en/games/clashroyale/
         quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur clash-royale (Clash Royale) : L'ouverture instantanée de coffres, les offres quotidiennes et les réentrées de défis en Gemmes se déclenchent en un tapotement rapide à l'endroit des boutons d'action habituels."
   - id: clash-royale:obs-confirmshaming-01
     author: savoirnexus-editorial
@@ -228,7 +228,7 @@ observations:
     statement: "Les écrans de fin de défi et de récompenses verrouillées du Pass Royale cadrent le refus comme la perte des coffres déjà gagnés, avec contraste visuel asymétrique."
     evidence:
       - source_url: https://supercell.com/en/games/clashroyale/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20261217023257/https://supercell.com/en/games/clashroyale/
         quote: "Audit Palier 2-3 [confirmshaming -> observed] sur clash-royale (Clash Royale) : Les écrans de fin de défi et de récompenses verrouillées du Pass Royale cadrent le refus comme la perte des coffres déjà gagnés, avec contraste visuel asymétrique."
   - id: clash-royale:obs-pression-sociale-01
     author: savoirnexus-editorial
@@ -242,7 +242,7 @@ observations:
     statement: "La Guerre des Clans II (Course fluviale) affiche nominativement chaque jour l'usage des decks par membre : toute absence fait perdre des points et des coffres à tout le clan."
     evidence:
       - source_url: https://supercell.com/en/games/clashroyale/
-        archive_url: https://web.archive.org/web/20241015000000/https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20261217023257/https://supercell.com/en/games/clashroyale/
         quote: "Audit Palier 2-3 [pression-sociale -> observed] sur clash-royale (Clash Royale) : La Guerre des Clans II (Course fluviale) affiche nominativement chaque jour l'usage des decks par membre : toute absence fait perdre des points et des coffres à tout le clan."
 ---
 

@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["strategy video game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "OpenXcom"
+preservation_engine_url: https://openxcom.org/
+classic_traits: [complete-on-disc]
 wikidata_id: Q966207
 published_by: /domains/games/orgs/hasbro-interactive
 developer: "MicroProse"

@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["shoot 'em up", "horizontally scrolling shooter"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q191965
 published_by: /domains/games/orgs/toaplan
 developer: "Toaplan"

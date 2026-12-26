@@ -6,6 +6,9 @@ lang: fr
 platforms: [arcade]
 genres: [casual]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q1142106
 published_by: /domains/games/orgs/konami
 developer: "Bemani"

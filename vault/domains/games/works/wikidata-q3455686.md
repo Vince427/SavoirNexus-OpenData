@@ -8,6 +8,10 @@ platforms_source: ["Amstrad CPC", "Super Nintendo Entertainment System", "ZX Spe
 genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3455686
 published_by: /domains/games/orgs/taito
 developer: "Nichibutsu"

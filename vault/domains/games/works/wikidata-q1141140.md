@@ -9,6 +9,12 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "lba1-classic"
+preservation_engine_url: https://github.com/2point21/lba1-classic
+classic_traits: [complete-on-disc]
 wikidata_id: Q1141140
 published_by: /domains/games/orgs/electronic-arts
 developer: "Adeline Software International"

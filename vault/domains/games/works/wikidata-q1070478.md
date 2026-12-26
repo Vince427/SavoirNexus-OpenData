@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [strategy]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, lan-native, gog-preservation-program]
 wikidata_id: Q1070478
 published_by: /domains/games/orgs/electronic-arts
 developer: "Bullfrog Productions"

@@ -9,6 +9,10 @@ genres: [action, rpg]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game", "action role-playing game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q134208
 published_by: /domains/games/orgs/activision
 developer: "Raven Software"

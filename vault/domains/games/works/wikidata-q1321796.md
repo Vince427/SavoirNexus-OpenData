@@ -9,6 +9,10 @@ genres: [action, adventure, shooter]
 game_modes: [single-player]
 genres_source: ["action game", "action-adventure game", "shoot 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1321796
 published_by: /domains/games/orgs/hudson-soft
 developer: "Hudson Soft"

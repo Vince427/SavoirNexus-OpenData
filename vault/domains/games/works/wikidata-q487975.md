@@ -9,6 +9,9 @@ genres: [fighting, mmo, platformer]
 game_modes: [multiplayer]
 genres_source: ["platformer", "fighting game", "side-scrolling video game", "massively multiplayer online game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q487975
 developer: "KOG Studios"
 metadata_provenance: "Wikidata (CC0)"

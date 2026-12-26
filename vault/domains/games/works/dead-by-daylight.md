@@ -105,7 +105,7 @@ observations:
     statement: "Aucune jauge d'endurance ne limite l'enchaînement des parties."
     evidence:
       - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        archive_url: https://web.archive.org/web/20261223040121/https://store.steampowered.com/app/381210/Dead_by_Daylight/
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur dead-by-daylight : Aucune jauge d'endurance ne limite l'enchaînement des parties."
   - id: dead-by-daylight:obs-coffre-aleatoire-01
     author: savoirnexus-editorial
@@ -119,7 +119,7 @@ observations:
     statement: "La Toile de sang utilise uniquement des Points de sang gagnés en jouant, non achetables en argent réel."
     evidence:
       - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        archive_url: https://web.archive.org/web/20261223040121/https://store.steampowered.com/app/381210/Dead_by_Daylight/
         quote: "Relevé d'audit Lot 4 [coffre-aleatoire -> not_observed] sur dead-by-daylight : La Toile de sang utilise uniquement des Points de sang gagnés en jouant, non achetables en argent réel."
   - id: dead-by-daylight:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -133,8 +133,8 @@ observations:
     statement: "Les personnages sous licence dotés de compétences uniques (Perks) utilisables en PvP ne sont déblocables immédiatement qu'en argent réel ou Cellules d'aura."
     evidence:
       - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
-        quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> observed] sur dead-by-daylight : Les personnages sous licence dotés de compétences uniques (Perks) utilisables en PvP ne sont déblocables immédiatement qu'en argent réel ou Cellules d'aura."
+        archive_url: https://web.archive.org/web/20261223040121/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        quote: "Dead by Daylight — Les personnages sous licence dotés de compétences uniques (Perks) utilisables en PvP ne sont déblocables immédiatement qu'en argent réel ou Cellules d'aura."
   - id: dead-by-daylight:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -147,8 +147,8 @@ observations:
     statement: "Le Temple des Secrets effectue une rotation hebdomadaire de 4 compétences et la boutique affiche des promotions temporaires."
     evidence:
       - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur dead-by-daylight : Le Temple des Secrets effectue une rotation hebdomadaire de 4 compétences et la boutique affiche des promotions temporaires."
+        archive_url: https://web.archive.org/web/20261223040121/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        quote: "Dead by Daylight — Le Temple des Secrets effectue une rotation hebdomadaire de 4 compétences et la boutique affiche des promotions temporaires."
   - id: dead-by-daylight:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
     status: verified
@@ -189,7 +189,7 @@ observations:
     statement: "Les tueurs, survivants et tenues de Dead by Daylight s'achètent directement à contenu déterminé sans coffres aléatoires payants."
     evidence:
       - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        archive_url: https://web.archive.org/web/20261223040121/https://store.steampowered.com/app/381210/Dead_by_Daylight/
         quote: "Audit Palier 2-3 [probabilites-opaques -> not_observed] sur dead-by-daylight (Dead by Daylight) : Les tueurs, survivants et tenues de Dead by Daylight s'achètent directement à contenu déterminé sans coffres aléatoires payants."
   - id: dead-by-daylight:obs-prix-barre-fictif-01
     author: savoirnexus-editorial
@@ -203,7 +203,7 @@ observations:
     statement: "Les collections et packs de tenues de Dead by Daylight affichent en permanence un prix barré par rapport au coût unitaire additionné."
     evidence:
       - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        archive_url: https://web.archive.org/web/20261223040121/https://store.steampowered.com/app/381210/Dead_by_Daylight/
         quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur dead-by-daylight (Dead by Daylight) : Les collections et packs de tenues de Dead by Daylight affichent en permanence un prix barré par rapport au coût unitaire additionné."
   - id: dead-by-daylight:obs-violence-graphique-01
     author: savoirnexus-editorial
@@ -217,7 +217,7 @@ observations:
     statement: "Classé PEGI 18 / ESRB M (Blood and Gore) : empalements sur crochets, saignements abondants et exécutions Mori graphiques."
     evidence:
       - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        archive_url: https://web.archive.org/web/20261223040121/https://store.steampowered.com/app/381210/Dead_by_Daylight/
         quote: "Audit Palier 2-3 [violence-graphique -> observed] sur dead-by-daylight (Dead by Daylight) : Classé PEGI 18 / ESRB M (Blood and Gore) : empalements sur crochets, saignements abondants et exécutions Mori graphiques."
   - id: dead-by-daylight:obs-horreur-01
     author: savoirnexus-editorial
@@ -231,7 +231,7 @@ observations:
     statement: "Jeu d'horreur asymétrique soutenu centré sur la traque par des tueurs en série, l'angoisse permanente et les sursauts."
     evidence:
       - source_url: https://store.steampowered.com/app/381210/Dead_by_Daylight/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/381210/Dead_by_Daylight/
+        archive_url: https://web.archive.org/web/20261223040121/https://store.steampowered.com/app/381210/Dead_by_Daylight/
         quote: "Audit Palier 2-3 [horreur -> observed] sur dead-by-daylight (Dead by Daylight) : Jeu d'horreur asymétrique soutenu centré sur la traque par des tueurs en série, l'angoisse permanente et les sursauts."
 ---
 

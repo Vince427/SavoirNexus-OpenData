@@ -9,6 +9,10 @@ genres: [rpg, strategy]
 game_modes: [single-player]
 genres_source: ["real-time strategy", "tactical role-playing game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q2295559
 published_by: /domains/games/orgs/nintendo
 developer: "Quest"

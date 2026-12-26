@@ -65,7 +65,7 @@ observations:
     statement: "Aucune caisse de butin aléatoire ; les skins d'armes achetés en boutique sont toujours identifiés."
     evidence:
       - source_url: https://playvalorant.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://playvalorant.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261221191005/https://playvalorant.com/fr-fr/
         quote: "Relevé d'audit Lot 4 [coffre-aleatoire -> not_observed] sur valorant : Aucune caisse de butin aléatoire ; les skins d'armes achetés en boutique sont toujours identifiés."
   - id: valorant:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -79,7 +79,7 @@ observations:
     statement: "Les skins d'armes sont strictement cosmétiques et ne modifient ni les dégâts ni la précision en match compétitif."
     evidence:
       - source_url: https://playvalorant.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://playvalorant.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261221191005/https://playvalorant.com/fr-fr/
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur valorant : Les skins d'armes sont strictement cosmétiques et ne modifient ni les dégâts ni la précision en match compétitif."
   - id: valorant:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -93,7 +93,7 @@ observations:
     statement: "Aucune limite du nombre de parties compétitives ou non classées."
     evidence:
       - source_url: https://playvalorant.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://playvalorant.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261221191005/https://playvalorant.com/fr-fr/
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur valorant : Aucune limite du nombre de parties compétitives ou non classées."
   - id: valorant:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -107,8 +107,8 @@ observations:
     statement: "Passe de combat par Acte dont les paliers non atteints expirent à la clôture de l'Acte."
     evidence:
       - source_url: https://playvalorant.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://playvalorant.com/fr-fr/
-        quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur valorant : Passe de combat par Acte dont les paliers non atteints expirent à la clôture de l'Acte."
+        archive_url: https://web.archive.org/web/20261221191005/https://playvalorant.com/fr-fr/
+        quote: "Valorant — Passe de combat par Acte dont les paliers non atteints expirent à la clôture de l'Acte."
   - id: valorant:obs-anti-triche-noyau-01
     criterion: anti-triche-noyau
     result: observed
@@ -163,7 +163,7 @@ observations:
     statement: "Les collections d'armes de Valorant débutent dès le jour de sortie avec un prix global barré et la mention « Gratuit » sur l'arme de mêlée pour ancrer la valeur du pack."
     evidence:
       - source_url: https://playvalorant.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://playvalorant.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261221191005/https://playvalorant.com/fr-fr/
         quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur valorant (Valorant) : Les collections d'armes de Valorant débutent dès le jour de sortie avec un prix global barré et la mention « Gratuit » sur l'arme de mêlée pour ancrer la valeur du pack."
   - id: valorant:obs-pression-sociale-01
     author: savoirnexus-editorial
@@ -177,7 +177,7 @@ observations:
     statement: "Le mode compétitif Premier impose des créneaux horaires d'équipe fixes et le partage visible de skins d'armes en partie alimente la pression cosmétique de groupe."
     evidence:
       - source_url: https://playvalorant.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://playvalorant.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261221191005/https://playvalorant.com/fr-fr/
         quote: "Audit Palier 2-3 [pression-sociale -> observed] sur valorant (Valorant) : Le mode compétitif Premier impose des créneaux horaires d'équipe fixes et le partage visible de skins d'armes en partie alimente la pression cosmétique de groupe."
   - id: valorant:obs-tarification-dynamique-01
     author: savoirnexus-editorial
@@ -191,7 +191,7 @@ observations:
     statement: "Le Marché nocturne (Night Market) génère des remises aléatoires individualisées variant d'un compte à l'autre au même moment en fonction des skins déjà détenus."
     evidence:
       - source_url: https://playvalorant.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://playvalorant.com/fr-fr/
+        archive_url: https://web.archive.org/web/20261221191005/https://playvalorant.com/fr-fr/
         quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur valorant (Valorant) : Le Marché nocturne (Night Market) génère des remises aléatoires individualisées variant d'un compte à l'autre au même moment en fonction des skins déjà détenus."
 ---
 

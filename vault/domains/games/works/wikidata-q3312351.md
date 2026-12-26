@@ -8,6 +8,10 @@ platforms_source: ["Wii U"]
 genres: [action]
 genres_source: ["action game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3312351
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-03-21

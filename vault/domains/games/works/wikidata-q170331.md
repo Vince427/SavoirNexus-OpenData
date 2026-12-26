@@ -9,6 +9,9 @@ genres: [mmo, strategy]
 game_modes: [multiplayer]
 genres_source: ["real-time strategy", "strategy video game", "massively multiplayer online real-time strategy game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q170331
 developer: "Travian Games"
 metadata_provenance: "Wikidata (CC0)"

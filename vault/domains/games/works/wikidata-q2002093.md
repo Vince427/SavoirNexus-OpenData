@@ -7,6 +7,10 @@ platforms: [nintendo-switch, retro]
 genres: [fighting]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q2002093
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo development teams"

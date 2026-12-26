@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [multiplayer, co-op]
 genres_source: ["beat 'em up", "science fiction video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 wikidata_id: Q2891790
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

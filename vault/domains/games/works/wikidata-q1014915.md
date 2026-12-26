@@ -8,6 +8,10 @@ platforms_source: ["DECO Cassette System", "Intellivision", "Atari 2600", "Colec
 genres: [platformer, puzzle]
 genres_source: ["puzzle video game", "platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1014915
 published_by: /domains/games/orgs/data-east
 developer: "Data East"

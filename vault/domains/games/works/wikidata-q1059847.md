@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "ECWolf"
+preservation_engine_url: https://maniacsvault.net/ecwolf/
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q1059847
 published_by: /domains/games/orgs/3d-realms
 developer: "JAM Productions"

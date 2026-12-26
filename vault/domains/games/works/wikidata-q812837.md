@@ -7,6 +7,10 @@ platforms: [arcade, nintendo-switch]
 genres: [sports]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [couch-multiplayer]
 wikidata_id: Q812837
 published_by: /domains/games/orgs/sega
 developer: "Sega AM2"

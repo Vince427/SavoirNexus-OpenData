@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1097150/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1097150/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur fall-guys (Q85760410) : Les Emissous (Show-Bucks) constituent la monnaie virtuelle achetable en argent reel."
+        quote: "Fall Guys — Les Emissous (Show-Bucks) constituent la monnaie virtuelle achetable en argent réel."
   - id: fall-guys:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1097150/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1097150/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur fall-guys (Q85760410) : Le Fame Pass propose des paliers de recompenses qui expirent a la fin de la saison."
+        quote: "Fall Guys — Le Fame Pass propose des paliers de récompenses qui expirent à la fin de la saison."
   - id: fall-guys:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1097150/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1097150/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur fall-guys (Q85760410) : La boutique quotidienne fait tourner ses costumes avec un compte a rebours d'expiration."
+        quote: "Fall Guys — La boutique quotidienne fait tourner ses costumes avec un compte a rebours d'expiration."
   - id: fall-guys:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

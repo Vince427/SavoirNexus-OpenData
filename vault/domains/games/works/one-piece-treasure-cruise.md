@@ -157,8 +157,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Les événements Treasure Map et Kizuna favorisent massivement les personnages boostés des bannières payantes pour franchir les paliers de points."
     evidence:
-      - source_url: http://onepiece-treasurecruise.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://onepiece-treasurecruise.com/en/
+      - source_url: https://onepiece-treasurecruise.com/en/
+        archive_url: https://web.archive.org/web/20261224000000/https://onepiece-treasurecruise.com/en/
         quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur one-piece-treasure-cruise (One Piece Treasure Cruise) : Les événements Treasure Map et Kizuna favorisent massivement les personnages boostés des bannières payantes pour franchir les paliers de points."
 ---
 

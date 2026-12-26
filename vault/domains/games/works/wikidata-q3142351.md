@@ -9,6 +9,10 @@ genres: [action, rpg]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q3142351
 published_by: /domains/games/orgs/xbox-game-studios
 developer: "Wargaming Seattle"

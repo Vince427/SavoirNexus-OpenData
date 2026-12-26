@@ -9,6 +9,12 @@ genres: [adventure, shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["adventure video game", "shoot 'em up", "space opera video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "Ur-Quan Masters"
+preservation_engine_url: https://sc2.sourceforge.net/
+classic_traits: [complete-on-disc, gog-preservation-program]
 wikidata_id: Q3968290
 published_by: /domains/games/orgs/accolade
 developer: "Toys for Bob"

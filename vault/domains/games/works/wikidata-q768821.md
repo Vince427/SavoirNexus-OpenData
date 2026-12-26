@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q768821 : coffres aléatoires de personnages et bâtiments achetables en Donuts."
+        quote: "Les Simpson : Springfield — Coffres aléatoires de personnages et bâtiments achetables en Donuts."
   - id: wikidata-q768821:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q768821 : monnaie intermédiaire Donuts commercialisée par paliers."
+        quote: "Les Simpson : Springfield — Monnaie intermédiaire Donuts commercialisée par paliers."
   - id: wikidata-q768821:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
         archive_url: https://web.archive.org/web/20261224000000/https://www.ea.com/games/the-simpsons/the-simpsons-tapped-out
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q768821 : rotation d'offres temporaires sous compte à rebours en boutique."
+        quote: "Les Simpson : Springfield — Rotation d'offres temporaires sous compte à rebours en boutique."
   - id: wikidata-q768821:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

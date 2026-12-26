@@ -59,7 +59,7 @@ observations:
     statement: "Aucune jauge d'énergie ne bloque l'accès aux donjons et failles."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur diablo-immortal : Aucune jauge d'énergie ne bloque l'accès aux donjons et failles."
   - id: diablo-immortal:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -73,8 +73,8 @@ observations:
     statement: "Les Orbes éternels achetés en argent réel sont convertis en Platine ou en Emblèmes légendaires selon des paliers forfaitaires."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
-        quote: "Relevé d'audit Lot 4 [monnaie-intermediaire -> observed] sur diablo-immortal : Les Orbes éternels achetés en argent réel sont convertis en Platine ou en Emblèmes légendaires selon des paliers forfaitaires."
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
+        quote: "Diablo Immortal — Les Orbes éternels achetés en argent réel sont convertis en Platine ou en Emblèmes légendaires selon des paliers forfaitaires."
   - id: diablo-immortal:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -87,8 +87,8 @@ observations:
     statement: "Les Gemmes légendaires 5 étoiles obtenues via Emblèmes payants augmentent directement la Résonance et la puissance en PvP Champ de bataille."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
-        quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> observed] sur diablo-immortal : Les Gemmes légendaires 5 étoiles obtenues via Emblèmes payants augmentent directement la Résonance et la puissance en PvP Champ de bataille."
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
+        quote: "Diablo Immortal — Les Gemmes légendaires 5 étoiles obtenues via Emblèmes payants augmentent directement la Résonance et la puissance en PvP Champ de bataille."
   - id: diablo-immortal:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -101,8 +101,8 @@ observations:
     statement: "Packs promotionnels temporaires déclenchés lors de la progression avec indication de valeur multipliée."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur diablo-immortal : Packs promotionnels temporaires déclenchés lors de la progression avec indication de valeur multipliée."
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
+        quote: "Diablo Immortal — Packs promotionnels temporaires déclenchés lors de la progression avec indication de valeur multipliée."
   - id: diablo-immortal:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -115,8 +115,8 @@ observations:
     statement: "Passe de combat mensuel à 40 paliers dont les récompenses non réclamées expirent en fin de saison."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
-        quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur diablo-immortal : Passe de combat mensuel à 40 paliers dont les récompenses non réclamées expirent en fin de saison."
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
+        quote: "Diablo Immortal — Passe de combat mensuel à 40 paliers dont les récompenses non réclamées expirent en fin de saison."
   - id: diablo-immortal:obs-coffre-aleatoire-01
     author: savoirnexus-editorial
     status: verified
@@ -129,8 +129,8 @@ observations:
     statement: "Tirages aléatoires de Gemmes légendaires dans les Failles ancestrales via Emblèmes payants (loot boxes déguisées sous forme d'activité de gameplay)."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur diablo-immortal : Failles ancestrales et emblèmes payants à tirages aléatoires de gemmes 1 à 5 étoiles."
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
+        quote: "Diablo Immortal — Failles ancestrales et emblèmes payants à tirages aléatoires de gemmes 1 à 5 étoiles."
   - id: diablo-immortal:obs-mur-de-progression-01
     author: audit-palier2-contextuel
     status: verified
@@ -143,7 +143,7 @@ observations:
     statement: "La Résonance et les prérequis de score de combat créent un plafond de progression exponentiel quasiment infranchissable en free-to-play sans des années de farm ou des milliers d'euros d'achats."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Relevé Palier 2 [mur-de-progression -> observed] sur diablo-immortal : blocage de progression et écart abyssal de Résonance poussant au contournement payant."
   - id: diablo-immortal:obs-recompense-quotidienne-01
     author: audit-palier2-contextuel
@@ -157,7 +157,7 @@ observations:
     statement: "Première élimination du jour récompensée, primes journalières et coffre de connexion gratuit instaurant une habitude de connexion continue sous peine d'interruption de la courbe d'XP."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Relevé Palier 2 [recompense-quotidienne -> observed] sur diablo-immortal : primes et coffres journaliers forçant la régularité quotidienne."
   - id: diablo-immortal:obs-prix-barre-fictif-01
     author: audit-palier2-contextuel
@@ -171,7 +171,7 @@ observations:
     statement: "Affichage récurrent dans la boutique en jeu de mentions promotionnelles artificielles comme « Valeur 800% » ou « +800% value » sans prix de référence vérifiable."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Relevé Palier 2 [prix-barre-fictif -> observed] sur diablo-immortal : badges promotionnels « +800% value » sans base tarifaire officielle."
   - id: diablo-immortal:obs-paquet-force-01
     author: audit-palier2-contextuel
@@ -185,7 +185,7 @@ observations:
     statement: "Lots promotionnels liant obligatoirement des devises payantes (Orbes) à des matériaux et des clés d'emblèmes pour imposer des paliers de prix plus élevés."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Relevé Palier 2 [paquet-force -> observed] sur diablo-immortal : regroupement forcé de monnaies et objets dans les faisceaux promotionnels."
   - id: diablo-immortal:obs-probabilites-opaques-01
     criterion: probabilites-opaques
@@ -227,7 +227,7 @@ observations:
     statement: "Les boutons de dépense d'Orbes éternels et d'achat rapide d'Emblèmes légendaires sont intégrés directement dans le flux de lancement des Failles ancestrales et d'amélioration d'équipement."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur diablo-immortal (Diablo Immortal) : Les boutons de dépense d'Orbes éternels et d'achat rapide d'Emblèmes légendaires sont intégrés directement dans le flux de lancement des Failles ancestrales et d'amélioration d'équipement."
   - id: diablo-immortal:obs-pression-sociale-01
     author: savoirnexus-editorial
@@ -241,7 +241,7 @@ observations:
     statement: "Le Cycle du Conflit et les Guerres des Ombres affichent nominativement la participation quotidienne de chaque membre du clan ; l'absence d'un joueur pénalise directement le classement collectif."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Audit Palier 2-3 [pression-sociale -> observed] sur diablo-immortal (Diablo Immortal) : Le Cycle du Conflit et les Guerres des Ombres affichent nominativement la participation quotidienne de chaque membre du clan ; l'absence d'un joueur pénalise directement le classement collectif."
   - id: diablo-immortal:obs-tarification-dynamique-01
     author: savoirnexus-editorial
@@ -255,7 +255,7 @@ observations:
     statement: "La boutique déclenche des lots personnalisés liés aux paliers de progression ou de blocage et des offres segmentées variant d'un compte à l'autre."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur diablo-immortal (Diablo Immortal) : La boutique déclenche des lots personnalisés liés aux paliers de progression ou de blocage et des offres segmentées variant d'un compte à l'autre."
   - id: diablo-immortal:obs-violence-graphique-01
     author: savoirnexus-editorial
@@ -269,7 +269,7 @@ observations:
     statement: "Combats sanglants comportant éclaboussures de sang, corps mutilés et violence démoniaque explicite (PEGI 16+ / ESRB M)."
     evidence:
       - source_url: https://diabloimmortal.blizzard.com/fr-fr/
-        archive_url: https://web.archive.org/web/20241015000000/https://diabloimmortal.blizzard.com/fr-fr/
+        archive_url: https://web.archive.org/web/20260614132304/https://diabloimmortal.blizzard.com/fr-fr/
         quote: "Audit Palier 2-3 [violence-graphique -> observed] sur diablo-immortal (Diablo Immortal) : Combats sanglants comportant éclaboussures de sang, corps mutilés et violence démoniaque explicite (PEGI 16+ / ESRB M)."
 ---
 

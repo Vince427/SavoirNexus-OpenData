@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3590/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/3590/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q379128 : commercialisation de paquets de Coins en achats intégrés sur les ports mobiles."
+        quote: "Plantes contre Zombies — Commercialisation de paquets de Coins en achats intégrés sur les ports mobiles."
   - id: wikidata-q379128:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed

@@ -8,6 +8,10 @@ platforms_source: ["PlayStation Vita", "Microsoft Windows"]
 genres: [action, adventure]
 genres_source: ["visual novel", "eroge", "action anime and manga"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1152105
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01

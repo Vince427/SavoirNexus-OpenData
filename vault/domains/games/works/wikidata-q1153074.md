@@ -8,6 +8,10 @@ platforms_source: ["MSX", "Nintendo Entertainment System"]
 genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1153074
 published_by: /domains/games/orgs/jaleco
 developer: "Jaleco, Aackosoft"

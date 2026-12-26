@@ -9,6 +9,10 @@ genres: [action, adventure, horror, survival]
 game_modes: [single-player]
 genres_source: ["survival horror", "action-adventure game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2075966
 published_by: /domains/games/orgs/atari
 developer: "Atari, Inc."

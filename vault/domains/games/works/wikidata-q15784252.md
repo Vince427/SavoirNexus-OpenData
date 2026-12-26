@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/345520/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/345520/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q15784252 : devise virtuelle Crisis Coins vendue avant la fermeture des serveurs."
+        quote: "Infinite Crisis — Devise virtuelle Crisis Coins vendue avant la fermeture des serveurs."
   - id: wikidata-q15784252:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed

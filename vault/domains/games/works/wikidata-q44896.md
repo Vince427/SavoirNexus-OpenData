@@ -8,6 +8,10 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["real-time strategy", "city-building game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q44896
 published_by: /domains/games/orgs/strategic-simulations
 developer: "Stormfront Studios"

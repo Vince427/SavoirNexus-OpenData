@@ -6,7 +6,7 @@ lang: fr
 platforms: [pc]
 platforms_source: ["Microsoft Windows"]
 genres: [action]
-game_modes: [multiplayer]
+game_modes: [single-player, multiplayer]
 genres_source: ["action game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited

@@ -7,6 +7,10 @@ platforms: [arcade, pc, retro]
 genres: [shooter]
 game_modes: [single-player, co-op]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 wikidata_id: Q972627
 published_by: /domains/games/orgs/d4-enterprise
 developer: "SNK"

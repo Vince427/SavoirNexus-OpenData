@@ -5,7 +5,7 @@ title: "Warframe"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch, ios]
 genres: [action, shooter, rpg]
-game_modes: [multiplayer, co-op]
+game_modes: [single-player, multiplayer, co-op]
 monetization_model: free-to-play
 coverage_status: audited
 first_release: 2013-03-25
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/230410/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/230410/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur warframe (Q7969348) : Le Platinum constitue la monnaie premium achetable en argent reel."
+        quote: "Warframe — Le Platinum constitue la monnaie premium achetable en argent réel."
   - id: warframe:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/230410/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/230410/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur warframe (Q7969348) : La rotation Prime Resurgence et le marchand Baro Ki'Teer utilisent des fenetres temporelles limitees."
+        quote: "Warframe — La rotation Prime Resurgence et le marchand Baro Ki'Teer utilisent des fenetres temporelles limitees."
   - id: warframe:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

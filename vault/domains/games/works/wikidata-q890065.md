@@ -9,6 +9,10 @@ genres: [action, adventure, shooter]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "third-person shooter"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q890065
 published_by: /domains/games/orgs/midway-games
 developer: "Rockstar North"

@@ -7,6 +7,10 @@ platforms: [arcade, nintendo-switch, pc, retro]
 genres: [shooter]
 game_modes: [single-player, co-op]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q3129137
 published_by: /domains/games/orgs/data-east
 developer: "Data East"

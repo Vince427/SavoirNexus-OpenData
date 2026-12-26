@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, lan-native, legacy-drm-starforce-securom]
 wikidata_id: Q1855503
 published_by: /domains/games/orgs/1c-company
 developer: "K-D Lab"

@@ -9,6 +9,9 @@ genres: [horror, survival]
 game_modes: [single-player]
 genres_source: ["survival horror"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q1638078
 developer: "Gregory Yob"
 metadata_provenance: "Wikidata (CC0)"

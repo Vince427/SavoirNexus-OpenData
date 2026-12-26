@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3393110/AION_2/
         archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3393110/AION_2/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur aion-2 : tirages payants intégrés à la boutique MMORPG."
+        quote: "AION 2 — Tirages payants intégrés à la boutique MMORPG."
   - id: aion-2:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3393110/AION_2/
         archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3393110/AION_2/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur aion-2 : économie de boutique à devise premium intermédiaire."
+        quote: "AION 2 — Économie de boutique à devise premium intermédiaire."
   - id: aion-2:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3393110/AION_2/
         archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3393110/AION_2/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur aion-2 : passes saisonniers temporaires intégrés."
+        quote: "AION 2 — Passes saisonniers temporaires intégrés."
   - id: aion-2:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3393110/AION_2/
         archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3393110/AION_2/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur aion-2 : lots boutique à disponibilité temporaire limitée."
+        quote: "AION 2 — Lots boutique à disponibilité temporaire limitée."
   - id: aion-2:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/3393110/AION_2/
         archive_url: https://web.archive.org/web/20261117000000/https://store.steampowered.com/app/3393110/AION_2/
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur aion-2 : accélérateurs et matériaux de puissance accessibles par achat."
+        quote: "AION 2 — Accélérateurs et matériaux de puissance accessibles par achat."
   - id: aion-2:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

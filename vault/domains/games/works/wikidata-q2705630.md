@@ -8,6 +8,10 @@ platforms_source: ["Famicom Disk System"]
 genres: [platformer]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2705630
 developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"

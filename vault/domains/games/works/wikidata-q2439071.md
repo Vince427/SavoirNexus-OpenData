@@ -9,6 +9,10 @@ genres: [rpg, simulation, strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["turn-based strategy video game", "tactical role-playing game", "simulation video game", "turn-based tactics"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q2439071
 published_by: /domains/games/orgs/koei-tecmo
 developer: "Koei"

@@ -9,6 +9,12 @@ genres: [horror, shooter, survival]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "survival horror", "science fiction video game", "science fiction horror"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+preservation_engine: "dhewm3"
+preservation_engine_url: https://dhewm3.org/
+classic_traits: [complete-on-disc, lan-native, legacy-drm-starforce-securom]
 wikidata_id: Q203310
 published_by: /domains/games/orgs/activision
 developer: "id Software, Blizzard Albany"

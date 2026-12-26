@@ -5,6 +5,9 @@ title: "XBill"
 lang: fr
 platforms: [pc, retro]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q389929
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01

@@ -9,6 +9,10 @@ genres: [rpg]
 game_modes: [single-player]
 genres_source: ["biopunk", "post-apocalyptic video game", "tactical role-playing game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q898171
 developer: "Metropolis Software"
 metadata_provenance: "Wikidata (CC0)"

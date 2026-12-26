@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.rayark.valkyrie
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.rayark.valkyrie
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q24834045 : packs de Keys vendus sur la version mobile F2P."
+        quote: "VOEZ — Packs de Keys vendus sur la version mobile F2P."
   - id: wikidata-q24834045:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed

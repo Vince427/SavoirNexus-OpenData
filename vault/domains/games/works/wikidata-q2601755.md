@@ -9,6 +9,10 @@ genres: [action, fighting]
 game_modes: [single-player, multiplayer]
 genres_source: ["action game", "fighting game", "crossover fiction"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q2601755
 published_by: /domains/games/orgs/snk
 developer: "SNK"

@@ -9,6 +9,9 @@ genres: [mmo, rpg]
 game_modes: [multiplayer]
 genres_source: ["massively multiplayer online role-playing game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: servers-closed
+modern_availability: delisted-orphan
 wikidata_id: Q241377
 developer: "Naver Corporation, Codemasters"
 metadata_provenance: "Wikidata (CC0)"

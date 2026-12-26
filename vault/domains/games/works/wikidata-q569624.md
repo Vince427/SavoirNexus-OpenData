@@ -9,6 +9,9 @@ genres: [mmo, rpg]
 game_modes: [single-player, multiplayer]
 genres_source: ["massively multiplayer online role-playing game", "fantasy video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q569624
 published_by: /domains/games/orgs/nexon
 developer: "Wizet"

@@ -7,6 +7,9 @@ platforms: [web]
 genres: [puzzle]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
 wikidata_id: Q22077991
 published_by: /domains/games/orgs/google
 developer: "Google"

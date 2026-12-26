@@ -9,6 +9,9 @@ genres: [casual, sports]
 game_modes: [single-player]
 genres_source: ["sports video game", "endless runner game", "casual game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q645427
 published_by: /domains/games/orgs/xbox-game-studios
 metadata_provenance: "Wikidata (CC0)"

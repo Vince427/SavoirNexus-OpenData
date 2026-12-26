@@ -9,6 +9,10 @@ genres: [fighting, hack-and-slash]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["hack and slash", "side-scrolling beat 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q787462
 published_by: /domains/games/orgs/sega
 developer: "Sega"

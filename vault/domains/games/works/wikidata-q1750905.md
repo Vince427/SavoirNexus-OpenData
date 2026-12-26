@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player]
 genres_source: ["city-building game", "construction and management simulation"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, cheat-codes-unlockables, gog-preservation-program]
 wikidata_id: Q1750905
 published_by: /domains/games/orgs/electronic-arts
 developer: "Maxis"

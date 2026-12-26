@@ -8,6 +8,10 @@ platforms_source: ["Microsoft Windows"]
 genres: [racing]
 genres_source: ["racing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, lan-native, legacy-drm-starforce-securom]
 wikidata_id: Q4051689
 published_by: /domains/games/orgs/focus-entertainment
 developer: "Nadeo, Enlight Software"

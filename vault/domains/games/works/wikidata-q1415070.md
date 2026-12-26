@@ -9,6 +9,10 @@ genres: [rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "dungeon crawl", "urban crawl"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q1415070
 published_by: /domains/games/orgs/electronic-arts
 developer: "Interplay Entertainment"

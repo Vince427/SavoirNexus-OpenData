@@ -9,6 +9,10 @@ genres: [action, shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter", "action game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2262487
 developer: "Electric Dreams Software"
 metadata_provenance: "Wikidata (CC0)"

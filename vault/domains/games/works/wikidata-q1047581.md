@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["beat 'em up", "science fiction video game", "post-apocalyptic video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q1047581
 published_by: /domains/games/orgs/irem
 developer: "Irem"

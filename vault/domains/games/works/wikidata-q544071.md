@@ -9,6 +9,11 @@ genres: [adventure, mmo, rpg]
 game_modes: [multiplayer]
 genres_source: ["adventure video game", "massively multiplayer online role-playing game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
+preservation_engine: "OpenTibia"
+preservation_engine_url: https://github.com/otland/forgottenserver
 wikidata_id: Q544071
 developer: "CipSoft GmbH"
 metadata_provenance: "Wikidata (CC0)"

@@ -9,6 +9,10 @@ genres: [action, shooter]
 game_modes: [single-player]
 genres_source: ["action game", "first-person shooter"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2129938
 published_by: /domains/games/orgs/infogrames
 developer: "Bit Managers"

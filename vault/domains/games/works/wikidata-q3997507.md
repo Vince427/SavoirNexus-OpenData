@@ -9,6 +9,10 @@ genres: [platformer, shooter]
 game_modes: [single-player]
 genres_source: ["platformer", "shoot 'em up"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3997507
 published_by: /domains/games/orgs/ocean-software
 developer: "Denton Designs"

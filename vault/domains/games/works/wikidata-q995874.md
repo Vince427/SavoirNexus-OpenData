@@ -9,6 +9,10 @@ genres: [rpg, strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time tactics", "tactical role-playing game", "post-apocalyptic video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q995874
 published_by: /domains/games/orgs/interplay-entertainment
 developer: "Micro Forté"

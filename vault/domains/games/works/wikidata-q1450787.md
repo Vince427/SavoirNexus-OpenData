@@ -9,6 +9,10 @@ genres: [sports]
 game_modes: [single-player, multiplayer]
 genres_source: ["sports video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q1450787
 published_by: /domains/games/orgs/d4-enterprise
 developer: "Data East"

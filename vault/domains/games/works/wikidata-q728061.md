@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["first-person shooter", "science fiction video game", "Christmas video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+preservation_engine: "EDuke32"
+preservation_engine_url: https://www.eduke32.com/
+classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 wikidata_id: Q728061
 published_by: /domains/games/orgs/atari
 developer: "3D Realms, Gearbox Software, Nerve Software"

@@ -9,6 +9,10 @@ genres: [action, adventure, shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter", "action-adventure game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1299587
 published_by: /domains/games/orgs/electronic-arts
 developer: "Danger Close Games"

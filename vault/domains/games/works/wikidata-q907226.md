@@ -9,6 +9,10 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "cyberpunk video game", "LGBT-themed video game", "video game with LGBT character", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q907226
 published_by: /domains/games/orgs/konami
 developer: "Konami"

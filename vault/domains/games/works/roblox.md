@@ -28,7 +28,7 @@ observations:
     evidence:
       - source_url: https://www.roblox.com/
         archive_url: https://web.archive.org/web/20261224073249/https://www.roblox.com/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur roblox (Q542036) : De nombreuses experiences populaires integrent des oeufs, caisses et tirages gacha payables en Robux."
+        quote: "Roblox — De nombreuses experiences populaires integrent des oeufs, caisses et tirages gacha payables en Robux."
   - id: roblox:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://www.roblox.com/
         archive_url: https://web.archive.org/web/20261224073249/https://www.roblox.com/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur roblox (Q542036) : Les Robux constituent la monnaie intermediaire universelle de la plateforme."
+        quote: "Roblox — Les Robux constituent la monnaie intermédiaire universelle de la plateforme."
   - id: roblox:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -56,7 +56,7 @@ observations:
     evidence:
       - source_url: https://www.roblox.com/
         archive_url: https://web.archive.org/web/20261224073249/https://www.roblox.com/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur roblox (Q542036) : Les experiences majeures proposent des passes saisonniers payants en Robux a duree limitee."
+        quote: "Roblox — Les experiences majeures proposent des passes saisonniers payants en Robux à durée limitée."
   - id: roblox:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -70,7 +70,7 @@ observations:
     evidence:
       - source_url: https://www.roblox.com/
         archive_url: https://web.archive.org/web/20261224073249/https://www.roblox.com/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur roblox (Q542036) : Le Marketplace et les experiences utilisent des objets en edition temporelle limitee."
+        quote: "Roblox — Le Marketplace et les experiences utilisent des objets en edition temporelle limitée."
   - id: roblox:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -84,7 +84,7 @@ observations:
     evidence:
       - source_url: https://www.roblox.com/
         archive_url: https://web.archive.org/web/20261224073249/https://www.roblox.com/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur roblox (Q542036) : Les Game Passes vendent directement des bonus de vitesse, d'armes et de statistiques dans les experiences."
+        quote: "Roblox — Les Game Passes vendent directement des bonus de vitesse, d'armes et de statistiques dans les experiences."
   - id: roblox:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified

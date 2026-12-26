@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Dragon_Ball_Online
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Dragon_Ball_Online
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q2408816 : capsules aléatoires de la machine Waguruma contre Wagu Coins."
+        quote: "Dragon Ball Online — Capsules aléatoires de la machine Waguruma contre Wagu Coins."
   - id: wikidata-q2408816:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Dragon_Ball_Online
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Dragon_Ball_Online
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q2408816 : monnaie intermédiaire Cash Points et Wagu Coins en boutique."
+        quote: "Dragon Ball Online — Monnaie intermédiaire Cash Points et Wagu Coins en boutique."
   - id: wikidata-q2408816:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Dragon_Ball_Online
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Dragon_Ball_Online
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q2408816 : rotations temporaires d'objets événementiels en boutique."
+        quote: "Dragon Ball Online — Rotations temporaires d'objets événementiels en boutique."
   - id: wikidata-q2408816:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://en.wikipedia.org/wiki/Dragon_Ball_Online
         archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Dragon_Ball_Online
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q2408816 : équipement optimisé et améliorations payantes déterminantes en PvP."
+        quote: "Dragon Ball Online — Équipement optimisé et améliorations payantes déterminantes en PvP."
   - id: wikidata-q2408816:obs-systeme-energie-01
     criterion: systeme-energie
     result: not_observed

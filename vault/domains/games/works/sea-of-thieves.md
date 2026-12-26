@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1172620/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172620/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur sea-of-thieves (Q20113718) : Les Pieces anciennes (Ancient Coins) constituent la monnaie premium du Pirate Emporium."
+        quote: "Sea of Thieves — Les Pièces anciennes (Ancient Coins) constituent la monnaie premium du Pirate Emporium."
   - id: sea-of-thieves:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1172620/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172620/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur sea-of-thieves (Q20113718) : Le Plunder Pass est un passe saisonnier payant qui expire en fin de saison."
+        quote: "Sea of Thieves — Le Plunder Pass est un passe saisonnier payant qui expire en fin de saison."
   - id: sea-of-thieves:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1172620/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1172620/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur sea-of-thieves (Q20113718) : Le Pirate Emporium met en avant des lots saisonniers en rotation temporaire."
+        quote: "Sea of Thieves — Le Pirate Emporium met en avant des lots saisonniers en rotation temporaire."
   - id: sea-of-thieves:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

@@ -9,6 +9,9 @@ genres: [shooter]
 game_modes: [multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q623421
 published_by: /domains/games/orgs/nexon
 metadata_provenance: "Wikidata (CC0)"

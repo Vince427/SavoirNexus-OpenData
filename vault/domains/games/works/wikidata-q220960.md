@@ -9,6 +9,12 @@ genres: [action, rpg]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game", "action role-playing game", "dark fantasy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "DevilutionX"
+preservation_engine_url: https://github.com/diasurgical/devilutionX
+classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables, gog-preservation-program]
 wikidata_id: Q220960
 published_by: /domains/games/orgs/blizzard-entertainment
 developer: "Blizzard North"

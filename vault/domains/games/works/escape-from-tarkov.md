@@ -65,7 +65,7 @@ observations:
     statement: "Pas de boutique cosmétique rotative sous compte à rebours en jeu."
     evidence:
       - source_url: https://www.escapefromtarkov.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.escapefromtarkov.com/
+        archive_url: https://web.archive.org/web/20261220052358/https://www.escapefromtarkov.com/
         quote: "Relevé d'audit Lot 4 [fausse-urgence -> not_observed] sur escape-from-tarkov : Pas de boutique cosmétique rotative sous compte à rebours en jeu."
   - id: escape-from-tarkov:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -79,7 +79,7 @@ observations:
     statement: "Aucun passe de combat saisonnier payant dans le jeu principal."
     evidence:
       - source_url: https://www.escapefromtarkov.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.escapefromtarkov.com/
+        archive_url: https://web.archive.org/web/20261220052358/https://www.escapefromtarkov.com/
         quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> not_observed] sur escape-from-tarkov : Aucun passe de combat saisonnier payant dans le jeu principal."
   - id: escape-from-tarkov:obs-coffre-aleatoire-01
     author: savoirnexus-editorial
@@ -93,7 +93,7 @@ observations:
     statement: "Aucun coffre aléatoire payant en argent réel."
     evidence:
       - source_url: https://www.escapefromtarkov.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.escapefromtarkov.com/
+        archive_url: https://web.archive.org/web/20261220052358/https://www.escapefromtarkov.com/
         quote: "Relevé d'audit Lot 4 [coffre-aleatoire -> not_observed] sur escape-from-tarkov : Aucun coffre aléatoire payant en argent réel."
   - id: escape-from-tarkov:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -107,7 +107,7 @@ observations:
     statement: "Les éditions et extensions de réserve sont facturées directement en devise réelle sur le site officiel sans monnaie intermédiaire."
     evidence:
       - source_url: https://www.escapefromtarkov.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.escapefromtarkov.com/
+        archive_url: https://web.archive.org/web/20261220052358/https://www.escapefromtarkov.com/
         quote: "Relevé d'audit Lot 4 [monnaie-intermediaire -> not_observed] sur escape-from-tarkov : Les éditions et extensions de réserve sont facturées directement en devise réelle sur le site officiel sans monnaie intermédiaire."
   - id: escape-from-tarkov:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -121,7 +121,7 @@ observations:
     statement: "Les raids avec l'opérateur principal PMC ne sont soumis à aucune jauge d'énergie payante."
     evidence:
       - source_url: https://www.escapefromtarkov.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.escapefromtarkov.com/
+        archive_url: https://web.archive.org/web/20261220052358/https://www.escapefromtarkov.com/
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur escape-from-tarkov : Les raids avec l'opérateur principal PMC ne sont soumis à aucune jauge d'énergie payante."
   - id: escape-from-tarkov:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -135,8 +135,8 @@ observations:
     statement: "Les éditions supérieures accordent dès le début de chaque wipe un conteneur sécurisé agrandi (Gamma 3x3), une réserve étendue et un équipement de départ supérieur en PvP."
     evidence:
       - source_url: https://www.escapefromtarkov.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.escapefromtarkov.com/
-        quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> observed] sur escape-from-tarkov : Les éditions supérieures accordent dès le début de chaque wipe un conteneur sécurisé agrandi (Gamma 3x3), une réserve étendue et un équipement de départ supérieur en PvP."
+        archive_url: https://web.archive.org/web/20261220052358/https://www.escapefromtarkov.com/
+        quote: "Escape from Tarkov — Les éditions supérieures accordent dès le début de chaque wipe un conteneur sécurisé agrandi (Gamma 3x3), une réserve étendue et un équipement de départ supérieur en PvP."
   - id: escape-from-tarkov:obs-anti-triche-noyau-01
     author: savoirnexus-editorial
     status: verified

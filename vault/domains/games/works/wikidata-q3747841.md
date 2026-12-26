@@ -79,15 +79,15 @@ observations:
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
-    result: observed
-    checked_at: "2026-11-05"
+    result: not_observed
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-500-audit.md
-    statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Le mode Football Manager Classic (FMC) a introduit une boutique de microtransactions en argent réel (boosts de budget transfert, guérison immédiate de blessure via Magic Sponge, suppression du licenciement)."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "Les déblocables payants du mode Football Manager Classic (annulation de licenciement, boost budgétaire) s'appliquent uniquement aux carrières solo et ne confèrent aucun avantage en affrontement multijoueur."
     evidence:
       - source_url: https://store.steampowered.com/app/207890/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/207890/
-        quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q3747841 (Football Manager 2013) [OBSERVED] : Le mode Football Manager Classic (FMC) a introduit une boutique de microtransactions en argent réel (boosts de budget transfert, guérison immédiate de blessure via Magic Sponge, suppression du licenciement)."
+        quote: "Football Manager 2013 — Les objets de la boutique FM Classic sont cantonnés aux sauvegardes solo sans confrontation compétitive entre joueurs."
   - id: wikidata-q3747841:obs-systeme-energie-01
     author: audit-stream-4-indie
     status: verified
@@ -110,12 +110,12 @@ observations:
 
 ## Audit de conformité structurelle
 
-L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **1 pratique(s) observée(s)** sur 6 :
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) ne met en évidence **aucune pratique observée** (0/6) :
 - **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
 ### Synthèse factuelle de la monétisation

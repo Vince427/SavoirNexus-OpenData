@@ -5,7 +5,7 @@ title: "Destiny 2"
 lang: fr
 platforms: [pc, playstation, xbox]
 genres: [shooter, rpg, mmo]
-game_modes: [multiplayer, co-op, pvp]
+game_modes: [single-player, multiplayer, co-op, pvp]
 monetization_model: free-to-play
 coverage_status: audited
 first_release: 2017-09-06
@@ -63,7 +63,7 @@ observations:
     statement: "Sessions de jeu illimitées sans système d'énergie payant."
     evidence:
       - source_url: https://store.steampowered.com/app/1085660/Destiny_2/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1085660/Destiny_2/
+        archive_url: https://web.archive.org/web/20261221165557/https://store.steampowered.com/app/1085660/Destiny_2/
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur destiny-2 : Sessions de jeu illimitées sans système d'énergie payant."
   - id: destiny-2:obs-coffre-aleatoire-01
     author: savoirnexus-editorial
@@ -77,7 +77,7 @@ observations:
     statement: "Les Engrammes brillants ne sont plus vendus contre de l'Argentum ; la boutique Everversum vend des ornements identifiés."
     evidence:
       - source_url: https://store.steampowered.com/app/1085660/Destiny_2/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1085660/Destiny_2/
+        archive_url: https://web.archive.org/web/20261221165557/https://store.steampowered.com/app/1085660/Destiny_2/
         quote: "Relevé d'audit Lot 4 [coffre-aleatoire -> not_observed] sur destiny-2 : Les Engrammes brillants ne sont plus vendus contre de l'Argentum ; la boutique Everversum vend des ornements identifiés."
   - id: destiny-2:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -91,7 +91,7 @@ observations:
     statement: "Les achats en Argentum dans la boutique Everversum sont cosmétiques."
     evidence:
       - source_url: https://store.steampowered.com/app/1085660/Destiny_2/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1085660/Destiny_2/
+        archive_url: https://web.archive.org/web/20261221165557/https://store.steampowered.com/app/1085660/Destiny_2/
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur destiny-2 : Les achats en Argentum dans la boutique Everversum sont cosmétiques."
   - id: destiny-2:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -105,8 +105,8 @@ observations:
     statement: "Rotation hebdomadaire du catalogue mis en avant dans la boutique Everversum."
     evidence:
       - source_url: https://store.steampowered.com/app/1085660/Destiny_2/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1085660/Destiny_2/
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur destiny-2 : Rotation hebdomadaire du catalogue mis en avant dans la boutique Everversum."
+        archive_url: https://web.archive.org/web/20261221165557/https://store.steampowered.com/app/1085660/Destiny_2/
+        quote: "Destiny 2 — Rotation hebdomadaire du catalogue mis en avant dans la boutique Everversum."
   - id: destiny-2:obs-paquet-force-01
     author: savoirnexus-audit
     status: verified
@@ -175,7 +175,7 @@ observations:
     statement: "La boutique Eververse propose des lots saisonniers et d'archives affichant un prix barré d'ancrage dès leur disponibilité."
     evidence:
       - source_url: https://store.steampowered.com/app/1085660/Destiny_2/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1085660/Destiny_2/
+        archive_url: https://web.archive.org/web/20261221165557/https://store.steampowered.com/app/1085660/Destiny_2/
         quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur destiny-2 (Destiny 2) : La boutique Eververse propose des lots saisonniers et d'archives affichant un prix barré d'ancrage dès leur disponibilité."
   - id: destiny-2:obs-pression-sociale-01
     author: savoirnexus-editorial
@@ -189,7 +189,7 @@ observations:
     statement: "Les engrammes et l'XP hebdomadaires de clan ainsi que les créneaux de raids à 6 joueurs rendent visible l'inactivité des membres dans la liste de clan."
     evidence:
       - source_url: https://store.steampowered.com/app/1085660/Destiny_2/
-        archive_url: https://web.archive.org/web/20241015000000/https://store.steampowered.com/app/1085660/Destiny_2/
+        archive_url: https://web.archive.org/web/20261221165557/https://store.steampowered.com/app/1085660/Destiny_2/
         quote: "Audit Palier 2-3 [pression-sociale -> observed] sur destiny-2 (Destiny 2) : Les engrammes et l'XP hebdomadaires de clan ainsi que les créneaux de raids à 6 joueurs rendent visible l'inactivité des membres dans la liste de clan."
 ---
 

@@ -9,6 +9,10 @@ genres: [rpg]
 game_modes: [single-player, multiplayer]
 genres_source: ["tactical role-playing game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q150169
 published_by: /domains/games/orgs/nintendo
 developer: "Intelligent Systems"

@@ -9,6 +9,9 @@ genres: [puzzle]
 game_modes: [single-player, multiplayer]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
 wikidata_id: Q906679
 developer: "Compile"
 metadata_provenance: "Wikidata (CC0)"

@@ -9,6 +9,9 @@ genres: [mmo, strategy]
 game_modes: [multiplayer]
 genres_source: ["massively multiplayer online real-time strategy game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: servers-closed
+modern_availability: delisted-orphan
 wikidata_id: Q489572
 developer: "Kru Interactive"
 metadata_provenance: "Wikidata (CC0)"

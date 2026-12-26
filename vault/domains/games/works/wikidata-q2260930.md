@@ -9,6 +9,10 @@ genres: [sports]
 game_modes: [single-player, multiplayer]
 genres_source: ["sports video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [couch-multiplayer]
 wikidata_id: Q2260930
 published_by: /domains/games/orgs/snk
 developer: "SNK"

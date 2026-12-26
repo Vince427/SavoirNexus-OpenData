@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [single-player, co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 wikidata_id: Q948387
 published_by: /domains/games/orgs/mindscape
 developer: "Data East, Realtime Associates"

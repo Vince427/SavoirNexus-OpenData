@@ -6,6 +6,9 @@ lang: fr
 platforms: [pc]
 game_modes: [multiplayer, co-op]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q1139866
 developer: "Ankama"
 metadata_provenance: "Wikidata (CC0)"

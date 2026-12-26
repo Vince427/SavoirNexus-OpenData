@@ -8,6 +8,10 @@ platforms_source: ["arcade video game", "Super Nintendo Entertainment System", "
 genres: [sports]
 genres_source: ["basketball video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q1959943
 published_by: /domains/games/orgs/midway-games
 developer: "Midway Games"

@@ -9,6 +9,9 @@ genres: [adventure, puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game", "point-and-click adventure", "graphic adventure game", "art game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q900555
 published_by: /domains/games/orgs/amanita-design
 developer: "Jakub Dvorský"

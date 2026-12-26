@@ -8,6 +8,10 @@ genres: [board-game]
 game_modes: [single-player, multiplayer]
 genres_source: ["chess video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3305288
 published_by: /domains/games/orgs/titus-interactive
 developer: "Titus Interactive"

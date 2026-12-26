@@ -79,15 +79,15 @@ observations:
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
-    result: observed
-    checked_at: "2026-11-05"
+    result: not_observed
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Vente de Community Weapon Packs en DLC payants contenant des armes exclusives aux statistiques distinctes (ex: Flare Revolvers, Buzzsaw Bow) utilisables par toute l'équipe en coopération."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "Jeu de survie exclusivement coopératif PvE contre des vagues d'ennemis IA (aucun affrontement PvP) : les Community Weapon Packs vendus en DLC sur Steam sont des extensions d'arsenal coopératives et non un avantage compétitif entre joueurs."
     evidence:
       - source_url: https://store.steampowered.com/app/1250/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1250/
-        quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q130887 (Killing Floor) [OBSERVED] : Vente de Community Weapon Packs en DLC payants contenant des armes exclusives aux statistiques distinctes (ex: Flare Revolvers, Buzzsaw Bow) utilisables par toute l'équipe en coopération."
+        quote: "Killing Floor — Mode coopératif PvE uniquement (Steam AppID 1250) sans confrontation PvP entre joueurs payants et non payants."
   - id: wikidata-q130887:obs-systeme-energie-01
     author: audit-stream-7-racing-fin
     status: verified
@@ -138,12 +138,12 @@ observations:
 
 ## Audit de conformité structurelle
 
-L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **1 pratique(s) observée(s)** sur 6 :
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) ne met en évidence **aucune pratique observée** (0/6) :
 - **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
 ### Synthèse factuelle de la monétisation

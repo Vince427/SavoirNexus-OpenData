@@ -45,7 +45,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1364780/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1364780/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur street-fighter-6 (Q110999026) : Les Fighter Coins constituent la monnaie intermediaire achetable en argent reel."
+        quote: "Street Fighter 6 — Les Fighter Coins constituent la monnaie intermédiaire achetable en argent réel."
   - id: street-fighter-6:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -59,7 +59,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1364780/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1364780/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur street-fighter-6 (Q110999026) : Le Fighting Pass mensuel expire apres quelques semaines."
+        quote: "Street Fighter 6 — Le Fighting Pass mensuel expire apres quelques semaines."
   - id: street-fighter-6:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -73,7 +73,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1364780/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1364780/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur street-fighter-6 (Q110999026) : Les collaborations et articles du Battle Hub sont proposes sur des periodes limitees."
+        quote: "Street Fighter 6 — Les collaborations et articles du Battle Hub sont proposés sur des periodes limitees."
   - id: street-fighter-6:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

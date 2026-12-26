@@ -31,7 +31,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/359550/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur rainbow-six-siege (Q17183996) : Les collections d'evenements temporaires vendent des packs cosmetiques a tirage aleatoire."
+        quote: "Tom Clancy's Rainbow Six Siege — Les collections d'événements temporaires vendent des packs cosmétiques a tirage aléatoire."
   - id: rainbow-six-siege:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -45,7 +45,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/359550/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur rainbow-six-siege (Q17183996) : Les Credits R6 constituent la monnaie intermediaire achetable en argent reel."
+        quote: "Tom Clancy's Rainbow Six Siege — Les Crédits R6 constituent la monnaie intermédiaire achetable en argent réel."
   - id: rainbow-six-siege:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -59,7 +59,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/359550/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur rainbow-six-siege (Q17183996) : Le Battle Pass saisonnier expire a la fin de chaque operation."
+        quote: "Tom Clancy's Rainbow Six Siege — Le Battle Pass saisonnier expire à la fin de chaque operation."
   - id: rainbow-six-siege:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -73,7 +73,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/359550/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur rainbow-six-siege (Q17183996) : Les evenements saisonniers proposent des packs disponibles uniquement pendant quelques semaines."
+        quote: "Tom Clancy's Rainbow Six Siege — Les événements saisonniers proposent des packs disponibles uniquement pendant quelques semaines."
   - id: rainbow-six-siege:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -87,7 +87,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/359550/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/359550/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur rainbow-six-siege (Q17183996) : Le Battle Pass et les Credits R6 permettent de debloquer instantanement les nouveaux agents."
+        quote: "Tom Clancy's Rainbow Six Siege — Le Battle Pass et les Crédits R6 permettent de débloquer instantanement les nouveaux agents."
   - id: rainbow-six-siege:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified

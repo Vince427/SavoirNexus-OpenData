@@ -9,6 +9,10 @@ genres: [horror, shooter]
 game_modes: [single-player]
 genres_source: ["psychological horror fiction", "third-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q465689
 published_by: /domains/games/orgs/electronic-arts
 developer: "Rogue Entertainment"

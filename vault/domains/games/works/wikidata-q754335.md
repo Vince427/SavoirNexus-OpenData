@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "science fiction video game", "post-apocalyptic video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "Vanilla-Conquer"
+preservation_engine_url: https://github.com/TheAssemblyArmada/Vanilla-Conquer
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q754335
 published_by: /domains/games/orgs/electronic-arts
 developer: "Westwood Studios"

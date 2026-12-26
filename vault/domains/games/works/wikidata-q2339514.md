@@ -8,6 +8,10 @@ platforms_source: ["Classic Mac OS", "Microsoft Windows"]
 genres: [adventure]
 genres_source: ["visual novel", "Boys' Love game", "LGBT-themed video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2339514
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-08-10

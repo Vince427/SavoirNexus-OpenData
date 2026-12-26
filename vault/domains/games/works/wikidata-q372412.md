@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["4X", "turn-based strategy video game", "hard science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "Thinker"
+preservation_engine_url: https://github.com/induktio/thinker
+classic_traits: [complete-on-disc, lan-native, gog-preservation-program]
 wikidata_id: Q372412
 published_by: /domains/games/orgs/electronic-arts
 developer: "Firaxis Games"

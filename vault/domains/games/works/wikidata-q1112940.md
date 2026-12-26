@@ -9,6 +9,10 @@ genres: [puzzle]
 game_modes: [single-player, co-op]
 genres_source: ["falling block puzzle game", "match-three video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q1112940
 published_by: /domains/games/orgs/sega
 developer: "Sega"

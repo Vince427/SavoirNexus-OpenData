@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [sports]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q1776302
 published_by: /domains/games/orgs/koei-tecmo
 developer: "Team Ninja"

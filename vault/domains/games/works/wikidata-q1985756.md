@@ -8,6 +8,10 @@ platforms_source: ["Amstrad CPC", "Amiga 1200", "MSX", "Atari ST", "arcade video
 genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q1985756
 published_by: /domains/games/orgs/data-east
 developer: "Data East, Nichibutsu"

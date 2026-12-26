@@ -9,6 +9,10 @@ genres: [action, adventure, hack-and-slash]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "hack and slash", "dark fantasy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q1132810
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

@@ -9,6 +9,10 @@ genres: [rpg]
 game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q2351827
 published_by: /domains/games/orgs/nintendo
 developer: "Game Freak"

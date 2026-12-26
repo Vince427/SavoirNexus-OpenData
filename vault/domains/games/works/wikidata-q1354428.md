@@ -9,6 +9,12 @@ genres: [simulation]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["science fiction video game", "space flight simulation game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "FreeSpace Open"
+preservation_engine_url: https://www.hard-light.net/
+classic_traits: [complete-on-disc, lan-native, gog-preservation-program]
 wikidata_id: Q1354428
 published_by: /domains/games/orgs/interplay-entertainment
 developer: "Volition"

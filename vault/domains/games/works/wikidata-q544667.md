@@ -9,6 +9,12 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["cinematic platformer"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+preservation_engine: "hode"
+preservation_engine_url: https://github.com/cyxx/hode
+classic_traits: [complete-on-disc]
 wikidata_id: Q544667
 published_by: /domains/games/orgs/infogrames
 developer: "Amazing Studio"

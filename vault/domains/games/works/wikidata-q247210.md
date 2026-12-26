@@ -9,6 +9,10 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["racing video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [couch-multiplayer, cheat-codes-unlockables, legacy-drm-starforce-securom]
 wikidata_id: Q247210
 published_by: /domains/games/orgs/electronic-arts
 developer: "EA Jawbreaker"

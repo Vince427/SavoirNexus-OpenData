@@ -28,7 +28,7 @@ observations:
     statement: "Présence centrale des packs de joueurs Ultimate Team dont le contenu est déterminé par un tirage de probabilités aléatoire."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "Les packs de joueurs Ultimate Team intègrent des taux d'obtention aléatoires consultables mais payables en monnaie virtuelle achetable en argent réel."
   - id: ea-sports-fc-25:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -42,7 +42,7 @@ observations:
     statement: "Utilisation des Points FC (FC Points) vendus en lots asymétriques pour acquérir des packs et des entrées de draft."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "Les Points FC s'achètent par tranches tarifaires créant un reliquat systématique de monnaie sur le compte du joueur."
   - id: ea-sports-fc-25:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
@@ -56,7 +56,7 @@ observations:
     statement: "Système de progression saisonnière avec réinitialisation périodique et récompenses verrouillées dans le temps."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "La progression de saison Ultimate Team expire à dates fixes, contraignant les joueurs à accumuler des points d'expérience avant l'échéance."
   - id: ea-sports-fc-25:obs-fausse-urgence-01
     author: savoirnexus-editorial
@@ -70,7 +70,7 @@ observations:
     statement: "Promotions temporaires, cartes événements (TOTW, Trailblazers, TOTY) et packs à durée de disponibilité limitée."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "L'interface commerciale affiche des comptes à rebours sur les packs spéciaux et des événements éphémères déclenchant un sentiment d'urgence d'achat (FOMO)."
   - id: ea-sports-fc-25:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -84,7 +84,7 @@ observations:
     statement: "L'achat massif de packs en argent réel permet d'acquérir les meilleurs athlètes du jeu conférant un avantage statistique direct en compétition PvP en ligne (Champions / Rivals)."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "Les athlètes dotés des statistiques de vitesse, d'endurance et de PlayStyles les plus élevées s'obtiennent beaucoup plus rapidement via l'achat de packs payants que par le grind gratuit."
   - id: ea-sports-fc-25:obs-systeme-energie-01
     author: savoirnexus-editorial
@@ -98,7 +98,7 @@ observations:
     statement: "Pas de système d'énergie limitant le nombre de matchs jouables par jour ou bloquant l'accès au gameplay."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "Les matchs locaux, amicaux et en ligne peuvent être disputés de manière illimitée sans compteur d'endurance de compte."
   - id: ea-sports-fc-25:obs-anti-triche-noyau-01
     criterion: anti-triche-noyau
@@ -140,7 +140,7 @@ observations:
     statement: "Les Points FC sont vendus par paliers fixes (100 à 12 000) ne correspondant pas exactement aux tarifs des packs promotionnels Ultimate Team (ex. 750, 1 500 ou 3 000 Points)."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "Audit Palier 2-3 [paquet-force -> observed] sur ea-sports-fc-25 (EA SPORTS FC 25) : Les Points FC sont vendus par paliers fixes (100 à 12 000) ne correspondant pas exactement aux tarifs des packs promotionnels Ultimate Team (ex. 750, 1 500 ou 3 000 Points)."
   - id: ea-sports-fc-25:obs-mur-de-progression-01
     author: savoirnexus-editorial
@@ -154,7 +154,7 @@ observations:
     statement: "L'escalade rapide des notes de cartes promotionnelles en Ultimate Team crée un mur de compétitivité contournable par l'achat de Points FC."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur ea-sports-fc-25 (EA SPORTS FC 25) : L'escalade rapide des notes de cartes promotionnelles en Ultimate Team crée un mur de compétitivité contournable par l'achat de Points FC."
   - id: ea-sports-fc-25:obs-achat-accidentel-01
     author: savoirnexus-editorial
@@ -168,7 +168,7 @@ observations:
     statement: "Dans la boutique Ultimate Team d'EA SPORTS FC 25, l'option Points FC reste positionnée à côté des Crédits gratuits avec validation directe par touche standard de manette."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur ea-sports-fc-25 (EA SPORTS FC 25) : Dans la boutique Ultimate Team d'EA SPORTS FC 25, l'option Points FC reste positionnée à côté des Crédits gratuits avec validation directe par touche standard de manette."
   - id: ea-sports-fc-25:obs-pression-sociale-01
     author: savoirnexus-editorial
@@ -182,7 +182,7 @@ observations:
     statement: "Le mode Clubs et la comparaison permanente des effectifs Ultimate Team entre amis alimentent la pression de mise à niveau."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "Audit Palier 2-3 [pression-sociale -> observed] sur ea-sports-fc-25 (EA SPORTS FC 25) : Le mode Clubs et la comparaison permanente des effectifs Ultimate Team entre amis alimentent la pression de mise à niveau."
   - id: ea-sports-fc-25:obs-tarification-dynamique-01
     author: savoirnexus-editorial
@@ -196,7 +196,7 @@ observations:
     statement: "La boutique Ultimate Team d'EA SPORTS FC 25 intègre un onglet « Pour vous » présentant des packs personnalisés variant d'un compte à l'autre."
     evidence:
       - source_url: https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
-        archive_url: https://web.archive.org/web/20241001000000/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
+        archive_url: https://web.archive.org/web/20261208111841/https://store.steampowered.com/app/2669320/EA_SPORTS_FC_25/
         quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur ea-sports-fc-25 (EA SPORTS FC 25) : La boutique Ultimate Team d'EA SPORTS FC 25 intègre un onglet « Pour vous » présentant des packs personnalisés variant d'un compte à l'autre."
 ---
 

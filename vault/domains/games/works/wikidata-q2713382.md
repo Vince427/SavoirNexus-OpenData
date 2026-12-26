@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [shooter]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, legacy-drm-starforce-securom]
 wikidata_id: Q2713382
 published_by: /domains/games/orgs/disney-interactive-studios
 developer: "Monolith Productions"

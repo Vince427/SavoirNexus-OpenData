@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=jp.co.hit_point.nekoatsume
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q20442642 : achats intégrés de Gold Fish sur l'édition mobile free-to-play."
+        quote: "Neko Atsume — Achats intégrés de Gold Fish sur l'édition mobile free-to-play."
   - id: wikidata-q20442642:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed

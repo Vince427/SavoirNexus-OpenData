@@ -27,8 +27,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : Jeu F2P Zynga avec Reward Points, Mystery Boxes aléatoires, offres à minuteur, achat d'armes/stats pour le PvP et jauges d'Energy/Stamina."
     evidence:
-      - source_url: http://www.mafiawars.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.mafiawars.com
+      - source_url: https://www.mafiawars.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.mafiawars.com
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q2280952 (Mafia Wars) [OBSERVED] : Jeu F2P Zynga avec Reward Points, Mystery Boxes aléatoires, offres à minuteur, achat d'armes/stats pour le PvP et jauges d'Energy/Stamina."
   - id: wikidata-q2280952:obs-monnaie-intermediaire-01
     author: audit-stream-10-experimental-fin
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : Jeu F2P Zynga avec Reward Points, Mystery Boxes aléatoires, offres à minuteur, achat d'armes/stats pour le PvP et jauges d'Energy/Stamina."
     evidence:
-      - source_url: http://www.mafiawars.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.mafiawars.com
+      - source_url: https://www.mafiawars.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.mafiawars.com
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q2280952 (Mafia Wars) [OBSERVED] : Jeu F2P Zynga avec Reward Points, Mystery Boxes aléatoires, offres à minuteur, achat d'armes/stats pour le PvP et jauges d'Energy/Stamina."
   - id: wikidata-q2280952:obs-passe-saisonnier-expirant-01
     author: audit-stream-10-experimental-fin
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Absence de passe de combat ou passe saisonnier payant a expiration temporelle sur ce titre (modele free-to-play)."
     evidence:
-      - source_url: http://www.mafiawars.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.mafiawars.com
+      - source_url: https://www.mafiawars.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.mafiawars.com
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q2280952 (Mafia Wars) [NOT_OBSERVED] : critere passe-saisonnier-expirant non observe (modele free-to-play)."
   - id: wikidata-q2280952:obs-fausse-urgence-01
     author: audit-stream-10-experimental-fin
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : Jeu F2P Zynga avec Reward Points, Mystery Boxes aléatoires, offres à minuteur, achat d'armes/stats pour le PvP et jauges d'Energy/Stamina."
     evidence:
-      - source_url: http://www.mafiawars.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.mafiawars.com
+      - source_url: https://www.mafiawars.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.mafiawars.com
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q2280952 (Mafia Wars) [OBSERVED] : Jeu F2P Zynga avec Reward Points, Mystery Boxes aléatoires, offres à minuteur, achat d'armes/stats pour le PvP et jauges d'Energy/Stamina."
   - id: wikidata-q2280952:obs-avantage-competitif-payant-01
     author: audit-stream-10-experimental-fin
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : Jeu F2P Zynga avec Reward Points, Mystery Boxes aléatoires, offres à minuteur, achat d'armes/stats pour le PvP et jauges d'Energy/Stamina."
     evidence:
-      - source_url: http://www.mafiawars.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.mafiawars.com
+      - source_url: https://www.mafiawars.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.mafiawars.com
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q2280952 (Mafia Wars) [OBSERVED] : Jeu F2P Zynga avec Reward Points, Mystery Boxes aléatoires, offres à minuteur, achat d'armes/stats pour le PvP et jauges d'Energy/Stamina."
   - id: wikidata-q2280952:obs-systeme-energie-01
     author: audit-stream-10-experimental-fin
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
     statement: "Presence confirmee d'une jauge d'energie, d'endurance ou de minuteurs d'attente limitant les sessions sauf paiement : Jeu F2P Zynga avec Reward Points, Mystery Boxes aléatoires, offres à minuteur, achat d'armes/stats pour le PvP et jauges d'Energy/Stamina."
     evidence:
-      - source_url: http://www.mafiawars.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.mafiawars.com
+      - source_url: https://www.mafiawars.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.mafiawars.com
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q2280952 (Mafia Wars) [OBSERVED] : Jeu F2P Zynga avec Reward Points, Mystery Boxes aléatoires, offres à minuteur, achat d'armes/stats pour le PvP et jauges d'Energy/Stamina."
   - id: wikidata-q2280952:obs-pression-sociale-01
     author: savoirnexus-editorial
@@ -111,8 +111,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Mafia Wars liait directement la puissance de combat à la taille du réseau d'amis recrutés (structure pyramidale sociale documentée)."
     evidence:
-      - source_url: http://www.mafiawars.com
-        archive_url: https://web.archive.org/web/20261224000000/http://www.mafiawars.com
+      - source_url: https://www.mafiawars.com
+        archive_url: https://web.archive.org/web/20261224000000/https://www.mafiawars.com
         quote: "Audit Palier 2-3 [pression-sociale -> observed] sur wikidata-q2280952 (Mafia Wars) : Mafia Wars liait directement la puissance de combat à la taille du réseau d'amis recrutés (structure pyramidale sociale documentée)."
 ---
 

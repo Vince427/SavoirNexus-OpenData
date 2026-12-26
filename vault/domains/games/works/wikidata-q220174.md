@@ -9,6 +9,10 @@ genres: [action, platformer]
 game_modes: [single-player]
 genres_source: ["action game", "platformer"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q220174
 published_by: /domains/games/orgs/gremlin-interactive
 developer: "Gremlin Interactive"

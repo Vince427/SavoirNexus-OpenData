@@ -9,6 +9,10 @@ genres: [fighting, platformer, puzzle]
 game_modes: [single-player, multiplayer]
 genres_source: ["beat 'em up", "puzzle video game", "platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q3013926
 published_by: /domains/games/orgs/sega
 developer: "Sega"

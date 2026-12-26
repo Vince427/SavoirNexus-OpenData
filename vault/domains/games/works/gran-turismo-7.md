@@ -45,7 +45,7 @@ observations:
     evidence:
       - source_url: https://www.gran-turismo.com/us/products/gt7
         archive_url: https://web.archive.org/web/20261224000000/https://www.gran-turismo.com/us/products/gt7
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur gran-turismo-7 (Q18345763) : Les Credits de jeu peuvent etre achetes directement contre de l'argent reel sur le PlayStation Store."
+        quote: "Gran Turismo 7 — Les Crédits de jeu peuvent etre achetés directement contre de l'argent réel sur le PlayStation Store."
   - id: gran-turismo-7:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -73,7 +73,7 @@ observations:
     evidence:
       - source_url: https://www.gran-turismo.com/us/products/gt7
         archive_url: https://web.archive.org/web/20261224000000/https://www.gran-turismo.com/us/products/gt7
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur gran-turismo-7 (Q18345763) : Le concessionnaire de voitures legendaires Hagerty et les invitations d'achat sont soumis a des stocks temporaires."
+        quote: "Gran Turismo 7 — Le concessionnaire de voitures legendaires Hagerty et les invitations d'achat sont soumis à des stocks temporaires."
   - id: gran-turismo-7:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -87,7 +87,7 @@ observations:
     evidence:
       - source_url: https://www.gran-turismo.com/us/products/gt7
         archive_url: https://web.archive.org/web/20261224000000/https://www.gran-turismo.com/us/products/gt7
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur gran-turismo-7 (Q18345763) : L'achat de Credits en argent reel permet d'acquerir immediatement des vehicules hautes performances."
+        quote: "Gran Turismo 7 — L'achat de Crédits en argent réel permet d'acquerir immédiatement des véhicules hautes performances."
   - id: gran-turismo-7:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified

@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["real-time strategy", "city-building game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q2363298
 published_by: /domains/games/orgs/ubisoft
 developer: "Ubisoft Blue Byte, Gameloft"

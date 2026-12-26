@@ -9,6 +9,10 @@ genres: [adventure]
 game_modes: [single-player]
 genres_source: ["visual novel", "eroge", "psychological thriller video game", "Chuunige", "dark fantasy video game", "urban fantasy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q857823
 developer: "Type‐Moon"
 metadata_provenance: "Wikidata (CC0)"

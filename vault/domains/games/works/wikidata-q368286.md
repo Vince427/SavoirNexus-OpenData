@@ -9,6 +9,12 @@ genres: [strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["4X", "turn-based strategy video game", "computer wargame", "grand strategy wargame"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "Freeciv"
+preservation_engine_url: https://www.freeciv.org/
+classic_traits: [complete-on-disc]
 wikidata_id: Q368286
 published_by: /domains/games/orgs/microprose
 developer: "MicroProse"

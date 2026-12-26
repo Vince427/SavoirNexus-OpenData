@@ -9,6 +9,10 @@ genres: [action, platformer]
 game_modes: [single-player, multiplayer]
 genres_source: ["action game", "platformer", "Christmas video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q1855957
 published_by: /domains/games/orgs/sega
 developer: "Sonic Team"

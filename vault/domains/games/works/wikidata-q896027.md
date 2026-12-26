@@ -9,6 +9,9 @@ genres: [simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["life simulation game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
 wikidata_id: Q896027
 published_by: /domains/games/orgs/bandai-namco
 developer: "Namco"

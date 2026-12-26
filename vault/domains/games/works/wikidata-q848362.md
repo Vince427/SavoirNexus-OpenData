@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [lan-native]
 wikidata_id: Q848362
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-08-11

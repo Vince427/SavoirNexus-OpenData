@@ -8,6 +8,10 @@ genres: [shooter, horror, rpg]
 game_modes: [single-player, co-op]
 monetization_model: premium
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, lan-native]
 first_release: 1999-08-11
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238210/header.jpg
 published_by: /domains/games/orgs/nightdive-studios

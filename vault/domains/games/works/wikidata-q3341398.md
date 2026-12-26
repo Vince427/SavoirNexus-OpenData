@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [single-player, multiplayer]
 genres_source: ["video game with LGBT character", "gothic video game", "2D fighting game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 wikidata_id: Q3341398
 published_by: /domains/games/orgs/capcom
 developer: "Capcom"

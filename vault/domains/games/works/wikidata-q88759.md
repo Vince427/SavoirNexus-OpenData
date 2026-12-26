@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 wikidata_id: Q88759
 published_by: /domains/games/orgs/romstar
 developer: "Taito"

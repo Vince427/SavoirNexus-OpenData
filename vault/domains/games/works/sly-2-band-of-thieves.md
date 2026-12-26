@@ -9,6 +9,10 @@ game_modes: [single-player]
 monetization_model: premium
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/b8/Sly_2_-_Band_of_Thieves_Coverart.png
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 first_release: 2004-09-14
 published_by: /domains/games/orgs/sony-interactive-entertainment
 tags: [jeu, premium, stealth, platformer]

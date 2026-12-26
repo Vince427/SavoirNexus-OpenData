@@ -9,6 +9,12 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["racing video game", "vehicular combat game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "Dethrace"
+preservation_engine_url: https://github.com/dethrace-labs/dethrace
+classic_traits: [complete-on-disc, couch-multiplayer, lan-native, cheat-codes-unlockables, gog-preservation-program]
 wikidata_id: Q379169
 published_by: /domains/games/orgs/interplay-entertainment
 developer: "Stainless Games"

@@ -8,6 +8,10 @@ genres: [racing, rpg]
 game_modes: [single-player]
 genres_source: ["racing video game", "role-playing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q907402
 published_by: /domains/games/orgs/square-enix
 developer: "Square"

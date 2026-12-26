@@ -8,6 +8,12 @@ genres: [shooter]
 game_modes: [multiplayer, co-op]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+preservation_engine: "Xash3D FWGS"
+preservation_engine_url: https://github.com/FWGS/xash3d-fwgs
+classic_traits: [complete-on-disc]
 wikidata_id: Q796776
 published_by: /domains/games/orgs/sierra-entertainment
 developer: "Gearbox Software, Valve Corporation"

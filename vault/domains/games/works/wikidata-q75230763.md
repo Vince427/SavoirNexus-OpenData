@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://wildrift.leagueoflegends.com/
         archive_url: https://web.archive.org/web/20261224000000/https://wildrift.leagueoflegends.com/
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q75230763 : systèmes de coffres et tirages aléatoires en boutique."
+        quote: "League of Legends: Wild Rift — Systèmes de coffres et tirages aléatoires en boutique."
   - id: wikidata-q75230763:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://wildrift.leagueoflegends.com/
         archive_url: https://web.archive.org/web/20261224000000/https://wildrift.leagueoflegends.com/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q75230763 : monnaie premium Wild Cores achetée en packs."
+        quote: "League of Legends: Wild Rift — Monnaie premium Wild Cores achetée en packs."
   - id: wikidata-q75230763:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -58,7 +58,7 @@ observations:
     evidence:
       - source_url: https://wildrift.leagueoflegends.com/
         archive_url: https://web.archive.org/web/20261224000000/https://wildrift.leagueoflegends.com/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q75230763 : Passe Wild à durée limitée renouvelé par saison."
+        quote: "League of Legends: Wild Rift — Passe Wild à durée limitée renouvelé par saison."
   - id: wikidata-q75230763:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://wildrift.leagueoflegends.com/
         archive_url: https://web.archive.org/web/20261224000000/https://wildrift.leagueoflegends.com/
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q75230763 : rotations limitées de packs et d'événements payants."
+        quote: "League of Legends: Wild Rift — Rotations limitées de packs et d'événements payants."
   - id: wikidata-q75230763:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

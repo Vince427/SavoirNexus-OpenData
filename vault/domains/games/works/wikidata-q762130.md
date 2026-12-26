@@ -7,6 +7,10 @@ platforms: [nintendo-switch, pc, retro]
 genres: [shooter]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q762130
 published_by: /domains/games/orgs/renegade-software
 developer: "The Bitmap Brothers"

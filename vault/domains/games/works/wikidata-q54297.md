@@ -9,6 +9,10 @@ genres: [action, shooter]
 game_modes: [single-player]
 genres_source: ["action game", "shooter game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q54297
 published_by: /domains/games/orgs/lucasarts
 developer: "Factor 5, Lucasfilm Games"

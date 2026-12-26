@@ -9,6 +9,9 @@ genres: [puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q2025263
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-01

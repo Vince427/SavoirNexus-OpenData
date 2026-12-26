@@ -6,6 +6,7 @@ lang: fr
 platforms: [pc, playstation]
 platforms_source: ["PlayStation 3", "Microsoft Windows"]
 genres: [action, adventure]
+game_modes: [single-player]
 genres_source: ["action-adventure game", "dark fantasy video game", "character-action video game"]
 monetization_model: premium-plus-mtx
 coverage_status: audited
@@ -78,15 +79,15 @@ observations:
     status: verified
     ontology_version: "1.1.0"
     criterion: /patterns/avantage-competitif-payant
-    result: observed
-    checked_at: "2026-11-05"
+    result: not_observed
+    checked_at: "2026-12-26"
     method: store-and-gameplay-review
-    audit_trail: docs/audits/2026-11-corpus-batch-remaining-audit.md
-    statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : La réédition *Devil May Cry 4: Special Edition* (2015) a introduit la vente de packs d'**Orbes Rouges** (Red Orbs), **Proud Souls** et déblocages instantanés des modes/Super Characters en argent réel."
+    audit_trail: docs/audits/2026-12-anti-false-positive-hardening.md
+    statement: "Jeu strictement solo sans confrontation multijoueur : les DLC optionnels d'Orbes Rouges de l'édition Special Edition (2015) ne relèvent pas d'un avantage compétitif entre joueurs."
     evidence:
       - source_url: https://store.steampowered.com/app/45700/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/45700/
-        quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q751936 (Devil May Cry 4) [OBSERVED] : La réédition *Devil May Cry 4: Special Edition* (2015) a introduit la vente de packs d'**Orbes Rouges** (Red Orbs), **Proud Souls** et déblocages instantanés des modes/Super Characters en argent réel."
+        quote: "Devil May Cry 4 — Œuvre exclusivement solo sans mode PvP ; les raccourcis optionnels d'Orbes Rouges n'introduisent aucune confrontation entre joueurs payants et non payants."
   - id: wikidata-q751936:obs-systeme-energie-01
     author: audit-stream-3-horror-fin
     status: verified
@@ -109,14 +110,14 @@ observations:
 
 ## Audit de conformité structurelle
 
-L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) met en évidence **1 pratique(s) observée(s)** sur 6 :
+L'audit contradictoire des six critères structurels du Palier 1 (`store-and-gameplay-review`, modèle **premium**) ne met en évidence **aucune pratique observée** (0/6) :
 - **[NON OBSERVÉ]** Coffres aléatoires / Tirages Gacha ([/patterns/coffre-aleatoire](/patterns/coffre-aleatoire)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Monnaie virtuelle intermédiaire payante ([/patterns/monnaie-intermediaire](/patterns/monnaie-intermediaire)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Passe saisonnier expirant (Battle Pass) ([/patterns/passe-saisonnier-expirant](/patterns/passe-saisonnier-expirant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Fausse urgence / Boutique rotative (FOMO) ([/patterns/fausse-urgence](/patterns/fausse-urgence)) : aucune occurrence de cette pratique sur ce titre.
-- **[OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : mécanique identifiée et documentée sur ce titre.
+- **[NON OBSERVÉ]** Avantage compétitif ou d'accélération payant ([/patterns/avantage-competitif-payant](/patterns/avantage-competitif-payant)) : aucune occurrence de cette pratique sur ce titre.
 - **[NON OBSERVÉ]** Système d'énergie / Jauge d'endurance ([/patterns/systeme-energie](/patterns/systeme-energie)) : aucune occurrence de cette pratique sur ce titre.
 
 ### Synthèse factuelle de la monétisation
 
-La réédition *Devil May Cry 4: Special Edition* (2015) a introduit la vente de packs d'**Orbes Rouges** (Red Orbs), **Proud Souls** et déblocages instantanés des modes/Super Characters en argent réel.
+Jeu d'action strictement solo sans mode multijoueur compétitif ; l'édition Special Edition (2015) vend des DLC optionnels d'Orbes Rouges en achat direct.

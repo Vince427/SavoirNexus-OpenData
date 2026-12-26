@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["rail shooter"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1326889
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Entertainment Analysis & Development, Argonaut Games"

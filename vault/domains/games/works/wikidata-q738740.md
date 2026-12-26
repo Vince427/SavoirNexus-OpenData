@@ -9,6 +9,10 @@ genres: [action, adventure, fighting, rpg, shooter]
 game_modes: [single-player]
 genres_source: ["adventure video game", "first-person shooter", "fighting game", "action-adventure game", "role-playing video game", "cyberpunk video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q738740
 published_by: /domains/games/orgs/eidos-interactive-corp
 developer: "Quantic Dream"

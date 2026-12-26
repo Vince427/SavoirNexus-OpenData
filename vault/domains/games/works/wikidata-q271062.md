@@ -9,6 +9,10 @@ genres: [strategy]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["real-time strategy"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables, legacy-drm-starforce-securom]
 wikidata_id: Q271062
 published_by: /domains/games/orgs/xbox-game-studios
 developer: "Ensemble Studios, SkyBox Labs"

@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://www.apex-designs.net/payback2.html
         archive_url: https://web.archive.org/web/20261224000000/https://www.apex-designs.net/payback2.html
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q43401465 : lots de pièces Coins en achats intégrés."
+        quote: "Payback 2 — Lots de pièces Coins en achats intégrés."
   - id: wikidata-q43401465:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed

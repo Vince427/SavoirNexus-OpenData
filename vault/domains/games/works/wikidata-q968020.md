@@ -8,6 +8,10 @@ platforms_source: ["Atari 2600", "arcade video game", "Nintendo Entertainment Sy
 genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q968020
 published_by: /domains/games/orgs/atari
 developer: "Atari, Inc."

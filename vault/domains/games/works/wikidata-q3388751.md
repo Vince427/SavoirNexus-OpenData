@@ -8,6 +8,10 @@ genres: [adventure, action]
 monetization_model: premium
 publication_status: released
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q3388751
 developer: "Étranges Libellules"
 metadata_provenance: "Wikidata (CC0)"

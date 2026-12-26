@@ -9,6 +9,10 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "action game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q153423
 published_by: /domains/games/orgs/sierra-entertainment
 developer: "Radical Entertainment"

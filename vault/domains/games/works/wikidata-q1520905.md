@@ -8,6 +8,10 @@ platforms_source: ["Classic Mac OS", "macOS", "Linux", "Microsoft Windows"]
 genres: [simulation]
 genres_source: ["simulation video game", "flight simulation video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1520905
 developer: "Laminar Research"
 metadata_provenance: "Wikidata (CC0)"

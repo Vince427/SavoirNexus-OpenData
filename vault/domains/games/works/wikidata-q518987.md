@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["2D platform game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q518987
 published_by: /domains/games/orgs/nintendo
 developer: "Rare Ltd."

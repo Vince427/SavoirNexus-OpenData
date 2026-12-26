@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/265810/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/265810/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q16679760 : devises virtuelles Mana et Karma achetables contre argent réel."
+        quote: "The Sandbox — Devises virtuelles Mana et Karma achetables contre argent réel."
   - id: wikidata-q16679760:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed

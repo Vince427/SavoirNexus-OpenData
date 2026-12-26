@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [casual]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc]
 wikidata_id: Q290136
 published_by: /domains/games/orgs/sega
 developer: "Sonic Team"

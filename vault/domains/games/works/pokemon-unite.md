@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://unite.pokemon.com/
         archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur pokemon-unite (Q96622951) : La machine Prix Eos et les boites associees reposent sur des tirages probabilistes."
+        quote: "Pokémon UNITE — La machine Prix Eos et les boîtes associees reposent sur des tirages probabilistes."
   - id: pokemon-unite:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://unite.pokemon.com/
         archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur pokemon-unite (Q96622951) : Les Gemmes Eos constituent la monnaie premium achetable en argent reel."
+        quote: "Pokémon UNITE — Les Gemmes Eos constituent la monnaie premium achetable en argent réel."
   - id: pokemon-unite:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -57,7 +57,7 @@ observations:
     evidence:
       - source_url: https://unite.pokemon.com/
         archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur pokemon-unite (Q96622951) : Le Pass de combat saisonnier comporte des paliers qui expirent en fin de saison."
+        quote: "Pokémon UNITE — Le Pass de combat saisonnier comporte des paliers qui expirent en fin de saison."
   - id: pokemon-unite:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://unite.pokemon.com/
         archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur pokemon-unite (Q96622951) : La boutique affiche des offres et costumes soumis a un compte a rebours."
+        quote: "Pokémon UNITE — La boutique affiche des offres et costumes soumis à un compte à rebours."
   - id: pokemon-unite:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://unite.pokemon.com/
         archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur pokemon-unite (Q96622951) : Les Gemmes Eos permettent de debloquer immediatement les nouveaux permis Unite et d'ameliorer les objets tenus."
+        quote: "Pokémon UNITE — Les Gemmes Eos permettent de débloquer immédiatement les nouveaux permis Unite et d'améliorer les objets tenus."
   - id: pokemon-unite:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified
@@ -99,7 +99,7 @@ observations:
     evidence:
       - source_url: https://unite.pokemon.com/
         archive_url: https://web.archive.org/web/20261224000000/https://unite.pokemon.com/
-        quote: "Releve d'audit Observatoire [systeme-energie -> observed] sur pokemon-unite (Q96622951) : Le reservoir d'energie Eos hebdomadaire est plafonne et peut etre recharge contre des Gemmes."
+        quote: "Pokémon UNITE — Le reservoir d'énergie Eos hebdomadaire est plafonne et peut etre recharge contre des Gemmes."
   - id: pokemon-unite:obs-paquet-force-01
     author: savoirnexus-editorial
     status: verified

@@ -9,6 +9,10 @@ genres: [action, platformer]
 game_modes: [single-player]
 genres_source: ["action game", "platformer", "cyberpunk video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q2112232
 published_by: /domains/games/orgs/acclaim-entertainment
 developer: "Acclaim Studios London"

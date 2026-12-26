@@ -9,6 +9,10 @@ genres: [adventure, horror]
 game_modes: [single-player]
 genres_source: ["adventure video game", "point-and-click adventure", "horror video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q880417
 published_by: /domains/games/orgs/dreamcatcher-interactive
 developer: "Future Games"

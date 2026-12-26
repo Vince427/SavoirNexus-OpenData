@@ -9,6 +9,12 @@ genres: [simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["science fiction video game", "space flight simulation game", "space trading and combat game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: delisted-orphan
+preservation_engine: "Librelancer"
+preservation_engine_url: https://github.com/Librelancer/Librelancer
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q937066
 published_by: /domains/games/orgs/xbox-game-studios
 developer: "Digital Anvil"

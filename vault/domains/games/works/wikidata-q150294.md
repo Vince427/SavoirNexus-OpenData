@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [multiplayer]
 genres_source: ["fighting game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [couch-multiplayer, cheat-codes-unlockables, gog-preservation-program, quarter-muncher-arcade]
 wikidata_id: Q150294
 published_by: /domains/games/orgs/midway-games
 developer: "Midway Games"

@@ -9,6 +9,10 @@ genres: [shooter, strategy]
 game_modes: [multiplayer]
 genres_source: ["first-person shooter", "real-time strategy"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q1752541
 published_by: /domains/games/orgs/s2-games
 developer: "S2 Games"

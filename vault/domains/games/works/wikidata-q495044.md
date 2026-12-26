@@ -6,6 +6,9 @@ lang: fr
 platforms: [pc]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q495044
 developer: "Noah System, Mgame"
 metadata_provenance: "Wikidata (CC0)"

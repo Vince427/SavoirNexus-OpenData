@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, co-op]
 genres_source: ["rail shooter", "light-gun shooter"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q2736832
 published_by: /domains/games/orgs/konami
 developer: "Konami Digital Entertainment, Inc."

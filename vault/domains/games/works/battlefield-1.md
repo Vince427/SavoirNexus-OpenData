@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1238840/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238840/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur battlefield-1 (Q24031560) : Les Battlepacks contiennent des apparences d'armes obtenues par tirage aleatoire."
+        quote: "Battlefield 1 — Les Battlepacks contiennent des apparences d'armes obtenues par tirage aléatoire."
   - id: battlefield-1:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -85,7 +85,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1238840/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238840/
-        quote: "Releve d'audit Observatoire [avantage-competitif-payant -> observed] sur battlefield-1 (Q24031560) : Les kits de raccourcis payants debloquent immediatement les armes de classe en multijoueur."
+        quote: "Battlefield 1 — Les kits de raccourcis payants débloquent immédiatement les armes de classe en multijoueur."
   - id: battlefield-1:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified

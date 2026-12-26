@@ -9,6 +9,9 @@ genres: [roguelike, rpg]
 game_modes: [single-player]
 genres_source: ["role-playing video game", "roguelike"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q489337
 developer: "Thomas Biskup"
 metadata_provenance: "Wikidata (CC0)"

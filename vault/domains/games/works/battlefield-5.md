@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1238810/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238810/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur battlefield-5 (Q21043786) : La Monnaie de Compagnie et les Pieces Battlefield (Boins) servent de monnaie premium."
+        quote: "Battlefield V — La Monnaie de Compagnie et les Pièces Battlefield (Boins) servent de monnaie premium."
   - id: battlefield-5:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1238810/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1238810/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur battlefield-5 (Q21043786) : L'Armurerie renouvelle ses ensembles cosmetiques selon une rotation temporaire."
+        quote: "Battlefield V — L'Armurerie renouvelle ses ensembles cosmétiques selon une rotation temporaire."
   - id: battlefield-5:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

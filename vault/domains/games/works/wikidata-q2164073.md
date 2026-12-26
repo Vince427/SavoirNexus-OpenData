@@ -7,6 +7,9 @@ platforms: [arcade]
 genres: [casual]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
 wikidata_id: Q2164073
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "NanaOn-Sha"

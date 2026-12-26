@@ -8,6 +8,10 @@ platforms_source: ["arcade video game", "TurboGrafx-16", "Commodore 64", "Sega G
 genres: [action]
 genres_source: ["action game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q3178819
 published_by: /domains/games/orgs/taito
 developer: "Taito"

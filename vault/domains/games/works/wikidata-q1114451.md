@@ -7,6 +7,10 @@ platforms: [pc]
 genres: [board-game]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q1114451
 published_by: /domains/games/orgs/microprose
 developer: "Team17"

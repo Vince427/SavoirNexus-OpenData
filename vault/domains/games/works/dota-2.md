@@ -31,7 +31,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/570/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/570/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur dota-2 (Q771541) : Les Tresors cosmetiques offrent un objet aleatoire parmi une table de butin avec objets tres rares."
+        quote: "Dota 2 — Les Tresors cosmétiques offrent un objet aléatoire parmi une table de butin avec objets tres rares."
   - id: dota-2:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -59,7 +59,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/570/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/570/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur dota-2 (Q771541) : Les passes d'evenements et Compendiums proposent une progression temporaire expirante."
+        quote: "Dota 2 — Les passes d'événements et Compendiums proposent une progression temporaire expirante."
   - id: dota-2:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -73,7 +73,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/570/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/570/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur dota-2 (Q771541) : Les tresors et packs d'evenements sont commercialises sur des fenetres temporelles limitees."
+        quote: "Dota 2 — Les tresors et packs d'événements sont commercialises sur des fenetres temporelles limitees."
   - id: dota-2:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

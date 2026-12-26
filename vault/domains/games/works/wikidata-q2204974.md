@@ -9,6 +9,9 @@ genres: [puzzle]
 game_modes: [single-player, multiplayer]
 genres_source: ["scrolling", "transport puzzle", "tile-based game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
 wikidata_id: Q2204974
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01

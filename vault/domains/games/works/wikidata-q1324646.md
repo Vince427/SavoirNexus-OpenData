@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [cheat-codes-unlockables, quarter-muncher-arcade]
 wikidata_id: Q1324646
 published_by: /domains/games/orgs/konami
 developer: "Konami"

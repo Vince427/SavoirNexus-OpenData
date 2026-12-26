@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter", "science fiction video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+preservation_engine: "Xash3D FWGS"
+preservation_engine_url: https://github.com/FWGS/xash3d-fwgs
+classic_traits: [complete-on-disc, expansion-disc]
 wikidata_id: Q831796
 published_by: /domains/games/orgs/sierra-entertainment
 developer: "Gearbox Software"

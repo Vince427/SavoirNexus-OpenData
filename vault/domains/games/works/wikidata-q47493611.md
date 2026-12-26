@@ -27,9 +27,9 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Borne d'arcade Data Carddass distribuant une carte aléatoire physique à chaque partie payée en monnaie (100 ¥)."
     evidence:
-      - source_url: http://www.aikatsu.com/friends
-        archive_url: https://web.archive.org/web/20261224000000/http://www.aikatsu.com/friends
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q47493611 : distribution aléatoire de cartes collectionnables payantes en borne arcade."
+      - source_url: https://en.wikipedia.org/wiki/Aikatsu_Friends!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Aikatsu_Friends!
+        quote: "Aikatsu Friends! — Distribution aléatoire de cartes collectionnables payantes en borne arcade."
   - id: wikidata-q47493611:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: not_observed
@@ -41,8 +41,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Paiement direct par crédit d'arcade en devise réelle sans packs de monnaie virtuelle en ligne."
     evidence:
-      - source_url: http://www.aikatsu.com/friends
-        archive_url: https://web.archive.org/web/20261224000000/http://www.aikatsu.com/friends
+      - source_url: https://en.wikipedia.org/wiki/Aikatsu_Friends!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Aikatsu_Friends!
         quote: "Relevé d'audit [monnaie-intermediaire -> not_observed] sur wikidata-q47493611 : borne à paiement direct par partie."
   - id: wikidata-q47493611:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Aucun passe saisonnier numérique."
     evidence:
-      - source_url: http://www.aikatsu.com/friends
-        archive_url: https://web.archive.org/web/20261224000000/http://www.aikatsu.com/friends
+      - source_url: https://en.wikipedia.org/wiki/Aikatsu_Friends!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Aikatsu_Friends!
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q47493611 : pas de passe de combat payant."
   - id: wikidata-q47493611:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -69,8 +69,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Aucune boutique mobile rotative à compte à rebours."
     evidence:
-      - source_url: http://www.aikatsu.com/friends
-        archive_url: https://web.archive.org/web/20261224000000/http://www.aikatsu.com/friends
+      - source_url: https://en.wikipedia.org/wiki/Aikatsu_Friends!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Aikatsu_Friends!
         quote: "Relevé d'audit [fausse-urgence -> not_observed] sur wikidata-q47493611 : fonctionnement en borne arcade physique."
   - id: wikidata-q47493611:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
@@ -83,8 +83,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Jeu d'audition rythmique arcade sans classement compétitif en ligne pay-to-win."
     evidence:
-      - source_url: http://www.aikatsu.com/friends
-        archive_url: https://web.archive.org/web/20261224000000/http://www.aikatsu.com/friends
+      - source_url: https://en.wikipedia.org/wiki/Aikatsu_Friends!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Aikatsu_Friends!
         quote: "Relevé d'audit [avantage-competitif-payant -> not_observed] sur wikidata-q47493611 : pas d'affrontement PvP classé payant."
   - id: wikidata-q47493611:obs-systeme-energie-01
     criterion: systeme-energie
@@ -97,8 +97,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-nodate-batch-audit.md
     statement: "Aucune jauge d'endurance horaire ; modèle arcade à la partie."
     evidence:
-      - source_url: http://www.aikatsu.com/friends
-        archive_url: https://web.archive.org/web/20261224000000/http://www.aikatsu.com/friends
+      - source_url: https://en.wikipedia.org/wiki/Aikatsu_Friends!
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Aikatsu_Friends!
         quote: "Relevé d'audit [systeme-energie -> not_observed] sur wikidata-q47493611 : pas de minuterie d'attente de session."
 ---
 

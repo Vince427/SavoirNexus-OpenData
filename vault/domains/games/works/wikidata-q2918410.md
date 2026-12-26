@@ -9,6 +9,9 @@ genres: [action, rpg]
 game_modes: [multiplayer]
 genres_source: ["action role-playing game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q2918410
 published_by: /domains/games/orgs/ncsoft
 developer: "ArenaNet"

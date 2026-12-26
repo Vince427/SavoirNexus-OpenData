@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "GZDoom"
+preservation_engine_url: https://github.com/ZDoom/gzdoom
+classic_traits: [complete-on-disc]
 wikidata_id: Q1071278
 published_by: /domains/games/orgs/midway-games
 developer: "Midway Games"

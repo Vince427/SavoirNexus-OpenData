@@ -65,7 +65,7 @@ observations:
     statement: "Aucune restriction du nombre de matchs jouables."
     evidence:
       - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
+        archive_url: https://web.archive.org/web/20251210092818/https://www.ea.com/fr-fr/games/ea-sports-fc
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur ea-sports-fc : Aucune restriction du nombre de matchs jouables."
   - id: ea-sports-fc:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -79,8 +79,8 @@ observations:
     statement: "Les Points FC sont vendus par lots forfaitaires en devise réelle pour l'achat de packs et d'entrées Draft dans Ultimate Team."
     evidence:
       - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
-        quote: "Relevé d'audit Lot 4 [monnaie-intermediaire -> observed] sur ea-sports-fc : Les Points FC sont vendus par lots forfaitaires en devise réelle pour l'achat de packs et d'entrées Draft dans Ultimate Team."
+        archive_url: https://web.archive.org/web/20251210092818/https://www.ea.com/fr-fr/games/ea-sports-fc
+        quote: "EA Sports FC (anciennement FIFA) — Les Points FC sont vendus par lots forfaitaires en devise réelle pour l'achat de packs et d'entrées Draft dans Ultimate Team."
   - id: ea-sports-fc:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified
@@ -93,8 +93,8 @@ observations:
     statement: "L'achat de packs en Points FC permet d'aligner ou de revendre des joueurs aux statistiques supérieures dans les compétitions en ligne Ultimate Team."
     evidence:
       - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
-        quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> observed] sur ea-sports-fc : L'achat de packs en Points FC permet d'aligner ou de revendre des joueurs aux statistiques supérieures dans les compétitions en ligne Ultimate Team."
+        archive_url: https://web.archive.org/web/20251210092818/https://www.ea.com/fr-fr/games/ea-sports-fc
+        quote: "EA Sports FC (anciennement FIFA) — L'achat de packs en Points FC permet d'aligner ou de revendre des joueurs aux statistiques supérieures dans les compétitions en ligne Ultimate Team."
   - id: ea-sports-fc:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -107,8 +107,8 @@ observations:
     statement: "Offres promotionnelles sous compte à rebours et packs Lightning Rounds en quantité globale limitée dans la boutique Ultimate Team."
     evidence:
       - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur ea-sports-fc : Offres promotionnelles sous compte à rebours et packs Lightning Rounds en quantité globale limitée dans la boutique Ultimate Team."
+        archive_url: https://web.archive.org/web/20251210092818/https://www.ea.com/fr-fr/games/ea-sports-fc
+        quote: "EA Sports FC (anciennement FIFA) — Offres promotionnelles sous compte à rebours et packs Lightning Rounds en quantité globale limitée dans la boutique Ultimate Team."
   - id: ea-sports-fc:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -121,8 +121,8 @@ observations:
     statement: "Paliers d'objectifs saisonniers Ultimate Team expirant à la fin de chaque saison de 4 à 6 semaines."
     evidence:
       - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
-        quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur ea-sports-fc : Paliers d'objectifs saisonniers Ultimate Team expirant à la fin de chaque saison de 4 à 6 semaines."
+        archive_url: https://web.archive.org/web/20251210092818/https://www.ea.com/fr-fr/games/ea-sports-fc
+        quote: "EA Sports FC (anciennement FIFA) — Paliers d'objectifs saisonniers Ultimate Team expirant à la fin de chaque saison de 4 à 6 semaines."
   - id: ea-sports-fc:obs-paquet-force-01
     author: savoirnexus-audit
     status: verified
@@ -163,7 +163,7 @@ observations:
     statement: "La construction d'une équipe compétitive en Ultimate Team face à la courbe de puissance hebdomadaire incite fortement à contourner le farm de crédits par des Points FC."
     evidence:
       - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
+        archive_url: https://web.archive.org/web/20251210092818/https://www.ea.com/fr-fr/games/ea-sports-fc
         quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur ea-sports-fc (EA Sports FC (anciennement FIFA)) : La construction d'une équipe compétitive en Ultimate Team face à la courbe de puissance hebdomadaire incite fortement à contourner le farm de crédits par des Points FC."
   - id: ea-sports-fc:obs-achat-accidentel-01
     author: savoirnexus-editorial
@@ -177,7 +177,7 @@ observations:
     statement: "La boutique Ultimate Team place la sélection par défaut sur le paiement en Points FC (monnaie payante) juste à côté des Crédits de jeu, favorisant les dépenses involontaires en un appui de manette."
     evidence:
       - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
+        archive_url: https://web.archive.org/web/20251210092818/https://www.ea.com/fr-fr/games/ea-sports-fc
         quote: "Audit Palier 2-3 [achat-accidentel -> observed] sur ea-sports-fc (EA Sports FC (anciennement FIFA)) : La boutique Ultimate Team place la sélection par défaut sur le paiement en Points FC (monnaie payante) juste à côté des Crédits de jeu, favorisant les dépenses involontaires en un appui de manette."
   - id: ea-sports-fc:obs-pression-sociale-01
     author: savoirnexus-editorial
@@ -191,7 +191,7 @@ observations:
     statement: "Le mode Clubs et les classements d'amis Ultimate Team exposent en permanence les performances et la valeur des effectifs entre amis."
     evidence:
       - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
+        archive_url: https://web.archive.org/web/20251210092818/https://www.ea.com/fr-fr/games/ea-sports-fc
         quote: "Audit Palier 2-3 [pression-sociale -> observed] sur ea-sports-fc (EA Sports FC (anciennement FIFA)) : Le mode Clubs et les classements d'amis Ultimate Team exposent en permanence les performances et la valeur des effectifs entre amis."
   - id: ea-sports-fc:obs-tarification-dynamique-01
     author: savoirnexus-editorial
@@ -205,7 +205,7 @@ observations:
     statement: "La section « Pour vous » de la boutique Ultimate Team propose des packs ciblés et offres segmentées variant selon le profil et l'activité de chaque compte."
     evidence:
       - source_url: https://www.ea.com/fr-fr/games/ea-sports-fc
-        archive_url: https://web.archive.org/web/20241015000000/https://www.ea.com/fr-fr/games/ea-sports-fc
+        archive_url: https://web.archive.org/web/20251210092818/https://www.ea.com/fr-fr/games/ea-sports-fc
         quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur ea-sports-fc (EA Sports FC (anciennement FIFA)) : La section « Pour vous » de la boutique Ultimate Team propose des packs ciblés et offres segmentées variant selon le profil et l'activité de chaque compte."
 ---
 

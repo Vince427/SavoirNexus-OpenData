@@ -1,4 +1,4 @@
-﻿---
+---
 type: game
 id: ratchet-and-clank-up-your-arsenal
 title: "Ratchet & Clank: Up Your Arsenal"
@@ -9,6 +9,10 @@ game_modes: [single-player, multiplayer]
 monetization_model: premium
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/73/Ratchetandclank3box.jpg
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: subscription-only
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 first_release: 2004-11-03
 published_by: /domains/games/orgs/sony-interactive-entertainment
 tags: [jeu, premium, platformer, shooter]

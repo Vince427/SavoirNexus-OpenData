@@ -7,6 +7,10 @@ platforms: [playstation]
 genres: [shooter]
 game_modes: [single-player]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q693067
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Bigbig Studios"

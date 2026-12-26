@@ -6,6 +6,9 @@ lang: fr
 platforms: [arcade]
 genres: [puzzle]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: modern-storefront
 wikidata_id: Q3233977
 published_by: /domains/games/orgs/bandai-namco
 developer: "Namco"

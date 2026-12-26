@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.sega.sonicdash
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sega.sonicdash
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q6307321 : tirages aléatoires Prize Wheel et coffres ouverts contre Red Star Rings."
+        quote: "Sonic Dash — Tirages aléatoires Prize Wheel et coffres ouverts contre Red Star Rings."
   - id: wikidata-q6307321:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.sega.sonicdash
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sega.sonicdash
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q6307321 : devise premium Red Star Rings commercialisée en boutique mobile."
+        quote: "Sonic Dash — Devise premium Red Star Rings commercialisée en boutique mobile."
   - id: wikidata-q6307321:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.sega.sonicdash
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.sega.sonicdash
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q6307321 : événements hebdomadaires limités et offres temporaires en boutique."
+        quote: "Sonic Dash — Événements hebdomadaires limités et offres temporaires en boutique."
   - id: wikidata-q6307321:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: not_observed

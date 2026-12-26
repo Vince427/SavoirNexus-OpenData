@@ -8,6 +8,10 @@ genres: [shooter]
 game_modes: [single-player]
 genres_source: ["music video game", "rail shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q693311
 published_by: /domains/games/orgs/sega
 developer: "Sonic Team"

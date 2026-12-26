@@ -9,6 +9,9 @@ genres: [rpg, strategy]
 game_modes: [single-player, multiplayer]
 genres_source: ["role-playing video game", "turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q1061681
 developer: "Asymmetric Publications"
 metadata_provenance: "Wikidata (CC0)"

@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.playrix.township
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.township
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q19658446 : coffres et tirages aléatoires de récompenses liés au T-Cash."
+        quote: "Township — Coffres et tirages aléatoires de récompenses liés au T-Cash."
   - id: wikidata-q19658446:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.playrix.township
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.township
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q19658446 : monnaie premium T-Cash vendue en paquets sur mobile et PC."
+        quote: "Township — Monnaie premium T-Cash vendue en paquets sur mobile et PC."
   - id: wikidata-q19658446:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -58,7 +58,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.playrix.township
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.township
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur wikidata-q19658446 : Golden Ticket saisonnier à avantages temporaires expirant à l'échéance."
+        quote: "Township — Golden Ticket saisonnier à avantages temporaires expirant à l'échéance."
   - id: wikidata-q19658446:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: observed
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.playrix.township
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.township
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q19658446 : pressions temporelles et offres promotionnelles à rebours constantes."
+        quote: "Township — Pressions temporelles et offres promotionnelles à rebours constantes."
   - id: wikidata-q19658446:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -86,7 +86,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.playrix.township
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.township
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q19658446 : avantage direct en compétition Regatta via T-Cash et bonus du Golden Ticket."
+        quote: "Township — Avantage direct en compétition Regatta via T-Cash et bonus du Golden Ticket."
   - id: wikidata-q19658446:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -100,7 +100,7 @@ observations:
     evidence:
       - source_url: https://play.google.com/store/apps/details?id=com.playrix.township
         archive_url: https://web.archive.org/web/20261224000000/https://play.google.com/store/apps/details?id=com.playrix.township
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q19658446 : réserve d'Énergie d'expédition et vies Match-3 rechargeables contre T-Cash."
+        quote: "Township — Réserve d'Énergie d'expédition et vies Match-3 rechargeables contre T-Cash."
   - id: wikidata-q19658446:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
     status: verified

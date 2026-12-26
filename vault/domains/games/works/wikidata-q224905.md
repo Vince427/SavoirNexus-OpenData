@@ -6,6 +6,10 @@ lang: fr
 platforms: [nintendo-switch, pc, retro]
 genres: [puzzle]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q224905
 published_by: /domains/games/orgs/hudson-soft
 developer: "Hudson Soft"

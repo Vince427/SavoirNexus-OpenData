@@ -9,6 +9,10 @@ genres: [action, platformer]
 game_modes: [single-player, co-op]
 genres_source: ["action game", "stealth game", "platformer", "side-scrolling video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q55607
 published_by: /domains/games/orgs/sega
 developer: "Sega, U.S. Gold"

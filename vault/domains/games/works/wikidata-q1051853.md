@@ -9,6 +9,9 @@ genres: [platformer, shooter]
 game_modes: [single-player]
 genres_source: ["platformer", "shooter game", "Metroidvania", "science fiction video game"]
 coverage_status: heritage
+heritage_media: digital-drm-free
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
 wikidata_id: Q1051853
 published_by: /domains/games/orgs/nicalis-inc
 developer: "Daisuke Amaya"

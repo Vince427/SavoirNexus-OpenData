@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [single-player, co-op]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2042716
 published_by: /domains/games/orgs/snk
 developer: "SNK"

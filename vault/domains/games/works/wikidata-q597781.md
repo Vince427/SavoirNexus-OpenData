@@ -9,6 +9,10 @@ genres: [platformer]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["platformer"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q597781
 published_by: /domains/games/orgs/tradewest
 developer: "Rare Ltd."

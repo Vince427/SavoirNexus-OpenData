@@ -9,6 +9,10 @@ genres: [adventure]
 game_modes: [single-player]
 genres_source: ["romantic comedy", "dating sim", "interactive film", "erotic video game", "point-and-click adventure", "graphic adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc]
 wikidata_id: Q1457823
 developer: "Kirin Entertainment, United Pixtures"
 metadata_provenance: "Wikidata (CC0)"

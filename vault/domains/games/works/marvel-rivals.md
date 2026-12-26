@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2767030/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2767030/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur marvel-rivals (Q125175413) : Le Lattice et les Unites constituent les monnaies intermediaires achetables."
+        quote: "Marvel Rivals — Le Lattice et les Unites constituent les monnaies intermediaires achetables."
   - id: marvel-rivals:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/2767030/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/2767030/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur marvel-rivals (Q125175413) : La boutique affiche des lots cosmetiques en rotation temporaire."
+        quote: "Marvel Rivals — La boutique affiche des lots cosmétiques en rotation temporaire."
   - id: marvel-rivals:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

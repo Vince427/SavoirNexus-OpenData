@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/246420/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/246420/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q6412516 : monnaie intermédiaire Gems commercialisée sur l'écosystème mobile."
+        quote: "Kingdom Rush — Monnaie intermédiaire Gems commercialisée sur l'écosystème mobile."
   - id: wikidata-q6412516:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed

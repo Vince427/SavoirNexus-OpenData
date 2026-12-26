@@ -9,6 +9,12 @@ genres: [rpg]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+preservation_engine: "OpenSiege"
+preservation_engine_url: https://github.com/OpenSiege/OpenSiege
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q866349
 published_by: /domains/games/orgs/xbox-game-studios
 developer: "Wargaming Seattle"

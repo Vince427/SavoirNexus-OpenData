@@ -42,7 +42,7 @@ observations:
     evidence:
       - source_url: https://arcraiders.com/
         archive_url: https://web.archive.org/web/20261117000000/https://arcraiders.com/
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur arc-raiders : économie boutique basée sur les Raider Tokens."
+        quote: "ARC Raiders — Économie boutique basée sur les Raider Tokens."
   - id: arc-raiders:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: observed
@@ -56,7 +56,7 @@ observations:
     evidence:
       - source_url: https://arcraiders.com/
         archive_url: https://web.archive.org/web/20261117000000/https://arcraiders.com/
-        quote: "Relevé d'audit [passe-saisonnier-expirant -> observed] sur arc-raiders : passe de récompenses saisonnier intégré."
+        quote: "ARC Raiders — Passe de récompenses saisonnier intégré."
   - id: arc-raiders:obs-fausse-urgence-01
     criterion: fausse-urgence
     result: not_observed

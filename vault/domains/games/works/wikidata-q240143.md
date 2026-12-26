@@ -9,6 +9,12 @@ genres: [adventure]
 game_modes: [single-player]
 genres_source: ["adventure video game", "point-and-click adventure"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+preservation_engine: "ScummVM"
+preservation_engine_url: https://www.scummvm.org/
+classic_traits: [complete-on-disc]
 wikidata_id: Q240143
 published_by: /domains/games/orgs/lucasarts
 developer: "Lucasfilm Games"

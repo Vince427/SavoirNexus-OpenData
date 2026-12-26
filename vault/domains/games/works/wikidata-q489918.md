@@ -7,6 +7,9 @@ platforms: [pc]
 genres: [mmo, puzzle]
 game_modes: [multiplayer]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q489918
 published_by: /domains/games/orgs/nexon
 developer: "Nexon"

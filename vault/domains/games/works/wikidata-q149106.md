@@ -9,6 +9,12 @@ genres: [action, adventure]
 game_modes: [single-player]
 genres_source: ["action-adventure game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: modern-storefront
+preservation_engine: "OpenRW"
+preservation_engine_url: https://github.com/rwengine/openrw
+classic_traits: [complete-on-disc, cheat-codes-unlockables, legacy-drm-starforce-securom]
 wikidata_id: Q149106
 published_by: /domains/games/orgs/rockstar-games
 developer: "Rockstar North"

@@ -9,6 +9,12 @@ genres: [simulation, strategy]
 game_modes: [multiplayer]
 genres_source: ["real-time strategy", "space simulator"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "FreeAllegiance"
+preservation_engine_url: https://github.com/FreeAllegiance/Allegiance
+classic_traits: [complete-on-disc]
 wikidata_id: Q1627134
 published_by: /domains/games/orgs/xbox-game-studios
 developer: "Microsoft Research"

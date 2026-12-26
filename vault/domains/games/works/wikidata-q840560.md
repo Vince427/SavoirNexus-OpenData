@@ -8,6 +8,9 @@ platforms_source: ["arcade video game"]
 genres: [racing]
 genres_source: ["racing video game", "vehicular combat game", "science fiction video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q840560
 published_by: /domains/games/orgs/exidy
 developer: "Exidy"

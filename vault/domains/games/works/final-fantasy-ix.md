@@ -8,6 +8,10 @@ genres: [rpg]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, gog-preservation-program]
 first_release: 2000-07-07
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377840/header.jpg
 published_by: /domains/games/orgs/square-enix

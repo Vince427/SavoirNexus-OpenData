@@ -8,6 +8,10 @@ platforms_source: ["Atari 2600", "arcade video game", "Nintendo Entertainment Sy
 genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q445221
 published_by: /domains/games/orgs/williams-electronics
 developer: "Vid Kidz"

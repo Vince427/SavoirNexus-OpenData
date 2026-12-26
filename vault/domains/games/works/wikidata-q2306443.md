@@ -7,6 +7,10 @@ platforms: [nintendo-switch]
 genres: [platformer]
 game_modes: [single-player, multiplayer, co-op]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: subscription-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2306443
 published_by: /domains/games/orgs/nintendo
 developer: "Flagship"

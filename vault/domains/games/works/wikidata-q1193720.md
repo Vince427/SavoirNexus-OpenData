@@ -8,6 +8,10 @@ platforms_source: ["Microsoft Windows"]
 genres: [adventure]
 genres_source: ["visual novel", "eroge", "urban fantasy video game", "Chuunige"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1193720
 developer: "Type‐Moon"
 metadata_provenance: "Wikidata (CC0)"

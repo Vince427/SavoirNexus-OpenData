@@ -9,6 +9,10 @@ genres: [simulation]
 game_modes: [single-player, multiplayer]
 genres_source: ["combat flight simulator game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc, legacy-drm-starforce-securom]
 wikidata_id: Q1255578
 published_by: /domains/games/orgs/1c-company
 developer: "1C Company"

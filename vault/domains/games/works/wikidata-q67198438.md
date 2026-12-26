@@ -8,6 +8,9 @@ platforms_source: ["arcade video game", "Nintendo Entertainment System"]
 genres: [sports]
 genres_source: ["baseball video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q67198438
 published_by: /domains/games/orgs/bandai-namco
 developer: "Namco"

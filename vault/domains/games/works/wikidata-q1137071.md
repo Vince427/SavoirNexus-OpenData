@@ -9,6 +9,10 @@ genres: [action, puzzle]
 game_modes: [single-player]
 genres_source: ["puzzle video game", "action game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1137071
 published_by: /domains/games/orgs/taito
 developer: "Taito"

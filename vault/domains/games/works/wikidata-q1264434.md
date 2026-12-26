@@ -9,6 +9,12 @@ genres: [platformer]
 game_modes: [single-player]
 genres_source: ["platformer", "science fiction video game"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: modern-storefront
+preservation_engine: "RigelEngine"
+preservation_engine_url: https://github.com/lethal-guitar/RigelEngine
+classic_traits: [complete-on-disc]
 wikidata_id: Q1264434
 published_by: /domains/games/orgs/atari
 developer: "Apogee Software"

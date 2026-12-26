@@ -8,6 +8,10 @@ platforms_source: ["TurboGrafx-16", "Game Boy", "Nintendo Entertainment System",
 genres: [sports]
 genres_source: ["association football video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q1145485
 published_by: /domains/games/orgs/technos-japan
 developer: "Technōs Japan"

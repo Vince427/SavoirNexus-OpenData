@@ -8,6 +8,10 @@ genres: [strategy]
 game_modes: [single-player]
 genres_source: ["turn-based strategy video game"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q2386010
 published_by: /domains/games/orgs/the-3do-company
 developer: "New World Computing"

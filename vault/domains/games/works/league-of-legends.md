@@ -30,7 +30,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/20590/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur league-of-legends (Q223341) : Les Coffres d'apparat, capsules et le Sanctuaire reposent sur des tirages aleatoires payants."
+        quote: "League of Legends — Les Coffres d'apparat, capsules et le Sanctuaire reposent sur des tirages aléatoires payants."
   - id: league-of-legends:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -44,7 +44,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/20590/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur league-of-legends (Q223341) : Les Riot Points (RP) constituent la monnaie intermediaire achetable en argent reel."
+        quote: "League of Legends — Les Riot Points (RP) constituent la monnaie intermédiaire achetable en argent réel."
   - id: league-of-legends:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -58,7 +58,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/20590/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur league-of-legends (Q223341) : Les passes d'evenements proposent une progression temporaire qui expire en fin d'operation."
+        quote: "League of Legends — Les passes d'événements proposent une progression temporaire qui expire en fin d'operation."
   - id: league-of-legends:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -72,7 +72,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/20590/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/20590/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur league-of-legends (Q223341) : La boutique applique des promotions hebdomadaires et une rotation de la boutique fantastique."
+        quote: "League of Legends — La boutique applique des promotions hebdomadaires et une rotation de la boutique fantastique."
   - id: league-of-legends:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

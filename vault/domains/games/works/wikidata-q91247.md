@@ -8,6 +8,10 @@ platforms_source: ["Apple II", "TRS-80 Color Computer", "MSX", "SG-1000", "Intel
 genres: [shooter]
 genres_source: ["shoot 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [quarter-muncher-arcade]
 wikidata_id: Q91247
 published_by: /domains/games/orgs/sega
 developer: "Sega, Ikegami Tsushinki"

@@ -7,6 +7,9 @@ platforms: [web]
 genres: [casual]
 game_modes: [single-player, multiplayer]
 coverage_status: heritage
+heritage_media: online-server
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q569172
 published_by: /domains/games/orgs/viacom
 developer: "JumpStart Games, Viacom, Nickelodeon"

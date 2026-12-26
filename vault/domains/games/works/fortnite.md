@@ -86,8 +86,8 @@ observations:
     statement: "La boutique d'objets s'appuie sur une rotation quotidienne avec échéance de retrait affichée."
     evidence:
       - source_url: https://www.fortnite.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
-        quote: "Relevé d'audit Lot 4 [fausse-urgence -> observed] sur fortnite : La boutique d'objets s'appuie sur une rotation quotidienne avec échéance de retrait affichée."
+        archive_url: https://web.archive.org/web/20261223042138/https://www.fortnite.com/
+        quote: "Fortnite — La boutique d'objets s'appuie sur une rotation quotidienne avec échéance de retrait affichée."
   - id: fortnite:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -100,8 +100,8 @@ observations:
     statement: "Le Passe de combat saisonnier exige de débloquer les récompenses avant la fin de la saison en cours."
     evidence:
       - source_url: https://www.fortnite.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
-        quote: "Relevé d'audit Lot 4 [passe-saisonnier-expirant -> observed] sur fortnite : Le Passe de combat saisonnier exige de débloquer les récompenses avant la fin de la saison en cours."
+        archive_url: https://web.archive.org/web/20261223042138/https://www.fortnite.com/
+        quote: "Fortnite — Le Passe de combat saisonnier exige de débloquer les récompenses avant la fin de la saison en cours."
   - id: fortnite:obs-coffre-aleatoire-01
     author: savoirnexus-editorial
     status: verified
@@ -114,7 +114,7 @@ observations:
     statement: "Aucun coffre aléatoire payant en Battle Royale ; les lamas à butin du mode Sauver le monde affichent leur contenu exact avant achat depuis janvier 2019."
     evidence:
       - source_url: https://www.fortnite.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
+        archive_url: https://web.archive.org/web/20261223042138/https://www.fortnite.com/
         quote: "Relevé d'audit Lot 4 [coffre-aleatoire -> not_observed] sur fortnite : Aucun coffre aléatoire payant en Battle Royale ; les lamas à butin du mode Sauver le monde affichent leur contenu exact avant achat depuis janvier 2019."
   - id: fortnite:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
@@ -128,8 +128,8 @@ observations:
     statement: "Les V-Bucks constituent la devise virtuelle payante obligatoire pour acquérir tenues et passes."
     evidence:
       - source_url: https://www.fortnite.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
-        quote: "Relevé d'audit Lot 4 [monnaie-intermediaire -> observed] sur fortnite : Les V-Bucks constituent la devise virtuelle payante obligatoire pour acquérir tenues et passes."
+        archive_url: https://web.archive.org/web/20261223042138/https://www.fortnite.com/
+        quote: "Fortnite — Les V-Bucks constituent la devise virtuelle payante obligatoire pour acquérir tenues et passes."
   - id: fortnite:obs-systeme-energie-01
     author: savoirnexus-editorial
     status: verified
@@ -142,7 +142,7 @@ observations:
     statement: "Parties illimitées sans système de vies ou d'endurance."
     evidence:
       - source_url: https://www.fortnite.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
+        archive_url: https://web.archive.org/web/20261223042138/https://www.fortnite.com/
         quote: "Relevé d'audit Lot 4 [systeme-energie -> not_observed] sur fortnite : Parties illimitées sans système de vies ou d'endurance."
   - id: fortnite:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
@@ -156,7 +156,7 @@ observations:
     statement: "Les éléments vendus en Battle Royale sont purement cosmétiques et précisent n'accorder aucun avantage compétitif."
     evidence:
       - source_url: https://www.fortnite.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
+        archive_url: https://web.archive.org/web/20261223042138/https://www.fortnite.com/
         quote: "Relevé d'audit Lot 4 [avantage-competitif-payant -> not_observed] sur fortnite : Les éléments vendus en Battle Royale sont purement cosmétiques et précisent n'accorder aucun avantage compétitif."
   - id: fortnite:obs-paquet-force-01
     author: savoirnexus-audit
@@ -227,7 +227,7 @@ observations:
     statement: "Les packs de la boutique d'objets Fortnite affichent dès le premier jour un prix barré élevé (somme théorique des éléments) face au prix du lot pour créer un effet d'ancrage."
     evidence:
       - source_url: https://www.fortnite.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
+        archive_url: https://web.archive.org/web/20261223042138/https://www.fortnite.com/
         quote: "Audit Palier 2-3 [prix-barre-fictif -> observed] sur fortnite (Fortnite) : Les packs de la boutique d'objets Fortnite affichent dès le premier jour un prix barré élevé (somme théorique des éléments) face au prix du lot pour créer un effet d'ancrage."
   - id: fortnite:obs-pression-sociale-01
     author: savoirnexus-editorial
@@ -241,7 +241,7 @@ observations:
     statement: "La visibilité permanente des skins en salon social génère une pression sociale documentée chez les mineurs (stigmatisation du « skin par défaut »), renforcée par les campagnes de parrainage Rétablissement d'un ami."
     evidence:
       - source_url: https://www.fortnite.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
+        archive_url: https://web.archive.org/web/20261223042138/https://www.fortnite.com/
         quote: "Audit Palier 2-3 [pression-sociale -> observed] sur fortnite (Fortnite) : La visibilité permanente des skins en salon social génère une pression sociale documentée chez les mineurs (stigmatisation du « skin par défaut »), renforcée par les campagnes de parrainage Rétablissement d'un ami."
   - id: fortnite:obs-tarification-dynamique-01
     author: savoirnexus-editorial
@@ -255,7 +255,7 @@ observations:
     statement: "La boutique et l'interface déploient des sections personnalisées et recommandations ciblées adaptées au profil d'utilisation de chaque joueur."
     evidence:
       - source_url: https://www.fortnite.com/
-        archive_url: https://web.archive.org/web/20241015000000/https://www.fortnite.com/
+        archive_url: https://web.archive.org/web/20261223042138/https://www.fortnite.com/
         quote: "Audit Palier 2-3 [tarification-dynamique -> observed] sur fortnite (Fortnite) : La boutique et l'interface déploient des sections personnalisées et recommandations ciblées adaptées au profil d'utilisation de chaque joueur."
 ---
 

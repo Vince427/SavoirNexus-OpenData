@@ -9,6 +9,10 @@ genres: [shooter]
 game_modes: [multiplayer, co-op]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q1692113
 published_by: /domains/games/orgs/novalogic
 developer: "NovaLogic"

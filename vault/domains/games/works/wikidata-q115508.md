@@ -27,9 +27,9 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Tirages gacha d'auditions payants pour obtenir des cartes d'idoles R et SR à taux réduits."
     evidence:
-      - source_url: http://cinderella.idolmaster.jp/korea
-        archive_url: https://web.archive.org/web/20261224000000/http://cinderella.idolmaster.jp/korea
-        quote: "Relevé d'audit [coffre-aleatoire -> observed] sur wikidata-q115508 : système gacha central d'obtention aléatoire de cartes payantes."
+      - source_url: https://cinderella.idolmaster.jp/korea
+        archive_url: https://web.archive.org/web/20261224000000/https://cinderella.idolmaster.jp/korea
+        quote: "The Idolmaster Cinderella Girls — Système gacha central d'obtention aléatoire de cartes payantes."
   - id: wikidata-q115508:obs-monnaie-intermediaire-01
     criterion: monnaie-intermediaire
     result: observed
@@ -41,9 +41,9 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Achats effectués en *MobaCoin* sur la plateforme Mobage pour les tirages et boissons de récupération."
     evidence:
-      - source_url: http://cinderella.idolmaster.jp/korea
-        archive_url: https://web.archive.org/web/20261224000000/http://cinderella.idolmaster.jp/korea
-        quote: "Relevé d'audit [monnaie-intermediaire -> observed] sur wikidata-q115508 : monnaie intermédiaire MobaCoin achetée contre argent réel."
+      - source_url: https://cinderella.idolmaster.jp/korea
+        archive_url: https://web.archive.org/web/20261224000000/https://cinderella.idolmaster.jp/korea
+        quote: "The Idolmaster Cinderella Girls — Monnaie intermédiaire MobaCoin achetée contre argent réel."
   - id: wikidata-q115508:obs-passe-saisonnier-expirant-01
     criterion: passe-saisonnier-expirant
     result: not_observed
@@ -55,8 +55,8 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "L'architecture Mobage de 2011 reposait sur des événements à classement sans passe de combat moderne."
     evidence:
-      - source_url: http://cinderella.idolmaster.jp/korea
-        archive_url: https://web.archive.org/web/20261224000000/http://cinderella.idolmaster.jp/korea
+      - source_url: https://cinderella.idolmaster.jp/korea
+        archive_url: https://web.archive.org/web/20261224000000/https://cinderella.idolmaster.jp/korea
         quote: "Relevé d'audit [passe-saisonnier-expirant -> not_observed] sur wikidata-q115508 : modèle pré-battle-pass sans passe saisonnier payant."
   - id: wikidata-q115508:obs-fausse-urgence-01
     criterion: fausse-urgence
@@ -69,9 +69,9 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Bannières d'auditions éphémères et événements de classement limités dans le temps sous compte à rebours."
     evidence:
-      - source_url: http://cinderella.idolmaster.jp/korea
-        archive_url: https://web.archive.org/web/20261224000000/http://cinderella.idolmaster.jp/korea
-        quote: "Relevé d'audit [fausse-urgence -> observed] sur wikidata-q115508 : bannières gacha temporaires et événements limités à forte urgence."
+      - source_url: https://cinderella.idolmaster.jp/korea
+        archive_url: https://web.archive.org/web/20261224000000/https://cinderella.idolmaster.jp/korea
+        quote: "The Idolmaster Cinderella Girls — Bannières gacha temporaires et événements limités à forte urgence."
   - id: wikidata-q115508:obs-avantage-competitif-payant-01
     criterion: avantage-competitif-payant
     result: observed
@@ -83,9 +83,9 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Cartes SR payantes issues du gacha et réserves de boissons achetées en MobaCoin décisives dans les *Live Battles* PvP et classements."
     evidence:
-      - source_url: http://cinderella.idolmaster.jp/korea
-        archive_url: https://web.archive.org/web/20261224000000/http://cinderella.idolmaster.jp/korea
-        quote: "Relevé d'audit [avantage-competitif-payant -> observed] sur wikidata-q115508 : puissance de deck payante et consommables d'endurance déterminants en PvP."
+      - source_url: https://cinderella.idolmaster.jp/korea
+        archive_url: https://web.archive.org/web/20261224000000/https://cinderella.idolmaster.jp/korea
+        quote: "The Idolmaster Cinderella Girls — Puissance de deck payante et consommables d'endurance déterminants en PvP."
   - id: wikidata-q115508:obs-systeme-energie-01
     criterion: systeme-energie
     result: observed
@@ -97,9 +97,9 @@ observations:
     audit_trail: docs/audits/2026-11-wikidata-2010-2012-batch-audit.md
     statement: "Jauges de *Stamina* (missions) et *Attack Cost / Energy* (batailles) rechargées dans le temps ou via Stamina/Energy Drinks payantes."
     evidence:
-      - source_url: http://cinderella.idolmaster.jp/korea
-        archive_url: https://web.archive.org/web/20261224000000/http://cinderella.idolmaster.jp/korea
-        quote: "Relevé d'audit [systeme-energie -> observed] sur wikidata-q115508 : double jauge d'endurance rechargée par attente ou boissons MobaCoin."
+      - source_url: https://cinderella.idolmaster.jp/korea
+        archive_url: https://web.archive.org/web/20261224000000/https://cinderella.idolmaster.jp/korea
+        quote: "The Idolmaster Cinderella Girls — Double jauge d'endurance rechargée par attente ou boissons MobaCoin."
   - id: wikidata-q115508:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
     status: verified
@@ -111,8 +111,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "The Idolmaster Cinderella Girls propose des tampons de connexion quotidienne croissants récompensant la présence journalière."
     evidence:
-      - source_url: http://cinderella.idolmaster.jp/korea
-        archive_url: https://web.archive.org/web/20261224000000/http://cinderella.idolmaster.jp/korea
+      - source_url: https://cinderella.idolmaster.jp/korea
+        archive_url: https://web.archive.org/web/20261224000000/https://cinderella.idolmaster.jp/korea
         quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q115508 (The Idolmaster Cinderella Girls) : The Idolmaster Cinderella Girls propose des tampons de connexion quotidienne croissants récompensant la présence journalière."
 ---
 

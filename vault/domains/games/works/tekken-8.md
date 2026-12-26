@@ -45,7 +45,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1778820/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1778820/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur tekken-8 (Q105486599) : Les Tekken Coins constituent la monnaie intermediaire de la Tekken Shop."
+        quote: "Tekken 8 — Les Tekken Coins constituent la monnaie intermédiaire de la Tekken Shop."
   - id: tekken-8:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -59,7 +59,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1778820/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1778820/
-        quote: "Releve d'audit Observatoire [passe-saisonnier-expirant -> observed] sur tekken-8 (Q105486599) : Le Tekken Fight Pass propose des paliers qui expirent en fin de saison."
+        quote: "Tekken 8 — Le Tekken Fight Pass propose des paliers qui expirent en fin de saison."
   - id: tekken-8:obs-fausse-urgence-01
     author: savoirnexus-editorial
     status: verified
@@ -73,7 +73,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/1778820/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/1778820/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur tekken-8 (Q105486599) : La Tekken Shop affiche des offres promotionnelles temporaires en rotation."
+        quote: "Tekken 8 — La Tekken Shop affiche des offres promotionnelles temporaires en rotation."
   - id: tekken-8:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

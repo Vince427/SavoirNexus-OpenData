@@ -7,6 +7,9 @@ platforms: [arcade]
 genres: [puzzle]
 game_modes: [multiplayer]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
 wikidata_id: Q4039627
 published_by: /domains/games/orgs/atari
 developer: "Atari"

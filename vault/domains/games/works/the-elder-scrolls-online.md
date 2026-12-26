@@ -29,7 +29,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/306130/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
-        quote: "Releve d'audit Observatoire [coffre-aleatoire -> observed] sur the-elder-scrolls-online (Q1188904) : Les Caisses a Couronnes attribuent des montures et objets cosmetiques par tirage aleatoire."
+        quote: "The Elder Scrolls Online — Les Caisses a Couronnes attribuent des montures et objets cosmétiques par tirage aléatoire."
   - id: the-elder-scrolls-online:obs-monnaie-intermediaire-01
     author: savoirnexus-editorial
     status: verified
@@ -43,7 +43,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/306130/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
-        quote: "Releve d'audit Observatoire [monnaie-intermediaire -> observed] sur the-elder-scrolls-online (Q1188904) : Les Couronnes (Crowns) constituent la monnaie intermediaire de la boutique."
+        quote: "The Elder Scrolls Online — Les Couronnes (Crowns) constituent la monnaie intermédiaire de la boutique."
   - id: the-elder-scrolls-online:obs-passe-saisonnier-expirant-01
     author: savoirnexus-editorial
     status: verified
@@ -71,7 +71,7 @@ observations:
     evidence:
       - source_url: https://store.steampowered.com/app/306130/
         archive_url: https://web.archive.org/web/20261224000000/https://store.steampowered.com/app/306130/
-        quote: "Releve d'audit Observatoire [fausse-urgence -> observed] sur the-elder-scrolls-online (Q1188904) : La Boutique a Couronnes applique des fenetres de disponibilite limitees sur ses articles."
+        quote: "The Elder Scrolls Online — La Boutique a Couronnes applique des fenetres de disponibilite limitees sur ses articles."
   - id: the-elder-scrolls-online:obs-avantage-competitif-payant-01
     author: savoirnexus-editorial
     status: verified

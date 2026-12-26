@@ -6,6 +6,9 @@ lang: fr
 platforms: [arcade]
 genres: [puzzle]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q2248732
 published_by: /domains/games/orgs/midway-games
 developer: "Midway Games"

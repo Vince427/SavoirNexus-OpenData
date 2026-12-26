@@ -9,6 +9,12 @@ genres: [shooter]
 game_modes: [single-player, multiplayer]
 genres_source: ["first-person shooter"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: lan-and-local
+modern_availability: drm-free-reissue
+preservation_engine: "The Force Engine"
+preservation_engine_url: https://theforceengine.github.io/
+classic_traits: [complete-on-disc]
 wikidata_id: Q2302060
 published_by: /domains/games/orgs/lucasarts
 developer: "Lucasfilm Games"

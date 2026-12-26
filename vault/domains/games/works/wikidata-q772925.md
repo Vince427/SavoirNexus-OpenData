@@ -9,6 +9,10 @@ genres: [adventure, rpg]
 game_modes: [single-player]
 genres_source: ["adventure video game", "role-playing video game", "dungeon crawl"]
 coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: drm-free-reissue
+classic_traits: [complete-on-disc]
 wikidata_id: Q772925
 published_by: /domains/games/orgs/new-world-computing
 developer: "DreamForge Intertainment"

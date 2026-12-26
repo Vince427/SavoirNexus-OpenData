@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [single-player, multiplayer, co-op]
 genres_source: ["side-scrolling beat 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: modern-storefront
+classic_traits: [couch-multiplayer, cheat-codes-unlockables, quarter-muncher-arcade]
 wikidata_id: Q2569030
 published_by: /domains/games/orgs/sega
 developer: "Sega"

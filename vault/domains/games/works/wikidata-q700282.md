@@ -8,6 +8,9 @@ platforms_source: ["arcade video game"]
 genres: [card-game]
 genres_source: ["collectible card video game"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: physical-only
 wikidata_id: Q700282
 published_by: /domains/games/orgs/sega
 developer: "Sega"

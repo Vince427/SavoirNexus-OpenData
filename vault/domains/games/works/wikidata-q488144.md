@@ -29,8 +29,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de mecaniques de recompenses aleatoires (loot boxes, tirages gacha ou packs de cartes) : MMORPG F2P avec NCoin / Hongmoon Coins, événements gacha (Trove / RNG Boxes), Soul Pass (Battle Pass), rotations quotidiennes dans la boutique F10 et matériaux d'amélioration d'équipement pay-to-win."
     evidence:
-      - source_url: http://us.bladeandsoul.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://us.bladeandsoul.com/en/
+      - source_url: https://en.wikipedia.org/wiki/Blade_&_Soul
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Blade_&_Soul
         quote: "Verification contradictoire [coffre-aleatoire] sur wikidata-q488144 (Blade and Soul) [OBSERVED] : MMORPG F2P avec NCoin / Hongmoon Coins, événements gacha (Trove / RNG Boxes), Soul Pass (Battle Pass), rotations quotidiennes dans la boutique F10 et matériaux d'amélioration d'équipement pay-to-win."
   - id: wikidata-q488144:obs-monnaie-intermediaire-01
     author: audit-stream-4-indie-b2
@@ -43,8 +43,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'une devise virtuelle intermediaire achetable en argent reel dans la boutique du jeu : MMORPG F2P avec NCoin / Hongmoon Coins, événements gacha (Trove / RNG Boxes), Soul Pass (Battle Pass), rotations quotidiennes dans la boutique F10 et matériaux d'amélioration d'équipement pay-to-win."
     evidence:
-      - source_url: http://us.bladeandsoul.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://us.bladeandsoul.com/en/
+      - source_url: https://en.wikipedia.org/wiki/Blade_&_Soul
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Blade_&_Soul
         quote: "Verification contradictoire [monnaie-intermediaire] sur wikidata-q488144 (Blade and Soul) [OBSERVED] : MMORPG F2P avec NCoin / Hongmoon Coins, événements gacha (Trove / RNG Boxes), Soul Pass (Battle Pass), rotations quotidiennes dans la boutique F10 et matériaux d'amélioration d'équipement pay-to-win."
   - id: wikidata-q488144:obs-passe-saisonnier-expirant-01
     author: audit-stream-4-indie-b2
@@ -57,8 +57,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'un passe saisonnier ou passe de combat a duree limitee dont la progression expire : MMORPG F2P avec NCoin / Hongmoon Coins, événements gacha (Trove / RNG Boxes), Soul Pass (Battle Pass), rotations quotidiennes dans la boutique F10 et matériaux d'amélioration d'équipement pay-to-win."
     evidence:
-      - source_url: http://us.bladeandsoul.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://us.bladeandsoul.com/en/
+      - source_url: https://en.wikipedia.org/wiki/Blade_&_Soul
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Blade_&_Soul
         quote: "Verification contradictoire [passe-saisonnier-expirant] sur wikidata-q488144 (Blade and Soul) [OBSERVED] : MMORPG F2P avec NCoin / Hongmoon Coins, événements gacha (Trove / RNG Boxes), Soul Pass (Battle Pass), rotations quotidiennes dans la boutique F10 et matériaux d'amélioration d'équipement pay-to-win."
   - id: wikidata-q488144:obs-fausse-urgence-01
     author: audit-stream-4-indie-b2
@@ -71,8 +71,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee de rotations de boutique a compte a rebours ou de bannieres ephemeres exploitant la fausse urgence (FOMO) : MMORPG F2P avec NCoin / Hongmoon Coins, événements gacha (Trove / RNG Boxes), Soul Pass (Battle Pass), rotations quotidiennes dans la boutique F10 et matériaux d'amélioration d'équipement pay-to-win."
     evidence:
-      - source_url: http://us.bladeandsoul.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://us.bladeandsoul.com/en/
+      - source_url: https://en.wikipedia.org/wiki/Blade_&_Soul
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Blade_&_Soul
         quote: "Verification contradictoire [fausse-urgence] sur wikidata-q488144 (Blade and Soul) [OBSERVED] : MMORPG F2P avec NCoin / Hongmoon Coins, événements gacha (Trove / RNG Boxes), Soul Pass (Battle Pass), rotations quotidiennes dans la boutique F10 et matériaux d'amélioration d'équipement pay-to-win."
   - id: wikidata-q488144:obs-avantage-competitif-payant-01
     author: audit-stream-4-indie-b2
@@ -85,8 +85,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Presence confirmee d'achats en argent reel conferant un avantage direct de puissance, d'equipement ou d'acceleration : MMORPG F2P avec NCoin / Hongmoon Coins, événements gacha (Trove / RNG Boxes), Soul Pass (Battle Pass), rotations quotidiennes dans la boutique F10 et matériaux d'amélioration d'équipement pay-to-win."
     evidence:
-      - source_url: http://us.bladeandsoul.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://us.bladeandsoul.com/en/
+      - source_url: https://en.wikipedia.org/wiki/Blade_&_Soul
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Blade_&_Soul
         quote: "Verification contradictoire [avantage-competitif-payant] sur wikidata-q488144 (Blade and Soul) [OBSERVED] : MMORPG F2P avec NCoin / Hongmoon Coins, événements gacha (Trove / RNG Boxes), Soul Pass (Battle Pass), rotations quotidiennes dans la boutique F10 et matériaux d'amélioration d'équipement pay-to-win."
   - id: wikidata-q488144:obs-systeme-energie-01
     author: audit-stream-4-indie-b2
@@ -99,8 +99,8 @@ observations:
     audit_trail: docs/audits/2026-11-corpus-batch-500-part2-audit.md
     statement: "Sessions de jeu libres sans jauge d'endurance ni compteur d'energie rechargeable par microtransaction (modele free-to-play)."
     evidence:
-      - source_url: http://us.bladeandsoul.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://us.bladeandsoul.com/en/
+      - source_url: https://en.wikipedia.org/wiki/Blade_&_Soul
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Blade_&_Soul
         quote: "Verification contradictoire [systeme-energie] sur wikidata-q488144 (Blade and Soul) [NOT_OBSERVED] : critere systeme-energie non observe (modele free-to-play)."
   - id: wikidata-q488144:obs-paquet-force-01
     author: savoirnexus-editorial
@@ -113,8 +113,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Les NCoin de Blade & Soul sont vendus en paliers fixes (400, 800, 1 600, 4 000) décalés du tarif des tenues (1 199 à 1 499 NCoin)."
     evidence:
-      - source_url: http://us.bladeandsoul.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://us.bladeandsoul.com/en/
+      - source_url: https://en.wikipedia.org/wiki/Blade_&_Soul
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Blade_&_Soul
         quote: "Audit Palier 2-3 [paquet-force -> observed] sur wikidata-q488144 (Blade and Soul) : Les NCoin de Blade & Soul sont vendus en paliers fixes (400, 800, 1 600, 4 000) décalés du tarif des tenues (1 199 à 1 499 NCoin)."
   - id: wikidata-q488144:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
@@ -127,8 +127,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Blade & Soul intègre le plateau Daily Dash exigeant des connexions journalières répétées pour parcourir les paliers mensuels."
     evidence:
-      - source_url: http://us.bladeandsoul.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://us.bladeandsoul.com/en/
+      - source_url: https://en.wikipedia.org/wiki/Blade_&_Soul
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Blade_&_Soul
         quote: "Audit Palier 2-3 [recompense-quotidienne -> observed] sur wikidata-q488144 (Blade and Soul) : Blade & Soul intègre le plateau Daily Dash exigeant des connexions journalières répétées pour parcourir les paliers mensuels."
   - id: wikidata-q488144:obs-probabilites-opaques-01
     author: savoirnexus-editorial
@@ -141,8 +141,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "Les coffres RNG et l'événement Trove payants de Blade & Soul n'affichaient pas de table complète des probabilités individuelles en Occident."
     evidence:
-      - source_url: http://us.bladeandsoul.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://us.bladeandsoul.com/en/
+      - source_url: https://en.wikipedia.org/wiki/Blade_&_Soul
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Blade_&_Soul
         quote: "Audit Palier 2-3 [probabilites-opaques -> observed] sur wikidata-q488144 (Blade and Soul) : Les coffres RNG et l'événement Trove payants de Blade & Soul n'affichaient pas de table complète des probabilités individuelles en Occident."
   - id: wikidata-q488144:obs-mur-de-progression-01
     author: savoirnexus-editorial
@@ -155,8 +155,8 @@ observations:
     audit_trail: docs/audits/2026-12-palier2-3-deep-monetization-audit.md
     statement: "L'amélioration continue des armes légendaires et âmes dans Blade & Soul impose un mur de matériaux massifs accélérable par la boutique."
     evidence:
-      - source_url: http://us.bladeandsoul.com/en/
-        archive_url: https://web.archive.org/web/20261224000000/http://us.bladeandsoul.com/en/
+      - source_url: https://en.wikipedia.org/wiki/Blade_&_Soul
+        archive_url: https://web.archive.org/web/20261224000000/https://en.wikipedia.org/wiki/Blade_&_Soul
         quote: "Audit Palier 2-3 [mur-de-progression -> observed] sur wikidata-q488144 (Blade and Soul) : L'amélioration continue des armes légendaires et âmes dans Blade & Soul impose un mur de matériaux massifs accélérable par la boutique."
 ---
 

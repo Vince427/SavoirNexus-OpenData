@@ -8,6 +8,10 @@ platforms_source: ["Nintendo Entertainment System"]
 genres: [rpg]
 genres_source: ["role-playing video game"]
 coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q423722
 published_by: /domains/games/orgs/bandai-namco
 developer: "Tose Co."

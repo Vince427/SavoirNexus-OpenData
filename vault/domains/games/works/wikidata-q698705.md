@@ -9,6 +9,10 @@ genres: [fighting]
 game_modes: [co-op]
 genres_source: ["beat 'em up"]
 coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [couch-multiplayer, cheat-codes-unlockables, quarter-muncher-arcade]
 wikidata_id: Q698705
 published_by: /domains/games/orgs/taito
 developer: "Technōs Japan"

@@ -9,6 +9,10 @@ genres: [action, adventure, platformer, racing]
 game_modes: [single-player]
 genres_source: ["action-adventure game", "racing video game", "platformer"]
 coverage_status: heritage
+heritage_media: floppy
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
 wikidata_id: Q245863
 published_by: /domains/games/orgs/ocean-software
 developer: "Ocean Software"
