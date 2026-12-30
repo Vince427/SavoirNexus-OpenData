@@ -1,0 +1,28 @@
+---
+type: game
+id: wikidata-q7038899
+title: "Ninja Crusaders"
+lang: fr
+platforms: [retro]
+platforms_source: ["Nintendo Entertainment System"]
+genres: [platformer]
+genres_source: ["platform game", "science fiction video game", "post-apocalyptic video game"]
+game_modes: [single-player, multiplayer]
+monetization_model: premium
+coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
+wikidata_id: Q7038899
+published_by: /domains/games/orgs/sammy-corporation
+developer: "NMK"
+metadata_provenance: "Wikidata (CC0)"
+first_release: 1990-12-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4e/NinjaCrusdaersJPBoxShotNES.jpg"
+tags: [jeu, heritage, platformer]
+---
+
+# Ninja Crusaders
+
+Ninja Crusaders est un jeu de plateformes paru en 1990 sur Nintendo Entertainment System, développé par NMK et édité par Sammy Corporation. Œuvre patrimoniale publiée sur support physique clos (cartouche), jouable dans son intégralité hors ligne et exempte de boutique en ligne intégrée.

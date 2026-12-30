@@ -1,0 +1,26 @@
+---
+type: game
+id: wikidata-q4811493
+title: "Astro Boy"
+lang: fr
+platforms: [playstation]
+genres: [shooter]
+game_modes: [single-player]
+monetization_model: premium
+coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
+wikidata_id: Q4811493
+published_by: /domains/games/orgs/sega
+developer: "Sonic Team"
+metadata_provenance: "Wikidata (CC0)"
+first_release: 2004-04-18
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a0/Astro_Boy_PS2.jpg"
+tags: [jeu, heritage, shooter]
+---
+
+# Astro Boy
+
+Jeu de tir développé par Sonic Team et édité par Sega, sorti en 2004 sur PlayStation 2. Œuvre patrimoniale publiée sur support optique, complète dès sa sortie et jouable hors ligne sans mécaniques de monétisation contemporaines.

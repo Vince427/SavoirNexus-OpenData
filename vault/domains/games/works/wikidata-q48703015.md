@@ -1,0 +1,24 @@
+---
+type: game
+id: wikidata-q48703015
+title: "Stuart Little 2"
+lang: fr
+platforms: [playstation, retro]
+genres: [action, adventure]
+game_modes: [single-player]
+monetization_model: premium
+coverage_status: heritage
+heritage_media: optical-disc
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc, cheat-codes-unlockables]
+wikidata_id: Q48703015
+metadata_provenance: "Wikidata (CC0)"
+first_release: 2002-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/1/11/Stuart-Little_logo.PNG"
+tags: [jeu, heritage, action, adventure]
+---
+
+# Stuart Little 2
+
+Jeu d'action issu de la génération 1998-2005, sorti en 2002 sur PlayStation et Game Boy Advance. Œuvre patrimoniale publiée sur support optique, complète dès sa sortie et jouable hors ligne sans mécaniques de monétisation contemporaines.

@@ -1,0 +1,28 @@
+---
+type: game
+id: wikidata-q2589426
+title: "Warlords"
+lang: fr
+platforms: [retro]
+platforms_source: ["Atari 2600"]
+genres: [shooter]
+genres_source: ["shoot 'em up"]
+game_modes: [multiplayer]
+monetization_model: premium
+coverage_status: heritage
+heritage_media: cartridge
+offline_playable: lan-and-local
+modern_availability: physical-only
+classic_traits: [complete-on-disc, couch-multiplayer]
+wikidata_id: Q2589426
+published_by: /domains/games/orgs/atari
+developer: "Atari, Inc."
+metadata_provenance: "Wikidata (CC0)"
+first_release: 1980-01-01
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/Warlords_Flyer.png"
+tags: [jeu, heritage, shooter]
+---
+
+# Warlords
+
+Warlords est un jeu de tir paru en 1980 sur Atari 2600, développé par Atari, Inc. et édité par Atari. Œuvre patrimoniale publiée sur support physique clos (cartouche), jouable dans son intégralité hors ligne et exempte de boutique en ligne intégrée.
