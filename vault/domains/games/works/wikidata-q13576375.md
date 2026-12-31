@@ -1,0 +1,22 @@
+---
+type: game
+id: wikidata-q13576375
+title: "Tingle's Balloon Fight"
+lang: fr
+platforms: [retro]
+genres: [action]
+game_modes: [single-player, multiplayer]
+publication_status: released
+coverage_status: cataloged
+first_release: "2007-01-01"
+wikidata_id: Q13576375
+published_by: /domains/games/orgs/nintendo
+developer: "TOSE"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a8/BalloonFightnesboxart.jpg"
+metadata_provenance: "Wikidata (CC0)"
+tags: [jeu, cataloged, released, action]
+---
+
+# Tingle's Balloon Fight
+
+Sorti en 2007 sur Nintendo DS, Tingle's Balloon Fight est un jeu d'action développé par TOSE. Fiche référencée dans le catalogue SavoirNexus en attente d'audit complet sur preuves.
