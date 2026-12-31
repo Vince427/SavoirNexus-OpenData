@@ -9,6 +9,7 @@ game_modes: [single-player, multiplayer, co-op, pvp]
 monetization_model: premium-plus-mtx
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/EA_Sports_FC_logo.svg/960px-EA_Sports_FC_logo.svg.png
 coverage_status: audited
+first_release: 2023-09-29
 published_by: /domains/games/orgs/electronic-arts
 aliases:
   - FIFA Ultimate Team

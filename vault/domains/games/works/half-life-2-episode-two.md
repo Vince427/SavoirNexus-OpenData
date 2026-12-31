@@ -8,6 +8,7 @@ genres: [action]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
+first_release: 2007-10-10
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/420/header.jpg
 published_by: /domains/games/orgs/valve
 wikidata_id: Q836262

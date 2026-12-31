@@ -9,9 +9,8 @@ game_modes: [multiplayer]
 monetization_model: premium
 coverage_status: heritage
 heritage_media: online-server
-offline_playable: lan-and-local
-modern_availability: physical-only
-classic_traits: [complete-on-disc]
+offline_playable: online-required
+modern_availability: modern-storefront
 wikidata_id: Q14565474
 developer: "Power Challenge"
 metadata_provenance: "Wikidata (CC0)"
@@ -22,4 +21,4 @@ tags: [jeu, heritage, sports]
 
 # ManagerZone
 
-Jeu de sport développé par Power Challenge, sorti en 2001 sur navigateur web. Œuvre patrimoniale publiée sur serveurs en ligne, jouable hors ligne en solo comme en multijoueur local sans dépendance à un serveur distant.
+Jeu de gestion sportive multijoueur développé par Power Challenge, sorti en 2001 sur navigateur web. Œuvre patrimoniale exploitée sur serveurs en ligne, accessible uniquement sur navigateur avec connexion Internet active.

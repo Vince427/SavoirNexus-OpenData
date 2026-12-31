@@ -8,6 +8,7 @@ genres: [action]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: audited
+first_release: 2020-03-23
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg
 published_by: /domains/games/orgs/valve
 wikidata_id: Q75841022
