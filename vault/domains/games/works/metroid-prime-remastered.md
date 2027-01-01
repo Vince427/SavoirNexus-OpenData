@@ -1,6 +1,7 @@
 ---
 type: game
 id: metroid-prime-remastered
+variant_of: /domains/games/works/wikidata-q1765733
 title: "Metroid Prime Remastered"
 lang: fr
 platforms: [nintendo-switch]
@@ -11,7 +12,6 @@ coverage_status: audited
 first_release: 2023-02-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q116734796
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, adventure]
 observations:

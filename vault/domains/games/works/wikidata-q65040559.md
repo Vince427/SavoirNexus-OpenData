@@ -12,7 +12,7 @@ first_release: "2019-10-10"
 wikidata_id: Q65040559
 published_by: /domains/games/orgs/bandai-namco-entertainment
 developer: "Bandai Namco Forge Digitals"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/Disney_Tsum_Tsum_Festival_icon.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f5/Disney_Tsum_Tsum_Festival_icon.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, party, puzzle]
 ---

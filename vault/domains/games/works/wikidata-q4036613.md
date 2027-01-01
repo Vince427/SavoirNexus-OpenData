@@ -15,7 +15,7 @@ published_by: /domains/games/orgs/valve
 developer: "Nexon"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-01-01
-cover_url: https://upload.wikimedia.org/wikipedia/en/5/56/CounterStrikeOnlineCover.jpg
+cover_url: https://upload.wikimedia.org/wikipedia/zh/8/81/Poster_of_Counter-Strike_Online_2.jpg
 tags: [jeu, audited, shooter]
 observations:
   - id: wikidata-q4036613:obs-coffre-aleatoire-01

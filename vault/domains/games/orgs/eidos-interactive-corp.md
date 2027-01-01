@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: eidos-interactive-corp
 title: Eidos Interactive Corp.

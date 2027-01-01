@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: piranha-bytes
 title: "Piranha Bytes"

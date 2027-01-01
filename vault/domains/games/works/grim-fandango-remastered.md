@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2015-01-27
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/316790/header.jpg
 published_by: /domains/games/orgs/double-fine
-wikidata_id: Q17154562
+wikidata_id: Q107424189
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Grim Fandango"

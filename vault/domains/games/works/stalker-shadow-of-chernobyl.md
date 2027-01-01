@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2007-03-20
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4500/header.jpg
 published_by: /domains/games/orgs/gsc-game-world
-wikidata_id: Q756306
+wikidata_id: Q215861
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "STALKER"

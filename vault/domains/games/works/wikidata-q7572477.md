@@ -12,7 +12,7 @@ monetization_model: premium
 coverage_status: heritage
 heritage_media: optical-disc
 offline_playable: complete-offline
-modern_availability: physical-only
+modern_availability: drm-free-reissue
 classic_traits: [complete-on-disc]
 wikidata_id: Q7572477
 published_by: /domains/games/orgs/origin-systems

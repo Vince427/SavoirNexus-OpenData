@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2020
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg?t=1783621122
 published_by: /domains/games/orgs/gearbox-publishing
-wikidata_id: Q62604291
+wikidata_id: Q62569141
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

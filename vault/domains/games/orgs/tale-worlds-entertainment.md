@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: tale-worlds-entertainment
 title: "TaleWorlds Entertainment"

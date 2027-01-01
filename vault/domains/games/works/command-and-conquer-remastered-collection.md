@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2020-06-05
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1213210/header.jpg
 published_by: /domains/games/orgs/electronic-arts
-wikidata_id: Q87186638
+wikidata_id: Q94579909
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "CnC Remastered"

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2024-09-20
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1601580/header.jpg
 published_by: /domains/games/orgs/11-bit-studios
-wikidata_id: Q108064619
+wikidata_id: Q109906111
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy, survival, simulation]
 observations:

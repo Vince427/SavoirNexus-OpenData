@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: wb-games
 title: WB Games

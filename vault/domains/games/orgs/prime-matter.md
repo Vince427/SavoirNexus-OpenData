@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: prime-matter
 title: "Prime Matter"

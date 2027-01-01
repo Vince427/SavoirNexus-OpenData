@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: valve
 title: "Valve"

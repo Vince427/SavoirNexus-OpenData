@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: private-division
 title: "Private Division"

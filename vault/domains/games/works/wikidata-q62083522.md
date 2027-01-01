@@ -10,7 +10,7 @@ coverage_status: cataloged
 first_release: "2019-01-01"
 wikidata_id: Q62083522
 developer: "HAL Laboratory"
-cover_url: "https://upload.wikimedia.org/wikipedia/commons/a/a7/BoxBoy%21_Series_Logo.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/a/a7/BoxBoy%21_Series_Logo.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, platformer, puzzle]
 ---

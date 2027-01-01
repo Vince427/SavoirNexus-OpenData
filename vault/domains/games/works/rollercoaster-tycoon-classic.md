@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-12-22
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683900/header.jpg
 published_by: /domains/games/orgs/atari
-wikidata_id: Q30598150
+wikidata_id: Q28127405
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "RCT Classic"

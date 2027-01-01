@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2017-04-25
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/414700/header.jpg
 published_by: /domains/games/orgs/red-barrels
-wikidata_id: Q21203248
+wikidata_id: Q21662718
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, horror]
 observations:

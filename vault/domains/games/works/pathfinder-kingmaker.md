@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2018-09-25
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/640820/header.jpg
 published_by: /domains/games/orgs/owlcat-games
-wikidata_id: Q30645607
+wikidata_id: Q39059386
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg]
 observations:

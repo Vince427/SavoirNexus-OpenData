@@ -32,7 +32,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/38992/resident-evil-4/
-        archive_url: http://web.archive.org/web/20230301000000/https://www.esrb.org/ratings/38992/resident-evil-4/
+        archive_url: https://web.archive.org/web/20230301000000/https://www.esrb.org/ratings/38992/resident-evil-4/
         captured: 2023-03-01
         quote: >
           Players assume the role of an agent in a hostile rural village filled
@@ -51,7 +51,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/38992/resident-evil-4/
-        archive_url: http://web.archive.org/web/20230301000000/https://www.esrb.org/ratings/38992/resident-evil-4/
+        archive_url: https://web.archive.org/web/20230301000000/https://www.esrb.org/ratings/38992/resident-evil-4/
         captured: 2023-03-01
         quote: >
           Attacks often result in decapitation and dismemberment; enemies can

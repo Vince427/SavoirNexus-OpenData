@@ -15,6 +15,10 @@ modern_availability: subscription-only
 classic_traits: [complete-on-disc]
 first_release: 2002-06-28
 published_by: /domains/games/orgs/nintendo
+developer: "Camelot Software Planning"
+wikidata_id: Q2342264
+aliases:
+  - "Golden Sun : L'Âge perdu"
 tags: [jeu, premium, rpg]
 ---
 

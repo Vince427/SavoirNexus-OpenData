@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q7642827
+variant_of: /domains/games/works/wikidata-q1302248
 title: "Super Street Fighter IV : 3D Edition"
 lang: fr
 platforms: [retro]

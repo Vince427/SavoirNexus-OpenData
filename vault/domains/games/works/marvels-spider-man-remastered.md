@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689
 published_by: /domains/games/orgs/playstation-publishing-llc
-wikidata_id: Q24646875
+wikidata_id: Q100440421
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure, casual]

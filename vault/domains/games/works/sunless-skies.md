@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2019-01-31
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/596970/header.jpg
 published_by: /domains/games/orgs/failbetter-games
-wikidata_id: Q28841940
+wikidata_id: Q29564250
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg, roguelike]
 observations:

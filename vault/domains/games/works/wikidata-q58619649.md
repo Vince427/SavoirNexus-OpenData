@@ -11,7 +11,7 @@ first_release: "2018-03-06"
 wikidata_id: Q58619649
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Supermassive Games"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/Bravo_Team_video_game_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/d/df/Bravo_Team_video_game_cover.jpeg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, shooter]
 ---

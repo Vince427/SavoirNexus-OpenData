@@ -11,7 +11,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/3/34/Infamous_second_son_bo
 coverage_status: audited
 first_release: 2014-03-21
 published_by: /domains/games/orgs/sony-interactive-entertainment
-wikidata_id: Q6028741
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 observations:

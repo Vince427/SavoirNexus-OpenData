@@ -18,7 +18,7 @@ published_by: /domains/games/orgs/sega
 developer: "Sonic Team"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-11-24
-cover_url: "https://upload.wikimedia.org/wikipedia/en/2/22/Puyopopfever.jpg"
+cover_url: https://upload.wikimedia.org/wikipedia/ru/4/4a/Puyo_Puyo_Fever_Chu%21.jpg
 tags: [jeu, heritage, puzzle]
 ---
 

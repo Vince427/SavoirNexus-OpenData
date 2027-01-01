@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: capcom-co-ltd
 title: CAPCOM Co., Ltd.

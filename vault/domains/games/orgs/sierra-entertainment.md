@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: sierra-entertainment
 title: "Sierra Entertainment"

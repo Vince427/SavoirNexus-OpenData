@@ -11,7 +11,7 @@ coverage_status: cataloged
 first_release: "2018-11-29"
 wikidata_id: Q60501634
 published_by: /domains/games/orgs/scopely
-cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Star_Trek_Fleet_Command_Logo.png/960px-Star_Trek_Fleet_Command_Logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Star_Trek_Fleet_Command_Logo.png/960px-Star_Trek_Fleet_Command_Logo.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, strategy, mmo]
 ---

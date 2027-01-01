@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2014-01-09
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/235460/header.jpg
 published_by: /domains/games/orgs/konami
-wikidata_id: Q737893
+wikidata_id: Q930345
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "MGR"

@@ -17,7 +17,7 @@ classic_traits: [complete-on-disc]
 wikidata_id: Q162098
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Netrek-client-cow.png/960px-Netrek-client-cow.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Netrek-client-cow.png/960px-Netrek-client-cow.png"
 tags: [jeu, heritage, strategy, shooter]
 ---
 

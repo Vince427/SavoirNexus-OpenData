@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: cd-projekt-red
 title: "CD PROJEKT RED"

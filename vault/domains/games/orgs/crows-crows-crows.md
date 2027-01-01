@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: crows-crows-crows
 title: "Crows Crows Crows"

@@ -19,7 +19,7 @@ publisher: "VEB Polytechnik"
 developer: "VEB Polytechnik"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Video_Game_Museum_in_Berlin_%2844129519940%29.jpg/960px-Video_Game_Museum_in_Berlin_%2844129519940%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Video_Game_Museum_in_Berlin_%2844129519940%29.jpg/960px-Video_Game_Museum_in_Berlin_%2844129519940%29.jpg"
 tags: [jeu, heritage, action]
 ---
 

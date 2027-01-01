@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: team-cherry
 title: "Team Cherry"

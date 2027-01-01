@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: bandai-namco-entertainment
 title: Bandai Namco Entertainment

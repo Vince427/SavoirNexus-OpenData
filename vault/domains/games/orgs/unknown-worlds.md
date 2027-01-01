@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: unknown-worlds
 title: "Unknown Worlds Entertainment"

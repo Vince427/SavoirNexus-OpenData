@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2008-10-14
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17470/header.jpg
 published_by: /domains/games/orgs/electronic-arts
-wikidata_id: Q223594
+wikidata_id: Q729074
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, horror, shooter, action]
 observations:

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: night-school-studio
 title: "Night School Studio"

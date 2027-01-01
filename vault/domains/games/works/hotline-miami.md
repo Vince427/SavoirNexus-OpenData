@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2012-10-23
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219150/header.jpg
 published_by: /domains/games/orgs/devolver-digital
-wikidata_id: Q1442080
+wikidata_id: Q3389836
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action]
 observations:

@@ -10,7 +10,7 @@ monetization_model: premium
 coverage_status: heritage
 heritage_media: floppy
 offline_playable: complete-offline
-modern_availability: physical-only
+modern_availability: drm-free-reissue
 preservation_engine: "Shockolate"
 preservation_engine_url: https://github.com/Interrupt/systemshock
 classic_traits: [complete-on-disc, cheat-codes-unlockables]

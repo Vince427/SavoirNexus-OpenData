@@ -15,6 +15,10 @@ modern_availability: subscription-only
 classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 first_release: 2004-11-03
 published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
+wikidata_id: Q2292483
+aliases:
+  - "Ratchet and Clank 3"
 tags: [jeu, premium, platformer, shooter]
 ---
 

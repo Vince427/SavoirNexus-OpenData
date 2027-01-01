@@ -1,7 +1,7 @@
 ---
 type: game
 id: broken-sword-shadow-of-the-templars
-title: "Broken Sword:  Shadow of the Templars"
+title: "Broken Sword: Shadow of the Templars"
 lang: fr
 platforms: [pc, playstation, ios, android]
 genres: [adventure]
@@ -17,7 +17,7 @@ classic_traits: [complete-on-disc]
 first_release: 1996-11-05
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/57640/header.jpg
 published_by: /domains/games/orgs/revolution-software
-wikidata_id: Q1140889
+wikidata_id: Q4973485
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Les Chevaliers de Baphomet"
@@ -25,6 +25,6 @@ aliases:
 tags: [jeu, premium, adventure, point-and-click]
 ---
 
-# Broken Sword:  Shadow of the Templars
+# Broken Sword: Shadow of the Templars
 
 Enquête policière et historique culte de George Stobbart et Nico Collard sur la piste d'une conspiration templière à travers Paris.

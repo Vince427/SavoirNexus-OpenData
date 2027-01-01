@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: black-tabby-games
 title: "Black Tabby Games"

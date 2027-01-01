@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q3021170
+variant_of: /domains/games/works/wikidata-q2101882
 title: "Def Jam: Fight for NY - The Takeover"
 lang: fr
 platforms: [playstation]

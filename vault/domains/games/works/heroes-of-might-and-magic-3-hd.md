@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2015-01-29
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/297000/header.jpg
 published_by: /domains/games/orgs/ubisoft
-wikidata_id: Q18619864
+wikidata_id: Q116031397
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "HoMM3 HD"

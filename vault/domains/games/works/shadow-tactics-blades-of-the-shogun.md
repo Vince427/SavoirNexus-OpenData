@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-12-06
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg
 published_by: /domains/games/orgs/daedalic-entertainment
-wikidata_id: Q27954999
+wikidata_id: Q28032616
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy]
 observations:

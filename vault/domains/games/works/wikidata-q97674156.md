@@ -10,7 +10,7 @@ first_release: "2020-10-29"
 wikidata_id: Q97674156
 published_by: /domains/games/orgs/bandai-namco-entertainment
 developer: "Natsume"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Kamen_Rider_Memory_of_Heroez_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/84/Kamen_Rider_Memory_of_Heroez_cover.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released]
 ---

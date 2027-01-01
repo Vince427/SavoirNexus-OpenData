@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q3274291
+variant_of: /domains/games/works/wikidata-q545072
 title: "Diddy Kong Racing DS"
 lang: fr
 platforms: [nintendo-switch]

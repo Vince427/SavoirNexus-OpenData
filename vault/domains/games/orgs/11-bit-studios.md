@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: 11-bit-studios
 title: 11 bit studios

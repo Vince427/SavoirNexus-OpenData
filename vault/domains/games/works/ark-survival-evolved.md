@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2017
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/header.jpg?t=1765677889
 published_by: /domains/games/orgs/studio-wildcard
-wikidata_id: Q19904265
+wikidata_id: Q20031747
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure, mmo, rpg]

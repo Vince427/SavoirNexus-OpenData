@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2019-05-16
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1018010/header.jpg
 published_by: /domains/games/orgs/konami
-wikidata_id: Q63981881
+wikidata_id: Q111660808
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, platformer]
 observations:

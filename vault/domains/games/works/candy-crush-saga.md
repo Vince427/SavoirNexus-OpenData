@@ -29,7 +29,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://candycrush.fandom.com/wiki/Lives
-        archive_url: http://web.archive.org/web/20231001000000/https://candycrush.fandom.com/wiki/Lives
+        archive_url: https://web.archive.org/web/20231001000000/https://candycrush.fandom.com/wiki/Lives
         captured: 2023-10-01
         quote: >
           Players start with 5 lives. A life is lost when failing a level and
@@ -47,7 +47,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://candycrush.fandom.com/wiki/Gold_Bars
-        archive_url: http://web.archive.org/web/20231001000000/https://candycrush.fandom.com/wiki/Gold_Bars
+        archive_url: https://web.archive.org/web/20231001000000/https://candycrush.fandom.com/wiki/Gold_Bars
         captured: 2023-10-01
         quote: >
           Gold Bars are the premium currency in Candy Crush Saga.
@@ -65,7 +65,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.theguardian.com/technology/2014/mar/26/candy-crush-saga-king-freemium
-        archive_url: http://web.archive.org/web/20231001000000/https://www.theguardian.com/technology/2014/mar/26/candy-crush-saga-king-freemium
+        archive_url: https://web.archive.org/web/20231001000000/https://www.theguardian.com/technology/2014/mar/26/candy-crush-saga-king-freemium
         captured: 2023-10-01
         rights: Article d'analyse de presse.
         quote: >

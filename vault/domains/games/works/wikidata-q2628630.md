@@ -8,7 +8,7 @@ genres: [shooter]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage
-heritage_media: optical-disc
+heritage_media: arcade-board
 offline_playable: complete-offline
 modern_availability: physical-only
 classic_traits: [complete-on-disc, cheat-codes-unlockables]
@@ -17,7 +17,7 @@ published_by: /domains/games/orgs/sega
 developer: "Sega AM2"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-10-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sega_Afterburner.jpg/960px-Sega_Afterburner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sega_Afterburner.jpg/960px-Sega_Afterburner.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: sega
 title: "SEGA"

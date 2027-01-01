@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2021-09-02
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1184370/header.jpg
 published_by: /domains/games/orgs/owlcat-games
-wikidata_id: Q85800539
+wikidata_id: Q106795987
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "WotR"

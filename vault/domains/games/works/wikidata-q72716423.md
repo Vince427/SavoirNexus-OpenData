@@ -12,7 +12,7 @@ first_release: "2020-04-29"
 wikidata_id: Q72716423
 published_by: /domains/games/orgs/riot-games
 developer: "Riot Games"
-cover_url: "https://upload.wikimedia.org/wikipedia/fr/b/b0/Legends_of_Runeterra_logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/fr/b/b0/Legends_of_Runeterra_logo.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, card-game]
 ---

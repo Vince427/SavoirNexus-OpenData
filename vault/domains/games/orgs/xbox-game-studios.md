@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: xbox-game-studios
 title: "Xbox Game Studios"

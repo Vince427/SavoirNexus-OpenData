@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: playdead
 title: "Playdead"

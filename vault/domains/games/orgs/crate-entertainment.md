@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: crate-entertainment
 title: "Crate Entertainment"

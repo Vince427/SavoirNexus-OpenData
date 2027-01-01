@@ -1,6 +1,7 @@
 ---
 type: game
 id: shadow-of-the-colossus
+variant_of: /domains/games/works/wikidata-q846051
 title: "Shadow of the Colossus"
 lang: fr
 platforms: [playstation]
@@ -11,7 +12,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/f/f8/Shadow_of_the_Colossus
 coverage_status: audited
 first_release: 2018-02-06
 published_by: /domains/games/orgs/sony-interactive-entertainment
-wikidata_id: Q32402
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, adventure, action]
 observations:

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-10-20
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2e4de652ebe9d4136a989571d207cd0b0e019985/header_alt_assets_10.jpg?t=1787911678
 published_by: /domains/games/orgs/poncle
-wikidata_id: Q110825316
+wikidata_id: Q110726215
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, casual, rpg]

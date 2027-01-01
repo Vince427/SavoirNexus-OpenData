@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2013-10-25
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg?t=1779722099
 published_by: /domains/games/orgs/eidos-interactive-corp
-wikidata_id: Q743875
+wikidata_id: Q120750875
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, rpg]

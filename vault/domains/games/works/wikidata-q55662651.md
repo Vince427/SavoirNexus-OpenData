@@ -10,7 +10,7 @@ publication_status: released
 coverage_status: cataloged
 first_release: "2017-11-30"
 wikidata_id: Q55662651
-published_by: /domains/games/orgs/bethesda-softworks
+published_by: /domains/games/orgs/bethesda
 developer: "id Software"
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/650000/header.jpg"
 metadata_provenance: "Wikidata (CC0)"

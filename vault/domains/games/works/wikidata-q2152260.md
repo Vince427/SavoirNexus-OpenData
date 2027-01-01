@@ -18,7 +18,7 @@ published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Research & Development 1"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1985-07-26
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/NES-ROB.jpg/500px-NES-ROB.jpg"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Stack-Up%20%28World%29.png
 tags: [jeu, heritage, puzzle]
 ---
 

@@ -11,7 +11,7 @@ coverage_status: cataloged
 first_release: "2020-01-01"
 wikidata_id: Q74120494
 published_by: /domains/games/orgs/sony-interactive-entertainment
-cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bd/MLB_The_Show_20_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/b/bd/MLB_The_Show_20_cover.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, sports]
 ---

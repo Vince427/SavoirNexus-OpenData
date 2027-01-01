@@ -15,7 +15,7 @@ published_by: /domains/games/orgs/electronic-arts
 developer: "Neowiz"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2006-01-01
-cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Easports_fifa_logo.svg/960px-Easports_fifa_logo.svg.png
+cover_url: https://upload.wikimedia.org/wikipedia/zh/1/1f/Fifa_Online_2_title.JPG
 tags: [jeu, audited, sports]
 observations:
   - id: wikidata-q486963:obs-coffre-aleatoire-01

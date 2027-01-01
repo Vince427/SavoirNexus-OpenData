@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-05-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1161580/header.jpg
 published_by: /domains/games/orgs/focus-entertainment
-wikidata_id: Q85800538
+wikidata_id: Q98646477
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, simulation]
 observations:

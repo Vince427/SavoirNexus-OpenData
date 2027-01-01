@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: frontier-developments
 title: "Frontier Developments"

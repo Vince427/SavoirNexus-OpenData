@@ -12,7 +12,7 @@ first_release: "2020-09-03"
 wikidata_id: Q95979188
 published_by: /domains/games/orgs/nacon
 developer: "Kylotonn"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/WRC_9_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/9/9f/WRC_9_cover_art.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, racing]
 ---

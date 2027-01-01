@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-10-20
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1784651829
 published_by: /domains/games/orgs/2k
-wikidata_id: Q23985160
+wikidata_id: Q24050047
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 aliases:

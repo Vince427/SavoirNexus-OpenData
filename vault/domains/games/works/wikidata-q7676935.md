@@ -12,7 +12,7 @@ first_release: "2008-10-13"
 wikidata_id: Q7676935
 published_by: /domains/games/orgs/thq
 developer: "THQ"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3c/Tak_and_the_Power_of_Juju_Coverart.png"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Tak%20-%20Mojo%20Mistake%20%28USA%29.png
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, platformer]
 ---

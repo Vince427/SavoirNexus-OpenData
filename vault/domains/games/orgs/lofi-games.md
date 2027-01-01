@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: lofi-games
 title: "Lo-Fi Games"

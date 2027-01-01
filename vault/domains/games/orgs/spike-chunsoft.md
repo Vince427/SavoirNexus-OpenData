@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: spike-chunsoft
 title: "Spike Chunsoft"

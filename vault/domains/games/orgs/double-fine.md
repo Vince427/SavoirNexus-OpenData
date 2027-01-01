@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: double-fine
 title: "Double Fine Productions"

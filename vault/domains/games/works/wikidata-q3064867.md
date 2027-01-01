@@ -19,7 +19,7 @@ published_by: /domains/games/orgs/nintendo
 developer: "Nintendo"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1988-04-14
-cover_url: "https://upload.wikimedia.org/wikipedia/en/b/b2/F-1_Race_Cover.jpg"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Famicom%20Grand%20Prix%20II%20-%203D%20Hot%20Rally%20%28Japan%29%20%28DV%205%29%20%28Famicom%203D%20System%29.png
 tags: [jeu, heritage, racing]
 ---
 

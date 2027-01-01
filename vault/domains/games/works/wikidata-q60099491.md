@@ -11,7 +11,7 @@ coverage_status: cataloged
 first_release: "2019-01-01"
 wikidata_id: Q60099491
 published_by: /domains/games/orgs/sony-interactive-entertainment
-cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/MediEvil_Box_art_cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fc/MediEvil_Box_art_cropped.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, action, adventure]
 ---

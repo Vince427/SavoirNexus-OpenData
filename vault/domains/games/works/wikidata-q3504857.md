@@ -15,7 +15,7 @@ classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 wikidata_id: Q3504857
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Egoscreen014.jpg/960px-Egoscreen014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Egoscreen014.jpg/960px-Egoscreen014.jpg"
 tags: [jeu, heritage, rpg, action]
 ---
 

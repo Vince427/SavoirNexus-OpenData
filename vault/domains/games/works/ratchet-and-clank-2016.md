@@ -11,6 +11,8 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/3/37/Ratchet_and_Clank_cove
 coverage_status: audited
 first_release: 2016-04-12
 published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Insomniac Games"
+wikidata_id: Q17183048
 tags: [jeu, premium, platformer, action]
 observations:
   - id: ratchet-and-clank-2016:obs-coffre-aleatoire-01

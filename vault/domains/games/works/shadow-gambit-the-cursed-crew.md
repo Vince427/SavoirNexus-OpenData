@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-08-17
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1545560/header.jpg
 published_by: /domains/games/orgs/mimimi-games
-wikidata_id: Q116238260
+wikidata_id: Q119668327
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy]
 observations:

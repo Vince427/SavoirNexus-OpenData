@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: za-um
 title: "ZA/UM"

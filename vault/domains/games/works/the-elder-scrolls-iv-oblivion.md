@@ -10,7 +10,7 @@ monetization_model: premium
 coverage_status: audited
 first_release: 2009-06-16
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22330/header.jpg?t=1745343031
-published_by: /domains/games/orgs/bethesda-softworks
+published_by: /domains/games/orgs/bethesda
 wikidata_id: Q49607
 developer: "Bethesda Game Studios, Superscape, 4J Studios"
 wikidata_status: verified

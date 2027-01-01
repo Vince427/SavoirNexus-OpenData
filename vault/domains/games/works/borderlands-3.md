@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2020-03-13
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/397540/header.jpg
 published_by: /domains/games/orgs/2k
-wikidata_id: Q62565147
+wikidata_id: Q62565771
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, rpg, action]
 observations:

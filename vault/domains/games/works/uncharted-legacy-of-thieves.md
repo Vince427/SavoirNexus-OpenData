@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-10-19
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/header.jpg
 published_by: /domains/games/orgs/sony-interactive-entertainment
-wikidata_id: Q108479901
+wikidata_id: Q108482649
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, adventure, action, shooter]
 observations:

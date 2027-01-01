@@ -12,7 +12,7 @@ first_release: "2020-03-31"
 wikidata_id: Q89123612
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Activision"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Call_of_Duty_Modern_Warfare_2_%282009%29_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/5/52/Call_of_Duty_Modern_Warfare_2_%282009%29_cover.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, shooter]
 ---

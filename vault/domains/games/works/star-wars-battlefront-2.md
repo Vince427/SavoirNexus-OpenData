@@ -33,7 +33,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.forbes.com/sites/erikkain/2017/11/17/rebels-destroy-star-wars-battlefront-ii-micro-transactions-but-the-war-is-far-from-over/
-        archive_url: http://web.archive.org/web/20250818093949/https://www.forbes.com/sites/erikkain/2017/11/17/rebels-destroy-star-wars-battlefront-ii-micro-transactions-but-the-war-is-far-from-over/
+        archive_url: https://web.archive.org/web/20250818093949/https://www.forbes.com/sites/erikkain/2017/11/17/rebels-destroy-star-wars-battlefront-ii-micro-transactions-but-the-war-is-far-from-over/
         captured: 2025-08-18
         rights: Article de presse, cité au titre du droit de citation.
         quote: >

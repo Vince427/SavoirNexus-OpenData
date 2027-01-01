@@ -15,7 +15,7 @@ preservation_engine: "Daggerfall Unity"
 preservation_engine_url: https://www.dfworkshop.net/
 classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q739450
-published_by: /domains/games/orgs/bethesda-softworks
+published_by: /domains/games/orgs/bethesda
 developer: "Bethesda Softworks"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-09-20

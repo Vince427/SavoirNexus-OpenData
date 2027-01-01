@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2018-04-24
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/header.jpg?t=1784897899
 published_by: /domains/games/orgs/11-bit-studios
-wikidata_id: Q39053075
+wikidata_id: Q50356175
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, simulation, strategy]

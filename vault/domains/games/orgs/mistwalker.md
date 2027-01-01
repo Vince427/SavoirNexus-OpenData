@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: mistwalker
 title: "Mistwalker"

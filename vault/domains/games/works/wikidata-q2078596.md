@@ -18,7 +18,7 @@ published_by: /domains/games/orgs/nintendo
 developer: "Flagship, Capcom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2001-02-27
-cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/The_Legend_of_Zelda_Oracle_of_Seasons_and_Oracle_of_Ages_Game_Cover.png"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Ages%20%28USA%2C%20Australia%29.png
 tags: [jeu, heritage, action, adventure]
 ---
 

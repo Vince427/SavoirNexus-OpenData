@@ -17,7 +17,7 @@ published_by: /domains/games/orgs/infogrames
 developer: "Behaviour Interactive"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-11-01
-cover_url: "https://upload.wikimedia.org/wikipedia/commons/4/44/Festival_du_jeu_video_20080926_024.jpg"
+cover_url: https://upload.wikimedia.org/wikipedia/it/e/e3/Smurf_Racer.jpg
 tags: [jeu, heritage, racing]
 ---
 

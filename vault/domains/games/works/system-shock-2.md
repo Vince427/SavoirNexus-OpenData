@@ -15,7 +15,7 @@ classic_traits: [complete-on-disc, lan-native]
 first_release: 1999-08-11
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238210/header.jpg
 published_by: /domains/games/orgs/nightdive-studios
-wikidata_id: Q1417062
+wikidata_id: Q1371495
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, horror, rpg]
 ---

@@ -11,7 +11,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/b/b1/Bayonetta_2_box_artwor
 coverage_status: audited
 first_release: 2014-09-20
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q812574
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, hack-and-slash, action]
 observations:

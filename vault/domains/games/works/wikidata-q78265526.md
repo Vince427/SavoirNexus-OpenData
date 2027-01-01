@@ -12,7 +12,7 @@ first_release: "2020-11-12"
 wikidata_id: Q78265526
 publisher: "Gearbox Software"
 developer: "Counterplay Games Inc."
-cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Godfall_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/88/Godfall_cover_art.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, action, rpg]
 ---

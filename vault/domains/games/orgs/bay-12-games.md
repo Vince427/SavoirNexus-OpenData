@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: bay-12-games
 title: "Bay 12 Games"

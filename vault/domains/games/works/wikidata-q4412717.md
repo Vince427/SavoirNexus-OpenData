@@ -21,7 +21,7 @@ published_by: /domains/games/orgs/sierra-entertainment
 developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/SierraOnLine-Box-MixedUpMotherGoose-Original.jpg/960px-SierraOnLine-Box-MixedUpMotherGoose-Original.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/SierraOnLine-Box-MixedUpMotherGoose-Original.jpg/960px-SierraOnLine-Box-MixedUpMotherGoose-Original.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

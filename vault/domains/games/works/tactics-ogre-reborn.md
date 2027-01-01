@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-11-11
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1451090/header.jpg
 published_by: /domains/games/orgs/square-enix
-wikidata_id: Q113450257
+wikidata_id: Q115180734
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy, rpg]
 observations:

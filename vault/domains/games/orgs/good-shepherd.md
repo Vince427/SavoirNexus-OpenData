@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: good-shepherd
 title: "Good Shepherd Entertainment"

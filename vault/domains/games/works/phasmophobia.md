@@ -12,7 +12,7 @@ coverage_status: audited
 first_release: 2020-09-18
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/c227a2855aba60f3657bc0c3a46515b8c41fb2b6/header.jpg?t=1789487643
 published_by: /domains/games/orgs/kinetic-games
-wikidata_id: Q100254394
+wikidata_id: Q99990957
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

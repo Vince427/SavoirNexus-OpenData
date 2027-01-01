@@ -15,7 +15,7 @@ classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q568831
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2003-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Neverball_1.5.4_lvl9_easy.png/960px-Neverball_1.5.4_lvl9_easy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Neverball_1.5.4_lvl9_easy.png/960px-Neverball_1.5.4_lvl9_easy.png"
 tags: [jeu, heritage, platformer]
 ---
 

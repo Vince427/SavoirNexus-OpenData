@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: thq-nordic
 title: "THQ Nordic"

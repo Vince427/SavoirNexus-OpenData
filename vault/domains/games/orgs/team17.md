@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: team17
 title: Team17

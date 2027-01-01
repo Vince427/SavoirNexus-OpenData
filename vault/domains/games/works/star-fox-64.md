@@ -17,6 +17,10 @@ preservation_engine_url: https://github.com/HarbourMasters/Starship
 classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 first_release: 1997-04-27
 published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Analysis & Development"
+wikidata_id: Q1141963
+aliases:
+  - "Lylat Wars"
 tags: [jeu, premium, shooter, action]
 ---
 

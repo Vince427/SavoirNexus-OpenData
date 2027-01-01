@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2013-08-08
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239350/header.jpg
 published_by: /domains/games/orgs/mossmouth
-wikidata_id: Q2333036
+wikidata_id: Q2700296
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Spelunky HD"

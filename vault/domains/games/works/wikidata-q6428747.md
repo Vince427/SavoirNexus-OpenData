@@ -8,7 +8,7 @@ genres: [sports]
 game_modes: [single-player, multiplayer]
 monetization_model: premium
 coverage_status: heritage
-heritage_media: optical-disc
+heritage_media: arcade-board
 offline_playable: lan-and-local
 modern_availability: modern-storefront
 classic_traits: [complete-on-disc, quarter-muncher-arcade, couch-multiplayer]

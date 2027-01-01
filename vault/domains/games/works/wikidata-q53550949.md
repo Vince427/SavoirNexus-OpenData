@@ -13,7 +13,7 @@ coverage_status: audited
 wikidata_id: Q53550949
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-01-01
-cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Easports_fifa_logo.svg/960px-Easports_fifa_logo.svg.png
+cover_url: https://upload.wikimedia.org/wikipedia/ar/0/08/%D8%B4%D8%B9%D8%A7%D8%B1_%D9%84%D8%B9%D8%A8%D8%A9_%D9%81%D9%8A%D9%81%D8%A7_%D8%A3%D9%88%D9%86_%D9%84%D8%A7%D9%8A%D9%86_4.png
 tags: [jeu, audited, sports]
 observations:
   - id: wikidata-q53550949:obs-coffre-aleatoire-01

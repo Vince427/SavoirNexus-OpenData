@@ -11,7 +11,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/f/fe/Bayonetta_3_cover.webp
 coverage_status: audited
 first_release: 2022-10-28
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q45028045
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, hack-and-slash, action]
 observations:

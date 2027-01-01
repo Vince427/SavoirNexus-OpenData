@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: beamng
 title: BeamNG

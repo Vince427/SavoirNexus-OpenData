@@ -11,7 +11,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/b/b4/StarCraft_Remastered.j
 coverage_status: audited
 first_release: 2017-08-14
 published_by: /domains/games/orgs/blizzard-entertainment
-wikidata_id: Q29045145
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy]
 observations:

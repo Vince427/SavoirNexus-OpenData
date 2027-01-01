@@ -14,7 +14,7 @@ wikidata_id: Q3075019
 published_by: /domains/games/orgs/electronic-arts
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-01-01
-cover_url: https://upload.wikimedia.org/wikipedia/commons/5/50/FIFA_Manager_series_logo.png
+cover_url: https://upload.wikimedia.org/wikipedia/commons/d/d6/FIFA_Manager_12_logo.png
 tags: [jeu, cataloged, sports]
 ---
 

@@ -12,7 +12,7 @@ first_release: "2007-08-22"
 wikidata_id: Q2026834
 published_by: /domains/games/orgs/konami
 developer: "Konami"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/c/ca/Dance_Dance_Revolution_SuperNova_PS2.jpg"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dance%20Dance%20Revolution%20SuperNova%202%20%28USA%29.png
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, casual]
 ---

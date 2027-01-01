@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2021-07-27
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158850/header.jpg
 published_by: /domains/games/orgs/capcom
-wikidata_id: Q106596357
+wikidata_id: Q107234728
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "TGAA"

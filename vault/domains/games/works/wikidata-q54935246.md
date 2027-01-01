@@ -12,7 +12,7 @@ publication_status: released
 coverage_status: cataloged
 first_release: "2019-05-14"
 wikidata_id: Q54935246
-published_by: /domains/games/orgs/bethesda-softworks
+published_by: /domains/games/orgs/bethesda
 developer: "Avalanche Studios Group"
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548570/header.jpg"
 metadata_provenance: "Wikidata (CC0)"

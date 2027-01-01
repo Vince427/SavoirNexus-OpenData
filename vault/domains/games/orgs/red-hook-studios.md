@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: red-hook-studios
 title: "Red Hook Studios"

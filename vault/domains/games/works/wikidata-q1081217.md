@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q1081217
+variant_of: /domains/games/works/wikidata-q6582527
 title: "Metal Gear Solid: Digital Graphic Novel"
 lang: fr
 platforms: [retro]

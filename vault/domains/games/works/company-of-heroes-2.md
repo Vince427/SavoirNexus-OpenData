@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2013-06-25
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/231430/header.jpg
 published_by: /domains/games/orgs/sega
-wikidata_id: Q2481079
+wikidata_id: Q2096469
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "CoH2"

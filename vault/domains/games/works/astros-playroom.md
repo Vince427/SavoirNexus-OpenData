@@ -11,7 +11,6 @@ cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/c/c6/Astro%27s_Playroo
 coverage_status: audited
 first_release: 2020-11-12
 published_by: /domains/games/orgs/sony-interactive-entertainment
-wikidata_id: Q96240049
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, platformer]
 observations:

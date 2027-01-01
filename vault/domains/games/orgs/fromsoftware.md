@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: fromsoftware
 title: "FromSoftware"

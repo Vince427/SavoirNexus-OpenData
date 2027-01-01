@@ -10,8 +10,8 @@ monetization_model: premium
 coverage_status: audited
 first_release: 2017-05-04
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/480490/9ed715575a2205350e937e5e6d25b3e8a494605e/header.jpg?t=1784141088
-published_by: /domains/games/orgs/bethesda-softworks
-wikidata_id: Q24576840
+published_by: /domains/games/orgs/bethesda
+wikidata_id: Q4047343
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure]

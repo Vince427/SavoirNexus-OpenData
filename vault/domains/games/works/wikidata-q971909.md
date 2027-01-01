@@ -15,7 +15,7 @@ classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 wikidata_id: Q971909
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/STK_track_8.png/960px-STK_track_8.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/STK_track_8.png/960px-STK_track_8.png"
 tags: [jeu, heritage, racing]
 ---
 

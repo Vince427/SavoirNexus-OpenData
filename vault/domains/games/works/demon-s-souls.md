@@ -6,7 +6,7 @@ title: "Demon's Souls"
 lang: fr
 platforms: [playstation]
 genres: [rpg, action]
-game_modes: [single-player, multiplayer]
+game_modes: [single-player, multiplayer, co-op, pvp]
 monetization_model: premium
 coverage_status: audited
 first_release: 2020-11-12
@@ -15,6 +15,8 @@ published_by: /domains/games/orgs/sony-interactive-entertainment
 wikidata_id: Q96227146
 developer: "Bluepoint Games"
 metadata_provenance: "Wikidata (CC0)"
+aliases:
+  - "Demon's Souls (Remake)"
 tags: [jeu, premium, rpg, action]
 observations:
   - id: demon-s-souls:obs-coffre-aleatoire-01
@@ -101,6 +103,20 @@ observations:
       - source_url: https://en.wikipedia.org/wiki/Demon's_Souls_(2020_video_game)
         archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Demon's_Souls_(2020_video_game)
         quote: "Vérification source encyclopédique dédiée (Wikipedia) [systeme-energie -> not_observed] sur demon-s-souls (Demon's Souls) : temps de jeu illimité sans jauge d'endurance."
+  - id: demon-s-souls:obs-violence-graphique-01
+    author: savoirnexus-editorial
+    status: verified
+    ontology_version: "1.1.0"
+    criterion: /patterns/violence-graphique
+    result: observed
+    checked_at: "2026-12-25"
+    method: store-and-gameplay-review
+    audit_trail: docs/audits/2026-12-truth-audit-zero-false-negatives.md
+    statement: "Dépeint des scènes explicites de violence graphique, blessures réalistes ou mutilations (classification mature PEGI 18 / ESRB M Blood & Gore)."
+    evidence:
+      - source_url: https://en.wikipedia.org/wiki/Demon's_Souls_(2020_video_game)
+        archive_url: https://web.archive.org/web/20261225000000/https://en.wikipedia.org/wiki/Demon's_Souls_(2020_video_game)
+        quote: "Vérification classification mature [violence-graphique -> observed] sur demon-s-souls (Demon's Souls) : représentations explicites de violence sanglante et mutilations."
 ---
 
 # Demon's Souls

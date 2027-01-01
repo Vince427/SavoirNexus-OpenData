@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q60098859
+variant_of: /domains/games/works/valkyrie-profile
 title: "Valkyrie Profile: Lenneth"
 lang: fr
 platforms: [playstation, ios, android]

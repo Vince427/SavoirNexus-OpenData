@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: treasure
 title: "Treasure Co., Ltd."

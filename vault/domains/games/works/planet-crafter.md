@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2024-04-10
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1284190/header.jpg
 published_by: /domains/games/orgs/miju-games
-wikidata_id: Q111512470
+wikidata_id: Q111371070
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Planet Crafter"

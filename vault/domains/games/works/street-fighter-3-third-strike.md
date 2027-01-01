@@ -15,6 +15,10 @@ modern_availability: modern-storefront
 classic_traits: [couch-multiplayer, quarter-muncher-arcade]
 first_release: 1999-05-12
 published_by: /domains/games/orgs/capcom
+developer: "Capcom"
+wikidata_id: Q5230754
+aliases:
+  - "Street Fighter III: 3rd Strike - Fight for the Future"
 tags: [jeu, premium, action]
 ---
 

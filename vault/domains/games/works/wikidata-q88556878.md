@@ -12,7 +12,7 @@ first_release: "2020-01-01"
 wikidata_id: Q88556878
 publisher: "GD Studio"
 developer: "GD Studio"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Logo_DIABOTICAL.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8e/Logo_DIABOTICAL.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, shooter]
 ---

@@ -10,7 +10,7 @@ coverage_status: cataloged
 first_release: "2019-07-04"
 wikidata_id: Q11272654
 publisher: "GungHo Online Entertainment"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Teppen.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Teppen.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, card-game]
 ---

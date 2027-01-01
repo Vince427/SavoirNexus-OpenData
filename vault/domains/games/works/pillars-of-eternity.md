@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2015-03-26
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/291650/header.jpg
 published_by: /domains/games/orgs/paradox-interactive
-wikidata_id: Q2618155
+wikidata_id: Q2617930
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Pillars of Eternity 1"

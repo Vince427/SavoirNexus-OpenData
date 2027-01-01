@@ -1,6 +1,7 @@
 ---
 type: game
 id: simcity-4-deluxe
+variant_of: /domains/games/works/wikidata-q719670
 title: "SimCity 4 Deluxe Edition"
 lang: fr
 platforms: [pc]
@@ -15,7 +16,6 @@ classic_traits: [complete-on-disc, cheat-codes-unlockables, expansion-disc, lega
 first_release: 2003-09-22
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg
 published_by: /domains/games/orgs/electronic-arts
-wikidata_id: Q844111
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "SimCity 4"

@@ -11,7 +11,7 @@ first_release: "2019-09-24"
 wikidata_id: Q97377158
 published_by: /domains/games/orgs/sega
 developer: "Sega Interactive"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Kemono_Friends_Anime_Key_Visual_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/e1/Kemono_Friends_Anime_Key_Visual_Art.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, rpg, gacha]
 ---

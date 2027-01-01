@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: warner-bros-games
 title: "Warner Bros. Games"

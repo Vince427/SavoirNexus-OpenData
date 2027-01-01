@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: tobspr-games
 title: "tobspr Games"

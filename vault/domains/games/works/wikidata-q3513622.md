@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q3513622
+variant_of: /domains/games/works/wikidata-q3092929
 title: "Cruis'n"
 lang: fr
 platforms: [retro]

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: battlestate-games
 title: "Battlestate Games"

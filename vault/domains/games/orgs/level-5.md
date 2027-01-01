@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: level-5
 title: "Level-5"

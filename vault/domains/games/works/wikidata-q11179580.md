@@ -12,7 +12,7 @@ first_release: "2012-03-22"
 wikidata_id: Q11179580
 published_by: /domains/games/orgs/sega
 developer: "Syn Sophia"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/e/eb/Yakuza_PSP.jpg"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Kurohyou%202%20-%20Ryu%20ga%20Gotoku%20Ashura-hen%20%28Japan%29.png
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, action, adventure, fighting]
 ---

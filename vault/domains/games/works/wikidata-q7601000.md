@@ -10,7 +10,7 @@ publication_status: released
 coverage_status: cataloged
 first_release: "2006-10-26"
 wikidata_id: Q7601000
-published_by: /domains/games/orgs/bethesda-softworks
+published_by: /domains/games/orgs/bethesda
 developer: "Quicksilver Software"
 cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/Star_Trek_-_Tactical_Assault.jpg"
 metadata_provenance: "Wikidata (CC0)"

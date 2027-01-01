@@ -10,7 +10,7 @@ publication_status: released
 coverage_status: cataloged
 first_release: "2019-05-31"
 wikidata_id: Q64073655
-cover_url: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Da_Capo_4_Logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Da_Capo_4_Logo.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, adventure]
 ---

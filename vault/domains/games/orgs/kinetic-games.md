@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: kinetic-games
 title: Kinetic Games

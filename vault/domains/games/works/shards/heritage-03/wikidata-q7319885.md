@@ -1,0 +1,29 @@
+---
+type: game
+id: wikidata-q7319885
+title: "Rezon"
+lang: fr
+platforms: [arcade]
+genres: [shooter]
+genres_source: ["shoot 'em up"]
+game_modes: [multiplayer, single-player]
+monetization_model: premium
+publication_status: released
+coverage_status: heritage
+heritage_media: arcade-board
+offline_playable: complete-offline
+modern_availability: delisted-orphan
+classic_traits: [complete-on-disc, quarter-muncher-arcade]
+first_release: 1991-01-01
+cover_url: "https://thumbnails.libretro.com/FBNeo%20-%20Arcade%20Games/Named_Boxarts/Rezon%20%28Taito%29.png"
+wikidata_id: Q7319885
+wikidata_status: verified
+developer: "Allumer"
+metadata_provenance: "Wikidata (CC0)"
+summary: "Rezon est un jeu de tir sorti en 1991 sur Arcade, développé par Allumer. Classique patrimonial antérieur à 2006 sur support physique."
+tags: [jeu, heritage, premium, shooter]
+---
+
+# Rezon
+
+Rezon est un jeu de tir sorti en 1991 sur Arcade, développé par Allumer. Classique patrimonial antérieur à 2006 sur support physique.

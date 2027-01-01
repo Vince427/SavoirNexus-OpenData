@@ -12,7 +12,7 @@ publication_status: released
 coverage_status: cataloged
 first_release: "2008-11-21"
 wikidata_id: Q739804
-cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6d/AssaultCube_logo.svg/960px-AssaultCube_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6d/AssaultCube_logo.svg/960px-AssaultCube_logo.svg.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, pc, android, shooter]
 ---

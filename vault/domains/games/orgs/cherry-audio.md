@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: cherry-audio
 title: "Cherry Audio"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: new-blood-interactive
 title: "New Blood Interactive"

@@ -10,7 +10,7 @@ publication_status: released
 coverage_status: cataloged
 first_release: "2019-11-20"
 wikidata_id: Q78939898
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Liberate_Hong_Kong.jpg/960px-Liberate_Hong_Kong.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Liberate_Hong_Kong.jpg/960px-Liberate_Hong_Kong.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, simulation]
 ---

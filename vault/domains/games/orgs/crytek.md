@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: crytek
 title: "Crytek"

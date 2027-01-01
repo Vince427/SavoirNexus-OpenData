@@ -33,7 +33,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/39414/call-of-duty-modern-warfare-iii/
-        archive_url: http://web.archive.org/web/20231101000000/https://www.esrb.org/ratings/39414/call-of-duty-modern-warfare-iii/
+        archive_url: https://web.archive.org/web/20231101000000/https://www.esrb.org/ratings/39414/call-of-duty-modern-warfare-iii/
         captured: 2023-11-01
         quote: >
           Players engage in combat missions in a contemporary warfare setting,
@@ -51,7 +51,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/39414/call-of-duty-modern-warfare-iii/
-        archive_url: http://web.archive.org/web/20231101000000/https://www.esrb.org/ratings/39414/call-of-duty-modern-warfare-iii/
+        archive_url: https://web.archive.org/web/20231101000000/https://www.esrb.org/ratings/39414/call-of-duty-modern-warfare-iii/
         captured: 2023-11-01
         quote: >
           Blood-splatter effects occur frequently; cutscenes depict characters
@@ -69,7 +69,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://support.activision.com/articles/call-of-duty-points
-        archive_url: http://web.archive.org/web/20231201000000/https://support.activision.com/articles/call-of-duty-points
+        archive_url: https://web.archive.org/web/20231201000000/https://support.activision.com/articles/call-of-duty-points
         captured: 2023-12-01
         quote: >
           Call of Duty Points (CP) are the optional in-game currency you can use
@@ -87,7 +87,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.callofduty.com/blog/2023/12/call-of-duty-modern-warfare-iii-warzone-season-1-blackcell-battle-pass-bundles
-        archive_url: http://web.archive.org/web/20231201000000/https://www.callofduty.com/blog/2023/12/call-of-duty-modern-warfare-iii-warzone-season-1-blackcell-battle-pass-bundles
+        archive_url: https://web.archive.org/web/20231201000000/https://www.callofduty.com/blog/2023/12/call-of-duty-modern-warfare-iii-warzone-season-1-blackcell-battle-pass-bundles
         captured: 2023-12-01
         quote: >
           Battle Pass sectors expire at the conclusion of the season.

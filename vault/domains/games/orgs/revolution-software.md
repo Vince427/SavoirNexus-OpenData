@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: revolution-software
 title: "Revolution Software"

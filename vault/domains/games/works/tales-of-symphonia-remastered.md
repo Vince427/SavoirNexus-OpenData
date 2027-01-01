@@ -1,6 +1,7 @@
 ---
 type: game
 id: tales-of-symphonia-remastered
+variant_of: /domains/games/works/wikidata-q496526
 title: "Tales of Symphonia Remastered"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch]

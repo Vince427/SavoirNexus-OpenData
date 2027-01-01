@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: techland
 title: "Techland"

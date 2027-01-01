@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: relic-entertainment
 title: "Relic Entertainment"

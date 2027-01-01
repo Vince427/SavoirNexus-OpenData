@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-09-05
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg
 published_by: /domains/games/orgs/focus-entertainment
-wikidata_id: Q117462002
+wikidata_id: Q122234668
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, puzzle, adventure]
 observations:

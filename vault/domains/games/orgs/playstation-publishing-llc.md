@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: playstation-publishing-llc
 title: PlayStation Publishing LLC

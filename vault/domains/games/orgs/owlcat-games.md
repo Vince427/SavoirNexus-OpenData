@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: owlcat-games
 title: "Owlcat Games"

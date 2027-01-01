@@ -15,7 +15,7 @@ published_by: /domains/games/orgs/nintendo
 developer: "Namco"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-07-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/6/61/Donkey_Konga_Coverart.jpg/500px-Donkey_Konga_Coverart.jpg"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Donkey%20Konga%202%20%28USA%29.png
 tags: [jeu, heritage]
 ---
 

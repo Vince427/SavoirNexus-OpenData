@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: motion-twin
 title: Motion Twin

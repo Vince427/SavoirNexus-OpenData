@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: cellar-door-games
 title: "Cellar Door Games"

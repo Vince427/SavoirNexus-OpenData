@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2019-01-24
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg?t=1779433152
 published_by: /domains/games/orgs/capcom-co-ltd
-wikidata_id: Q54854009
+wikidata_id: Q54920200
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

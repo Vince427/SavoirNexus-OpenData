@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2019-02-06
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg
 published_by: /domains/games/orgs/system-era-softworks
-wikidata_id: Q27964646
+wikidata_id: Q28044889
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, sandbox, adventure]
 observations:

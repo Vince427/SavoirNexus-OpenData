@@ -5,14 +5,18 @@ title: "Pokémon TCG Pocket"
 lang: fr
 platforms: [ios, android]
 genres: [card-game, strategy]
-game_modes: [single-player, multiplayer]
+game_modes: [single-player, multiplayer, pvp]
 monetization_model: free-to-play
 publication_status: released
 coverage_status: audited
 cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pokemon_TCG_Pocket_logo.png/330px-Pokemon_TCG_Pocket_logo.png
 first_release: "2024-10-30"
 published_by: /domains/games/orgs/the-pokemon-company
+developer: "Creatures, DeNA"
+wikidata_id: Q124672332
 metadata_provenance: "Vérification multi-sources (novembre 2026)"
+aliases:
+  - "Pokémon Trading Card Game Pocket"
 tags: [jeu, audited, released, free-to-play]
 observations:
   - id: pokemon-tcg-pocket:obs-coffre-aleatoire-01
@@ -112,7 +116,7 @@ observations:
     evidence:
       - source_url: https://tcgpocket.pokemon.com/
         archive_url: https://web.archive.org/web/20261224000000/https://tcgpocket.pokemon.com/
-        quote: "Audit Palier 2 [paquet-force -> observed] sur pokemon-tcg-pocket : Les Poké Lingots sont commercialisés par paliers forfaitaires (5, 25, 50, 100, 200, 500) incommensurables avec le coût exact d'ouverture d'u"
+        quote: "Audit Palier 2 [paquet-force -> observed] sur pokemon-tcg-pocket : Les Poké Lingots sont commercialisés par paliers forfaitaires (5, 25, 50, 100, 200, 500) incommensurables avec le coût exact d'ouverture d'un booster (6 Lingots) ou d'un lot de 10 (60 Lingots)."
   - id: pokemon-tcg-pocket:obs-probabilites-opaques-01
     author: savoirnexus-editorial
     status: verified
@@ -126,7 +130,7 @@ observations:
     evidence:
       - source_url: https://tcgpocket.pokemon.com/
         archive_url: https://web.archive.org/web/20261224000000/https://tcgpocket.pokemon.com/
-        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur pokemon-tcg-pocket : L'écran Taux d'apparition expose avant ouverture la probabilité exacte de chaque carte individuelle au centième de pourcent selon sa positio"
+        quote: "Audit Palier 2 [probabilites-opaques -> not_observed] sur pokemon-tcg-pocket : L'écran Taux d'apparition expose avant ouverture la probabilité exacte de chaque carte individuelle au centième de pourcent selon sa position dans le booster."
   - id: pokemon-tcg-pocket:obs-recompense-quotidienne-01
     author: savoirnexus-editorial
     status: verified

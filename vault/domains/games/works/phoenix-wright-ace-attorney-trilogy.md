@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2019-04-09
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/header.jpg
 published_by: /domains/games/orgs/capcom
-wikidata_id: Q63049615
+wikidata_id: Q92111420
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Ace Attorney"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: serenity-forge
 title: "Serenity Forge"

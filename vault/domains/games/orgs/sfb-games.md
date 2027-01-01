@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: sfb-games
 title: "SFB Games"

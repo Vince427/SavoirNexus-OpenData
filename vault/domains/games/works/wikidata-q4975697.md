@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q4975697
+variant_of: /domains/games/works/wikidata-q2734941
 title: "Brothers in Arms"
 lang: fr
 platforms: [retro]

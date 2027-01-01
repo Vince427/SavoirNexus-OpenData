@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: netease-games
 title: "NetEase Games"

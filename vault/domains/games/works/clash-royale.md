@@ -29,7 +29,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://support.supercell.com/clash-royale/en/articles/chest-drop-chances.html
-        archive_url: http://web.archive.org/web/20231001000000/https://support.supercell.com/clash-royale/en/articles/chest-drop-chances.html
+        archive_url: https://web.archive.org/web/20231001000000/https://support.supercell.com/clash-royale/en/articles/chest-drop-chances.html
         captured: 2023-10-01
         quote: >
           Chest drop probabilities vary based on the arena and chest type.
@@ -46,7 +46,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://supercell.com/en/games/clashroyale/
-        archive_url: http://web.archive.org/web/20231001000000/https://supercell.com/en/games/clashroyale/
+        archive_url: https://web.archive.org/web/20231001000000/https://supercell.com/en/games/clashroyale/
         captured: 2023-10-01
         quote: >
           Each season brings a new Pass Royale with exclusive tower skins and
@@ -65,7 +65,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://support.supercell.com/clash-royale/en/articles/gems.html
-        archive_url: http://web.archive.org/web/20231001000000/https://support.supercell.com/clash-royale/en/articles/gems.html
+        archive_url: https://web.archive.org/web/20231001000000/https://support.supercell.com/clash-royale/en/articles/gems.html
         captured: 2023-10-01
         quote: >
           Gems can be purchased with real money and used to speed up chest
@@ -84,7 +84,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://clashroyale.fandom.com/wiki/Cards
-        archive_url: http://web.archive.org/web/20231001000000/https://clashroyale.fandom.com/wiki/Cards
+        archive_url: https://web.archive.org/web/20231001000000/https://clashroyale.fandom.com/wiki/Cards
         captured: 2023-10-01
         quote: >
           Upgrading cards requires exponentially more duplicates and gold for

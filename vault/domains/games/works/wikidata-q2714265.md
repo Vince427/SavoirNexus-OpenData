@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q2714265
+variant_of: /domains/games/works/the-legend-of-zelda-ocarina-of-time
 title: "The Legend of Zelda: Ocarina of Time Master Quest"
 lang: fr
 platforms: [retro]

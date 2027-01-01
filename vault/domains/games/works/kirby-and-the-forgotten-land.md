@@ -11,8 +11,11 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/e/e7/Kirby_and_The_Forgotte
 coverage_status: audited
 first_release: 2022-03-25
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q108674519
+developer: "HAL Laboratory"
+wikidata_id: Q108670544
 metadata_provenance: "Wikidata (CC0)"
+aliases:
+  - "Kirby et le monde oublié"
 tags: [jeu, premium, platformer, action]
 observations:
   - id: kirby-and-the-forgotten-land:obs-coffre-aleatoire-01

@@ -11,7 +11,7 @@ coverage_status: cataloged
 first_release: "2007-08-16"
 wikidata_id: Q4120368
 publisher: "Hezbollah"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/2/20/Special_Force_%282003%29_cover.jpg"
+cover_url: https://archive.org/services/img/special-force-2
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, rpg, shooter]
 ---

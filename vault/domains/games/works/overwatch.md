@@ -32,7 +32,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.forbes.com/sites/krisholt/2022/06/16/overwatch-2-has-a-battle-pass-and-loot-boxes-are-being-removed-as-it-goes-free-to-play/
-        archive_url: http://web.archive.org/web/20251205123219/https://www.forbes.com/sites/krisholt/2022/06/16/overwatch-2-has-a-battle-pass-and-loot-boxes-are-being-removed-as-it-goes-free-to-play/
+        archive_url: https://web.archive.org/web/20251205123219/https://www.forbes.com/sites/krisholt/2022/06/16/overwatch-2-has-a-battle-pass-and-loot-boxes-are-being-removed-as-it-goes-free-to-play/
         captured: 2025-12-05
         rights: Article de presse, cité au titre du droit de citation.
         quote: >
@@ -40,7 +40,7 @@ claims:
           aléatoires, remplacés par un passe de combat et une boutique.
       - kind: article
         source_url: https://www.nintendolife.com/news/2022/06/overwatch-2-is-getting-rid-of-loot-boxes-in-favour-of-a-battle-pass
-        archive_url: http://web.archive.org/web/20250916222641/https://www.nintendolife.com/news/2022/06/overwatch-2-is-getting-rid-of-loot-boxes-in-favour-of-a-battle-pass
+        archive_url: https://web.archive.org/web/20250916222641/https://www.nintendolife.com/news/2022/06/overwatch-2-is-getting-rid-of-loot-boxes-in-favour-of-a-battle-pass
         captured: 2025-09-16
         rights: Article de presse, cité au titre du droit de citation.
         quote: >

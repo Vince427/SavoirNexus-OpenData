@@ -28,7 +28,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.engadget.com/diablo-immortal-loot-box-laws-belgium-netherlands-141234104.html
-        archive_url: http://web.archive.org/web/20260312193845/https://www.engadget.com/diablo-immortal-loot-box-laws-belgium-netherlands-141234104.html
+        archive_url: https://web.archive.org/web/20260312193845/https://www.engadget.com/diablo-immortal-loot-box-laws-belgium-netherlands-141234104.html
         captured: 2026-03-12
         rights: Article de presse, cité au titre du droit de citation.
         quote: >
@@ -36,7 +36,7 @@ claims:
           sur mobile, en raison des lois encadrant les coffres aléatoires.
       - kind: article
         source_url: https://www.gamesradar.com/diablo-immortal-pulled-from-launch-in-belgium-and-the-netherlands-over-loot-box-laws/
-        archive_url: http://web.archive.org/web/20240823232022/https://www.gamesradar.com/diablo-immortal-pulled-from-launch-in-belgium-and-the-netherlands-over-loot-box-laws/
+        archive_url: https://web.archive.org/web/20240823232022/https://www.gamesradar.com/diablo-immortal-pulled-from-launch-in-belgium-and-the-netherlands-over-loot-box-laws/
         captured: 2024-08-23
         rights: Article de presse, cité au titre du droit de citation.
         quote: >

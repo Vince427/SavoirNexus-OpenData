@@ -11,6 +11,10 @@ cover_url: https://upload.wikimedia.org/wikipedia/commons/a/a4/Fable_II_cover_%2
 coverage_status: audited
 first_release: 2008-10-21
 published_by: /domains/games/orgs/xbox-game-studios
+developer: "Lionhead Studios"
+wikidata_id: Q984024
+aliases:
+  - "Fable 2"
 tags: [jeu, premium, rpg, action]
 observations:
   - id: fable-ii:obs-coffre-aleatoire-01

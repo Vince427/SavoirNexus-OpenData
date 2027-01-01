@@ -1,6 +1,7 @@
 ---
 type: game
 id: super-mario-3d-world-bowser-s-fury
+variant_of: /domains/games/works/wikidata-q13426947
 title: "Super Mario 3D World + Bowser's Fury"
 lang: fr
 platforms: [nintendo-switch]
@@ -11,7 +12,6 @@ coverage_status: audited
 first_release: 2021-02-12
 cover_url: https://upload.wikimedia.org/wikipedia/en/5/5e/Super_Mario_3D_World_box_art.jpg
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q98889843
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, platformer]
 observations:

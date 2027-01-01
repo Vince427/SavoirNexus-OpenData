@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2006-06-01
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/380/header.jpg
 published_by: /domains/games/orgs/valve
-wikidata_id: Q541464
+wikidata_id: Q18951
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]
@@ -105,4 +105,3 @@ observations:
 # Half-Life 2: Episode One
 
 Fiche de référence pour Half-Life 2: Episode One dans le catalogue SavoirNexus.
-

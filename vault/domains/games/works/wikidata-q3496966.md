@@ -8,7 +8,7 @@ genres: [shooter]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage
-heritage_media: optical-disc
+heritage_media: cartridge
 offline_playable: complete-offline
 modern_availability: physical-only
 classic_traits: [complete-on-disc, quarter-muncher-arcade, cheat-codes-unlockables]

@@ -9,7 +9,7 @@ genres: [racing]
 game_modes: [single-player, multiplayer]
 genres_source: ["maze video game", "arcade", "racing video game"]
 coverage_status: heritage
-heritage_media: optical-disc
+heritage_media: arcade-board
 offline_playable: lan-and-local
 modern_availability: physical-only
 classic_traits: [complete-on-disc, couch-multiplayer]

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2018-12-13
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/header.jpg
 published_by: /domains/games/orgs/devolver-digital
-wikidata_id: Q56278854
+wikidata_id: Q59769284
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, platformer, adventure]
 observations:

@@ -15,7 +15,7 @@ published_by: /domains/games/orgs/nexon
 developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-12-18
-cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Easports_fifa_logo.svg/960px-Easports_fifa_logo.svg.png
+cover_url: https://upload.wikimedia.org/wikipedia/commons/e/e2/FIFA_Online_3_legend_update_from_acrofan.jpg
 tags: [jeu, audited, sports]
 observations:
   - id: wikidata-q579353:obs-coffre-aleatoire-01

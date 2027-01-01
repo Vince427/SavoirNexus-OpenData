@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: system-era-softworks
 title: "System Era Softworks"

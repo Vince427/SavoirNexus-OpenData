@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2020-06-18
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341
 published_by: /domains/games/orgs/annapurna-interactive
-wikidata_id: Q64139943
+wikidata_id: Q19631660
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure]

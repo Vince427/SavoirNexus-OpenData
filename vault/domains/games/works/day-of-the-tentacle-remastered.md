@@ -12,7 +12,7 @@ coverage_status: audited
 first_release: 2016-03-22
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388210/header.jpg
 published_by: /domains/games/orgs/double-fine
-wikidata_id: Q21775708
+wikidata_id: Q23386871
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "DOTT Remastered"

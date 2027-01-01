@@ -11,7 +11,7 @@ first_release: "2016-01-01"
 wikidata_id: Q27964211
 publisher: "Fingersoft"
 developer: "Fingersoft"
-cover_url: "https://upload.wikimedia.org/wikipedia/commons/f/fb/HillClimbRacingLogoNew.png"
+cover_url: https://upload.wikimedia.org/wikipedia/fr/a/a9/Hill_Climb_Racing_2_Logo.png
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, racing]
 ---

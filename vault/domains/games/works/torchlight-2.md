@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2012-09-20
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200710/header.jpg
 published_by: /domains/games/orgs/gearbox-publishing
-wikidata_id: Q1140026
+wikidata_id: Q226805
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Torchlight 2"

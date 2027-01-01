@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: larian-studios
 title: "Larian Studios"

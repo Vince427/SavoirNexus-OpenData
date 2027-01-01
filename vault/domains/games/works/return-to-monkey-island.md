@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-09-19
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2060130/header.jpg
 published_by: /domains/games/orgs/devolver-digital
-wikidata_id: Q111487823
+wikidata_id: Q111538856
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Monkey Island 6"

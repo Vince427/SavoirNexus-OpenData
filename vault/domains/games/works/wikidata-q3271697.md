@@ -17,7 +17,7 @@ published_by: /domains/games/orgs/konami
 developer: "Kojima Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-07-28
-cover_url: "https://upload.wikimedia.org/wikipedia/en/f/f0/Boktai_cover_art.jpg"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Shin%20Bokura%20no%20Taiyou%20-%20Gyakushuu%20no%20Sabata%20%28Japan%29.png
 tags: [jeu, heritage, action, adventure]
 ---
 

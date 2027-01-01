@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: coffee-stain-publishing
 title: "Coffee Stain Publishing"

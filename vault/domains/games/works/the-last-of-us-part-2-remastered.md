@@ -1,6 +1,7 @@
 ---
 type: game
 id: the-last-of-us-part-2-remastered
+variant_of: /domains/games/works/the-last-of-us-part-2
 title: "The Last of Us Part II Remastered"
 lang: fr
 platforms: [playstation]
@@ -11,7 +12,7 @@ coverage_status: audited
 first_release: 2024-01-19
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4f/TLOU_P2_Box_Art_2.png
 published_by: /domains/games/orgs/sony-interactive-entertainment
-wikidata_id: Q112318062
+wikidata_id: Q123473426
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure, survival]
 observations:

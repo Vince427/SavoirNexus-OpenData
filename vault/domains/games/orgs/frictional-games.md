@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: frictional-games
 title: "Frictional Games"

@@ -31,7 +31,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/40149/call-of-duty-black-ops-6/
-        archive_url: http://web.archive.org/web/20241025000000/https://www.esrb.org/ratings/40149/call-of-duty-black-ops-6/
+        archive_url: https://web.archive.org/web/20241025000000/https://www.esrb.org/ratings/40149/call-of-duty-black-ops-6/
         captured: 2024-10-25
         quote: >
           Players engage in combat missions in a military/spy thriller setting, using firearms and explosives.
@@ -47,7 +47,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/40149/call-of-duty-black-ops-6/
-        archive_url: http://web.archive.org/web/20241025000000/https://www.esrb.org/ratings/40149/call-of-duty-black-ops-6/
+        archive_url: https://web.archive.org/web/20241025000000/https://www.esrb.org/ratings/40149/call-of-duty-black-ops-6/
         captured: 2024-10-25
         quote: >
           Large blood-splatter effects occur as characters are shot; decapitation and dismemberment occur frequently.
@@ -63,7 +63,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://support.activision.com/articles/call-of-duty-points
-        archive_url: http://web.archive.org/web/20241025000000/https://support.activision.com/articles/call-of-duty-points
+        archive_url: https://web.archive.org/web/20241025000000/https://support.activision.com/articles/call-of-duty-points
         captured: 2024-10-25
         quote: >
           Call of Duty Points (CP) are the optional in-game currency you can use to obtain content in Black Ops 6.
@@ -79,7 +79,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.callofduty.com/blog/2024/11/call-of-duty-black-ops-6-season-01-announcement
-        archive_url: http://web.archive.org/web/20241114000000/https://www.callofduty.com/blog/2024/11/call-of-duty-black-ops-6-season-01-announcement
+        archive_url: https://web.archive.org/web/20241114000000/https://www.callofduty.com/blog/2024/11/call-of-duty-black-ops-6-season-01-announcement
         captured: 2024-11-14
         quote: >
           Battle Pass progression and unlockable rewards reset at the end of the season.

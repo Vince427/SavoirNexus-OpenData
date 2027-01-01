@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2018-02-08
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981
 published_by: /domains/games/orgs/facepunch-studios
-wikidata_id: Q15615712
+wikidata_id: Q15304961
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure, mmo, rpg]

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-01-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388880/header.jpg
 published_by: /domains/games/orgs/night-school-studio
-wikidata_id: Q22019747
+wikidata_id: Q22095911
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, adventure]
 observations:

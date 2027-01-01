@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: openttd-team
 title: "OpenTTD Team"

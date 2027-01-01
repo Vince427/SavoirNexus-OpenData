@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: focus-entertainment
 title: "Focus Entertainment"

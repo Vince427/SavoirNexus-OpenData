@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2014-10-07
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214490/header.jpg
 published_by: /domains/games/orgs/sega
-wikidata_id: Q15613735
+wikidata_id: Q15613717
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, horror, survival, action]
 observations:

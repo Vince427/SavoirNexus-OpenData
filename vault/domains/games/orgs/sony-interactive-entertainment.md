@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: sony-interactive-entertainment
 title: "Sony Interactive Entertainment"

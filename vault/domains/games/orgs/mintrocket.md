@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: mintrocket
 title: MINTROCKET

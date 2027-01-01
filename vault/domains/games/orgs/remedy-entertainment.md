@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: remedy-entertainment
 title: "Remedy Entertainment"

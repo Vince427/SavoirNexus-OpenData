@@ -15,6 +15,10 @@ modern_availability: modern-storefront
 classic_traits: [complete-on-disc, cheat-codes-unlockables]
 first_release: 2004-09-14
 published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sucker Punch Productions, Sanzaru Games"
+wikidata_id: Q1584849
+aliases:
+  - "Sly 2 : Association de voleurs"
 tags: [jeu, premium, stealth, platformer]
 ---
 

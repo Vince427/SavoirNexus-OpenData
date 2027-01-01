@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2024-01-25
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg?t=1781262996
 published_by: /domains/games/orgs/sega
-wikidata_id: Q114093952
+wikidata_id: Q116980062
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure, rpg]

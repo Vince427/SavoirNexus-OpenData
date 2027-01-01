@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: neowiz
 title: "Neowiz"

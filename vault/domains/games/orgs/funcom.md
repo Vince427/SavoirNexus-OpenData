@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: funcom
 title: "Funcom"

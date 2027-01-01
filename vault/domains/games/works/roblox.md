@@ -11,7 +11,6 @@ coverage_status: audited
 cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c1/fd/02c1fd54-5fed-f825-0c62-6a5095301157/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
 first_release: 2006-09-01
 published_by: /domains/games/orgs/valve
-wikidata_id: Q542036
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, free-to-play, sandbox, mmo]
 observations:
@@ -188,4 +187,3 @@ observations:
 # Roblox
 
 Plateforme de création et d'expériences multijoueurs avec économie virtuelle interne.
-

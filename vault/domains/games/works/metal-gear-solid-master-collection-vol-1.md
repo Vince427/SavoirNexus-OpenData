@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-10-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131630/header.jpg
 published_by: /domains/games/orgs/konami
-wikidata_id: Q118645511
+wikidata_id: Q118650385
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "MGS Collection"

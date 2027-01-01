@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: activision-excluding-japan-and-asia
 title: Activision (Excluding Japan and Asia)

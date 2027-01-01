@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: brace-yourself-games
 title: "Brace Yourself Games"

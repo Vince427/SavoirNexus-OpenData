@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: kepler-interactive
 title: "Kepler Interactive"

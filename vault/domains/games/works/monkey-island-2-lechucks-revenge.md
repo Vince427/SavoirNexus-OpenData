@@ -17,7 +17,7 @@ classic_traits: [complete-on-disc]
 first_release: 1991-12-01
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32460/header.jpg
 published_by: /domains/games/orgs/lucasarts
-wikidata_id: Q840893
+wikidata_id: Q113012980
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Monkey Island 2"

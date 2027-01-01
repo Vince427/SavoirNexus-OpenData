@@ -12,7 +12,7 @@ first_release: "2010-09-30"
 wikidata_id: Q523625
 published_by: /domains/games/orgs/bandai-namco-entertainment
 developer: "Spike"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c5/Dragon_Ball_Z_Budokai_Tenkaichi.png"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Tenkaichi%20Tag%20Team%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, fighting]
 ---

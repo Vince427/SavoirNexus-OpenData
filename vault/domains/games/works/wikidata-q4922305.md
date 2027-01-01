@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q4922305
+variant_of: /domains/games/works/wikidata-q2609107
 title: "Rockman EXE Operate Shooting Star"
 lang: fr
 platforms: [retro]

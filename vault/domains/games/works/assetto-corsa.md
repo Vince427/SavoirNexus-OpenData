@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2014-12-19
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/header.jpg?t=1782208838
 published_by: /domains/games/orgs/505-games
-wikidata_id: Q741364
+wikidata_id: Q10896671
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, racing, simulation, sports]

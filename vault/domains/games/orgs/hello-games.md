@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: hello-games
 title: "Hello Games"

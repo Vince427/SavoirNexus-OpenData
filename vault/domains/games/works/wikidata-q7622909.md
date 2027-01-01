@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q7622909
+variant_of: /domains/games/works/wikidata-q2506605
 title: "Street Riders"
 lang: fr
 platforms: [playstation]

@@ -12,7 +12,6 @@ coverage_status: audited
 first_release: 2012-11-01
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40970/header.jpg
 published_by: /domains/games/orgs/firefly-studios
-wikidata_id: Q930198
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Stronghold Crusader"

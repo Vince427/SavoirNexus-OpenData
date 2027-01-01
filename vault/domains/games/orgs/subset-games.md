@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: subset-games
 title: "Subset Games"

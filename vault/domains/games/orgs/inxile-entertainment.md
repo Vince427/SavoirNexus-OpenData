@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: inxile-entertainment
 title: "inXile Entertainment"

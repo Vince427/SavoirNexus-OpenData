@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q2811807
+variant_of: /domains/games/works/wikidata-q55535
 title: "1943 Kai: Midway Kaisen"
 lang: fr
 platforms: [playstation, retro]

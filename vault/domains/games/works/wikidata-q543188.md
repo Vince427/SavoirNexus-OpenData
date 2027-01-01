@@ -12,7 +12,7 @@ monetization_model: premium
 coverage_status: heritage
 heritage_media: floppy
 offline_playable: lan-and-local
-modern_availability: physical-only
+modern_availability: drm-free-reissue
 classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q543188
 published_by: /domains/games/orgs/microprose

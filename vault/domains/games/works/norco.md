@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-03-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1221250/header.jpg
 published_by: /domains/games/orgs/raw-fury
-wikidata_id: Q111362846
+wikidata_id: Q111450410
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, adventure]
 observations:

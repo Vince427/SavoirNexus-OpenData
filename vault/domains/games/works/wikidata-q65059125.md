@@ -12,7 +12,7 @@ first_release: "2018-02-22"
 wikidata_id: Q65059125
 publisher: "Snowman"
 developer: "Snowman"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/Alto%27s_Odyssey_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4c/Alto%27s_Odyssey_cover.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, platformer]
 ---

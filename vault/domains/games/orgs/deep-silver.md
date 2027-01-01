@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: deep-silver
 title: "Deep Silver"

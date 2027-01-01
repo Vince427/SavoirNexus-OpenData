@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: black-isle-studios
 title: "Black Isle Studios"

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2020-12-02
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1440440/header.jpg
 published_by: /domains/games/orgs/skunkape-games
-wikidata_id: Q103816568
+wikidata_id: Q127693030
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Sam & Max Season 1"

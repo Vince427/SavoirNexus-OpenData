@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: riot-games
 title: "Riot Games"

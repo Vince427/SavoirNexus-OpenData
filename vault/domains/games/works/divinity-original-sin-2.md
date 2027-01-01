@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2017-09-14
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/435150/3f6ee788cb01bd65097c52399d536eb424b4876f/header.jpg?t=1765811123
 published_by: /domains/games/orgs/larian-studios
-wikidata_id: Q21074744
+wikidata_id: Q20899735
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 aliases:

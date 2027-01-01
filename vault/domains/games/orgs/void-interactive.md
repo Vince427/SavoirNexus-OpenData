@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: void-interactive
 title: VOID Interactive

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: digital-extremes
 title: "Digital Extremes"

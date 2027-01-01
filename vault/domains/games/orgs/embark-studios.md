@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: embark-studios
 title: "Embark Studios"

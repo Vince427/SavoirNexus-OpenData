@@ -31,7 +31,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.callofduty.com/warzone
-        archive_url: http://web.archive.org/web/20231201000000/https://www.callofduty.com/warzone
+        archive_url: https://web.archive.org/web/20231201000000/https://www.callofduty.com/warzone
         captured: 2023-12-01
         quote: >
           The Battle Pass system features multiple sectors to unlock throughout
@@ -50,7 +50,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://support.activision.com/articles/call-of-duty-points
-        archive_url: http://web.archive.org/web/20231201000000/https://support.activision.com/articles/call-of-duty-points
+        archive_url: https://web.archive.org/web/20231201000000/https://support.activision.com/articles/call-of-duty-points
         captured: 2023-12-01
         quote: >
           Call of Duty Points (CP) are the optional in-game currency you can use
@@ -68,7 +68,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.callofduty.com/blog/2023/12/call-of-duty-modern-warfare-iii-warzone-season-1-blackcell-battle-pass-bundles
-        archive_url: http://web.archive.org/web/20231201000000/https://www.callofduty.com/blog/2023/12/call-of-duty-modern-warfare-iii-warzone-season-1-blackcell-battle-pass-bundles
+        archive_url: https://web.archive.org/web/20231201000000/https://www.callofduty.com/blog/2023/12/call-of-duty-modern-warfare-iii-warzone-season-1-blackcell-battle-pass-bundles
         captured: 2023-12-01
         quote: >
           Featured Bundles rotate through the store on a regular basis for a
@@ -86,7 +86,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/36881/call-of-duty-warzone/
-        archive_url: http://web.archive.org/web/20231201000000/https://www.esrb.org/ratings/36881/call-of-duty-warzone/
+        archive_url: https://web.archive.org/web/20231201000000/https://www.esrb.org/ratings/36881/call-of-duty-warzone/
         captured: 2023-12-01
         quote: >
           Players engage in military-style combat missions across a large war-torn
@@ -104,7 +104,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/36881/call-of-duty-warzone/
-        archive_url: http://web.archive.org/web/20231201000000/https://www.esrb.org/ratings/36881/call-of-duty-warzone/
+        archive_url: https://web.archive.org/web/20231201000000/https://www.esrb.org/ratings/36881/call-of-duty-warzone/
         captured: 2023-12-01
         quote: >
           Combat is accompanied by realistic gunfire and blood-splatter effects.

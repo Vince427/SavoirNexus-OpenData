@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: roblox-corporation
 title: "Roblox Corporation"

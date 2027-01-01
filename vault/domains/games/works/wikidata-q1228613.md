@@ -19,7 +19,7 @@ classic_traits: [complete-on-disc, couch-multiplayer]
 wikidata_id: Q1228613
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/1/10/Discworld_mud_drum.PNG/960px-Discworld_mud_drum.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/1/10/Discworld_mud_drum.PNG/960px-Discworld_mud_drum.PNG"
 tags: [jeu, heritage, rpg]
 ---
 

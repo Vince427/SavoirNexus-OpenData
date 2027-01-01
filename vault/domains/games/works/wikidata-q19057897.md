@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q19057897
+variant_of: /domains/games/works/wikidata-q1986744
 title: "The Last of Us Remastered"
 lang: fr
 platforms: [playstation]

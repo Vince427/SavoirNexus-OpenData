@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: 2d-boy
 title: "2D Boy"

@@ -11,7 +11,7 @@ first_release: "2023-07-17"
 wikidata_id: Q65040613
 published_by: /domains/games/orgs/the-pokemon-company
 developer: "SELECT BUTTON Inc."
-cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Pok%C3%A9mon_Sleep.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fe/Pok%C3%A9mon_Sleep.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released]
 ---

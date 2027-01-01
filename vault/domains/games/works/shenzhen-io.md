@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-11-17
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504210/header.jpg
 published_by: /domains/games/orgs/zachtronics
-wikidata_id: Q28127021
+wikidata_id: Q27890357
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Shenzhen IO"

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2017-09-29
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852
 published_by: /domains/games/orgs/studio-mdhr-entertainment-inc
-wikidata_id: Q17131052
+wikidata_id: Q18149495
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

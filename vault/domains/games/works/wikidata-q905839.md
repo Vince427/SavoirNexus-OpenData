@@ -18,7 +18,7 @@ wikidata_id: Q905839
 published_by: /domains/games/orgs/new-world-computing
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1995-01-01
-cover_url: "https://upload.wikimedia.org/wikipedia/en/a/af/Might_and_Magic_V_cover.jpg"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Might%20and%20Magic_%20Swords%20of%20Xeen.png
 tags: [jeu, heritage, rpg]
 ---
 

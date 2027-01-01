@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: starbreeze-publishing
 title: "Starbreeze Publishing"

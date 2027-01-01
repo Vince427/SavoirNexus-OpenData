@@ -32,7 +32,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.escapefromtarkov.com/
-        archive_url: http://web.archive.org/web/20231201000000/https://www.escapefromtarkov.com/
+        archive_url: https://web.archive.org/web/20231201000000/https://www.escapefromtarkov.com/
         captured: 2023-12-01
         quote: >
           Escape from Tarkov is a hardcore and realistic online first-person action RPG/Simulator with MMO features set in the fictional Norvinsk region warzone.
@@ -48,7 +48,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.escapefromtarkov.com/
-        archive_url: http://web.archive.org/web/20231201000000/https://www.escapefromtarkov.com/
+        archive_url: https://web.archive.org/web/20231201000000/https://www.escapefromtarkov.com/
         captured: 2023-12-01
         quote: >
           Realistic ballistics, terminal damage, bleeding, fractures, and severe physical trauma simulation.

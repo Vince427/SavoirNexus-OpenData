@@ -12,7 +12,7 @@ first_release: "2018-01-01"
 wikidata_id: Q65241825
 published_by: /domains/games/orgs/idea-factory
 developer: "Otomate"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/PiofioreFatedMemories.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/e/ec/PiofioreFatedMemories.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, adventure]
 ---

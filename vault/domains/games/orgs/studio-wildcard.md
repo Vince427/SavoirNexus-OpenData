@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: studio-wildcard
 title: Studio Wildcard

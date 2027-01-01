@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: hooded-horse
 title: "Hooded Horse"

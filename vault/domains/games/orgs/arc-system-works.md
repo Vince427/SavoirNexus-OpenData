@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: arc-system-works
 title: "Arc System Works"

@@ -11,7 +11,6 @@ cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/4/4f/Warcraft_III_Refo
 coverage_status: audited
 first_release: 2020-01-29
 published_by: /domains/games/orgs/blizzard-entertainment
-wikidata_id: Q58178129
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "WC3 Reforged"

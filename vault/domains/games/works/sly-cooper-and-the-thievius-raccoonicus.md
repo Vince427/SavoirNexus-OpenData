@@ -15,6 +15,10 @@ modern_availability: modern-storefront
 classic_traits: [complete-on-disc]
 first_release: 2002-09-23
 published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sucker Punch Productions, Sanzaru Games"
+wikidata_id: Q40627
+aliases:
+  - "Sly Raccoon"
 tags: [jeu, premium, platformer, stealth]
 ---
 

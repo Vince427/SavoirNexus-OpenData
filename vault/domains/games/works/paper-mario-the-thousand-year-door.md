@@ -1,6 +1,7 @@
 ---
 type: game
 id: paper-mario-the-thousand-year-door
+variant_of: /domains/games/works/wikidata-q1075255
 title: "Paper Mario: The Thousand-Year Door"
 lang: fr
 platforms: [nintendo-switch]
@@ -11,7 +12,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/1/18/Paper_Mario_The_Thousa
 coverage_status: audited
 first_release: 2024-05-23
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q122575294
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg]
 observations:

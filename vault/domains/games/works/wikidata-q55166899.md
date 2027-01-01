@@ -12,7 +12,7 @@ first_release: "2018-07-26"
 wikidata_id: Q55166899
 publisher: "Netmarble"
 developer: "Netmarble"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/KOFAllstars.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/2/29/KOFAllstars.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, rpg, fighting]
 ---

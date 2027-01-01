@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2015-04-01
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/header.jpg?t=1760721873
 published_by: /domains/games/orgs/bandai-namco-entertainment
-wikidata_id: Q13512949
+wikidata_id: Q22344575
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, rpg]

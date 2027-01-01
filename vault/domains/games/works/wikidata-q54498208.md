@@ -12,7 +12,7 @@ first_release: "2018-11-16"
 wikidata_id: Q54498208
 published_by: /domains/games/orgs/nintendo
 developer: "Game Freak"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Pok%C3%A9mon_Let%27s_Go%2C_Pikachu%21_and_Let%27s_Go%2C_Eevee%21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/47/Pok%C3%A9mon_Let%27s_Go%2C_Pikachu%21_and_Let%27s_Go%2C_Eevee%21.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, rpg]
 ---

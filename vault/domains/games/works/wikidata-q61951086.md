@@ -12,7 +12,7 @@ first_release: "2019-11-15"
 wikidata_id: Q61951086
 published_by: /domains/games/orgs/nintendo
 developer: "Game Freak"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/f/fa/Pok%C3%A9mon_Sword_and_Shield.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000004492/6a824ace8e4b9504eb2937a1a054536d5dc2538ef8c9ef5ac7f1d9ab0f39a78a
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, rpg, strategy]
 ---

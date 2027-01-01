@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2020-09-01
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1785862913
 published_by: /domains/games/orgs/paradox-interactive
-wikidata_id: Q71714488
+wikidata_id: Q71701894
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, rpg, simulation, strategy]

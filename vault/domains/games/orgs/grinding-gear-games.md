@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: grinding-gear-games
 title: "Grinding Gear Games"

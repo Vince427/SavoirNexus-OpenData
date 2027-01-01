@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q3285297
+variant_of: /domains/games/works/wikidata-q11118657
 title: "Metal Gear Arcade"
 lang: fr
 platforms: [arcade]

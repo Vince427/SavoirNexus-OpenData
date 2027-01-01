@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2024-06-20
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/784150/header.jpg
 published_by: /domains/games/orgs/hooded-horse
-wikidata_id: Q86591789
+wikidata_id: Q65051080
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Soviet Republic"

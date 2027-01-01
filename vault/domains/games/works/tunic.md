@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-03-16
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553420/header.jpg
 published_by: /domains/games/orgs/finji
-wikidata_id: Q106830501
+wikidata_id: Q55636303
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure, puzzle]
 observations:

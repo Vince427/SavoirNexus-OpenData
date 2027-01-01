@@ -15,7 +15,7 @@ classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 wikidata_id: Q2383303
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2004-10-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/CodeRED_Alien_Arena.jpg/960px-CodeRED_Alien_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/CodeRED_Alien_Arena.jpg/960px-CodeRED_Alien_Arena.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

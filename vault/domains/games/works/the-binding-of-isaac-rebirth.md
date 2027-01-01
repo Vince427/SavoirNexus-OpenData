@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2014-11-04
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365
 published_by: /domains/games/orgs/nicalis-inc
-wikidata_id: Q18389333
+wikidata_id: Q16267631
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

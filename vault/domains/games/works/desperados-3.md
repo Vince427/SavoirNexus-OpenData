@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2020-06-16
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/610370/header.jpg
 published_by: /domains/games/orgs/thq-nordic
-wikidata_id: Q56279932
+wikidata_id: Q91906298
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy]
 observations:

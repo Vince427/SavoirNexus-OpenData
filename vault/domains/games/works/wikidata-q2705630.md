@@ -16,7 +16,7 @@ wikidata_id: Q2705630
 developer: "Nintendo Entertainment Analysis & Development"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1987-07-10
-cover_url: "https://upload.wikimedia.org/wikipedia/en/7/78/Super_Mario_Bros._2_box_art.png"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Yume%20Koujou%20-%20Doki%20Doki%20Panic%20%28Japan%29%20%28DV%201%29.png
 tags: [jeu, heritage, platformer]
 ---
 

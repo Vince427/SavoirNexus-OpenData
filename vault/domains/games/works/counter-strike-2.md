@@ -32,7 +32,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://counterstrike.fandom.com/wiki/Weapon_Case
-        archive_url: http://web.archive.org/web/20231001000000/https://counterstrike.fandom.com/wiki/Weapon_Case
+        archive_url: https://web.archive.org/web/20231001000000/https://counterstrike.fandom.com/wiki/Weapon_Case
         captured: 2023-10-01
         quote: >
           Weapon Cases require a key to be opened, which can be purchased from

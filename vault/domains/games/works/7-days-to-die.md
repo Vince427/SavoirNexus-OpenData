@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2024-07-25
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg
 published_by: /domains/games/orgs/the-fun-pimps
-wikidata_id: Q15633857
+wikidata_id: Q14753828
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "7D2D"

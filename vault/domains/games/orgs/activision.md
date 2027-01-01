@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: activision
 title: "Activision"

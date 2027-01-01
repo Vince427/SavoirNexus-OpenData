@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2015-01-27
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/header.jpg
 published_by: /domains/games/orgs/techland
-wikidata_id: Q13415302
+wikidata_id: Q13415292
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, survival, horror]
 observations:

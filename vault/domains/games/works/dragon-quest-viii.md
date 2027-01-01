@@ -15,6 +15,10 @@ modern_availability: modern-storefront
 classic_traits: [complete-on-disc]
 first_release: 2004-11-27
 published_by: /domains/games/orgs/square-enix
+developer: "Level-5"
+wikidata_id: Q1948338
+aliases:
+  - "Dragon Quest : L'Odyssée du roi maudit"
 tags: [jeu, premium, rpg]
 ---
 

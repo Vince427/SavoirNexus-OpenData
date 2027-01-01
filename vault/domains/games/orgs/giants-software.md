@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: giants-software
 title: "GIANTS Software"

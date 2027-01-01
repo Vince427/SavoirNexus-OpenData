@@ -11,7 +11,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/2/25/The_Last_Guardian_cove
 coverage_status: audited
 first_release: 2016-12-06
 published_by: /domains/games/orgs/sony-interactive-entertainment
-wikidata_id: Q1322961
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, adventure, puzzle]
 observations:

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: ysbryd-games
 title: "Ysbryd Games"

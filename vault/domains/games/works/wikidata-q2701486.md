@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q2701486
+variant_of: /domains/games/works/wikidata-q2366344
 title: "Sonic Crackers"
 lang: fr
 platforms: [retro]

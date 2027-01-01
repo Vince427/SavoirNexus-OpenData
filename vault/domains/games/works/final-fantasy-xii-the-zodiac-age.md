@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2018-02-01
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/595520/header.jpg
 published_by: /domains/games/orgs/square-enix
-wikidata_id: Q327315
+wikidata_id: Q104818590
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "FF12"

@@ -13,9 +13,8 @@ offline_playable: lan-and-local
 modern_availability: drm-free-reissue
 classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 first_release: 1997-09-30
-cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/298050/header.jpg
+cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/298030/header.jpg
 published_by: /domains/games/orgs/wargaming
-wikidata_id: Q1071477
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "TA"

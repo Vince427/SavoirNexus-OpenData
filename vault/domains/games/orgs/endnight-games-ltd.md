@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: endnight-games-ltd
 title: Endnight Games Ltd

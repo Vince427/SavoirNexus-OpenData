@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2007-10-10
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/420/header.jpg
 published_by: /domains/games/orgs/valve
-wikidata_id: Q836262
+wikidata_id: Q553308
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]
@@ -105,4 +105,3 @@ observations:
 # Half-Life 2: Episode Two
 
 Fiche de référence pour Half-Life 2: Episode Two dans le catalogue SavoirNexus.
-

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: devolver-digital
 title: "Devolver Digital"

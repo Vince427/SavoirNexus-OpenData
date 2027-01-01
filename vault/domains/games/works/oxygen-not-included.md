@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2019-07-30
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/457140/header.jpg
 published_by: /domains/games/orgs/klei-entertainment
-wikidata_id: Q27964687
+wikidata_id: Q28232693
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, simulation, survival, strategy]
 observations:

@@ -1,7 +1,7 @@
 ---
 type: game
 id: wikidata-q54958986
-title: "The House of Da Vinc‪i"
+title: "The House of Da Vinci"
 lang: fr
 platforms: [pc, playstation, xbox, nintendo-switch, ios, android]
 genres: [puzzle]
@@ -17,6 +17,6 @@ metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, puzzle]
 ---
 
-# The House of Da Vinc‪i
+# The House of Da Vinci
 
-Sorti en 2017 sur PC, iOS, Android et Nintendo Switch, The House of Da Vinc‪i est un jeu de réflexion développé par Blue Brain Games. Fiche référencée dans le catalogue SavoirNexus en attente d'audit complet sur preuves.
+Sorti en 2017 sur PC, iOS, Android et Nintendo Switch, The House of Da Vinci est un jeu de réflexion développé par Blue Brain Games. Fiche référencée dans le catalogue SavoirNexus en attente d'audit complet sur preuves.

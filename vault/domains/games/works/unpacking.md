@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2021-11-02
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1135690/header.jpg
 published_by: /domains/games/orgs/humble-games
-wikidata_id: Q108749818
+wikidata_id: Q105063670
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, puzzle, casual]
 observations:

@@ -19,7 +19,7 @@ published_by: /domains/games/orgs/infocom
 developer: "Infocom"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1981-01-01
-cover_url: "https://upload.wikimedia.org/wikipedia/en/a/ac/Zork_I_box_art.jpg"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Zork%20II.png
 tags: [jeu, heritage, adventure]
 ---
 

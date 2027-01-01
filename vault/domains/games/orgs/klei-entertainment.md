@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: klei-entertainment
 title: "Klei Entertainment"

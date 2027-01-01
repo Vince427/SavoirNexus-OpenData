@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: re-logic
 title: "Re-Logic"

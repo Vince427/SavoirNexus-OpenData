@@ -12,7 +12,7 @@ monetization_model: premium
 coverage_status: heritage
 heritage_media: optical-disc
 offline_playable: lan-and-local
-modern_availability: physical-only
+modern_availability: drm-free-reissue
 classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q3053210
 publisher: "SegaSoft"

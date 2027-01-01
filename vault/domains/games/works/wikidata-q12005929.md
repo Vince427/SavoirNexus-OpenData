@@ -19,7 +19,7 @@ published_by: /domains/games/orgs/infogrames
 developer: "Infogrames Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1994-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Festival_du_jeu_video_20080926_024.jpg/960px-Festival_du_jeu_video_20080926_024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: https://upload.wikimedia.org/wikipedia/it/6/68/Smurfs_NES.jpg
 tags: [jeu, heritage, platformer]
 ---
 

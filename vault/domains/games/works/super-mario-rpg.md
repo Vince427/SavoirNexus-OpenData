@@ -1,6 +1,7 @@
 ---
 type: game
 id: super-mario-rpg
+variant_of: /domains/games/works/wikidata-q1063119
 title: "Super Mario RPG"
 lang: fr
 platforms: [nintendo-switch]
@@ -11,7 +12,6 @@ cover_url: https://thumb.wikimedia.org/wikipedia/en/thumb/8/89/SuperMarioRPGSNES
 coverage_status: audited
 first_release: 2023-11-17
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q119821816
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg]
 observations:

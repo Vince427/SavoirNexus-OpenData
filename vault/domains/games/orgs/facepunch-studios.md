@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: facepunch-studios
 title: Facepunch Studios

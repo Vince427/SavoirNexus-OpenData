@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: bethesda
 title: "Bethesda Softworks"

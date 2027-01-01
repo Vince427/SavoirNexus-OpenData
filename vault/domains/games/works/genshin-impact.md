@@ -29,7 +29,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://genshin-impact.fandom.com/wiki/Wishes/Details
-        archive_url: http://web.archive.org/web/20240115000000/https://genshin-impact.fandom.com/wiki/Wishes/Details
+        archive_url: https://web.archive.org/web/20240115000000/https://genshin-impact.fandom.com/wiki/Wishes/Details
         captured: 2024-01-15
         quote: >
           Wish is the gacha system in Genshin Impact. There are two main types
@@ -48,7 +48,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://genshin-impact.fandom.com/wiki/Genesis_Crystal
-        archive_url: http://web.archive.org/web/20231201000000/https://genshin-impact.fandom.com/wiki/Genesis_Crystal
+        archive_url: https://web.archive.org/web/20231201000000/https://genshin-impact.fandom.com/wiki/Genesis_Crystal
         captured: 2023-12-01
         quote: >
           Genesis Crystals can be converted into Primogems at a 1:1 ratio.
@@ -66,7 +66,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://genshin-impact.fandom.com/wiki/Original_Resin
-        archive_url: http://web.archive.org/web/20231120000000/https://genshin-impact.fandom.com/wiki/Original_Resin
+        archive_url: https://web.archive.org/web/20231120000000/https://genshin-impact.fandom.com/wiki/Original_Resin
         captured: 2023-11-20
         quote: >
           Original Resin is a resource that is consumed to claim challenge

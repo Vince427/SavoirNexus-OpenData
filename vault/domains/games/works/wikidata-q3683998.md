@@ -11,7 +11,7 @@ first_release: "2008-10-14"
 wikidata_id: Q3683998
 published_by: /domains/games/orgs/ubisoft
 developer: "Ubisoft Québec"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8d/Combat_of_Giants_-_Dinosaurs_3D_cover_art.jpg"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Combat%20of%20Giants%20-%20Dinosaurs%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CSv%2CNo%2CDa%29.png
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, action]
 ---

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2012-09-18
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49520/header.jpg
 published_by: /domains/games/orgs/2k
-wikidata_id: Q726881
+wikidata_id: Q893422
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, rpg, action]
 observations:

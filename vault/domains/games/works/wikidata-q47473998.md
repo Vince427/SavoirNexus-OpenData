@@ -12,7 +12,7 @@ coverage_status: cataloged
 wikidata_id: Q47473998
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-01-01
-cover_url: https://upload.wikimedia.org/wikipedia/en/6/69/Persona_3_and_5_Dancing_combination_cover.webp
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Vita/master/Named_Boxarts/Persona%203%20-%20Dancing%20in%20Moonlight%20%28USA%29.png
 tags: [jeu, cataloged, released, casual]
 ---
 

@@ -11,7 +11,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/8/88/Diablo_2_Resurrected_c
 coverage_status: audited
 first_release: 2021-09-23
 published_by: /domains/games/orgs/blizzard-entertainment
-wikidata_id: Q105590214
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "D2R"

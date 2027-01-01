@@ -10,7 +10,7 @@ first_release: "2020-05-07"
 wikidata_id: Q76402482
 published_by: /domains/games/orgs/sega
 developer: "Sega"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/6/67/Mario_%26_Sonic_at_the_Olympic_Games_Tokyo_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: https://www.olympicvideogames.com/sonic/en/twcard.png
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released]
 ---

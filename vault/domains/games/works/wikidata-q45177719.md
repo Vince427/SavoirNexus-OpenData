@@ -13,7 +13,7 @@ offline_playable: complete-offline
 modern_availability: physical-only
 classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q45177719
-published_by: /domains/games/orgs/bethesda-softworks
+published_by: /domains/games/orgs/bethesda
 developer: "Bethesda Softworks"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1990-01-01

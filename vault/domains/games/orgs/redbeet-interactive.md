@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: redbeet-interactive
 title: "Redbeet Interactive"

@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q19906377
+variant_of: /domains/games/works/wikidata-q569898
 title: "Metro Redux"
 lang: fr
 platforms: [pc, xbox]

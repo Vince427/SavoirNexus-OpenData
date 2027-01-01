@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: gearbox-publishing
 title: Gearbox Publishing

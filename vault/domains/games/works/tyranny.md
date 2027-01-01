@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-11-10
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/362960/header.jpg
 published_by: /domains/games/orgs/paradox-interactive
-wikidata_id: Q23759901
+wikidata_id: Q25345948
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg]
 observations:

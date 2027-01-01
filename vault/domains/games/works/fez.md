@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2012-04-13
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/224760/header.jpg
 published_by: /domains/games/orgs/polytron
-wikidata_id: Q2498263
+wikidata_id: Q2581523
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, puzzle, platformer]
 observations:

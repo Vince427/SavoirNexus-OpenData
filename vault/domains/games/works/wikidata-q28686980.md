@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q28686980
+variant_of: /domains/games/works/wikidata-q17164955
 title: "Super Mario Maker pour Nintendo 3DS"
 lang: fr
 platforms: [retro]

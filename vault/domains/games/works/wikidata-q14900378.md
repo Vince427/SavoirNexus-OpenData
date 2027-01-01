@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q14900378
+variant_of: /domains/games/works/the-legend-of-zelda-the-wind-waker
 title: "The Legend of Zelda: The Wind Waker HD"
 lang: fr
 platforms: [nintendo-switch]

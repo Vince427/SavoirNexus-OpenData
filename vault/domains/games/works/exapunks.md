@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2018-10-22
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/716490/header.jpg
 published_by: /domains/games/orgs/zachtronics
-wikidata_id: Q57451996
+wikidata_id: Q56049745
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, puzzle, programming]
 observations:

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: dontnod-entertainment
 title: "DON'T NOD"

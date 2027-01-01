@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-02-16
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1786634522
 published_by: /domains/games/orgs/sega
-wikidata_id: Q105273570
+wikidata_id: Q105427208
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, strategy]

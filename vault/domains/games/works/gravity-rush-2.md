@@ -11,7 +11,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/9/94/Gravity_Rush_2.jpg
 coverage_status: audited
 first_release: 2017-01-18
 published_by: /domains/games/orgs/sony-interactive-entertainment
-wikidata_id: Q21074121
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 observations:

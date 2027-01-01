@@ -17,7 +17,7 @@ classic_traits: [complete-on-disc, gog-preservation-program]
 first_release: 1997-10-10
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/38400/header.jpg
 published_by: /domains/games/orgs/bethesda
-wikidata_id: Q869693
+wikidata_id: Q60102
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Fallout 1"

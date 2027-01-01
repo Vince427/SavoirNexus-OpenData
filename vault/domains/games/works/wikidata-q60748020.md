@@ -11,7 +11,7 @@ first_release: "2018-01-01"
 wikidata_id: Q60748020
 published_by: /domains/games/orgs/sega
 developer: "Atlus"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Shin_Megami_Tensei_Liberation_Dx2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0c/Shin_Megami_Tensei_Liberation_Dx2.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, rpg, gacha]
 ---

@@ -1,6 +1,7 @@
 ---
 type: game
 id: the-elder-scrolls-iii-morrowind
+variant_of: /domains/games/works/wikidata-q718448
 title: "The Elder Scrolls III: Morrowind Game of the Year Edition"
 lang: fr
 platforms: [pc]
@@ -10,9 +11,7 @@ monetization_model: premium
 coverage_status: audited
 first_release: 2009-06-16
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/header.jpg?t=1760029380
-published_by: /domains/games/orgs/bethesda-softworks
-wikidata_id: Q796107
-wikidata_status: verified
+published_by: /domains/games/orgs/bethesda
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, rpg]
 observations:

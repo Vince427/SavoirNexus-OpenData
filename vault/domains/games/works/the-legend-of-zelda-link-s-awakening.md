@@ -11,7 +11,6 @@ coverage_status: audited
 first_release: 2019-09-20
 cover_url: https://upload.wikimedia.org/wikipedia/en/c/c1/Link%27s_Awakening.png
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q61726055
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure, puzzle]
 observations:

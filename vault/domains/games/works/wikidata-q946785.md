@@ -6,11 +6,10 @@ lang: fr
 platforms: [pc]
 genres: [rpg, mmo]
 game_modes: [multiplayer, mmo]
-monetization_model: subscription
 coverage_status: heritage
 heritage_media: online-server
 offline_playable: online-required
-modern_availability: subscription-only
+modern_availability: drm-free-reissue
 wikidata_id: Q946785
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01

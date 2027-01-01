@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: toge-productions
 title: "Toge Productions"

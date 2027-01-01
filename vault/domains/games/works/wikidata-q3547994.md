@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q3547994
+variant_of: /domains/games/works/wikidata-q1043550
 title: "Ultima Online: Kingdom Reborn"
 lang: fr
 platforms: [pc]

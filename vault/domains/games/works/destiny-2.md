@@ -29,7 +29,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.bungie.net/7/en/Seasons
-        archive_url: http://web.archive.org/web/20231001000000/https://www.bungie.net/7/en/Seasons
+        archive_url: https://web.archive.org/web/20231001000000/https://www.bungie.net/7/en/Seasons
         captured: 2023-10-01
         quote: >
           Season Pass rewards must be earned before the season concludes.
@@ -46,7 +46,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://help.bungie.net/hc/en-us/articles/360049498251
-        archive_url: http://web.archive.org/web/20231001000000/https://help.bungie.net/hc/en-us/articles/360049498251
+        archive_url: https://web.archive.org/web/20231001000000/https://help.bungie.net/hc/en-us/articles/360049498251
         captured: 2023-10-01
         quote: >
           Silver is an in-game currency that can be spent in the Eververse store.

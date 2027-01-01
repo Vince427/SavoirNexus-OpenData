@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q2364816
+variant_of: /domains/games/works/wikidata-q976995
 title: "Ninja Gaiden Sigma"
 lang: fr
 platforms: [playstation]

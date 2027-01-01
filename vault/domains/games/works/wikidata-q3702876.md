@@ -21,7 +21,7 @@ published_by: /domains/games/orgs/sierra-entertainment
 developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/SierraOnLine-Box-PoliceQuest4.jpg/960px-SierraOnLine-Box-PoliceQuest4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/SierraOnLine-Box-PoliceQuest4.jpg/960px-SierraOnLine-Box-PoliceQuest4.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

@@ -15,7 +15,7 @@ published_by: /domains/games/orgs/electronic-arts
 developer: "Electronic Arts"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-05-26
-cover_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Easports_fifa_logo.svg/960px-Easports_fifa_logo.svg.png
+cover_url: https://upload.wikimedia.org/wikipedia/ru/0/01/FIFA_Online.png
 tags: [jeu, audited, sports]
 observations:
   - id: wikidata-q580220:obs-coffre-aleatoire-01

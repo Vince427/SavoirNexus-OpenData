@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: kalypso-media
 title: "Kalypso Media"

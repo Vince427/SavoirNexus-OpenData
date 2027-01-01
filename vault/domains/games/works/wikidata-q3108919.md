@@ -17,7 +17,7 @@ published_by: /domains/games/orgs/konami
 developer: "Konami"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2000-01-01
-cover_url: "https://upload.wikimedia.org/wikipedia/commons/0/00/The_Simpsons_Arcade_Game.jpg"
+cover_url: https://upload.wikimedia.org/wikipedia/fr/8/80/The_Simpsons_Bowling_Logo.png
 tags: [jeu, heritage, sports]
 ---
 

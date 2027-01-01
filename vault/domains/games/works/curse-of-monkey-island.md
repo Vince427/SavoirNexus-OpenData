@@ -17,7 +17,7 @@ classic_traits: [complete-on-disc, gog-preservation-program]
 first_release: 1997-10-31
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730820/header.jpg
 published_by: /domains/games/orgs/lucasarts
-wikidata_id: Q1138243
+wikidata_id: Q1137217
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Monkey Island 3"

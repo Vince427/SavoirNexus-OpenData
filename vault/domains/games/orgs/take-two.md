@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: take-two
 title: "Take-Two Interactive"

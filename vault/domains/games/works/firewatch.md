@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-02-09
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383870/header.jpg
 published_by: /domains/games/orgs/campo-santo
-wikidata_id: Q16743154
+wikidata_id: Q19627426
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, adventure]
 observations:

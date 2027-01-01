@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: yacht-club-games
 title: "Yacht Club Games"

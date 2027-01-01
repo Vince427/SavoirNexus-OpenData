@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: acid-wizard-studio
 title: "Acid Wizard Studio"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: bandai-namco
 title: "Bandai Namco"

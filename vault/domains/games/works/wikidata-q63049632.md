@@ -9,7 +9,7 @@ publication_status: released
 coverage_status: cataloged
 first_release: "2019-01-01"
 wikidata_id: Q63049632
-cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/The_Grand_Tour_Game_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/45/The_Grand_Tour_Game_cover_art.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, racing]
 ---

@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q3062932
+variant_of: /domains/games/works/f-zero-gx
 title: "F-Zero AX"
 lang: fr
 platforms: [arcade]

@@ -16,7 +16,7 @@ published_by: /domains/games/orgs/sunsoft
 developer: "Sunsoft"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1991-09-27
-cover_url: "https://upload.wikimedia.org/wikipedia/en/c/c9/Spy_Hunter_side_art.png"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Spy%20Hunter%20%28USA%29.png
 tags: [jeu, heritage]
 ---
 

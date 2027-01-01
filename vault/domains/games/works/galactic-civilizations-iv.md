@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-10-19
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1357210/header.jpg
 published_by: /domains/games/orgs/stardock
-wikidata_id: Q106807851
+wikidata_id: Q111966970
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "GalCiv IV"

@@ -11,7 +11,7 @@ coverage_status: cataloged
 first_release: 2016-04-21
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322330/header.jpg
 published_by: /domains/games/orgs/klei-entertainment
-wikidata_id: Q28753444
+wikidata_id: Q22344573
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium-plus-mtx, survival, adventure]
 ---

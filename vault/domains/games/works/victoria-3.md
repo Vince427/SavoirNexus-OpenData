@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-10-25
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg
 published_by: /domains/games/orgs/paradox-interactive
-wikidata_id: Q106935293
+wikidata_id: Q106928099
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy, simulation]
 observations:

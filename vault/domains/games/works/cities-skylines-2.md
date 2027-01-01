@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-10-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg
 published_by: /domains/games/orgs/paradox-interactive
-wikidata_id: Q117000109
+wikidata_id: Q116995799
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Cities Skylines 2"

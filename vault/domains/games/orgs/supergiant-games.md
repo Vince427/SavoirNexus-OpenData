@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: supergiant-games
 title: "Supergiant Games"

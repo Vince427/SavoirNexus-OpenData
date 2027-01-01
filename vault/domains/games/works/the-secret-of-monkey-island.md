@@ -17,7 +17,7 @@ classic_traits: [complete-on-disc, gog-preservation-program]
 first_release: 1990-10-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32360/header.jpg
 published_by: /domains/games/orgs/lucasarts
-wikidata_id: Q176469
+wikidata_id: Q979472
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Monkey Island 1"

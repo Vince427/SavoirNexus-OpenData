@@ -12,7 +12,7 @@ coverage_status: audited
 first_release: "2021-08-26"
 wikidata_id: Q104627268
 wikidata_status: verified
-cover_url: http://www.tsukihime-en.com/ogp.png
+cover_url: https://www.tsukihime-en.com/ogp.png
 published_by: /domains/games/orgs/aniplex
 developer: "Type-Moon"
 publisher: "Aniplex"

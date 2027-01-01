@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: overhype-studios
 title: "Overhype Studios"

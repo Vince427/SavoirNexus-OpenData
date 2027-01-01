@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q10379144
+variant_of: /domains/games/works/wikidata-q1142527
 title: "Tekken Hybrid"
 lang: fr
 platforms: [playstation]

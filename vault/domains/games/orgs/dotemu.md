@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: dotemu
 title: "Dotemu"

@@ -32,7 +32,7 @@ claims:
     evidence:
       - kind: regulatory
         source_url: https://www.videogameschronicle.com/news/dutch-judge-rules-that-ea-should-be-fined-e250k-every-week-until-it-removes-fifa-loot-boxes/
-        archive_url: http://web.archive.org/web/20260722174733/https://www.videogameschronicle.com/news/dutch-judge-rules-that-ea-should-be-fined-e250k-every-week-until-it-removes-fifa-loot-boxes/
+        archive_url: https://web.archive.org/web/20260722174733/https://www.videogameschronicle.com/news/dutch-judge-rules-that-ea-should-be-fined-e250k-every-week-until-it-removes-fifa-loot-boxes/
         captured: 2026-07-22
         rights: Article de presse rapportant une décision de justice.
         quote: >
@@ -41,7 +41,7 @@ claims:
           jeux de hasard.
       - kind: regulatory
         source_url: https://www.videogameschronicle.com/news/dutch-court-overrules-decision-to-fine-ea-e10-million-for-fifa-loot-boxes/
-        archive_url: http://web.archive.org/web/20260416182241/https://www.videogameschronicle.com/news/dutch-court-overrules-decision-to-fine-ea-e10-million-for-fifa-loot-boxes/
+        archive_url: https://web.archive.org/web/20260416182241/https://www.videogameschronicle.com/news/dutch-court-overrules-decision-to-fine-ea-e10-million-for-fifa-loot-boxes/
         captured: 2026-04-16
         rights: Article de presse rapportant une décision de justice.
         quote: >

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: nightdive-studios
 title: "Nightdive Studios"

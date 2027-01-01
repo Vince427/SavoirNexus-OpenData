@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q3057552
+variant_of: /domains/games/works/wikidata-q1154059
 title: "Kirby : Cauchemar au Pays des Rêves"
 lang: fr
 platforms: [nintendo-switch]

@@ -21,7 +21,7 @@ published_by: /domains/games/orgs/sierra-entertainment
 developer: "Sierra Entertainment"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Freddy_Pharkas_Frontier_Pharmacist.jpg/960px-Freddy_Pharkas_Frontier_Pharmacist.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Freddy_Pharkas_Frontier_Pharmacist.jpg/960px-Freddy_Pharkas_Frontier_Pharmacist.jpg"
 tags: [jeu, heritage, adventure]
 ---
 

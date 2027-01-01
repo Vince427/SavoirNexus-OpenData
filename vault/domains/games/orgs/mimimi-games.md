@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: mimimi-games
 title: "Mimimi Games"

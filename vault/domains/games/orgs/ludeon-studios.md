@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: ludeon-studios
 title: "Ludeon Studios"

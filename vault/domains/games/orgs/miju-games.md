@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: miju-games
 title: "Miju Games"

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-02-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1351080/header.jpg
 published_by: /domains/games/orgs/dotemu
-wikidata_id: Q98690374
+wikidata_id: Q114836059
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Pharaoh HD"

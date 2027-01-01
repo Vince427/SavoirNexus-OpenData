@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2014-08-26
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287390/header.jpg
 published_by: /domains/games/orgs/deep-silver
-wikidata_id: Q18420659
+wikidata_id: Q107424228
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, shooter, action, horror]
 observations:

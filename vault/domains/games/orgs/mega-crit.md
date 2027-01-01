@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: mega-crit
 title: "Mega Crit"

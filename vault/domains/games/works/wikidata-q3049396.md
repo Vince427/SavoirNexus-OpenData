@@ -19,7 +19,7 @@ publisher: "SETA Corporation"
 developer: "SETA Corporation"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-11-29
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png"
 tags: [jeu, heritage, sports]
 ---
 

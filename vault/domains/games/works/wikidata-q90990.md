@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q90990
+variant_of: /domains/games/works/wikidata-q1141199
 title: "Championship Sprint"
 lang: fr
 platforms: [playstation, xbox, retro]

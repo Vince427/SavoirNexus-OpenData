@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: iron-tower-studio
 title: "Iron Tower Studio"

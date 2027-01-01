@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2017-04-25
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/501300/header.jpg
 published_by: /domains/games/orgs/annapurna-interactive
-wikidata_id: Q28127318
+wikidata_id: Q28451186
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, adventure]
 observations:

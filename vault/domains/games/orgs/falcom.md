@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: falcom
 title: "Nihon Falcom"

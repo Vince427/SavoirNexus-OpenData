@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-07-07
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/header.jpg
 published_by: /domains/games/orgs/playdead
-wikidata_id: Q24576834
+wikidata_id: Q22019785
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, platformer, puzzle]
 observations:

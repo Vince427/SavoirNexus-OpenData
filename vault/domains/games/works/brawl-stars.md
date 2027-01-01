@@ -29,7 +29,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://support.supercell.com/brawl-stars/en/articles/starr-drops.html
-        archive_url: http://web.archive.org/web/20231001000000/https://support.supercell.com/brawl-stars/en/articles/starr-drops.html
+        archive_url: https://web.archive.org/web/20231001000000/https://support.supercell.com/brawl-stars/en/articles/starr-drops.html
         captured: 2023-10-01
         quote: >
           Starr Drops give random rewards based on chance percentages across five
@@ -47,7 +47,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://supercell.com/en/games/brawlstars/
-        archive_url: http://web.archive.org/web/20231001000000/https://supercell.com/en/games/brawlstars/
+        archive_url: https://web.archive.org/web/20231001000000/https://supercell.com/en/games/brawlstars/
         captured: 2023-10-01
         quote: >
           Complete quests to advance through the Brawl Pass tiers each season.
@@ -64,7 +64,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://support.supercell.com/brawl-stars/en/articles/gems.html
-        archive_url: http://web.archive.org/web/20231001000000/https://support.supercell.com/brawl-stars/en/articles/gems.html
+        archive_url: https://web.archive.org/web/20231001000000/https://support.supercell.com/brawl-stars/en/articles/gems.html
         captured: 2023-10-01
         quote: >
           Gems are the premium currency in Brawl Stars.

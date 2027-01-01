@@ -11,7 +11,7 @@ first_release: "2019-08-02"
 wikidata_id: Q63494531
 published_by: /domains/games/orgs/electronic-arts
 developer: "EA Orlando"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Madden_20_decalless_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4d/Madden_20_decalless_cover_art.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, sports]
 ---

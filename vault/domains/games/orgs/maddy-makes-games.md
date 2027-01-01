@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: maddy-makes-games
 title: "Maddy Makes Games"

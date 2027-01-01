@@ -1,6 +1,7 @@
 ---
 type: game
 id: donkey-kong-country-tropical-freeze
+variant_of: /domains/games/works/wikidata-q13427360
 title: "Donkey Kong Country: Tropical Freeze"
 lang: fr
 platforms: [nintendo-switch]
@@ -11,7 +12,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/f/fb/DKC5_box_art.jpg
 coverage_status: audited
 first_release: 2018-05-04
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q13430588
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, platformer]
 observations:

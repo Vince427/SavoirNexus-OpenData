@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: io-interactive-a-s
 title: IO Interactive A/S

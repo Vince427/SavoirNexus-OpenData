@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-04-21
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg
 published_by: /domains/games/orgs/tuxedo-labs
-wikidata_id: Q101085025
+wikidata_id: Q82791936
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, puzzle, simulation]
 observations:

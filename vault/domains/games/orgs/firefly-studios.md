@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: firefly-studios
 title: "FireFly Studios"

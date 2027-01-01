@@ -10,7 +10,7 @@ genres_source: ["platform game", "action game"]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage
-heritage_media: optical-disc
+heritage_media: floppy
 offline_playable: complete-offline
 modern_availability: modern-storefront
 classic_traits: [complete-on-disc, cheat-codes-unlockables]

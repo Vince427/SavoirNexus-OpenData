@@ -17,7 +17,7 @@ classic_traits: [complete-on-disc, gog-preservation-program]
 first_release: 1998-12-01
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/38410/header.jpg
 published_by: /domains/games/orgs/bethesda
-wikidata_id: Q841328
+wikidata_id: Q910938
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg]
 ---

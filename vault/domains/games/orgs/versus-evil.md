@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: versus-evil
 title: "Versus Evil"

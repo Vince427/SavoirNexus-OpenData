@@ -12,7 +12,7 @@ first_release: "2006-03-03"
 wikidata_id: Q597211
 publisher: "Namco"
 developer: "Namco"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/8/87/ToE_Cover.jpg"
+cover_url: https://upload.wikimedia.org/wikipedia/it/7/77/Tales_of_Eternia_Online.jpg
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, rpg, mmo]
 ---

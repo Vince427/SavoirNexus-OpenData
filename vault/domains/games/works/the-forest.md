@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2018-04-30
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/header.jpg?t=1699381053
 published_by: /domains/games/orgs/endnight-games-ltd
-wikidata_id: Q15299402
+wikidata_id: Q16267841
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure, simulation]

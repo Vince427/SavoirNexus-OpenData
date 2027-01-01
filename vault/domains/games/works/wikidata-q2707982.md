@@ -15,7 +15,7 @@ classic_traits: [complete-on-disc]
 wikidata_id: Q2707982
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1992-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Xpilotscreen.jpg/960px-Xpilotscreen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Xpilotscreen.jpg/960px-Xpilotscreen.jpg"
 tags: [jeu, heritage]
 ---
 

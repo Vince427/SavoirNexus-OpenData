@@ -17,6 +17,10 @@ preservation_engine_url: https://opengoal.dev/
 classic_traits: [complete-on-disc, cheat-codes-unlockables]
 first_release: 2003-10-14
 published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Naughty Dog"
+wikidata_id: Q526700
+aliases:
+  - "Jak II : Hors-la-loi"
 tags: [jeu, premium, action, adventure]
 ---
 

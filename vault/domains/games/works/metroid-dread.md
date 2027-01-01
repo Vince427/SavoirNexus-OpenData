@@ -11,7 +11,6 @@ coverage_status: audited
 first_release: 2021-10-08
 cover_url: https://upload.wikimedia.org/wikipedia/en/f/f7/Metroid_Dread_Banner.png
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q107248068
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, platformer, adventure]
 observations:

@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q6141713
+variant_of: /domains/games/works/wikidata-q3417638
 title: "Raiden DX"
 lang: fr
 platforms: [playstation, arcade]

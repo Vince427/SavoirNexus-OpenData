@@ -12,7 +12,7 @@ first_release: "2020-02-14"
 wikidata_id: Q22000976
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Media Molecule"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/Dreams_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/3f/Dreams_cover_art.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, sandbox]
 ---

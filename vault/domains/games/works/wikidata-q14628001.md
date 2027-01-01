@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q14628001
+variant_of: /domains/games/works/wikidata-q496526
 title: "Tales of Symphonia Chronicles"
 lang: fr
 platforms: [playstation]

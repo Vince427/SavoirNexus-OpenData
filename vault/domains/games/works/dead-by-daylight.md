@@ -32,7 +32,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://deadbydaylight.fandom.com/wiki/The_Rift
-        archive_url: http://web.archive.org/web/20231001000000/https://deadbydaylight.fandom.com/wiki/The_Rift
+        archive_url: https://web.archive.org/web/20231001000000/https://deadbydaylight.fandom.com/wiki/The_Rift
         captured: 2023-10-01
         quote: >
           The Rift is a seasonal track system that closes at the end of each
@@ -51,7 +51,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://deadbydaylight.fandom.com/wiki/Auric_Cells
-        archive_url: http://web.archive.org/web/20231001000000/https://deadbydaylight.fandom.com/wiki/Auric_Cells
+        archive_url: https://web.archive.org/web/20231001000000/https://deadbydaylight.fandom.com/wiki/Auric_Cells
         captured: 2023-10-01
         quote: >
           Auric Cells are an in-game currency that can only be obtained through
@@ -69,7 +69,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/34947/dead-by-daylight/
-        archive_url: http://web.archive.org/web/20231001000000/https://www.esrb.org/ratings/34947/dead-by-daylight/
+        archive_url: https://web.archive.org/web/20231001000000/https://www.esrb.org/ratings/34947/dead-by-daylight/
         captured: 2023-10-01
         quote: >
           Blood and Gore, Intense Violence, Strong Language. Players take on the
@@ -87,7 +87,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/34947/dead-by-daylight/
-        archive_url: http://web.archive.org/web/20231001000000/https://www.esrb.org/ratings/34947/dead-by-daylight/
+        archive_url: https://web.archive.org/web/20231001000000/https://www.esrb.org/ratings/34947/dead-by-daylight/
         captured: 2023-10-01
         quote: >
           Characters are impaled on meat hooks, and killers execute graphic

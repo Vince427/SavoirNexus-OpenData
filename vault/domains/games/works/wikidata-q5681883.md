@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q5681883
+variant_of: /domains/games/works/wikidata-q5681882
 title: "Hatsune Miku: Project DIVA Extend"
 lang: fr
 platforms: [playstation]

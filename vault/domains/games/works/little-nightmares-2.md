@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2021-02-11
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/860510/header.jpg
 published_by: /domains/games/orgs/bandai-namco
-wikidata_id: Q66666872
+wikidata_id: Q67714211
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, platformer, horror, puzzle]
 observations:

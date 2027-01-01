@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2015-09-22
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282140/header.jpg
 published_by: /domains/games/orgs/frictional-games
-wikidata_id: Q15061847
+wikidata_id: Q15121353
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, horror, adventure]
 observations:

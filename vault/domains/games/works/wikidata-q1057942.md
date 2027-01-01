@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q1057942
+variant_of: /domains/games/works/wikidata-q11168
 title: "All Night Nippon Super Mario Bros."
 lang: fr
 platforms: [retro]

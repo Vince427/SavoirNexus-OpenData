@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2012-11-28
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228280/header.jpg
 published_by: /domains/games/orgs/beamdog
-wikidata_id: Q663503
+wikidata_id: Q5242331
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "BG1"

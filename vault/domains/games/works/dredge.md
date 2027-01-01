@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-03-30
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg?t=1780479732
 published_by: /domains/games/orgs/team17
-wikidata_id: Q117353457
+wikidata_id: Q113647971
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, adventure, rpg]

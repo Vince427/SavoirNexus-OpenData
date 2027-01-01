@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2020-09-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418530/header.jpg
 published_by: /domains/games/orgs/mossmouth
-wikidata_id: Q56279934
+wikidata_id: Q98168943
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, platformer, roguelike, action]
 observations:

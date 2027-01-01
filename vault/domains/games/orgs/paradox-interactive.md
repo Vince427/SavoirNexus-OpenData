@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: paradox-interactive
 title: Paradox Interactive

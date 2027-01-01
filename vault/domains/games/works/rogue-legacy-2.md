@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-04-28
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1253920/header.jpg
 published_by: /domains/games/orgs/cellar-door-games
-wikidata_id: Q97621422
+wikidata_id: Q105047819
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, roguelike, platformer, action]
 observations:

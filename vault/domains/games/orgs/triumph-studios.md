@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: triumph-studios
 title: "Triumph Studios"

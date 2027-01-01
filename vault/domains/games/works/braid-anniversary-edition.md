@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2024-05-14
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/499180/header.jpg
 published_by: /domains/games/orgs/thekla
-wikidata_id: Q897184
+wikidata_id: Q123385910
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Braid"

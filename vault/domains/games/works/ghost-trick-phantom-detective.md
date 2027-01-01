@@ -12,7 +12,6 @@ coverage_status: audited
 first_release: 2023-06-30
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1967430/header.jpg
 published_by: /domains/games/orgs/capcom
-wikidata_id: Q1197171
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Ghost Trick"

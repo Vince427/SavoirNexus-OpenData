@@ -15,11 +15,13 @@ preservation_engine: "Vanilla-Conquer"
 preservation_engine_url: https://github.com/TheAssemblyArmada/Vanilla-Conquer
 classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables]
 first_release: 2000-10-23
-cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229860/header.jpg
+cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229850/header.jpg
 published_by: /domains/games/orgs/electronic-arts
-wikidata_id: Q726710
+developer: "Westwood Studios"
+wikidata_id: Q684904
 metadata_provenance: "Wikidata (CC0)"
 aliases:
+  - "Command and Conquer : Alerte rouge 2"
   - "Red Alert 2"
   - "Alerte Rouge 2"
 tags: [jeu, premium, strategy, rts]

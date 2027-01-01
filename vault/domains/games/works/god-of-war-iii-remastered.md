@@ -1,6 +1,7 @@
 ---
 type: game
 id: god-of-war-iii-remastered
+variant_of: /domains/games/works/wikidata-q1129452
 title: "God of War III Remastered"
 lang: fr
 platforms: [playstation]

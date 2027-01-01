@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q3977641
+variant_of: /domains/games/works/wikidata-q1327963
 title: "Super Xevious"
 lang: fr
 platforms: [arcade]

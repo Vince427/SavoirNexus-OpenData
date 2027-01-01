@@ -8,7 +8,7 @@ genres: [simulation]
 game_modes: [single-player]
 monetization_model: premium
 coverage_status: heritage
-heritage_media: optical-disc
+heritage_media: floppy
 offline_playable: complete-offline
 modern_availability: drm-free-reissue
 classic_traits: [complete-on-disc]

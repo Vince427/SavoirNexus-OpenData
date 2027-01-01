@@ -11,7 +11,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/1/1e/The_Legend_of_Zelda_%E
 coverage_status: audited
 first_release: 2024-09-26
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q126723654
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, adventure, puzzle, action]
 observations:

@@ -15,7 +15,7 @@ classic_traits: [complete-on-disc, lan-native]
 wikidata_id: Q1513856
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bildschirmfoto-Wormux_0.9.2.png/960px-Bildschirmfoto-Wormux_0.9.2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bildschirmfoto-Wormux_0.9.2.png/960px-Bildschirmfoto-Wormux_0.9.2.png"
 tags: [jeu, heritage, strategy]
 ---
 

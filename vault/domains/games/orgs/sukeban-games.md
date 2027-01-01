@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: sukeban-games
 title: "Sukeban Games"

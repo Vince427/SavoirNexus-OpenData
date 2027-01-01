@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: humble-games
 title: "Humble Games"

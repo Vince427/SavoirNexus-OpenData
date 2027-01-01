@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q7643850
+variant_of: /domains/games/works/wikidata-q655031
 title: "Superman Returns: Fortress of Solitude"
 lang: fr
 platforms: [retro]

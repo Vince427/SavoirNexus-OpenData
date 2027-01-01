@@ -11,7 +11,7 @@ first_release: "2020-12-17"
 wikidata_id: Q85763017
 publisher: "Entergram"
 developer: "07th Expansion"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Gens%C5%8D_R%C5%8Dgoku_no_Kaleidoscope_visual_novel_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/7/7e/Gens%C5%8D_R%C5%8Dgoku_no_Kaleidoscope_visual_novel_cover.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, adventure]
 ---

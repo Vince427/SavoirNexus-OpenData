@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: behaviour-interactive
 title: "Behaviour Interactive"

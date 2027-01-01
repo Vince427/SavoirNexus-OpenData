@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: 505-games
 title: 505 Games

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-11-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1205520/header.jpg
 published_by: /domains/games/orgs/xbox-game-studios
-wikidata_id: Q112461973
+wikidata_id: Q112432074
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, adventure, rpg]
 observations:

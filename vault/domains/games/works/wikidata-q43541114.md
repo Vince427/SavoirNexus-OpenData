@@ -12,7 +12,7 @@ first_release: "2018-06-05"
 wikidata_id: Q43541114
 published_by: /domains/games/orgs/deep-silver
 developer: "Codemasters"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Onrush_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Onrush_cover_art.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, racing]
 ---

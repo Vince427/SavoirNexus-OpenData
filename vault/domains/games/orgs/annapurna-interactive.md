@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: annapurna-interactive
 title: Annapurna Interactive

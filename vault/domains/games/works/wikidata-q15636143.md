@@ -11,7 +11,7 @@ coverage_status: cataloged
 first_release: "2014-01-16"
 wikidata_id: Q15636143
 developer: "Michael Hegemann"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/5/5d/SlenderRising_cover.png"
+cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/c0/97/62/c09762b2-e5ea-2764-ba30-6f893c0b1dec/pr_source.png/512x512bb.jpg
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, survival, horror]
 ---

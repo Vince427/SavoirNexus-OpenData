@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-01-25
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/header.jpg
 published_by: /domains/games/orgs/bethesda
-wikidata_id: Q116429519
+wikidata_id: Q116439515
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action]
 observations:

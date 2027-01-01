@@ -11,10 +11,8 @@ coverage_status: audited
 first_release: 2024-08-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2162800/header.jpg
 published_by: /domains/games/orgs/tobspr-games
-wikidata_id: Q128919694
+wikidata_id: Q124262235
 metadata_provenance: "Wikidata (CC0)"
-aliases:
-  - "Shapez 2"
 tags: [jeu, premium, simulation, puzzle]
 observations:
   - id: shapez-2:obs-coffre-aleatoire-01

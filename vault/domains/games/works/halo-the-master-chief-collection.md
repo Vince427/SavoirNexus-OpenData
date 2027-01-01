@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2019-12-03
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976730/header.jpg
 published_by: /domains/games/orgs/xbox-game-studios
-wikidata_id: Q17154245
+wikidata_id: Q17182448
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "MCC"

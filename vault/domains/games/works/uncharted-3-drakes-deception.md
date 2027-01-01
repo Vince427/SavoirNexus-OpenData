@@ -11,6 +11,10 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/0/02/Uncharted_3_Boxart.jpg
 coverage_status: audited
 first_release: 2011-11-01
 published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Naughty Dog"
+wikidata_id: Q17138
+aliases:
+  - "Uncharted 3: L'Illusion de Drake"
 tags: [jeu, premium, action, adventure]
 observations:
   - id: uncharted-3-drakes-deception:obs-coffre-aleatoire-01

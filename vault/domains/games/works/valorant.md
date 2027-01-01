@@ -28,7 +28,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://valorant.fandom.com/wiki/Store
-        archive_url: http://web.archive.org/web/20230501000000/https://valorant.fandom.com/wiki/Store
+        archive_url: https://web.archive.org/web/20230501000000/https://valorant.fandom.com/wiki/Store
         captured: 2023-05-01
         quote: >
           The Offers section features four individual weapon skins that rotate
@@ -47,7 +47,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://support-valorant.riotgames.com/hc/en-us/articles/360045814094
-        archive_url: http://web.archive.org/web/20230501000000/https://support-valorant.riotgames.com/hc/en-us/articles/360045814094
+        archive_url: https://web.archive.org/web/20230501000000/https://support-valorant.riotgames.com/hc/en-us/articles/360045814094
         captured: 2023-05-01
         quote: >
           Radianite Points (RP) can be used to evolve certain weapon skins and

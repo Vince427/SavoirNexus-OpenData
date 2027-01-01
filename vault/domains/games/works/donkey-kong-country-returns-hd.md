@@ -1,6 +1,7 @@
 ---
 type: game
 id: donkey-kong-country-returns-hd
+variant_of: /domains/games/works/wikidata-q585939
 title: "Donkey Kong Country Returns HD"
 lang: fr
 platforms: [nintendo-switch]

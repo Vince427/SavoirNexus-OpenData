@@ -1,0 +1,29 @@
+---
+type: game
+id: wikidata-q55299563
+title: "Izzy's Quest for the Olympic Rings"
+lang: fr
+platforms: [retro]
+platforms_source: ["Sega Genesis/Mega Drive"]
+genres: [sports]
+genres_source: ["olympic video game"]
+game_modes: [single-player]
+monetization_model: premium
+publication_status: released
+coverage_status: heritage
+heritage_media: cartridge
+offline_playable: complete-offline
+modern_availability: physical-only
+classic_traits: [complete-on-disc]
+first_release: 1995-01-01
+cover_url: "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Izzy%27s%20Quest%20for%20the%20Olympic%20Rings%20%28USA%2C%20Europe%29.png"
+wikidata_id: Q55299563
+wikidata_status: verified
+metadata_provenance: "Wikidata (CC0)"
+summary: "Izzy's Quest for the Olympic Rings est un jeu de sport sorti en 1995 sur Mega Drive. Classique patrimonial antérieur à 2006 sur support physique."
+tags: [jeu, heritage, premium, sports]
+---
+
+# Izzy's Quest for the Olympic Rings
+
+Izzy's Quest for the Olympic Rings est un jeu de sport sorti en 1995 sur Mega Drive. Classique patrimonial antérieur à 2006 sur support physique.

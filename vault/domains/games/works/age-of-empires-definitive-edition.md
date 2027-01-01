@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2018-02-20
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1017900/header.jpg
 published_by: /domains/games/orgs/xbox-game-studios
-wikidata_id: Q30325492
+wikidata_id: Q37673361
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "AoE DE"

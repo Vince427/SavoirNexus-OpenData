@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2019-12-11
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1066780/header.jpg
 published_by: /domains/games/orgs/good-shepherd
-wikidata_id: Q78216175
+wikidata_id: Q64767820
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, simulation, management]
 observations:

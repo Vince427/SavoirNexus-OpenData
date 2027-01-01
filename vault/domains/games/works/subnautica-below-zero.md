@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2021-05-14
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg
 published_by: /domains/games/orgs/unknown-worlds
-wikidata_id: Q56306560
+wikidata_id: Q56432842
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, adventure, survival]
 observations:

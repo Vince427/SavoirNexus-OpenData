@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-08-12
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg
 published_by: /domains/games/orgs/hello-games
-wikidata_id: Q15297040
+wikidata_id: Q15297043
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, survival, adventure]
 observations:

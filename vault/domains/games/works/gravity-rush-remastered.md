@@ -1,6 +1,7 @@
 ---
 type: game
 id: gravity-rush-remastered
+variant_of: /domains/games/works/wikidata-q1188513
 title: "Gravity Rush Remastered"
 lang: fr
 platforms: [playstation]
@@ -11,7 +12,6 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/0/0e/GravityRushPSVitaCover
 coverage_status: audited
 first_release: 2015-12-10
 published_by: /domains/games/orgs/sony-interactive-entertainment
-wikidata_id: Q1659905
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, adventure]
 observations:

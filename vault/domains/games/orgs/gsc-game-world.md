@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: gsc-game-world
 title: "GSC Game World"

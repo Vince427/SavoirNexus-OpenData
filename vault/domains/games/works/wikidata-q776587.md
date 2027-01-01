@@ -17,7 +17,7 @@ published_by: /domains/games/orgs/atlus
 developer: "Atlus"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2005-01-27
-cover_url: "https://upload.wikimedia.org/wikipedia/en/a/a5/Shin_Megami_Tensei_-_Digital_Devil_Saga_Coverart.png"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shin%20Megami%20Tensei%20-%20Digital%20Devil%20Saga%202%20%28USA%29.png
 tags: [jeu, heritage, rpg]
 ---
 

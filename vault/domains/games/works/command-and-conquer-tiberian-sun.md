@@ -17,9 +17,11 @@ classic_traits: [complete-on-disc, lan-native]
 first_release: 1999-08-27
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229880/header.jpg
 published_by: /domains/games/orgs/electronic-arts
-wikidata_id: Q747754
+developer: "Westwood Studios"
+wikidata_id: Q754335
 metadata_provenance: "Wikidata (CC0)"
 aliases:
+  - "Command and Conquer : Soleil de Tiberium"
   - "Tiberian Sun"
   - "C&C Tiberian Sun"
 tags: [jeu, premium, strategy, rts]

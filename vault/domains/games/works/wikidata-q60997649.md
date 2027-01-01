@@ -10,7 +10,7 @@ coverage_status: cataloged
 first_release: "2018-10-30"
 wikidata_id: Q60997649
 publisher: "Nicalis"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Save_me_Mr_Tako.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/f/ff/Save_me_Mr_Tako.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, action]
 ---

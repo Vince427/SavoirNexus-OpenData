@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: deck13
 title: "Deck13"

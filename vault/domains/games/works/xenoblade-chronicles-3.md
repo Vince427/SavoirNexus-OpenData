@@ -11,7 +11,6 @@ coverage_status: audited
 first_release: 2022-07-29
 cover_url: https://upload.wikimedia.org/wikipedia/en/7/76/Xenoblade_3.png
 published_by: /domains/games/orgs/nintendo
-wikidata_id: Q110875882
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg]
 observations:

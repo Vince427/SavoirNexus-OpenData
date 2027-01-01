@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q5315124
+variant_of: /domains/games/works/wikidata-q1317822
 title: "Dungeon Crawl Stone Soup"
 lang: fr
 platforms: [web]

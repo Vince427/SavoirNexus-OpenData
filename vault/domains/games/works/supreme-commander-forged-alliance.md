@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2007-11-06
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9420/header.jpg
 published_by: /domains/games/orgs/square-enix
-wikidata_id: Q1197771
+wikidata_id: Q2241066
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Forged Alliance"

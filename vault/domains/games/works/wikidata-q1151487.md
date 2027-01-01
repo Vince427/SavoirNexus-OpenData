@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q1151487
+variant_of: /domains/games/works/wikidata-q840121
 title: "Wii Fit Plus"
 lang: fr
 platforms: [retro]

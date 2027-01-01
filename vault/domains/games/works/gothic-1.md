@@ -17,7 +17,7 @@ classic_traits: [complete-on-disc, cheat-codes-unlockables, gog-preservation-pro
 first_release: 2001-03-15
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/65540/header.jpg
 published_by: /domains/games/orgs/thq-nordic
-wikidata_id: Q740525
+wikidata_id: Q767456
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Gothic 1"

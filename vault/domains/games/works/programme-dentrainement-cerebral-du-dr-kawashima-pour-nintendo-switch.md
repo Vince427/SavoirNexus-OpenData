@@ -12,7 +12,11 @@ coverage_status: audited
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/4c/Dr_Kawashima%27s_Brain_Training_for_Nintendo_Switch_Cover_Art.jpg
 first_release: "2019-12-27"
 published_by: /domains/games/orgs/nintendo
+developer: "Nintendo Entertainment Planning & Development"
+wikidata_id: Q85879320
 metadata_provenance: "Découverte store vérifiée (novembre 2026)"
+aliases:
+  - "Dr Kawashima's Brain Training for Nintendo Switch"
 tags: [jeu, audited, released, premium]
 observations:
   - id: programme-dentrainement-cerebral-du-dr-kawashima-pour-nintendo-switch:obs-coffre-aleatoire-01

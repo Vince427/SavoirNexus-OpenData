@@ -11,8 +11,11 @@ cover_url: https://upload.wikimedia.org/wikipedia/en/f/f5/Mario_%2B_Rabbids_King
 coverage_status: audited
 first_release: 2017-08-29
 published_by: /domains/games/orgs/ubisoft
-wikidata_id: Q30248756
+developer: "Ubisoft Paris, Ubisoft Milan"
+wikidata_id: Q30246427
 metadata_provenance: "Wikidata (CC0)"
+aliases:
+  - "Mario + The Lapins Crétins Kingdom Battle"
 tags: [jeu, premium, strategy]
 observations:
   - id: mario-plus-rabbids-kingdom-battle:obs-coffre-aleatoire-01

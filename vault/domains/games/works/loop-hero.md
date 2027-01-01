@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2021-03-04
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282730/header.jpg
 published_by: /domains/games/orgs/devolver-digital
-wikidata_id: Q104161875
+wikidata_id: Q105683340
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg, strategy, roguelike]
 observations:

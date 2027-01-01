@@ -11,7 +11,7 @@ first_release: "2020-09-23"
 wikidata_id: Q99655088
 published_by: /domains/games/orgs/nintendo
 developer: "HAL Laboratory"
-cover_url: "https://upload.wikimedia.org/wikipedia/fr/3/3a/Kirby_Fighters_2_Logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/fr/3/3a/Kirby_Fighters_2_Logo.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released]
 ---

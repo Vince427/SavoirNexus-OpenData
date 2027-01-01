@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-11-07
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2140020/header.jpg
 published_by: /domains/games/orgs/firefly-studios
-wikidata_id: Q123366964
+wikidata_id: Q123524614
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Stronghold DE"

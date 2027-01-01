@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q56809272
+variant_of: /domains/games/works/wikidata-q1506526
 title: "New Super Mario Bros. U Deluxe"
 lang: fr
 platforms: [nintendo-switch]

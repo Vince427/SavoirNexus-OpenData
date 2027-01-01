@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: rockstar-games
 title: "Rockstar Games"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: lucasarts
 title: "LucasArts"

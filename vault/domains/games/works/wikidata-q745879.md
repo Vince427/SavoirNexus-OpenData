@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q745879
+variant_of: /domains/games/works/wikidata-q651591
 title: "Transport Tycoon Deluxe"
 lang: fr
 platforms: [pc, playstation, ios, android, retro]

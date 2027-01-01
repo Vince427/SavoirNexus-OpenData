@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q15461388
+variant_of: /domains/games/works/wikidata-q1168536
 title: "Dead or Alive 5 Plus"
 lang: fr
 platforms: [playstation]

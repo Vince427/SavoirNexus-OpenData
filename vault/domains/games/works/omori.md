@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2020-12-25
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1150690/header.jpg
 published_by: /domains/games/orgs/omocat
-wikidata_id: Q104522032
+wikidata_id: Q105618699
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg, horror]
 observations:

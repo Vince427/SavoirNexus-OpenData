@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2021-11-22
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1248130/header.jpg
 published_by: /domains/games/orgs/giants-software
-wikidata_id: Q106596102
+wikidata_id: Q106764192
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, simulation]
 observations:

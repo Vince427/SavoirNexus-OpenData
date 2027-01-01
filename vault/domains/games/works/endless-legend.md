@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2014-09-18
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289130/header.jpg
 published_by: /domains/games/orgs/sega
-wikidata_id: Q16267713
+wikidata_id: Q18215873
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy, 4x]
 observations:

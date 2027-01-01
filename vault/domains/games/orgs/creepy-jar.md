@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: creepy-jar
 title: "Creepy Jar"

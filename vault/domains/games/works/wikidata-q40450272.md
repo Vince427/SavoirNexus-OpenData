@@ -11,7 +11,7 @@ first_release: "2015-10-08"
 wikidata_id: Q40450272
 published_by: /domains/games/orgs/sega
 developer: "Hardlight"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/3/39/Sonic_Dash.jpg"
+cover_url: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/05/88/11058801-399c-9cd0-2a1a-1d4c6362b85c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, platformer]
 ---

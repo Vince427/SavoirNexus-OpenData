@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: tour-de-pizza
 title: "Tour De Pizza"

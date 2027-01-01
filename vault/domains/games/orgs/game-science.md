@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: game-science
 title: "Game Science"

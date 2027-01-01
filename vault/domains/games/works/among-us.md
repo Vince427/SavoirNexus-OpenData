@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2018-11-16
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945360/header.jpg?t=1787088490
 published_by: /domains/games/orgs/innersloth
-wikidata_id: Q61649983
+wikidata_id: Q96417649
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium-plus-mtx, casual]

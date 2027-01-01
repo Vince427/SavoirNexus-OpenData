@@ -12,7 +12,7 @@ first_release: "2019-01-01"
 wikidata_id: Q61098860
 published_by: /domains/games/orgs/ubisoft
 developer: "Behaviour Interactive"
-cover_url: "https://upload.wikimedia.org/wikipedia/fr/a/a6/Assassin%27s_Creed_Rebellion_Logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/fr/a/a6/Assassin%27s_Creed_Rebellion_Logo.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, rpg, gacha]
 ---

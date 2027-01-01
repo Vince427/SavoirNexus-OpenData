@@ -11,7 +11,7 @@ cover_url: https://images.gog-statics.com/373a2f94eb35e1fb653999a3620c78d94f17d9
 coverage_status: audited
 first_release: 2022-01-14
 published_by: /domains/games/orgs/playstation-publishing-llc
-wikidata_id: Q24576839
+wikidata_id: Q18345138
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action, adventure, rpg]

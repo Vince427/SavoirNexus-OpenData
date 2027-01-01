@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2013-11-08
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg
 published_by: /domains/games/orgs/the-indie-stone
-wikidata_id: Q15079633
+wikidata_id: Q3603390
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, survival, rpg]
 observations:

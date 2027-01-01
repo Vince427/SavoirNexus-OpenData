@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: wube-software
 title: "Wube Software"

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2021-03-09
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1293830/header.jpg?t=1734336342
 published_by: /domains/games/orgs/xbox-game-studios
-wikidata_id: Q54913664
+wikidata_id: Q54893555
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium-plus-mtx, racing]

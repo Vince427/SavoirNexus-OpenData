@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: studio-mdhr-entertainment-inc
 title: Studio MDHR Entertainment Inc.

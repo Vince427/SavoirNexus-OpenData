@@ -17,7 +17,7 @@ publisher: "Bottom Up"
 developer: "Bottom Up"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1999-03-19
-cover_url: "https://upload.wikimedia.org/wikipedia/en/1/1a/Oozumou.jpg"
+cover_url: https://upload.wikimedia.org/wikipedia/fr/7/71/64_%C5%8Czum%C5%8D_2_Logo.png
 tags: [jeu, heritage, sports]
 ---
 

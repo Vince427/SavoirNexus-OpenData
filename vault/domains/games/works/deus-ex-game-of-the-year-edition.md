@@ -15,7 +15,7 @@ classic_traits: [complete-on-disc, lan-native, cheat-codes-unlockables, gog-pres
 first_release: 2000-06-26
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6910/header.jpg
 published_by: /domains/games/orgs/square-enix
-wikidata_id: Q656003
+wikidata_id: Q644793
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Deus Ex 1"

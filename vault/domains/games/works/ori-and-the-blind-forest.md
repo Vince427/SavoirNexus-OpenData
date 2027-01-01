@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-04-27
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/387290/header.jpg?t=1701967651
 published_by: /domains/games/orgs/xbox-game-studios
-wikidata_id: Q17182835
+wikidata_id: Q92203646
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, action]

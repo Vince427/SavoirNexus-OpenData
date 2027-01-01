@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-04-12
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg
 published_by: /domains/games/orgs/shiro-games
-wikidata_id: Q108782386
+wikidata_id: Q110011541
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg, strategy]
 observations:

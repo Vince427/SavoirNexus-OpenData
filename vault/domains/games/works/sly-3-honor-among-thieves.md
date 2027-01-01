@@ -15,6 +15,10 @@ modern_availability: modern-storefront
 classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 first_release: 2005-09-26
 published_by: /domains/games/orgs/sony-interactive-entertainment
+developer: "Sucker Punch Productions, Sanzaru Games"
+wikidata_id: Q1265969
+aliases:
+  - "Sly 3"
 tags: [jeu, premium, stealth, action]
 ---
 

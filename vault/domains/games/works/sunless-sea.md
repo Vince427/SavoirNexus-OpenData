@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2015-02-06
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304650/header.jpg
 published_by: /domains/games/orgs/failbetter-games
-wikidata_id: Q18198751
+wikidata_id: Q19745067
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg, roguelike, survival]
 observations:

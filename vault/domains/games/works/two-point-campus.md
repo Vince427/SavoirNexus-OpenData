@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2022-08-10
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1649080/header.jpg
 published_by: /domains/games/orgs/sega
-wikidata_id: Q107217315
+wikidata_id: Q108858817
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, simulation, strategy]
 observations:

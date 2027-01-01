@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: freebird-games
 title: "Freebird Games"

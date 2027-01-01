@@ -12,7 +12,7 @@ coverage_status: cataloged
 wikidata_id: Q2563834
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2008-01-01
-cover_url: https://upload.wikimedia.org/wikipedia/en/0/0a/Guitar_Hero_-_On_Tour_Coverart.png
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Guitar%20Hero%20-%20On%20Tour%20-%20Decades%20%28USA%29%20%28En%2CFr%29%20%28Demo%29%20%28Kiosk%29.png
 tags: [jeu, cataloged, released, casual]
 ---
 

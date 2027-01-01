@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2012-04-16
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20920/header.jpg?t=1761657279
 published_by: /domains/games/orgs/cd-projekt-red
-wikidata_id: Q755221
+wikidata_id: Q917272
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 aliases:

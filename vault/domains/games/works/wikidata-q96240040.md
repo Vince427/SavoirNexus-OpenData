@@ -11,7 +11,7 @@ first_release: "2021-01-01"
 wikidata_id: Q96240040
 published_by: /domains/games/orgs/sony-interactive-entertainment
 developer: "Lucid Games"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/Destruction_AllStars_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/8/8c/Destruction_AllStars_cover_art.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released]
 ---

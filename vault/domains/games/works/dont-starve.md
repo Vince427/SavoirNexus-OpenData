@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2013-04-23
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219740/header.jpg
 published_by: /domains/games/orgs/klei-entertainment
-wikidata_id: Q3244243
+wikidata_id: Q3208174
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, survival, adventure]
 observations:

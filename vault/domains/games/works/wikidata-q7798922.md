@@ -19,7 +19,7 @@ published_by: /domains/games/orgs/broderbund
 developer: "Maxis"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-10-03
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/SimCity-Indigo.gif/960px-SimCity-Indigo.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/SimCity-Indigo.gif/960px-SimCity-Indigo.gif"
 tags: [jeu, heritage, simulation]
 ---
 

@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q3400950
+variant_of: /domains/games/works/wikidata-q2713448
 title: "Power Stone Collection"
 lang: fr
 platforms: [playstation]

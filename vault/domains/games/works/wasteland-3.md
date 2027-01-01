@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2020-08-28
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/719040/header.jpg
 published_by: /domains/games/orgs/inxile-entertainment
-wikidata_id: Q27964645
+wikidata_id: Q27943180
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg, strategy]
 observations:

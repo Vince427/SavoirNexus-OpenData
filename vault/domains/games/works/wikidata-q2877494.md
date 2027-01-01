@@ -19,7 +19,7 @@ published_by: /domains/games/orgs/nintendo
 developer: "Intelligent Systems"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1997-01-01
-cover_url: "https://upload.wikimedia.org/wikipedia/en/4/4b/Fire_Emblem_Mystery_of_the_Emblem_cover.png"
+cover_url: https://upload.wikimedia.org/wikipedia/fr/7/7d/FE_Archanea_Saga_%C3%A9cran_titre.png
 tags: [jeu, heritage, rpg, strategy]
 ---
 

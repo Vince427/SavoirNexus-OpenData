@@ -31,7 +31,7 @@ claims:
     evidence:
       - kind: regulatory
         source_url: https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-finalizes-order-requiring-fortnite-maker-epic-games-pay-245-million-tricking-users-making
-        archive_url: http://web.archive.org/web/20260610130507/https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-finalizes-order-requiring-fortnite-maker-epic-games-pay-245-million-tricking-users-making
+        archive_url: https://web.archive.org/web/20260610130507/https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-finalizes-order-requiring-fortnite-maker-epic-games-pay-245-million-tricking-users-making
         captured: 2026-06-10
         rights: Communiqué d'une autorité publique américaine.
         quote: >
@@ -39,7 +39,7 @@ claims:
           pour avoir conduit des utilisateurs à des achats non voulus.
       - kind: regulatory
         source_url: https://www.ftc.gov/business-guidance/blog/2022/12/245-million-ftc-settlement-alleges-fortnite-owner-epic-games-used-digital-dark-patterns-charge
-        archive_url: http://web.archive.org/web/20260514094036/https://www.ftc.gov/business-guidance/blog/2022/12/245-million-ftc-settlement-alleges-fortnite-owner-epic-games-used-digital-dark-patterns-charge
+        archive_url: https://web.archive.org/web/20260514094036/https://www.ftc.gov/business-guidance/blog/2022/12/245-million-ftc-settlement-alleges-fortnite-owner-epic-games-used-digital-dark-patterns-charge
         captured: 2026-05-14
         rights: Analyse publiée par l'autorité elle-même.
         quote: >
@@ -63,7 +63,7 @@ claims:
     evidence:
       - kind: regulatory
         source_url: https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations
-        archive_url: http://web.archive.org/web/20260617100512/https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations
+        archive_url: https://web.archive.org/web/20260617100512/https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations
         captured: 2026-06-17
         rights: Communiqué d'une autorité publique américaine.
         quote: >

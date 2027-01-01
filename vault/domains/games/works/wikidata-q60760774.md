@@ -9,7 +9,7 @@ publication_status: released
 coverage_status: cataloged
 first_release: "2018-01-01"
 wikidata_id: Q60760774
-cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/Tony_Hawk%27s_Skate_Jam.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/6/66/Tony_Hawk%27s_Skate_Jam.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, sports]
 ---

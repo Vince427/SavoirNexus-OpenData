@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: red-barrels
 title: "Red Barrels"

@@ -19,7 +19,7 @@ published_by: /domains/games/orgs/bandai-namco
 developer: "Tose Co."
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1989-10-27
-cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/5/5e/Gokuden_Cover.webp/960px-Gokuden_Cover.webp?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/5/5e/Gokuden_Cover.webp/960px-Gokuden_Cover.webp"
 tags: [jeu, heritage, adventure]
 ---
 

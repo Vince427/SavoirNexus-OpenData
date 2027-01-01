@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: skunkape-games
 title: "Skunkape Games"

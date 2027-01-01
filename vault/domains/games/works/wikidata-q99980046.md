@@ -11,7 +11,7 @@ first_release: "2019-12-03"
 wikidata_id: Q99980046
 published_by: /domains/games/orgs/focus-entertainment
 developer: "Giants Software"
-cover_url: "https://upload.wikimedia.org/wikipedia/commons/2/20/Farming_Simulator_Logo_%282022%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/commons/2/20/Farming_Simulator_Logo_%282022%29.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, simulation]
 ---

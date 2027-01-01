@@ -29,7 +29,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.ea.com/games/apex-legends/about/frequently-asked-questions
-        archive_url: http://web.archive.org/web/20231115000000/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
+        archive_url: https://web.archive.org/web/20231115000000/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
         captured: 2023-11-15
         quote: >
           Apex Packs are packs of cosmetic items or crafting currency available
@@ -47,7 +47,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.ea.com/games/apex-legends/battle-pass
-        archive_url: http://web.archive.org/web/20231115000000/https://www.ea.com/games/apex-legends/battle-pass
+        archive_url: https://web.archive.org/web/20231115000000/https://www.ea.com/games/apex-legends/battle-pass
         captured: 2023-11-15
         quote: >
           Each Battle Pass offers 110 levels of rewards, expiring at the end of
@@ -65,7 +65,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.ea.com/games/apex-legends/about/frequently-asked-questions
-        archive_url: http://web.archive.org/web/20231115000000/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
+        archive_url: https://web.archive.org/web/20231115000000/https://www.ea.com/games/apex-legends/about/frequently-asked-questions
         captured: 2023-11-15
         quote: >
           Apex Coins are an in-game currency that can be purchased with real-world

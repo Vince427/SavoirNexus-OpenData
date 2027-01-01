@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: daedalic-entertainment
 title: "Daedalic Entertainment"

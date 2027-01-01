@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2014-05-20
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/237930/header.jpg
 published_by: /domains/games/orgs/supergiant-games
-wikidata_id: Q13583271
+wikidata_id: Q13417084
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, rpg]
 observations:

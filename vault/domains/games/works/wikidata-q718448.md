@@ -15,7 +15,7 @@ preservation_engine: "OpenMW"
 preservation_engine_url: https://openmw.org/
 classic_traits: [complete-on-disc, cheat-codes-unlockables]
 wikidata_id: Q718448
-published_by: /domains/games/orgs/bethesda-softworks
+published_by: /domains/games/orgs/bethesda
 developer: "Bethesda Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2002-05-01

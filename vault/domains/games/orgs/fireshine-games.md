@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: fireshine-games
 title: "Fireshine Games"

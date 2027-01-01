@@ -10,7 +10,7 @@ first_release: "2020-02-12"
 wikidata_id: Q93807404
 published_by: /domains/games/orgs/the-pokemon-company
 developer: "The Pokémon Company"
-cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c6/Pok%C3%A9mon_Home_Logo.png/960px-Pok%C3%A9mon_Home_Logo.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c6/Pok%C3%A9mon_Home_Logo.png/960px-Pok%C3%A9mon_Home_Logo.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released]
 ---

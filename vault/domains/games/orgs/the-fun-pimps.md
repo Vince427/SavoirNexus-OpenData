@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: the-fun-pimps
 title: "The Fun Pimps"

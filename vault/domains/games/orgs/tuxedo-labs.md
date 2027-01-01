@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: tuxedo-labs
 title: "Tuxedo Labs"

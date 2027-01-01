@@ -12,7 +12,7 @@ first_release: "2020-10-16"
 wikidata_id: Q98307221
 published_by: /domains/games/orgs/electronic-arts
 developer: "EA Vancouver"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/NHL_21_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/1/19/NHL_21_cover_art.jpg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, sports]
 ---

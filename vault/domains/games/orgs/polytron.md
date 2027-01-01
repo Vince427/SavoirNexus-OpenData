@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: polytron
 title: "Polytron Corporation"

@@ -1,6 +1,7 @@
 ---
 type: game
 id: wikidata-q23008476
+variant_of: /domains/games/works/the-legend-of-zelda-twilight-princess
 title: "The Legend of Zelda: Twilight Princess HD"
 lang: fr
 platforms: [nintendo-switch]

@@ -32,7 +32,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/33924/the-witcher-3-wild-hunt/
-        archive_url: http://web.archive.org/web/20231001000000/https://www.esrb.org/ratings/33924/the-witcher-3-wild-hunt/
+        archive_url: https://web.archive.org/web/20231001000000/https://www.esrb.org/ratings/33924/the-witcher-3-wild-hunt/
         captured: 2023-10-01
         quote: >
           Combat is highlighted by cries of pain and impactful sound effects;
@@ -50,7 +50,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://www.esrb.org/ratings/33924/the-witcher-3-wild-hunt/
-        archive_url: http://web.archive.org/web/20231001000000/https://www.esrb.org/ratings/33924/the-witcher-3-wild-hunt/
+        archive_url: https://web.archive.org/web/20231001000000/https://www.esrb.org/ratings/33924/the-witcher-3-wild-hunt/
         captured: 2023-10-01
         quote: >
           The game depicts characters with exposed breasts and buttocks; sexual

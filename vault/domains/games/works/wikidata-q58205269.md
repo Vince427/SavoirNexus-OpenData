@@ -10,7 +10,7 @@ coverage_status: cataloged
 first_release: "2018-01-01"
 wikidata_id: Q58205269
 published_by: /domains/games/orgs/sega
-cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0f/SEGA_Heroes_%28Promotional_Poster%2C_2020%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/0/0f/SEGA_Heroes_%28Promotional_Poster%2C_2020%29.jpeg"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, puzzle, gacha]
 ---

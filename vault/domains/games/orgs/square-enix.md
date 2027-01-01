@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: square-enix
 title: "Square Enix"

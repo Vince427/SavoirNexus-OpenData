@@ -18,7 +18,7 @@ published_by: /domains/games/orgs/philips
 developer: "Animation Magic"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1993-10-10
-cover_url: "https://upload.wikimedia.org/wikipedia/en/d/d6/Link_facesofevil_packaging.jpg"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Philips_-_CD-i/master/Named_Boxarts/Zelda%20-%20The%20Wand%20of%20Gamelon%20%28USA%29.png
 tags: [jeu, heritage, action, adventure]
 ---
 

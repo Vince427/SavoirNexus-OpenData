@@ -14,7 +14,7 @@ first_release: "2016-12-15"
 wikidata_id: Q26831232
 published_by: /domains/games/orgs/nintendo
 developer: "Nintendo Entertainment Planning & Development"
-cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Super_Mario_Run_logo.svg/960px-Super_Mario_Run_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Super_Mario_Run_logo.svg/960px-Super_Mario_Run_logo.svg.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, android, ios, platformer]
 ---

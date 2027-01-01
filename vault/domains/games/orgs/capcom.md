@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: capcom
 title: "Capcom"

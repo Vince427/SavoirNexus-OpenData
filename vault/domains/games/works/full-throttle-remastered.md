@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2017-04-18
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228360/header.jpg
 published_by: /domains/games/orgs/double-fine
-wikidata_id: Q28938210
+wikidata_id: Q56648216
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Full Throttle"

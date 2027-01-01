@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2017-12-12
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/587620/header.jpg
 published_by: /domains/games/orgs/capcom
-wikidata_id: Q385552
+wikidata_id: Q92203821
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Okami"

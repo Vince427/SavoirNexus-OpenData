@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2017-03-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/365360/header.jpg
 published_by: /domains/games/orgs/overhype-studios
-wikidata_id: Q30896013
+wikidata_id: Q29900399
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, rpg, strategy]
 observations:

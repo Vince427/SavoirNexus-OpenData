@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-06-06
 cover_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1787738793
 published_by: /domains/games/orgs/paradox-interactive
-wikidata_id: Q15642646
+wikidata_id: Q15712701
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
 tags: [jeu, premium, simulation, strategy, guerre]
@@ -29,7 +29,7 @@ claims:
     evidence:
       - kind: article
         source_url: https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/
-        archive_url: http://web.archive.org/web/20231201000000/https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/
+        archive_url: https://web.archive.org/web/20231201000000/https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/
         captured: 2023-12-01
         quote: >
           Victory is at your fingertips! Your ability to lead your nation is your supreme weapon, the strategy game Hearts of Iron IV lets you take command of any nation in World War II.

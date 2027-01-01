@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2021-10-19
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg
 published_by: /domains/games/orgs/devolver-digital
-wikidata_id: Q107450702
+wikidata_id: Q109051201
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, card-game, horror, roguelike]
 observations:

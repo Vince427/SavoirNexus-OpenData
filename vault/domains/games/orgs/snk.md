@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: snk
 title: "SNK Corporation"

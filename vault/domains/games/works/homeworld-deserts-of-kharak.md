@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2016-01-20
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281610/header.jpg
 published_by: /domains/games/orgs/take-two
-wikidata_id: Q21884119
+wikidata_id: Q21780568
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Deserts of Kharak"

@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: nicalis-inc
 title: Nicalis, Inc.

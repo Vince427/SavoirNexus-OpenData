@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-09-14
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1605220/header.jpg
 published_by: /domains/games/orgs/funcom
-wikidata_id: Q110028712
+wikidata_id: Q110028339
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, strategy, 4x]
 observations:

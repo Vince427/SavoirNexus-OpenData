@@ -1,6 +1,7 @@
 ---
 type: game
 id: the-legend-of-zelda-skyward-sword-hd
+variant_of: /domains/games/works/wikidata-q861205
 title: "The Legend of Zelda: Skyward Sword HD"
 lang: fr
 platforms: [nintendo-switch]

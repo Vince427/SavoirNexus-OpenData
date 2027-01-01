@@ -10,7 +10,7 @@ publication_status: released
 coverage_status: cataloged
 first_release: "2018-12-11"
 wikidata_id: Q97089275
-published_by: /domains/games/orgs/bethesda-softworks
+published_by: /domains/games/orgs/bethesda
 developer: "Arkane Studios"
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/741820/header.jpg"
 metadata_provenance: "Wikidata (CC0)"

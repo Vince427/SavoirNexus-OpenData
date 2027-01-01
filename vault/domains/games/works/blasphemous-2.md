@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2023-08-24
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg
 published_by: /domains/games/orgs/team17
-wikidata_id: Q117805128
+wikidata_id: Q118213344
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action, platformer]
 observations:

@@ -19,7 +19,7 @@ published_by: /domains/games/orgs/midway-games
 developer: "Midway Games"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1977-01-01
-cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b0/Boot_Hill_%281977%29.jpg/960px-Boot_Hill_%281977%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b0/Boot_Hill_%281977%29.jpg/960px-Boot_Hill_%281977%29.jpg"
 tags: [jeu, heritage, shooter]
 ---
 

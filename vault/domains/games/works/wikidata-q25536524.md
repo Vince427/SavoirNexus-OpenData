@@ -18,7 +18,7 @@ published_by: /domains/games/orgs/nintendo
 developer: "Game Freak"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 1996-10-15
-cover_url: "https://thumb.wikimedia.org/wikipedia/en/thumb/a/af/Pok%C3%A9mon_Red_and_Blue_cover_art.webp/500px-Pok%C3%A9mon_Red_and_Blue_cover_art.webp"
+cover_url: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Blue%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png
 tags: [jeu, heritage, rpg]
 ---
 

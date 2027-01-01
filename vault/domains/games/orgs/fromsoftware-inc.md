@@ -1,4 +1,4 @@
-﻿---
+---
 type: publisher
 id: fromsoftware-inc
 title: FromSoftware, Inc.

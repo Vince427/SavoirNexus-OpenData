@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2008-10-13
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22000/header.jpg
 published_by: /domains/games/orgs/2d-boy
-wikidata_id: Q528701
+wikidata_id: Q637312
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, puzzle]
 observations:

@@ -11,7 +11,7 @@ coverage_status: audited
 first_release: 2024-09-19
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2527390/header.jpg
 published_by: /domains/games/orgs/capcom
-wikidata_id: Q126953267
+wikidata_id: Q126963191
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, premium, action]
 observations:

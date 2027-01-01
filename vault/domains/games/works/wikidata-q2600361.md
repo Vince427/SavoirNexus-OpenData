@@ -10,7 +10,7 @@ monetization_model: premium
 coverage_status: heritage
 heritage_media: cartridge
 offline_playable: lan-and-local
-modern_availability: physical-only
+modern_availability: drm-free-reissue
 classic_traits: [complete-on-disc, couch-multiplayer, cheat-codes-unlockables]
 wikidata_id: Q2600361
 published_by: /domains/games/orgs/konami

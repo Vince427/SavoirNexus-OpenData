@@ -15,7 +15,7 @@ published_by: /domains/games/orgs/electronic-arts
 developer: "Bright Future Studio GmbH"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2010-10-28
-cover_url: https://upload.wikimedia.org/wikipedia/commons/5/50/FIFA_Manager_series_logo.png
+cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/47850/header.jpg
 tags: [jeu, cataloged, sports]
 ---
 

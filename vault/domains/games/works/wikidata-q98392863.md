@@ -12,7 +12,7 @@ first_release: "2020-08-14"
 wikidata_id: Q98392863
 published_by: /domains/games/orgs/electronic-arts
 developer: "EA Vancouver"
-cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/UFC_4_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+cover_url: "https://upload.wikimedia.org/wikipedia/en/3/35/UFC_4_cover_art.png"
 metadata_provenance: "Wikidata (CC0)"
 tags: [jeu, cataloged, released, fighting, sports]
 ---
