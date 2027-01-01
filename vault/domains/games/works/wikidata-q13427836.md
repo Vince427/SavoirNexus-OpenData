@@ -16,6 +16,9 @@ developer: "Ubisoft Ivory Tower, Ubisoft Reflections, Asobo Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-10-15
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241560/header.jpg"
+server_status: shutdown-dead
+shutdown_date: "2024-03-31"
+delisted_status: delisted-all
 tags: [jeu, audited, racing]
 observations:
   - id: wikidata-q13427836:obs-coffre-aleatoire-01

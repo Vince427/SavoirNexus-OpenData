@@ -16,6 +16,10 @@ developer: "Portkey Games, Avalanche Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2023-02-10
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg"
+server_status: n-a
+delisted_status: available
+physical_media_status: patch-required
+accessibility_features: [colorblind-mode, subtitle-sizing]
 tags: [jeu, audited, action, rpg]
 observations:
   - id: wikidata-q99397854:obs-coffre-aleatoire-01

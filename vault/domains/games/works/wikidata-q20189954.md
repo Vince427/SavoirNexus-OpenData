@@ -16,6 +16,9 @@ developer: "Gearbox Software"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-05-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/394230/header.jpg"
+server_status: shutdown-dead
+shutdown_date: "2021-01-31"
+delisted_status: delisted-all
 tags: [jeu, audited, shooter]
 observations:
   - id: wikidata-q20189954:obs-coffre-aleatoire-01

@@ -16,6 +16,9 @@ developer: "Rocksteady Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2024-02-02
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315210/header.jpg"
+server_status: offline-patched
+delisted_status: available
+coop_modes: [online-coop]
 tags: [jeu, audited, action, adventure, shooter]
 observations:
   - id: wikidata-q98142979:obs-coffre-aleatoire-01

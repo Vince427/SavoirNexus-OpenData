@@ -16,6 +16,9 @@ developer: "Boss Key Productions"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2016-01-01
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/350280/header.jpg"
+server_status: shutdown-dead
+shutdown_date: "2018-09-14"
+delisted_status: delisted-all
 tags: [jeu, audited, shooter]
 observations:
   - id: wikidata-q17510608:obs-coffre-aleatoire-01

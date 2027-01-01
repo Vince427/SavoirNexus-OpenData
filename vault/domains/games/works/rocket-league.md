@@ -13,6 +13,9 @@ first_release: 2015-07-07
 published_by: /domains/games/orgs/epic-games
 wikidata_id: Q20031743
 metadata_provenance: "Wikidata (CC0)"
+server_status: online
+delisted_status: delisted-partially
+coop_modes: [local-couch, split-screen, online-coop]
 tags: [jeu, free-to-play, sports, action]
 observations:
   - id: rocket-league:obs-coffre-aleatoire-01

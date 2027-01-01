@@ -16,6 +16,8 @@ developer: "Ubisoft Ivory Tower"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2018-06-29
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646910/header.jpg"
+server_status: offline-patched
+delisted_status: available
 tags: [jeu, audited, racing]
 observations:
   - id: wikidata-q30715994:obs-coffre-aleatoire-01

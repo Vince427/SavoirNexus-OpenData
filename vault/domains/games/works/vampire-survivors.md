@@ -14,6 +14,10 @@ published_by: /domains/games/orgs/poncle
 wikidata_id: Q110726215
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
+server_status: n-a
+delisted_status: available
+physical_media_status: digital-only
+coop_modes: [local-couch]
 tags: [jeu, premium, action, casual, rpg]
 observations:
   - id: vampire-survivors:obs-coffre-aleatoire-01

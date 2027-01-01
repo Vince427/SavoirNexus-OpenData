@@ -16,6 +16,9 @@ developer: "Playground Games"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "FH5"
+server_status: online
+delisted_status: available
+accessibility_features: [colorblind-mode, subtitle-sizing, full-remapping]
 tags: [jeu, premium-plus-mtx, racing]
 observations:
   - id: forza-horizon-5:obs-coffre-aleatoire-01

@@ -18,6 +18,9 @@ developer: "Firewalk Studios"
 publisher: "Sony Interactive Entertainment"
 storefronts: [steam, psn]
 metadata_provenance: "Wikidata (CC0)"
+server_status: shutdown-dead
+shutdown_date: "2024-09-06"
+delisted_status: delisted-all
 tags: [jeu, audited, released, premium, stop-killing-games, serveurs-fermes, shooter, action, sony-interactive-entertainment]
 observations:
   - id: concord:obs-coffre-aleatoire-01

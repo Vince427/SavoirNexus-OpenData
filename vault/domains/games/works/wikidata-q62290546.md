@@ -15,6 +15,10 @@ developer: "Proletariat"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-09-03
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1399780/header.jpg"
+server_status: community-servers
+shutdown_date: "2023-01-10"
+delisted_status: delisted-all
+physical_media_status: digital-only
 tags: [jeu, audited, battle-royale]
 observations:
   - id: wikidata-q62290546:obs-coffre-aleatoire-01

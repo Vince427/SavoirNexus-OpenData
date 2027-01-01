@@ -16,6 +16,9 @@ developer: "Bioware, Motive Studio"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2019-02-22
 cover_url: https://upload.wikimedia.org/wikipedia/en/4/49/Cover_Art_of_Anthem.jpg
+server_status: shutdown-dead
+shutdown_date: "2026-01-12"
+delisted_status: delisted-all
 tags: [jeu, audited, action, rpg, shooter]
 observations:
   - id: wikidata-q30247282:obs-coffre-aleatoire-01

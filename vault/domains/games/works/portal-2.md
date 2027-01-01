@@ -15,6 +15,9 @@ wikidata_id: Q279446
 developer: "Valve Corporation"
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
+server_status: online
+delisted_status: available
+coop_modes: [local-couch, split-screen, online-coop]
 tags: [jeu, premium, action, adventure]
 observations:
   - id: portal-2:obs-coffre-aleatoire-01

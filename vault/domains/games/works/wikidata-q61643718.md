@@ -15,6 +15,10 @@ developer: "Amazon Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2021-09-28
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1063730/header.jpg"
+server_status: sunset-announced
+shutdown_date: "2027-01-31"
+delisted_status: delisted-all
+physical_media_status: digital-only
 tags: [jeu, audited, action, adventure, mmo, rpg]
 observations:
   - id: wikidata-q61643718:obs-coffre-aleatoire-01

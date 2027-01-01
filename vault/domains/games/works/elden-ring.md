@@ -15,6 +15,10 @@ wikidata_status: verified
 metadata_provenance: "Wikidata (CC0)"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg
 published_by: /domains/games/orgs/bandai-namco
+server_status: online
+delisted_status: available
+physical_media_status: complete-on-disc
+coop_modes: [online-coop]
 observations:
   - id: elden-ring:obs-coffre-aleatoire-01
     author: audit-rpg-solo-batch2

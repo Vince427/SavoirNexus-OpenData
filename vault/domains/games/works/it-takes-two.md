@@ -16,6 +16,10 @@ wikidata_id: Q105038239
 developer: "Hazelight Studios"
 metadata_provenance: "Wikidata (CC0) / Steam API"
 storefronts: [steam, epic, psn, xbox-store, nintendo-eshop]
+server_status: online
+delisted_status: available
+coop_modes: [local-couch, split-screen, online-coop]
+accessibility_features: [subtitle-sizing, no-qte-option]
 tags: [jeu, audited, released, premium, action, adventure, platformer]
 observations:
   - id: it-takes-two:obs-coffre-aleatoire-01

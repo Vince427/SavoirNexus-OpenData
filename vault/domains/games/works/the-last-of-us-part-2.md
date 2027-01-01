@@ -16,6 +16,10 @@ developer: "Naughty Dog"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "TLOU Part 2"
+server_status: n-a
+delisted_status: available
+physical_media_status: complete-on-disc
+accessibility_features: [colorblind-mode, subtitle-sizing, full-remapping, no-qte-option, one-handed-mode]
 tags: [jeu, premium, action, adventure]
 observations:
   - id: the-last-of-us-part-2:obs-coffre-aleatoire-01

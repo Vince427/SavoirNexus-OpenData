@@ -29,7 +29,9 @@ types:
     optional:
       [engine, genres, monetization_model, publication_status, first_release, storefronts, age_ratings, audited_patterns,
        cover_url, game_modes, developer, publisher, coverage_status, observations, wikidata_id, wikidata_status, metadata_provenance,
-       heritage_media, offline_playable, modern_availability, preservation_engine, preservation_engine_url, classic_traits]
+       heritage_media, offline_playable, modern_availability, preservation_engine, preservation_engine_url, classic_traits,
+       work_kind, steam_app_id,
+       server_status, shutdown_date, delisted_status, physical_media_status, coop_modes, accessibility_features]
 
   studio:
     extends: organization
@@ -116,6 +118,25 @@ vocabularies:
 
   classic_traits:
     [complete-on-disc, couch-multiplayer, lan-native, cheat-codes-unlockables, expansion-disc, gog-preservation-program, quarter-muncher-arcade, legacy-drm-starforce-securom]
+
+  work_kind:
+    [game, expansion, demo-museum, tech-demo, net-yaroze, shareware, total-conversion]
+
+  # Pack Rêve de Gamer V1.1 (tous strictement optionnels ; shutdown_date est une date ISO AAAA-MM-JJ validée par VaultValidator)
+  server_status:
+    [online, sunset-announced, shutdown-dead, offline-patched, community-servers, n-a]
+
+  delisted_status:
+    [available, delisted-partially, delisted-all]
+
+  physical_media_status:
+    [complete-on-disc, patch-required, download-code-only, game-key-card, digital-only]
+
+  coop_modes:
+    [local-couch, split-screen, lan, online-coop]
+
+  accessibility_features:
+    [colorblind-mode, subtitle-sizing, full-remapping, no-qte-option, one-handed-mode]
 
 # ---------------------------------------------------------------------------
 # SOUS-CATÉGORIES DE PATTERNS PROPRES AU DOMAINE

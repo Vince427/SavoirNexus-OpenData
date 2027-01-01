@@ -14,6 +14,10 @@ published_by: /domains/games/orgs/concernedape
 wikidata_id: Q23013817
 developer: "ConcernedApe LLC"
 metadata_provenance: "Wikidata (CC0)"
+server_status: online
+delisted_status: available
+physical_media_status: complete-on-disc
+coop_modes: [local-couch, split-screen, lan, online-coop]
 observations:
   - id: stardew-valley:obs-coffre-aleatoire-01
     author: audit-indies-batch1

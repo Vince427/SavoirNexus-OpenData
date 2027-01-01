@@ -17,6 +17,10 @@ cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10
 published_by: /domains/games/orgs/larian-studios
 aliases:
   - "BG3"
+server_status: online
+delisted_status: available
+coop_modes: [local-couch, split-screen, lan, online-coop]
+accessibility_features: [colorblind-mode, subtitle-sizing, full-remapping]
 observations:
   - id: baldurs-gate-3:obs-coffre-aleatoire-01
     author: audit-rpg-solo-batch2

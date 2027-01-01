@@ -16,6 +16,8 @@ developer: "Yager Development, Darkside Game Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2012-06-26
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/50300/header.jpg"
+server_status: n-a
+delisted_status: delisted-all
 tags: [jeu, audited, shooter]
 observations:
   - id: wikidata-q962443:obs-coffre-aleatoire-01

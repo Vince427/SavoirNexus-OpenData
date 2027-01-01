@@ -15,6 +15,9 @@ metadata_provenance: "Wikidata (CC0)"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg
 published_by: /domains/games/orgs/maddy-makes-games
 developer: "Maddy Makes Games"
+server_status: n-a
+delisted_status: available
+accessibility_features: [no-qte-option, full-remapping, subtitle-sizing]
 observations:
   - id: celeste:obs-coffre-aleatoire-01
     author: audit-indies-batch1

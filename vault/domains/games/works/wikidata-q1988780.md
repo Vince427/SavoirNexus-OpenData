@@ -16,6 +16,7 @@ developer: "Ubisoft Reflections"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2011-08-30
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33440/header.jpg"
+delisted_status: delisted-all
 tags: [jeu, audited, action, adventure]
 observations:
   - id: wikidata-q1988780:obs-coffre-aleatoire-01

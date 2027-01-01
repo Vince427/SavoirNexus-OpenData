@@ -16,6 +16,10 @@ developer: "Ubisoft Montreal"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2020-08-11
 cover_url: https://upload.wikimedia.org/wikipedia/en/1/17/Hyper_Scape_cover.jpg
+server_status: shutdown-dead
+shutdown_date: "2022-04-28"
+delisted_status: delisted-all
+physical_media_status: digital-only
 tags: [jeu, audited, battle-royale, shooter]
 observations:
   - id: wikidata-q96873691:obs-coffre-aleatoire-01

@@ -17,6 +17,9 @@ metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "Zelda BOTW"
   - "BOTW"
+server_status: n-a
+delisted_status: available
+physical_media_status: complete-on-disc
 tags: [jeu, premium, adventure, action]
 observations:
   - id: the-legend-of-zelda-breath-of-the-wild:obs-coffre-aleatoire-01

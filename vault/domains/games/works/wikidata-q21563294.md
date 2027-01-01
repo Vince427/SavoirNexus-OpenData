@@ -15,6 +15,9 @@ developer: "Polyphony Digital"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2017-10-01
 cover_url: https://upload.wikimedia.org/wikipedia/en/9/96/GT_Sport_cover_art.jpg
+server_status: offline-patched
+shutdown_date: "2024-01-31"
+delisted_status: delisted-all
 tags: [jeu, audited, racing]
 observations:
   - id: wikidata-q21563294:obs-coffre-aleatoire-01

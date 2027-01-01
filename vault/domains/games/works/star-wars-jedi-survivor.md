@@ -14,6 +14,10 @@ published_by: /domains/games/orgs/electronic-arts
 wikidata_id: Q112704136
 developer: "Respawn Entertainment"
 metadata_provenance: "Wikidata (CC0)"
+server_status: n-a
+delisted_status: available
+physical_media_status: patch-required
+accessibility_features: [colorblind-mode, subtitle-sizing, full-remapping, no-qte-option]
 tags: [jeu, premium, action, adventure]
 observations:
   - id: star-wars-jedi-survivor:obs-coffre-aleatoire-01

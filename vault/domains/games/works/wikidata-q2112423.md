@@ -16,6 +16,8 @@ developer: "High Moon Studios"
 metadata_provenance: "Wikidata (CC0)"
 first_release: 2013-06-25
 cover_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/224060/header.jpg"
+server_status: n-a
+delisted_status: delisted-all
 tags: [jeu, audited, action, hack-and-slash, shooter]
 observations:
   - id: wikidata-q2112423:obs-coffre-aleatoire-01

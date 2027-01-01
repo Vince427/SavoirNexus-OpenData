@@ -16,6 +16,10 @@ developer: "Nintendo Entertainment Planning & Development"
 metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "MK8D"
+server_status: online
+delisted_status: available
+physical_media_status: complete-on-disc
+coop_modes: [local-couch, split-screen, lan]
 tags: [jeu, premium, racing]
 observations:
   - id: mario-kart-8-deluxe:obs-coffre-aleatoire-01

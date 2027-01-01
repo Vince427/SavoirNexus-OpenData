@@ -15,6 +15,10 @@ wikidata_status: verified
 metadata_provenance: "Wikidata (CC0)"
 cover_url: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg
 published_by: /domains/games/orgs/supergiant-games
+server_status: n-a
+delisted_status: available
+physical_media_status: complete-on-disc
+accessibility_features: [full-remapping, subtitle-sizing]
 observations:
   - id: hades:obs-coffre-aleatoire-01
     author: audit-indies-batch1

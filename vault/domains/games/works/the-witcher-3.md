@@ -17,6 +17,10 @@ metadata_provenance: "Wikidata (CC0)"
 aliases:
   - "The Witcher 3"
   - "TW3"
+server_status: n-a
+delisted_status: available
+physical_media_status: complete-on-disc
+accessibility_features: [colorblind-mode, subtitle-sizing]
 tags: [jeu, premium, rpg, action, adventure, violence-graphique, sexualite]
 
 claims:

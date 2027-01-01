@@ -14,6 +14,8 @@ published_by: /domains/games/orgs/xbox-game-studios
 wikidata_id: Q54893555
 wikidata_status: verified
 metadata_provenance: "Wikidata (CC0) / Steam API"
+server_status: online
+delisted_status: delisted-all
 tags: [jeu, premium-plus-mtx, racing]
 observations:
   - id: forza-horizon-4:obs-coffre-aleatoire-01
